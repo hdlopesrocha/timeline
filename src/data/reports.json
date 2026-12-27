@@ -9,7 +9,7 @@
     "category": "Specification",
     "status": "Historical",
     "pages": 15,
-    "bytes": 576185,
+    "bytes": 637499,
     "file": "reports/2026-07-07_octree_sdf_adaptativas_pt.pdf",
     "source": "Documents/octree_pt.pdf",
     "tags": [
@@ -32,7 +32,7 @@
     "category": "Audit",
     "status": "Audited",
     "pages": 19,
-    "bytes": 272603,
+    "bytes": 313115,
     "file": "reports/2026-09-20_perf_report_18.pdf",
     "source": "docs/perf_report_18.pdf",
     "tags": [
@@ -54,7 +54,7 @@
     "category": "Audit",
     "status": "Analyzed",
     "pages": 22,
-    "bytes": 486806,
+    "bytes": 549648,
     "file": "reports/2026-11-21_qef_gpu.pdf",
     "source": "docs/qef_gpu.pdf",
     "tags": [
@@ -76,7 +76,7 @@
     "category": "Audit",
     "status": "Analyzed",
     "pages": 23,
-    "bytes": 325725,
+    "bytes": 378713,
     "file": "reports/2026-11-21_parallel_setup.pdf",
     "source": "docs/parallel_setup.pdf",
     "tags": [
@@ -98,7 +98,7 @@
     "category": "Specification",
     "status": "Reference",
     "pages": 39,
-    "bytes": 249556,
+    "bytes": 272081,
     "file": "reports/2026-11-24_soccer_3d_project_specification_fr.pdf",
     "source": "soccer-3d/specs.fr.pdf",
     "tags": [
@@ -120,7 +120,7 @@
     "category": "Audit",
     "status": "Audited",
     "pages": 28,
-    "bytes": 3764281,
+    "bytes": 3843594,
     "file": "reports/2026-12-02_renderdoc_analysis.pdf",
     "source": "docs/renderdoc/renderdoc_analysis.pdf",
     "tags": [
@@ -142,7 +142,7 @@
     "category": "Audit",
     "status": "Measured",
     "pages": 12,
-    "bytes": 4875812,
+    "bytes": 4892343,
     "file": "reports/2026-12-06_scene_forest_performance.pdf",
     "source": "docs/renderdoc/scene_forest_performance.pdf",
     "tags": [
@@ -164,7 +164,7 @@
     "category": "Specification",
     "status": "Documented",
     "pages": 10,
-    "bytes": 309880,
+    "bytes": 338049,
     "file": "reports/2026-12-11_raymarch_pipeline.pdf",
     "source": "docs/raymarch_pipeline.pdf",
     "tags": [
@@ -186,7 +186,7 @@
     "category": "Audit",
     "status": "Measured",
     "pages": 13,
-    "bytes": 391813,
+    "bytes": 429061,
     "file": "reports/2026-12-11_forest_density_limits.pdf",
     "source": "docs/forest_density_limits.pdf",
     "tags": [
@@ -208,7 +208,7 @@
     "category": "Research",
     "status": "Proposed",
     "pages": 34,
-    "bytes": 633457,
+    "bytes": 748415,
     "file": "reports/2026-12-11_sdf_analytic_normals.pdf",
     "source": "docs/sdf-analytic-normals.pdf",
     "tags": [
@@ -230,7 +230,7 @@
     "category": "Audit",
     "status": "Measured",
     "pages": 20,
-    "bytes": 429094,
+    "bytes": 493327,
     "file": "reports/2026-12-13_video_performance_analysis.pdf",
     "source": "docs/video_performance_analysis.pdf",
     "tags": [
@@ -252,7 +252,7 @@
     "category": "Research",
     "status": "Published",
     "pages": 218,
-    "bytes": 33219840,
+    "bytes": 33219888,
     "file": "reports/2026-12-15_microdose_vr_rendering_technical_report.pdf",
     "source": "vibe-sessions/reference/microdose-vr-rendering-report/microdose_vr_rendering_technical_specifications.pdf",
     "tags": [
@@ -275,7 +275,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 2,
-    "bytes": 144894,
+    "bytes": 166905,
     "file": "reports/2026-12-16_road_copilot_android_auto_integration.pdf",
     "source": "road-copilot/docs/ANDROID_AUTO_INTEGRATION.pdf",
     "tags": [
@@ -295,7 +295,7 @@
     "category": "Specification",
     "status": "Documented",
     "pages": 2,
-    "bytes": 145285,
+    "bytes": 167262,
     "file": "reports/2026-12-16_road_copilot_architecture.pdf",
     "source": "road-copilot/docs/ARCHITECTURE.pdf",
     "tags": [
@@ -316,7 +316,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 2,
-    "bytes": 181294,
+    "bytes": 203189,
     "file": "reports/2026-12-16_road_copilot_curve_classification.pdf",
     "source": "road-copilot/docs/CURVE_CLASSIFICATION.pdf",
     "tags": [
@@ -336,7 +336,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 2,
-    "bytes": 177286,
+    "bytes": 199255,
     "file": "reports/2026-12-16_road_copilot_driving_profiles.pdf",
     "source": "road-copilot/docs/DRIVING_PROFILES.pdf",
     "tags": [
@@ -357,7 +357,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 2,
-    "bytes": 189000,
+    "bytes": 211001,
     "file": "reports/2026-12-16_road_copilot_engine_operating_model.pdf",
     "source": "road-copilot/docs/ENGINE_OPERATING_MODEL.pdf",
     "tags": [
@@ -378,7 +378,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 2,
-    "bytes": 170359,
+    "bytes": 192323,
     "file": "reports/2026-12-16_road_copilot_gear_shift_advisor.pdf",
     "source": "road-copilot/docs/GEAR_SHIFT_ADVISOR.pdf",
     "tags": [
@@ -399,7 +399,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 2,
-    "bytes": 155590,
+    "bytes": 177556,
     "file": "reports/2026-12-16_road_copilot_hazard_detection.pdf",
     "source": "road-copilot/docs/HAZARD_DETECTION.pdf",
     "tags": [
@@ -419,7 +419,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 2,
-    "bytes": 151715,
+    "bytes": 173822,
     "file": "reports/2026-12-16_road_copilot_obdii_integration.pdf",
     "source": "road-copilot/docs/OBDII_INTEGRATION.pdf",
     "tags": [
@@ -440,7 +440,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 2,
-    "bytes": 181903,
+    "bytes": 203932,
     "file": "reports/2026-12-16_road_copilot_road_geometry_analysis.pdf",
     "source": "road-copilot/docs/ROAD_GEOMETRY_ANALYSIS.pdf",
     "tags": [
@@ -460,7 +460,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 2,
-    "bytes": 154988,
+    "bytes": 176907,
     "file": "reports/2026-12-16_road_copilot_vehicle_health.pdf",
     "source": "road-copilot/docs/VEHICLE_HEALTH.pdf",
     "tags": [
@@ -480,7 +480,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 2,
-    "bytes": 173151,
+    "bytes": 195116,
     "file": "reports/2026-12-16_road_copilot_vehicle_telemetry.pdf",
     "source": "road-copilot/docs/VEHICLE_TELEMETRY.pdf",
     "tags": [
@@ -500,7 +500,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 6,
-    "bytes": 203993,
+    "bytes": 225650,
     "file": "reports/2026-12-17_road_copilot_advanced_intelligence.pdf",
     "source": "road-copilot/docs/ADVANCED_INTELLIGENCE.pdf",
     "tags": [
@@ -521,7 +521,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 4,
-    "bytes": 202414,
+    "bytes": 225008,
     "file": "reports/2026-12-17_road_copilot_offline_map_management.pdf",
     "source": "road-copilot/docs/OFFLINE_MAP_MANAGEMENT.pdf",
     "tags": [
@@ -541,7 +541,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 3,
-    "bytes": 168556,
+    "bytes": 190744,
     "file": "reports/2026-12-17_road_copilot_predictive_tts.pdf",
     "source": "road-copilot/docs/PREDICTIVE_TTS.pdf",
     "tags": [
@@ -562,7 +562,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 2,
-    "bytes": 166129,
+    "bytes": 188135,
     "file": "reports/2026-12-17_road_copilot_offline_navigation.pdf",
     "source": "road-copilot/docs/OFFLINE_NAVIGATION.pdf",
     "tags": [
@@ -582,7 +582,7 @@
     "category": "Specification",
     "status": "Baseline",
     "pages": 23,
-    "bytes": 445984,
+    "bytes": 444799,
     "file": "reports/2026-12-18_road_copilot_specification.pdf",
     "source": "road-copilot/docs/ROAD_COPILOT_SPECIFICATION.pdf",
     "tags": [
@@ -604,7 +604,7 @@
     "category": "Audit",
     "status": "Verified",
     "pages": 3,
-    "bytes": 161209,
+    "bytes": 182754,
     "file": "reports/2026-12-18_road_copilot_testing_strategy.pdf",
     "source": "road-copilot/docs/TESTING_STRATEGY.pdf",
     "tags": [
@@ -624,7 +624,7 @@
     "category": "Audit",
     "status": "Measured",
     "pages": 1,
-    "bytes": 146920,
+    "bytes": 168449,
     "file": "reports/2026-12-18_road_copilot_performance_analysis.pdf",
     "source": "road-copilot/docs/PERFORMANCE_ANALYSIS.pdf",
     "tags": [
@@ -645,7 +645,7 @@
     "category": "Audit",
     "status": "Audited",
     "pages": 7,
-    "bytes": 253788,
+    "bytes": 274818,
     "file": "reports/2026-12-18_infinity_edge_modern_renderer_audit.pdf",
     "source": "infinity-edge-web/docs/modern_renderer_audit.pdf",
     "tags": [
@@ -666,7 +666,7 @@
     "category": "Implementation",
     "status": "Implemented & measured",
     "pages": 8,
-    "bytes": 233766,
+    "bytes": 254755,
     "file": "reports/2026-12-18_infinity_edge_modern_renderer_results.pdf",
     "source": "infinity-edge-web/docs/modern_renderer_results.pdf",
     "tags": [
@@ -687,7 +687,7 @@
     "category": "Specification",
     "status": "Planned",
     "pages": 19,
-    "bytes": 375392,
+    "bytes": 396212,
     "file": "reports/2026-12-18_infinity_edge_android_migration_architecture.pdf",
     "source": "infinity-edge-web/docs/ANDROID_MIGRATION_ARCHITECTURE.pdf",
     "tags": [
@@ -708,7 +708,7 @@
     "category": "Audit",
     "status": "Measured",
     "pages": 6,
-    "bytes": 216687,
+    "bytes": 217267,
     "file": "reports/2026-12-18_pdf_reader_performance.pdf",
     "source": "readme/docs/android_pdf_reader_performance.pdf",
     "tags": [
@@ -729,7 +729,7 @@
     "category": "Specification",
     "status": "Documented",
     "pages": 9,
-    "bytes": 324802,
+    "bytes": 345852,
     "file": "reports/2026-12-19_terrain_sdf_learning_architecture.pdf",
     "source": "Desktop/terrain-sdf-learning-reports/terrain_sdf_learning_architecture.pdf",
     "tags": [
@@ -751,7 +751,7 @@
     "category": "Specification",
     "status": "Documented",
     "pages": 7,
-    "bytes": 252872,
+    "bytes": 274691,
     "file": "reports/2026-12-19_terrain_sdf_learning_dataset_strategy.pdf",
     "source": "Desktop/terrain-sdf-learning-reports/terrain_sdf_learning_dataset_strategy.pdf",
     "tags": [
@@ -772,7 +772,7 @@
     "category": "Audit",
     "status": "Analysis",
     "pages": 6,
-    "bytes": 286203,
+    "bytes": 307692,
     "file": "reports/2026-12-19_terrain_sdf_learning_engine_analysis.pdf",
     "source": "Desktop/terrain-sdf-learning-reports/terrain_sdf_learning_engine_analysis.pdf",
     "tags": [
@@ -793,7 +793,7 @@
     "category": "Implementation",
     "status": "Final",
     "pages": 10,
-    "bytes": 283653,
+    "bytes": 304687,
     "file": "reports/2026-12-19_terrain_sdf_learning_final_report.pdf",
     "source": "Desktop/terrain-sdf-learning-reports/terrain_sdf_learning_final_report.pdf",
     "tags": [
@@ -814,7 +814,7 @@
     "category": "Specification",
     "status": "Planned",
     "pages": 6,
-    "bytes": 215761,
+    "bytes": 237511,
     "file": "reports/2026-12-19_terrain_sdf_learning_implementation_plan.pdf",
     "source": "Desktop/terrain-sdf-learning-reports/terrain_sdf_learning_implementation_plan.pdf",
     "tags": [
@@ -834,7 +834,7 @@
     "category": "Research",
     "status": "Research",
     "pages": 10,
-    "bytes": 314045,
+    "bytes": 335388,
     "file": "reports/2026-12-19_terrain_sdf_learning_research.pdf",
     "source": "Desktop/terrain-sdf-learning-reports/terrain_sdf_learning_research.pdf",
     "tags": [
@@ -855,7 +855,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 25,
-    "bytes": 385609,
+    "bytes": 437747,
     "file": "reports/2026-12-19_animation_studio_offline_rendering.pdf",
     "source": "logs/animation-studio/animation_studio.pdf (worktree 7cd596)",
     "tags": [
@@ -876,7 +876,7 @@
     "category": "Research",
     "status": "Compendium",
     "pages": 48,
-    "bytes": 1784120,
+    "bytes": 1626892,
     "file": "reports/2026-12-19_terrain_sdf_learning_all_reports.pdf",
     "source": "Desktop/terrain-sdf-learning-reports/terrain_sdf_learning_all_reports.pdf",
     "tags": [
@@ -897,7 +897,7 @@
     "category": "Handbook",
     "status": "Snapshot",
     "pages": 394,
-    "bytes": 4553617,
+    "bytes": 5012883,
     "file": "reports/2026-12-19_handbook_worktree_snapshot.pdf",
     "source": "logs/handbook/main.pdf (worktree 7cd596)",
     "tags": [
@@ -917,7 +917,7 @@
     "category": "Audit",
     "status": "Audited",
     "pages": 8,
-    "bytes": 215185,
+    "bytes": 236788,
     "file": "reports/2026-12-19_road_copilot_navigation_audit.pdf",
     "source": "road-copilot/docs/navigation_copilot_audit.pdf",
     "tags": [
@@ -938,7 +938,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 5,
-    "bytes": 185421,
+    "bytes": 207066,
     "file": "reports/2026-12-19_road_copilot_navigation_architecture.pdf",
     "source": "road-copilot/docs/navigation_copilot_architecture.pdf",
     "tags": [
@@ -959,7 +959,7 @@
     "category": "Audit",
     "status": "Validated",
     "pages": 5,
-    "bytes": 187683,
+    "bytes": 209159,
     "file": "reports/2026-12-19_road_copilot_navigation_validation.pdf",
     "source": "road-copilot/docs/navigation_copilot_validation.pdf",
     "tags": [
@@ -980,7 +980,7 @@
     "category": "Audit",
     "status": "Implemented",
     "pages": 14,
-    "bytes": 292349,
+    "bytes": 325262,
     "file": "reports/2026-12-19_rendering_optimization.pdf",
     "source": "docs/reports/rendering_optimization_2026-12-19.pdf",
     "tags": [
@@ -1001,7 +1001,7 @@
     "category": "Specification",
     "status": "Baseline",
     "pages": 25,
-    "bytes": 392053,
+    "bytes": 411642,
     "file": "reports/2026-12-19_pdf_reader_architecture.pdf",
     "source": "readme/docs/android_pdf_reader_architecture.pdf",
     "tags": [
@@ -1023,7 +1023,7 @@
     "category": "Audit",
     "status": "Implemented",
     "pages": 11,
-    "bytes": 283523,
+    "bytes": 305520,
     "file": "reports/2026-12-19_neural_sdf_audit_implementation_report.pdf",
     "source": "neural-sdf/build/tex/neural_sdf_audit_implementation_report.pdf",
     "tags": [
@@ -1045,7 +1045,7 @@
     "category": "Audit",
     "status": "Audited",
     "pages": 20,
-    "bytes": 416397,
+    "bytes": 438246,
     "file": "reports/2026-12-19_neural_sdf_deep_audit.pdf",
     "source": "neural-sdf/build/tex/neural_sdf_deep_audit.pdf",
     "tags": [
@@ -1067,7 +1067,7 @@
     "category": "Implementation",
     "status": "Documented",
     "pages": 6,
-    "bytes": 247435,
+    "bytes": 269161,
     "file": "reports/2026-12-19_neural_sdf_terrain_dataset_report.pdf",
     "source": "neural-sdf/build/tex/neural_terrain_dataset_report.pdf",
     "tags": [
@@ -1089,7 +1089,7 @@
     "category": "Implementation",
     "status": "Final",
     "pages": 7,
-    "bytes": 363768,
+    "bytes": 385460,
     "file": "reports/2026-12-19_neural_sdf_terrain_final_report.pdf",
     "source": "neural-sdf/build/tex/neural_terrain_final_report.pdf",
     "tags": [
@@ -1110,7 +1110,7 @@
     "category": "Implementation",
     "status": "Implemented & measured",
     "pages": 5,
-    "bytes": 271324,
+    "bytes": 293123,
     "file": "reports/2026-12-19_neural_sdf_terrain_raymarch_report.pdf",
     "source": "neural-sdf/build/tex/neural_terrain_raymarch_report.pdf",
     "tags": [
@@ -1132,7 +1132,7 @@
     "category": "Specification",
     "status": "Planned",
     "pages": 5,
-    "bytes": 234201,
+    "bytes": 256027,
     "file": "reports/2026-12-19_neural_sdf_terrain_realism_plan.pdf",
     "source": "neural-sdf/build/tex/neural_terrain_realism_plan.pdf",
     "tags": [
@@ -1152,7 +1152,7 @@
     "category": "Implementation",
     "status": "Measured",
     "pages": 5,
-    "bytes": 326825,
+    "bytes": 348499,
     "file": "reports/2026-12-19_neural_sdf_terrain_training_report.pdf",
     "source": "neural-sdf/build/tex/neural_terrain_training_report.pdf",
     "tags": [
@@ -1173,7 +1173,7 @@
     "category": "Specification",
     "status": "Documented",
     "pages": 9,
-    "bytes": 324378,
+    "bytes": 345852,
     "file": "reports/2026-12-19_neural_sdf_terrain_sdf_learning_architecture.pdf",
     "source": "neural-sdf/build/tex/terrain_sdf_learning_architecture.pdf",
     "tags": [
@@ -1195,7 +1195,7 @@
     "category": "Specification",
     "status": "Documented",
     "pages": 7,
-    "bytes": 252872,
+    "bytes": 274691,
     "file": "reports/2026-12-19_neural_sdf_terrain_sdf_learning_dataset_strategy.pdf",
     "source": "neural-sdf/build/tex/terrain_sdf_learning_dataset_strategy.pdf",
     "tags": [
@@ -1216,7 +1216,7 @@
     "category": "Audit",
     "status": "Analysis",
     "pages": 6,
-    "bytes": 286203,
+    "bytes": 307692,
     "file": "reports/2026-12-19_neural_sdf_terrain_sdf_learning_engine_analysis.pdf",
     "source": "neural-sdf/build/tex/terrain_sdf_learning_engine_analysis.pdf",
     "tags": [
@@ -1237,7 +1237,7 @@
     "category": "Implementation",
     "status": "Final",
     "pages": 10,
-    "bytes": 283368,
+    "bytes": 304687,
     "file": "reports/2026-12-19_neural_sdf_terrain_sdf_learning_final_report.pdf",
     "source": "neural-sdf/build/tex/terrain_sdf_learning_final_report.pdf",
     "tags": [
@@ -1258,7 +1258,7 @@
     "category": "Specification",
     "status": "Planned",
     "pages": 6,
-    "bytes": 215532,
+    "bytes": 237511,
     "file": "reports/2026-12-19_neural_sdf_terrain_sdf_learning_implementation_plan.pdf",
     "source": "neural-sdf/build/tex/terrain_sdf_learning_implementation_plan.pdf",
     "tags": [
@@ -1278,7 +1278,7 @@
     "category": "Research",
     "status": "Research",
     "pages": 10,
-    "bytes": 313609,
+    "bytes": 335388,
     "file": "reports/2026-12-19_neural_sdf_terrain_sdf_learning_research.pdf",
     "source": "neural-sdf/build/tex/terrain_sdf_learning_research.pdf",
     "tags": [
@@ -1299,7 +1299,7 @@
     "category": "Implementation",
     "status": "Verified",
     "pages": 15,
-    "bytes": 319912,
+    "bytes": 320287,
     "file": "reports/2026-12-19_pdf_reader_implementation.pdf",
     "source": "readme/docs/android_pdf_reader_implementation.pdf",
     "tags": [
@@ -1321,7 +1321,7 @@
     "category": "Research",
     "status": "Consolidated",
     "pages": 125,
-    "bytes": 3289404,
+    "bytes": 3362830,
     "file": "reports/2026-12-19_neural_sdf_earth_intelligence_report.pdf",
     "source": "neural-sdf/docs/neural_sdf_earth_intelligence_report.pdf",
     "tags": [
@@ -1343,7 +1343,7 @@
     "category": "Research",
     "status": "Published",
     "pages": 188,
-    "bytes": 6236068,
+    "bytes": 6202917,
     "file": "reports/2026-12-22_sdf_compression_technical_report.pdf",
     "source": "sdf-compression/docs/report/technical_report.pdf",
     "tags": [
@@ -1366,7 +1366,7 @@
     "category": "Research",
     "status": "Published",
     "pages": 213,
-    "bytes": 7439428,
+    "bytes": 7440101,
     "file": "reports/2026-12-27_sdf_compression_technical_report.pdf",
     "source": "sdf-compression/docs/report/technical_report.pdf",
     "tags": [
@@ -1391,7 +1391,7 @@
     "category": "Handbook",
     "status": "Snapshot",
     "pages": 449,
-    "bytes": 4784647,
+    "bytes": 5272968,
     "file": "reports/2026-12-22_handbook.pdf",
     "source": "docs/handbook/main.pdf",
     "tags": [
@@ -1411,7 +1411,7 @@
     "category": "Handbook",
     "status": "Verified snapshot",
     "pages": 461,
-    "bytes": 4847399,
+    "bytes": 5345594,
     "file": "reports/2026-12-23_handbook_descriptor_cleanup.pdf",
     "source": "logs/descriptor-cleanup/handbook-main.pdf",
     "tags": [
@@ -1431,7 +1431,7 @@
     "category": "Specification",
     "status": "Design",
     "pages": 15,
-    "bytes": 264231,
+    "bytes": 298338,
     "file": "reports/2026-12-23_tree_lab_botanical_evolution_early.pdf",
     "source": "logs/trees/report/tree_lab_botanical_evolution.pdf",
     "tags": [
@@ -1453,7 +1453,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 12,
-    "bytes": 302425,
+    "bytes": 332501,
     "file": "reports/2026-12-23_water_rendering_overhaul.pdf",
     "source": "logs/water-overhaul/report/water_rendering_overhaul.pdf",
     "tags": [
@@ -1475,7 +1475,7 @@
     "category": "Specification",
     "status": "Design",
     "pages": 15,
-    "bytes": 262529,
+    "bytes": 283208,
     "file": "reports/2026-12-23_tree_lab_botanical_evolution.pdf",
     "source": "logs/tree-lab/report/tree_lab_botanical_evolution.pdf",
     "tags": [
@@ -1497,7 +1497,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 9,
-    "bytes": 277472,
+    "bytes": 301071,
     "file": "reports/2026-12-23_brick_destruction_lighting_and_masonry.pdf",
     "source": "logs/brick-destruction/report/brick_destruction_lighting_and_masonry.pdf",
     "tags": [
@@ -1519,7 +1519,7 @@
     "category": "Specification",
     "status": "Design",
     "pages": 11,
-    "bytes": 299495,
+    "bytes": 333282,
     "file": "reports/2026-12-23_human_anatomy_multilayer_v1.pdf",
     "source": "logs/human-anatomy/report/human_anatomy_multilayer.pdf",
     "tags": [
@@ -1540,7 +1540,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 15,
-    "bytes": 250875,
+    "bytes": 279997,
     "file": "reports/2026-12-23_dynamic_materials_true_displacement.pdf",
     "source": "logs/procedural-materials/report/dynamic_materials_true_displacement.pdf",
     "tags": [
@@ -1561,7 +1561,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 13,
-    "bytes": 280941,
+    "bytes": 304477,
     "file": "reports/2026-12-23_football_stadium_scene.pdf",
     "source": "logs/stadium-pitch/report/football_stadium_scene.pdf",
     "tags": [
@@ -1582,7 +1582,7 @@
     "category": "Specification",
     "status": "Design",
     "pages": 10,
-    "bytes": 293765,
+    "bytes": 314786,
     "file": "reports/2026-12-23_human_anatomy_multilayer_v2.pdf",
     "source": "logs/human-anatomy/complete-report/human_anatomy_multilayer.pdf",
     "tags": [
@@ -1603,7 +1603,7 @@
     "category": "Specification",
     "status": "Design",
     "pages": 13,
-    "bytes": 304776,
+    "bytes": 339117,
     "file": "reports/2026-12-23_human_anatomy_complete_sdf.pdf",
     "source": "logs/human-anatomy/complete-report/human_anatomy_complete_sdf.pdf",
     "tags": [
@@ -1624,7 +1624,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 11,
-    "bytes": 310735,
+    "bytes": 344031,
     "file": "reports/2026-12-24_human_anatomy_realism.pdf",
     "source": "logs/human-anatomy-realism/report/human_anatomy_realism.pdf",
     "tags": [
@@ -1647,7 +1647,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 18,
-    "bytes": 352263,
+    "bytes": 392096,
     "file": "reports/2026-12-25_dj_mixing_studio.pdf",
     "source": "logs/dj-studio/report/dj_mixing_studio.pdf",
     "tags": [
@@ -1670,7 +1670,7 @@
     "category": "Audit",
     "status": "Audited",
     "pages": 20,
-    "bytes": 368252,
+    "bytes": 407901,
     "file": "reports/2026-12-26_rendering_performance_audit.pdf",
     "source": "logs/reports/rendering-performance-2026-12-26/rendering_performance_2026-12-26.pdf",
     "tags": [
@@ -1693,7 +1693,7 @@
     "category": "Handbook",
     "status": "Snapshot",
     "pages": 493,
-    "bytes": 4953948,
+    "bytes": 5474580,
     "file": "reports/2026-12-26_handbook.pdf",
     "source": "logs/handbook/main.pdf",
     "tags": [
@@ -1714,7 +1714,7 @@
     "category": "Handbook",
     "status": "Current",
     "pages": 492,
-    "bytes": 4974386,
+    "bytes": 5489545,
     "file": "reports/2026-12-27_handbook.pdf",
     "source": "logs/handbook/main.pdf",
     "tags": [
@@ -1735,7 +1735,7 @@
     "category": "Audit",
     "status": "Implemented & verified",
     "pages": 22,
-    "bytes": 389634,
+    "bytes": 442845,
     "file": "reports/2026-12-27_human_anatomy_visual_quality.pdf",
     "source": "logs/human-anatomy-visual-quality/report/human_anatomy_visual_quality.pdf",
     "tags": [
@@ -1756,7 +1756,7 @@
     "category": "Audit",
     "status": "Planned",
     "pages": 11,
-    "bytes": 293731,
+    "bytes": 325701,
     "file": "reports/2026-12-27_human_anatomy_quality_upgrade.pdf",
     "source": "logs/human-anatomy-quality-upgrade/report/human_anatomy_quality_upgrade.pdf",
     "tags": [
@@ -1777,7 +1777,7 @@
     "category": "Research",
     "status": "Published",
     "pages": 37,
-    "bytes": 362037,
+    "bytes": 362817,
     "file": "reports/2026-12-27_sdf_compression_certified_sdf_compression.pdf",
     "source": "sdf-compression/docs/report/certified_sdf_compression.pdf",
     "tags": [
@@ -1800,7 +1800,7 @@
     "category": "Research",
     "status": "Published",
     "pages": 28,
-    "bytes": 270405,
+    "bytes": 271032,
     "file": "reports/2026-12-27_sdf_compression_evolutionary_minimal_sdf.pdf",
     "source": "sdf-compression/docs/report/evolutionary_minimal_sdf.pdf",
     "tags": [
@@ -1822,7 +1822,7 @@
     "category": "Research",
     "status": "Published",
     "pages": 33,
-    "bytes": 286670,
+    "bytes": 287363,
     "file": "reports/2026-12-27_sdf_compression_geometric_language_discovery.pdf",
     "source": "sdf-compression/docs/report/geometric_language_discovery.pdf",
     "tags": [
@@ -1844,7 +1844,7 @@
     "category": "Research",
     "status": "Published",
     "pages": 41,
-    "bytes": 347498,
+    "bytes": 347820,
     "file": "reports/2026-12-27_sdf_compression_gpu_native_sdf_architecture.pdf",
     "source": "sdf-compression/docs/report/gpu_native_sdf_architecture.pdf",
     "tags": [
@@ -1866,7 +1866,7 @@
     "category": "Research",
     "status": "Published",
     "pages": 38,
-    "bytes": 334708,
+    "bytes": 335305,
     "file": "reports/2026-12-27_sdf_compression_heterogeneous_sdf_representation.pdf",
     "source": "sdf-compression/docs/report/heterogeneous_sdf_representation.pdf",
     "tags": [
@@ -1888,7 +1888,7 @@
     "category": "Research",
     "status": "Published",
     "pages": 28,
-    "bytes": 289081,
+    "bytes": 289930,
     "file": "reports/2026-12-27_sdf_compression_intelligent_sdf_traversal.pdf",
     "source": "sdf-compression/docs/report/intelligent_sdf_traversal.pdf",
     "tags": [
@@ -1910,7 +1910,7 @@
     "category": "Specification",
     "status": "Design",
     "pages": 14,
-    "bytes": 438456,
+    "bytes": 439040,
     "file": "reports/2026-12-27_sdf_compression_multi_codec_sdf_compression_design.pdf",
     "source": "sdf-compression/docs/report/multi_codec_sdf_compression_design.pdf",
     "tags": [
@@ -1932,8 +1932,8 @@
     "date": "2026-12-27T16:20:07Z",
     "category": "Research",
     "status": "Published",
-    "pages": 29,
-    "bytes": 321876,
+    "pages": 30,
+    "bytes": 322925,
     "file": "reports/2026-12-27_sdf_compression_perceptual_sdf_compression.pdf",
     "source": "sdf-compression/docs/report/perceptual_sdf_compression.pdf",
     "tags": [
@@ -1955,7 +1955,7 @@
     "category": "Implementation",
     "status": "Design",
     "pages": 9,
-    "bytes": 322160,
+    "bytes": 322767,
     "file": "reports/2026-12-27_sdf_compression_photosphere_material_lab_design.pdf",
     "source": "sdf-compression/docs/report/photosphere_material_lab_design.pdf",
     "tags": [
@@ -1978,7 +1978,7 @@
     "category": "Specification",
     "status": "Design",
     "pages": 8,
-    "bytes": 163840,
+    "bytes": 164289,
     "file": "reports/2026-12-27_sdf_compression_recursive_design_report.pdf",
     "source": "sdf-compression/docs/report/recursive_design_report.pdf",
     "tags": [
@@ -1999,8 +1999,8 @@
     "date": "2026-12-27T16:20:10Z",
     "category": "Research",
     "status": "Published",
-    "pages": 35,
-    "bytes": 326856,
+    "pages": 36,
+    "bytes": 328149,
     "file": "reports/2026-12-27_sdf_compression_sdf_compiler_architecture.pdf",
     "source": "sdf-compression/docs/report/sdf_compiler_architecture.pdf",
     "tags": [
@@ -2022,7 +2022,7 @@
     "category": "Specification",
     "status": "Design",
     "pages": 10,
-    "bytes": 173906,
+    "bytes": 174383,
     "file": "reports/2026-12-27_sdf_compression_sdf_symbol_dictionary_design.pdf",
     "source": "sdf-compression/docs/report/sdf_symbol_dictionary_design.pdf",
     "tags": [
@@ -2044,7 +2044,7 @@
     "category": "Specification",
     "status": "Design",
     "pages": 7,
-    "bytes": 124076,
+    "bytes": 124677,
     "file": "reports/2026-12-27_sdf_compression_self_optimizing_sdf.pdf",
     "source": "sdf-compression/docs/report/self_optimizing_sdf.pdf",
     "tags": [
@@ -2066,7 +2066,7 @@
     "category": "Research",
     "status": "Published",
     "pages": 38,
-    "bytes": 348198,
+    "bytes": 348812,
     "file": "reports/2026-12-27_sdf_compression_self_optimizing_sdf_runtime.pdf",
     "source": "sdf-compression/docs/report/self_optimizing_sdf_runtime.pdf",
     "tags": [
@@ -2089,7 +2089,7 @@
     "category": "Research",
     "status": "Published",
     "pages": 31,
-    "bytes": 279074,
+    "bytes": 279478,
     "file": "reports/2026-12-27_sdf_compression_self_refining_sdf_architecture.pdf",
     "source": "sdf-compression/docs/report/self_refining_sdf_architecture.pdf",
     "tags": [
@@ -2111,7 +2111,7 @@
     "category": "Research",
     "status": "Published",
     "pages": 44,
-    "bytes": 456489,
+    "bytes": 457049,
     "file": "reports/2026-12-27_sdf_compression_temporal_sdf_compression.pdf",
     "source": "sdf-compression/docs/report/temporal_sdf_compression.pdf",
     "tags": [
@@ -2134,7 +2134,7 @@
     "category": "Research",
     "status": "Published",
     "pages": 30,
-    "bytes": 276737,
+    "bytes": 277515,
     "file": "reports/2026-12-27_sdf_compression_topology_aware_sdf_compression.pdf",
     "source": "sdf-compression/docs/report/topology_aware_sdf_compression.pdf",
     "tags": [
@@ -2157,7 +2157,7 @@
     "category": "Research",
     "status": "Measured",
     "pages": 5,
-    "bytes": 99751,
+    "bytes": 100378,
     "file": "reports/2026-12-27_sdf_compression_ehsc_benchmark.pdf",
     "source": "sdf-compression/docs/ehsc_benchmark.pdf",
     "tags": [
@@ -2179,7 +2179,7 @@
     "category": "Specification",
     "status": "Design",
     "pages": 14,
-    "bytes": 175447,
+    "bytes": 175932,
     "file": "reports/2026-12-27_sdf_compression_evolved_hierarchical_sdf_compression.pdf",
     "source": "sdf-compression/docs/evolved_hierarchical_sdf_compression.pdf",
     "tags": [
@@ -2201,7 +2201,7 @@
     "category": "Specification",
     "status": "Design",
     "pages": 16,
-    "bytes": 286501,
+    "bytes": 287197,
     "file": "reports/2026-12-27_sdf_compression_neural_evolution_advanced_optimization.pdf",
     "source": "sdf-compression/docs/neural_evolution_advanced_optimization.pdf",
     "tags": [
@@ -2223,7 +2223,7 @@
     "category": "Implementation",
     "status": "Implemented",
     "pages": 10,
-    "bytes": 234912,
+    "bytes": 235649,
     "file": "reports/2026-12-27_sdf_compression_neural_evolutionary_sdf.pdf",
     "source": "sdf-compression/docs/neural_evolutionary_sdf.pdf",
     "tags": [

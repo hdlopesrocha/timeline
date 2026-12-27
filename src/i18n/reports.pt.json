@@ -11,7 +11,9 @@
       "Terreno",
       "Português",
       "Histórico"
-    ]
+    ],
+    "pages": 15,
+    "bytes": 637499
   },
   "2026-09-20-perf-report-18": {
     "title": "Relatório de Desempenho 18: Vulkan Engine",
@@ -24,7 +26,9 @@
       "Refracção",
       "SSR",
       "BLAS"
-    ]
+    ],
+    "pages": 19,
+    "bytes": 313115
   },
   "2026-11-21-qef-gpu": {
     "title": "Guarda do QEF em Cache — Recomputação por Fotograma versus Posição e Normal Armazenadas no Ray Marcher de Octree SDF",
@@ -37,7 +41,9 @@
       "GPU",
       "Cache",
       "Desempenho"
-    ]
+    ],
+    "pages": 22,
+    "bytes": 549648
   },
   "2026-11-21-parallel-setup": {
     "title": "Relatório de Paralelismo do Arranque",
@@ -50,7 +56,9 @@
       "Threads",
       "Boot",
       "Vulkan"
-    ]
+    ],
+    "pages": 23,
+    "bytes": 378713
   },
   "2026-11-24-soccer-3d-specification": {
     "title": "Anime Football Studio — Especificação do Projecto (FR)",
@@ -63,7 +71,9 @@
       "Animação",
       "Francês",
       "Estúdio"
-    ]
+    ],
+    "pages": 39,
+    "bytes": 272081
   },
   "2026-12-02-renderdoc-analysis": {
     "title": "Porque o Ray Marcher de Octree SDF É Lento",
@@ -76,7 +86,9 @@
       "Desempenho",
       "RADV",
       "Octree"
-    ]
+    ],
+    "pages": 28,
+    "bytes": 3843594
   },
   "2026-12-06-scene-forest-performance": {
     "title": "Desempenho da Floresta de Cena e Auditoria RenderDoc",
@@ -89,7 +101,9 @@
       "RenderDoc",
       "Lisboa",
       "Madeira"
-    ]
+    ],
+    "pages": 12,
+    "bytes": 4892343
   },
   "2026-12-11-raymarch-pipeline": {
     "title": "Ray Marching de Sólidos e Água",
@@ -102,7 +116,9 @@
       "GLSL",
       "Vulkan",
       "Água"
-    ]
+    ],
+    "pages": 10,
+    "bytes": 338049
   },
   "2026-12-11-forest-density-limits": {
     "title": "Limites de Densidade da Floresta",
@@ -115,7 +131,9 @@
       "Instâncias de Árvores",
       "Desempenho",
       "Octree"
-    ]
+    ],
+    "pages": 13,
+    "bytes": 429061
   },
   "2026-12-11-sdf-analytic-normals": {
     "title": "Normais SDF Analíticas",
@@ -128,7 +146,9 @@
       "Viabilidade",
       "Ray Marching",
       "Arquitectura"
-    ]
+    ],
+    "pages": 34,
+    "bytes": 748415
   },
   "2026-12-13-video-performance-analysis": {
     "title": "Pipeline de Texturas de Vídeo — Análise de Desempenho Independente",
@@ -141,7 +161,9 @@
       "VAAPI",
       "Desempenho",
       "SDF"
-    ]
+    ],
+    "pages": 20,
+    "bytes": 493327
   },
   "2026-12-15-microdose-vr-rendering-report": {
     "title": "Microdose VR: Arquitectura de Renderização, Sistemas de Partículas, Efeitos Visuais e Técnicas de Sombreamento",
@@ -155,7 +177,9 @@
       "Shaders",
       "Vibe Sessions",
       "Investigação"
-    ]
+    ],
+    "pages": 218,
+    "bytes": 33219888
   },
   "2026-12-16-road-copilot-android-auto": {
     "title": "Integração com Android Auto",
@@ -166,7 +190,9 @@
       "Car App Library",
       "Navegação",
       "Surface"
-    ]
+    ],
+    "pages": 2,
+    "bytes": 166905
   },
   "2026-12-16-road-copilot-architecture": {
     "title": "Road Copilot — Arquitectura",
@@ -178,7 +204,9 @@
       "Kotlin",
       "Hilt",
       "Navegação"
-    ]
+    ],
+    "pages": 2,
+    "bytes": 167262
   },
   "2026-12-16-road-copilot-curve-classification": {
     "title": "Classificação de Curvas",
@@ -189,7 +217,9 @@
       "Classificação",
       "Geometria da Estrada",
       "Segurança"
-    ]
+    ],
+    "pages": 2,
+    "bytes": 203189
   },
   "2026-12-16-road-copilot-driving-profiles": {
     "title": "Perfis de Condução e Motor de Perfis",
@@ -201,7 +231,9 @@
       "Voz",
       "Aconselhamento de Mudanças",
       "Análise"
-    ]
+    ],
+    "pages": 2,
+    "bytes": 199255
   },
   "2026-12-16-road-copilot-engine-operating-model": {
     "title": "Modelo de Funcionamento do Motor",
@@ -213,7 +245,9 @@
       "RPM",
       "Binário",
       "Conselheiro de Mudanças"
-    ]
+    ],
+    "pages": 2,
+    "bytes": 211001
   },
   "2026-12-16-road-copilot-gear-shift-advisor": {
     "title": "Conselheiro Inteligente de Mudanças",
@@ -225,7 +259,9 @@
       "RPM",
       "Perfis",
       "Coaching"
-    ]
+    ],
+    "pages": 2,
+    "bytes": 192323
   },
   "2026-12-16-road-copilot-hazard-detection": {
     "title": "Detecção de Perigos",
@@ -236,7 +272,9 @@
       "OpenStreetMap",
       "Segurança",
       "Análise da Estrada"
-    ]
+    ],
+    "pages": 2,
+    "bytes": 177556
   },
   "2026-12-16-road-copilot-obdii-integration": {
     "title": "Integração OBD-II",
@@ -248,7 +286,9 @@
       "Bluetooth",
       "Telemetria",
       "Diagnóstico"
-    ]
+    ],
+    "pages": 2,
+    "bytes": 173822
   },
   "2026-12-16-road-copilot-road-geometry-analysis": {
     "title": "Análise da Geometria da Estrada",
@@ -259,7 +299,9 @@
       "Curvatura",
       "Savitzky–Golay",
       "Algoritmos"
-    ]
+    ],
+    "pages": 2,
+    "bytes": 203932
   },
   "2026-12-16-road-copilot-vehicle-health": {
     "title": "Saúde e Diagnóstico do Veículo",
@@ -270,7 +312,9 @@
       "DTC",
       "Saúde do Veículo",
       "Alertas"
-    ]
+    ],
+    "pages": 2,
+    "bytes": 176907
   },
   "2026-12-16-road-copilot-vehicle-telemetry": {
     "title": "Telemetria do Veículo",
@@ -281,7 +325,9 @@
       "OBD-II",
       "GPS",
       "Persistência"
-    ]
+    ],
+    "pages": 2,
+    "bytes": 195116
   },
   "2026-12-17-road-copilot-advanced-intelligence": {
     "title": "Sistemas de Inteligência Avançada",
@@ -293,7 +339,9 @@
       "Motor de Confiança",
       "Simulador",
       "Aconselhamento"
-    ]
+    ],
+    "pages": 6,
+    "bytes": 225650
   },
   "2026-12-17-road-copilot-offline-map-management": {
     "title": "Gestão de Mapas Offline",
@@ -304,7 +352,9 @@
       "Blocos",
       "Armazenamento",
       "Política"
-    ]
+    ],
+    "pages": 4,
+    "bytes": 225008
   },
   "2026-12-17-road-copilot-predictive-tts": {
     "title": "Copiloto de Voz Preditivo (TTS)",
@@ -316,7 +366,9 @@
       "Anúncios",
       "Fila",
       "Segurança"
-    ]
+    ],
+    "pages": 3,
+    "bytes": 190744
   },
   "2026-12-17-road-copilot-offline-navigation": {
     "title": "Navegação Offline",
@@ -327,7 +379,9 @@
       "Navegação",
       "Instantâneos de Rota",
       "OSM"
-    ]
+    ],
+    "pages": 2,
+    "bytes": 188135
   },
   "2026-12-18-road-copilot-specification": {
     "title": "Road Copilot — Especificação Técnica",
@@ -340,7 +394,9 @@
       "Android Auto",
       "Segurança",
       "Offline"
-    ]
+    ],
+    "pages": 23,
+    "bytes": 444799
   },
   "2026-12-18-road-copilot-testing-strategy": {
     "title": "Estratégia de Testes e Resultados",
@@ -351,7 +407,9 @@
       "Testes Unitários",
       "Gradle",
       "Verificação"
-    ]
+    ],
+    "pages": 3,
+    "bytes": 182754
   },
   "2026-12-18-road-copilot-performance-analysis": {
     "title": "Análise de Desempenho",
@@ -363,7 +421,9 @@
       "Índice Espacial",
       "Telemetria",
       "TTS"
-    ]
+    ],
+    "pages": 1,
+    "bytes": 168449
   },
   "2026-12-18-infinity-edge-modern-renderer-audit": {
     "title": "Infinity Edge — Auditoria ao Renderizador Moderno",
@@ -375,7 +435,9 @@
       "Renderização",
       "Auditoria",
       "Android"
-    ]
+    ],
+    "pages": 7,
+    "bytes": 274818
   },
   "2026-12-18-infinity-edge-modern-renderer-results": {
     "title": "Infinity Edge — Resultados do Renderizador Moderno",
@@ -387,7 +449,9 @@
       "Shaders",
       "Desempenho",
       "Validação"
-    ]
+    ],
+    "pages": 8,
+    "bytes": 254755
   },
   "2026-12-18-infinity-edge-android-migration": {
     "title": "Infinity Edge — Migração para Android Nativo, Motor Partilhado e Arquitectura de Renderização de Alto Desempenho",
@@ -399,7 +463,9 @@
       "Motor Partilhado",
       "C++",
       "Vulkan"
-    ]
+    ],
+    "pages": 19,
+    "bytes": 396212
   },
   "2026-12-18-pdf-reader-performance": {
     "title": "Leitor de PDF para Android Nativo — Relatório de Desempenho",
@@ -411,7 +477,9 @@
       "Benchmarks",
       "FTS5",
       "TTS"
-    ]
+    ],
+    "pages": 6,
+    "bytes": 217267
   },
   "2026-12-19-terrain-sdf-learning-architecture": {
     "title": "Terrain SDF Learning — Arquitectura do Sistema",
@@ -424,7 +492,9 @@
       "LoD",
       "Vulkan",
       "Studio"
-    ]
+    ],
+    "pages": 9,
+    "bytes": 345852
   },
   "2026-12-19-terrain-sdf-learning-dataset-strategy": {
     "title": "Terrain SDF Learning — Estratégia de Conjuntos de Dados: Catálogo, Formatos, Licenciamento, Coordenadas, Qualidade e Divisões",
@@ -436,7 +506,9 @@
       "Licenciamento",
       "Coordenadas",
       "Divisões"
-    ]
+    ],
+    "pages": 7,
+    "bytes": 274691
   },
   "2026-12-19-terrain-sdf-learning-engine-analysis": {
     "title": "Análise do Motor Fonte e Estratégia de Reutilização — Vulkan Engine → Terrain SDF Learning",
@@ -448,7 +520,9 @@
       "SDF",
       "Octree",
       "Análise"
-    ]
+    ],
+    "pages": 6,
+    "bytes": 307692
   },
   "2026-12-19-terrain-sdf-learning-final-report": {
     "title": "Terrain SDF Learning — Relatório Técnico Final: Implementação, Experiências, Resultados e Limitações",
@@ -460,7 +534,9 @@
       "Linha de Base",
       "Modelos Híbridos",
       "Limitações"
-    ]
+    ],
+    "pages": 10,
+    "bytes": 304687
   },
   "2026-12-19-terrain-sdf-learning-implementation-plan": {
     "title": "Terrain SDF Learning — Plano de Implementação, Marcos, Testes e Critérios de Validação",
@@ -471,7 +547,9 @@
       "Marcos",
       "Validação",
       "Roteiro"
-    ]
+    ],
+    "pages": 6,
+    "bytes": 237511
   },
   "2026-12-19-terrain-sdf-learning-research": {
     "title": "Terrain SDF Learning — Objectivos de Investigação, Métodos, Dados, Representações, Evolução e Avaliação",
@@ -483,7 +561,9 @@
       "SDF",
       "Evolução",
       "Avaliação"
-    ]
+    ],
+    "pages": 10,
+    "bytes": 335388
   },
   "2026-12-19-animation-studio": {
     "title": "Animation Studio e Renderização Offline Determinística a 30 FPS",
@@ -495,7 +575,9 @@
       "Relógio Determinístico",
       "Câmara",
       "FFmpeg"
-    ]
+    ],
+    "pages": 25,
+    "bytes": 437747
   },
   "2026-12-19-terrain-sdf-learning-all-reports": {
     "title": "Terrain SDF Learning — Colecção Completa de Relatórios",
@@ -507,7 +589,9 @@
       "Investigação",
       "Arquitectura",
       "Relatório Final"
-    ]
+    ],
+    "pages": 48,
+    "bytes": 1626892
   },
   "2026-12-19-handbook-worktree": {
     "title": "Vulkan Engine — Manual Técnico",
@@ -518,7 +602,9 @@
       "Arquitectura",
       "Algoritmos",
       "Vulkan"
-    ]
+    ],
+    "pages": 394,
+    "bytes": 5012883
   },
   "2026-12-19-road-copilot-navigation-audit": {
     "title": "Road Copilot — Auditoria à Navegação e ao Copiloto",
@@ -530,7 +616,9 @@
       "Copilot Engine",
       "Fala",
       "Android Auto"
-    ]
+    ],
+    "pages": 8,
+    "bytes": 236788
   },
   "2026-12-19-road-copilot-navigation-architecture": {
     "title": "Road Copilot — Arquitectura da Navegação e do Copiloto",
@@ -542,7 +630,9 @@
       "Máquina de Estados",
       "Anúncios",
       "Android Auto"
-    ]
+    ],
+    "pages": 5,
+    "bytes": 207066
   },
   "2026-12-19-road-copilot-navigation-validation": {
     "title": "Road Copilot — Validação da Navegação e do Copiloto",
@@ -554,7 +644,9 @@
       "Navegação",
       "Copilot Engine",
       "Testes"
-    ]
+    ],
+    "pages": 5,
+    "bytes": 209159
   },
   "2026-12-19-rendering-optimization": {
     "title": "Relatório de Optimização do Desempenho de Renderização",
@@ -566,7 +658,9 @@
       "Raymarching",
       "Octree",
       "Meteorologia"
-    ]
+    ],
+    "pages": 14,
+    "bytes": 325262
   },
   "2026-12-19-pdf-reader-architecture": {
     "title": "Leitor de PDF para Android Nativo — Relatório de Arquitectura",
@@ -579,7 +673,9 @@
       "OCR",
       "TTS",
       "Offline"
-    ]
+    ],
+    "pages": 25,
+    "bytes": 411642
   },
   "2026-12-19-neural-sdf-audit-implementation": {
     "title": "Relatório de Auditoria Profunda e Implementação do Neural SDF",
@@ -592,7 +688,9 @@
       "Topologia",
       "LoD",
       "Deduplicação"
-    ]
+    ],
+    "pages": 11,
+    "bytes": 305520
   },
   "2026-12-19-neural-sdf-deep-audit": {
     "title": "Neural SDF — Auditoria Técnica Profunda, Melhorias Matemáticas e Arquitectura Evolutiva",
@@ -605,7 +703,9 @@
       "Topologia",
       "Evolução",
       "Roteiro"
-    ]
+    ],
+    "pages": 20,
+    "bytes": 438246
   },
   "2026-12-19-neural-sdf-terrain-dataset": {
     "title": "Neural SDF — Conjunto de Dados de Terreno de Alta Resolução, Geomorfologia e Relatório de Verdade de Terreno",
@@ -618,7 +718,9 @@
       "Geomorfologia",
       "Verdade de Terreno",
       "Alinhamento"
-    ]
+    ],
+    "pages": 6,
+    "bytes": 269161
   },
   "2026-12-19-neural-sdf-terrain-final": {
     "title": "Neural SDF — Reconstrução Realista de Terreno, Dados de Alta Resolução e Ray Marching em GPU",
@@ -630,7 +732,9 @@
       "Vulkan",
       "Ray Marching em GPU",
       "Final"
-    ]
+    ],
+    "pages": 7,
+    "bytes": 385460
   },
   "2026-12-19-neural-sdf-terrain-raymarch": {
     "title": "Neural SDF — Ray Marching Conservador, Renderizador Vulkan GPU Completo, Paridade e Desempenho",
@@ -643,7 +747,9 @@
       "Desempenho",
       "Paridade",
       "Limites Intervalares"
-    ]
+    ],
+    "pages": 5,
+    "bytes": 293123
   },
   "2026-12-19-neural-sdf-terrain-realism-plan": {
     "title": "Neural SDF — Reconstrução Realista de Terreno, Dados de Treino de Alta Resolução e Ray Marching em GPU",
@@ -654,7 +760,9 @@
       "Plano",
       "Dados de Treino",
       "Ray Marching em GPU"
-    ]
+    ],
+    "pages": 5,
+    "bytes": 256027
   },
   "2026-12-19-neural-sdf-terrain-training": {
     "title": "Neural SDF — Treino, Arquitectura Hierárquica, Perdas e Experiências Controladas",
@@ -666,7 +774,9 @@
       "Perdas",
       "Experiências",
       "LoD"
-    ]
+    ],
+    "pages": 5,
+    "bytes": 348499
   },
   "2026-12-19-neural-sdf-terrain-learning-architecture": {
     "title": "Terrain SDF Learning — Arquitectura do Sistema",
@@ -679,7 +789,9 @@
       "LoD",
       "Vulkan",
       "Studio"
-    ]
+    ],
+    "pages": 9,
+    "bytes": 345852
   },
   "2026-12-19-neural-sdf-terrain-learning-dataset-strategy": {
     "title": "Terrain SDF Learning — Estratégia de Conjuntos de Dados: Catálogo, Formatos, Licenciamento, Coordenadas, Qualidade e Divisões",
@@ -691,7 +803,9 @@
       "Licenciamento",
       "Coordenadas",
       "Divisões"
-    ]
+    ],
+    "pages": 7,
+    "bytes": 274691
   },
   "2026-12-19-neural-sdf-engine-analysis": {
     "title": "Análise do Motor Fonte e Estratégia de Reutilização — Vulkan Engine → Terrain SDF Learning",
@@ -703,7 +817,9 @@
       "SDF",
       "Octree",
       "Análise"
-    ]
+    ],
+    "pages": 6,
+    "bytes": 307692
   },
   "2026-12-19-neural-sdf-terrain-learning-final": {
     "title": "Terrain SDF Learning — Relatório Técnico Final: Implementação, Experiências, Resultados e Limitações",
@@ -715,7 +831,9 @@
       "Linha de Base",
       "Modelos Híbridos",
       "Limitações"
-    ]
+    ],
+    "pages": 10,
+    "bytes": 304687
   },
   "2026-12-19-neural-sdf-terrain-learning-implementation-plan": {
     "title": "Terrain SDF Learning — Plano de Implementação, Marcos, Testes e Critérios de Validação",
@@ -726,7 +844,9 @@
       "Marcos",
       "Validação",
       "Roteiro"
-    ]
+    ],
+    "pages": 6,
+    "bytes": 237511
   },
   "2026-12-19-neural-sdf-terrain-learning-research": {
     "title": "Terrain SDF Learning — Objectivos de Investigação, Métodos, Dados, Representações, Evolução e Avaliação",
@@ -738,7 +858,9 @@
       "SDF",
       "Evolução",
       "Avaliação"
-    ]
+    ],
+    "pages": 10,
+    "bytes": 335388
   },
   "2026-12-19-pdf-reader-implementation": {
     "title": "Leitor de PDF para Android Nativo — Relatório de Implementação",
@@ -751,7 +873,9 @@
       "Testes",
       "TTS",
       "FTS5"
-    ]
+    ],
+    "pages": 15,
+    "bytes": 320287
   },
   "2026-12-19-neural-sdf-earth-intelligence": {
     "title": "Neural SDF — Earth Intelligence, Implementação e Benchmarks",
@@ -764,7 +888,9 @@
       "Benchmarks",
       "Vulkan",
       "Multimodal"
-    ]
+    ],
+    "pages": 125,
+    "bytes": 3362830
   },
   "2026-12-22-sdf-compression-technical-report": {
     "title": "Compressão de Campos de Distância com Sinal Multi-Algoritmo com Nível de Detalhe Acelerado por GPU e Comparação em Tempo Real",
@@ -778,7 +904,9 @@
       "LoD",
       "Benchmarks",
       "Artigo"
-    ]
+    ],
+    "pages": 188,
+    "bytes": 6202917
   },
   "2026-12-27-sdf-compression-technical-report": {
     "title": "Compressão de Campos de Distância com Sinal Multi-Algoritmo com Nível de Detalhe Acelerado por GPU e Comparação em Tempo Real",
@@ -794,7 +922,9 @@
       "Movimento Temporal",
       "Benchmarks",
       "Artigo"
-    ]
+    ],
+    "pages": 213,
+    "bytes": 7440101
   },
   "2026-12-22-handbook": {
     "title": "Vulkan Engine — Manual Técnico",
@@ -805,7 +935,9 @@
       "Arquitectura",
       "Algoritmos",
       "Vulkan"
-    ]
+    ],
+    "pages": 449,
+    "bytes": 5272968
   },
   "2026-12-23-handbook-descriptor-cleanup": {
     "title": "Vulkan Engine — Manual Técnico",
@@ -816,7 +948,9 @@
       "Descritores",
       "Verificação",
       "Vulkan"
-    ]
+    ],
+    "pages": 461,
+    "bytes": 5345594
   },
   "2026-12-23-tree-lab-early": {
     "title": "Evolução Botânica do Tree Lab (rascunho inicial)",
@@ -829,7 +963,9 @@
       "Espécies",
       "VK Model",
       "LOD"
-    ]
+    ],
+    "pages": 15,
+    "bytes": 298338
   },
   "2026-12-23-water-overhaul": {
     "title": "Revisão da Renderização da Água",
@@ -842,7 +978,9 @@
       "Óptica",
       "Meteorologia",
       "Vulkan"
-    ]
+    ],
+    "pages": 12,
+    "bytes": 332501
   },
   "2026-12-23-tree-lab": {
     "title": "Evolução Botânica do Tree Lab",
@@ -855,7 +993,9 @@
       "Espécies",
       "VK Model",
       "LOD"
-    ]
+    ],
+    "pages": 15,
+    "bytes": 283208
   },
   "2026-12-23-brick-destruction": {
     "title": "Destruição Cinematográfica de Tijolos: Iluminação e Alvenaria de Tijolo Individual",
@@ -868,7 +1008,9 @@
       "Iluminação",
       "Voronoi",
       "ACES"
-    ]
+    ],
+    "pages": 9,
+    "bytes": 301071
   },
   "2026-12-23-human-anatomy-multilayer-v1": {
     "title": "Anatomia Humana Realista Avançada — SDF Multicamada (v1)",
@@ -880,7 +1022,9 @@
       "Deformação",
       "Editor",
       "Vulkan"
-    ]
+    ],
+    "pages": 11,
+    "bytes": 333282
   },
   "2026-12-23-dynamic-materials": {
     "title": "Revisão de Materiais Dinâmicos e Deslocamento SDF Verdadeiro",
@@ -892,7 +1036,9 @@
       "SDF",
       "Shaders",
       "Validação"
-    ]
+    ],
+    "pages": 15,
+    "bytes": 279997
   },
   "2026-12-23-football-stadium": {
     "title": "Estádio de Futebol SDF Procedural e Voo de Primavera",
@@ -904,7 +1050,9 @@
       "Impostores",
       "Animation Studio",
       "SDF"
-    ]
+    ],
+    "pages": 13,
+    "bytes": 304477
   },
   "2026-12-23-human-anatomy-multilayer-v2": {
     "title": "Anatomia Humana Realista Avançada — SDF Multicamada (revista)",
@@ -916,7 +1064,9 @@
       "Deformação",
       "Editor",
       "Vulkan"
-    ]
+    ],
+    "pages": 10,
+    "bytes": 314786
   },
   "2026-12-23-human-anatomy-complete-sdf": {
     "title": "Sistema Completo de Anatomia Humana SDF",
@@ -928,7 +1078,9 @@
       "Primitivas Varridas",
       "Arquitectura",
       "Plano"
-    ]
+    ],
+    "pages": 13,
+    "bytes": 339117
   },
   "2026-12-24-human-anatomy-realism": {
     "title": "Vulkan Engine — Revisão do Realismo da Anatomia Humana SDF",
@@ -942,7 +1094,9 @@
       "Superelipsoides",
       "GPU",
       "Validação"
-    ]
+    ],
+    "pages": 11,
+    "bytes": 344031
   },
   "2026-12-25-dj-mixing-studio": {
     "title": "Vulkan Engine — DJ Mixing Studio Nativo em C++",
@@ -956,7 +1110,9 @@
       "ImGui",
       "Neural Mix",
       "Testes"
-    ]
+    ],
+    "pages": 18,
+    "bytes": 392096
   },
   "2026-12-26-rendering-performance-audit": {
     "title": "Auditoria ao Desempenho de Renderização: Custo do Fotograma em Qualidade Máxima",
@@ -970,7 +1126,9 @@
       "Actualização CPU",
       "Qualidade Máxima",
       "Auditoria"
-    ]
+    ],
+    "pages": 20,
+    "bytes": 407901
   },
   "2026-12-26-handbook": {
     "title": "Vulkan Engine — Manual Técnico",
@@ -982,7 +1140,9 @@
       "Algoritmos",
       "Vulkan",
       "Instantâneo"
-    ]
+    ],
+    "pages": 493,
+    "bytes": 5474580
   },
   "2026-12-27-handbook": {
     "title": "Vulkan Engine — Manual Técnico",
@@ -994,7 +1154,9 @@
       "Algoritmos",
       "Vulkan",
       "Actual"
-    ]
+    ],
+    "pages": 492,
+    "bytes": 5489545
   },
   "2026-12-27-human-anatomy-visual-quality": {
     "title": "Melhoria da Qualidade de Renderização da Anatomia Humana e SDF",
@@ -1006,7 +1168,9 @@
       "Paridade CPU/GPU",
       "Validação",
       "Vulkan"
-    ]
+    ],
+    "pages": 22,
+    "bytes": 442845
   },
   "2026-12-27-human-anatomy-quality-upgrade": {
     "title": "Melhoria da Qualidade da Anatomia Humana",
@@ -1018,7 +1182,9 @@
       "Lofts",
       "Auditoria",
       "Plano"
-    ]
+    ],
+    "pages": 11,
+    "bytes": 325701
   },
   "2026-12-27-sdf-compression-certified-sdf-compression": {
     "title": "Compressão SDF Matematicamente Certificada",
@@ -1032,7 +1198,9 @@
       "Lipschitz",
       "Percurso",
       "Protótipo"
-    ]
+    ],
+    "pages": 37,
+    "bytes": 362817
   },
   "2026-12-27-sdf-compression-evolutionary-minimal-sdf": {
     "title": "Descoberta Evolutiva de Representações SDF Executáveis Mínimas",
@@ -1045,7 +1213,9 @@
       "Programas Mínimos",
       "Compilação GPU",
       "Protótipo"
-    ]
+    ],
+    "pages": 28,
+    "bytes": 271032
   },
   "2026-12-27-sdf-compression-geometric-language-discovery": {
     "title": "Descoberta Automática de uma Linguagem Geométrica para Compressão SDF",
@@ -1058,7 +1228,9 @@
       "Dicionários Canónicos",
       "Compilação GPU",
       "Protótipo"
-    ]
+    ],
+    "pages": 33,
+    "bytes": 287363
   },
   "2026-12-27-sdf-compression-gpu-native-sdf-architecture": {
     "title": "Arquitectura de Compressão e Execução SDF Nativa em GPU",
@@ -1071,7 +1243,9 @@
       "Uploads",
       "Vulkan",
       "Protótipo"
-    ]
+    ],
+    "pages": 41,
+    "bytes": 347820
   },
   "2026-12-27-sdf-compression-heterogeneous-sdf-representation": {
     "title": "Representação SDF Heterogénea e Optimização Regional Automática",
@@ -1084,7 +1258,9 @@
       "Optimização Regional",
       "Fronteiras",
       "Protótipo"
-    ]
+    ],
+    "pages": 38,
+    "bytes": 335305
   },
   "2026-12-27-sdf-compression-intelligent-sdf-traversal": {
     "title": "Percurso SDF Inteligente e Salto Conservador de Espaço Vazio",
@@ -1097,7 +1273,9 @@
       "Salto de Espaço Vazio",
       "Renderização",
       "Protótipo"
-    ]
+    ],
+    "pages": 28,
+    "bytes": 289930
   },
   "2026-12-27-sdf-compression-multi-codec-sdf-compression-design": {
     "title": "Seis Codecs de Compressão SDF e uma Arquitectura Multi-Codec Adaptativa",
@@ -1111,7 +1289,9 @@
       "Wavelets Lifting",
       "Tensor Train",
       "Hierarquia Adaptativa"
-    ]
+    ],
+    "pages": 14,
+    "bytes": 439040
   },
   "2026-12-27-sdf-compression-perceptual-sdf-compression": {
     "title": "Compressão SDF Perceptualmente Óptima",
@@ -1124,7 +1304,9 @@
       "Taxa-Distorção",
       "Alocação",
       "Protótipo"
-    ]
+    ],
+    "pages": 30,
+    "bytes": 322925
   },
   "2026-12-27-sdf-compression-photosphere-material-lab-design": {
     "title": "Photosphere & Material Lab",
@@ -1138,7 +1320,9 @@
       "Refração",
       "Reflexão",
       "Vulkan"
-    ]
+    ],
+    "pages": 9,
+    "bytes": 322767
   },
   "2026-12-27-sdf-compression-recursive-design-report": {
     "title": "Compressão SDF Recursiva com Predição do Pai",
@@ -1151,7 +1335,9 @@
       "Certificados de Erro",
       "Octree",
       "FLDD"
-    ]
+    ],
+    "pages": 8,
+    "bytes": 164289
   },
   "2026-12-27-sdf-compression-sdf-compiler-architecture": {
     "title": "O Compilador SDF: De Geometria Arbitrária a Programas GPU Óptimos",
@@ -1164,7 +1350,9 @@
       "Passes de Optimização",
       "Derivadas",
       "Backend GPU"
-    ]
+    ],
+    "pages": 36,
+    "bytes": 328149
   },
   "2026-12-27-sdf-compression-sdf-symbol-dictionary-design": {
     "title": "Compressão SDF com Dicionário de Símbolos Inspirado em JPEG",
@@ -1177,7 +1365,9 @@
       "Camadas Residuais",
       "Vocabulário Aprendido",
       "Avaliação GPU"
-    ]
+    ],
+    "pages": 10,
+    "bytes": 174383
   },
   "2026-12-27-sdf-compression-self-optimizing-sdf": {
     "title": "Compressão SDF Hierárquica Auto-Optimizante",
@@ -1190,7 +1380,9 @@
       "Pareto",
       "Optimização da Hierarquia",
       "FLDD"
-    ]
+    ],
+    "pages": 7,
+    "bytes": 124677
   },
   "2026-12-27-sdf-compression-self-optimizing-sdf-runtime": {
     "title": "SDFs Auto-Optimizantes: Aprendizagem em Runtime, Compilação Adaptativa e Execução GPU Autónoma",
@@ -1204,7 +1396,9 @@
       "Memória GPU",
       "Equilíbrio",
       "Protótipo"
-    ]
+    ],
+    "pages": 38,
+    "bytes": 348812
   },
   "2026-12-27-sdf-compression-self-refining-sdf-architecture": {
     "title": "SDFs Auto-Refinantes e Reconstrução Geométrica sob Pedido",
@@ -1217,7 +1411,9 @@
       "Sob Pedido",
       "Páginas Esparsas",
       "Protótipo"
-    ]
+    ],
+    "pages": 31,
+    "bytes": 279478
   },
   "2026-12-27-sdf-compression-temporal-sdf-compression": {
     "title": "Compressão SDF Temporal: Movimento Matemático, Deformação e Geometria em Tempo Contínuo",
@@ -1231,7 +1427,9 @@
       "Similaridade",
       "Validação GPU",
       "Protótipo"
-    ]
+    ],
+    "pages": 44,
+    "bytes": 457049
   },
   "2026-12-27-sdf-compression-topology-aware-sdf-compression": {
     "title": "Compressão SDF com Consciência Topológica",
@@ -1245,7 +1443,9 @@
       "Túneis",
       "Estruturas Finas",
       "Protótipo"
-    ]
+    ],
+    "pages": 30,
+    "bytes": 277515
   },
   "2026-12-27-sdf-compression-ehsc-benchmark": {
     "title": "Relatório de Benchmark EHSC: Compressão SDF Hierárquica Evoluída em rabbit.obj",
@@ -1258,7 +1458,9 @@
       "Hierarquia Evoluída",
       "Perfis de Precisão",
       "Coelho"
-    ]
+    ],
+    "pages": 5,
+    "bytes": 100378
   },
   "2026-12-27-sdf-compression-evolved-hierarchical-sdf-compression": {
     "title": "EHSC: Compressão SDF Hierárquica Evoluída",
@@ -1271,7 +1473,9 @@
       "Dicionários Compostos",
       "Modelos Residuais",
       "LOD Progressivo"
-    ]
+    ],
+    "pages": 14,
+    "bytes": 175932
   },
   "2026-12-27-sdf-compression-neural-evolution-advanced-optimization": {
     "title": "Evolução Neural Avançada, Aprendizagem Híbrida e Optimização Evolutiva",
@@ -1284,7 +1488,9 @@
       "Qualidade-Diversidade",
       "Optimização Híbrida",
       "Aprendizagem Activa"
-    ]
+    ],
+    "pages": 16,
+    "bytes": 287197
   },
   "2026-12-27-sdf-compression-neural-evolutionary-sdf": {
     "title": "Compressão SDF Evolutiva Neural",
@@ -1297,6 +1503,8 @@
       "Dicionário de Formas",
       "LOD Progressivo",
       "Runtime GPU"
-    ]
+    ],
+    "pages": 10,
+    "bytes": 235649
   }
 }
