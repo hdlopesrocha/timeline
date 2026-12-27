@@ -2299,5 +2299,50 @@
       "Vulkan",
       "Current"
     ]
+  },
+  {
+    "id": "2026-12-27-human-locomotion-animation-upgrade",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Procedural Human Locomotion, Balance, Gait and Full-Body Animation Upgrade",
+    "subtitle": "Deterministic central movement controller, eight-phase gait, flight-capable running, contact roll/no-slide, shared-hinge IK, COM/support balance, posture transitions, turning, gestures/object reach, activation, fixed-step runtime and 18-sequence Maximum-mode validation",
+    "summary": "Procedural human locomotion and full-body animation report: preserved analytic SDF/legacy gait/anatomy contracts; persisted CharacterMovementProfile; central controller separating intent/state/gait/contact/balance/IK/activation; eight gait phases and seven contact states with heel-midfoot-toe pivots and analytic terrain presets; speed-dependent walk/run blending with flight; weight shift, single-leg support and deterministic balance-impulse recovery; smoothly normalized sit/squat/kneel transitions, stopping and turning; six gestures with finger articulation and independent object reach; bounded seeded variation; 24 grouped muscle activations wired into the existing deformer; fixed-step 120 Hz runtime with lookahead interpolation, pause, deterministic advanceTo/seekTo replay and stepOnce; Studio Locomotion section with profile/intent/ground/seek/impulse controls and diagnostics; 16 Animation Studio channels; 18-sequence HumanLocomotionValidationProject and four-lane validation scene; 205 locomotion plus 1,738 character CPU checks; Maximum-mode captures and CPU measurements under logs/human-locomotion-animation-upgrade/.",
+    "date": "2026-12-27T23:23:23Z",
+    "category": "Implementation",
+    "status": "Implemented & verified",
+    "pages": 11,
+    "bytes": 292597,
+    "file": "reports/2026-12-27_human_locomotion_animation_upgrade.pdf",
+    "source": "logs/human-locomotion-animation-upgrade/report/human_locomotion_animation_upgrade.pdf",
+    "tags": [
+      "Human Anatomy",
+      "Locomotion",
+      "Gait",
+      "IK",
+      "Balance",
+      "Animation",
+      "Validation",
+      "Vulkan"
+    ]
+  },
+  {
+    "id": "2026-12-27-handbook-locomotion",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Technical Handbook",
+    "subtitle": "Definitive illustrated handbook including the procedural human locomotion, balance, gait and full-body animation chapters, ADR-44, runtime controls and regenerated charts",
+    "summary": "Current definitive LaTeX handbook compiled after the procedural human locomotion, balance, gait, IK, gesture and fixed-step animation upgrade: architecture, rendering, geometry, materials, world systems, quality/test chapters, decision register (ADR-44), runtime controls, updated built-in scene library counts (34 scenes, 408 scene checks) and regenerated deterministic charts.",
+    "date": "2026-12-27T23:23:23Z",
+    "category": "Handbook",
+    "status": "Current",
+    "pages": 512,
+    "bytes": 5046112,
+    "file": "reports/2026-12-27_handbook_locomotion.pdf",
+    "source": "logs/handbook/main.pdf",
+    "tags": [
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Vulkan",
+      "Current"
+    ]
   }
 ]

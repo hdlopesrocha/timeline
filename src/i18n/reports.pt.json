@@ -1550,5 +1550,36 @@
     ],
     "pages": 509,
     "bytes": 5029539
+  },
+  "2026-12-27-human-locomotion-animation-upgrade": {
+    "title": "Vulkan Engine — Locomoção Humana Procedural, Equilíbrio, Marcha e Actualização de Animação de Corpo Inteiro",
+    "subtitle": "Controlador central determinístico de movimento, marcha em oito fases, corrida com voo, contacto/pivotamento sem deslize, IK de dobradiça partilhada, equilíbrio COM/polígono de suporte, transições de postura, rotação, gestos/alcanço, activação, runtime de passo fixo e validação Maximum de 18 sequências",
+    "summary": "Relatório de locomoção humana procedural e animação de corpo inteiro: preservação dos contratos SDF analítico/marcha legada/anatomia; CharacterMovementProfile persistente; controlador central separando intenção/estado/marcha/contacto/equilíbrio/IK/activação; oito fases de marcha e sete estados de contacto com pivôs calcanhar-pé-toe e superfícies analíticas; transição marcha/corrida dependente da velocidade com voo; deslocamento de peso, apoio num só pé e recuperação determinística de impulsos de equilíbrio; transições suaves e normalizadas de sentar/agachar/ajoelhar, paragem e rotação; seis gestos com articulação dos dedos e alcance de objecto independente; variação limitada com semente; 24 activações musculares agrupadas integradas no deformer existente; runtime de passo fixo 120 Hz com interpolação lookahead, pausa, replay determinístico advanceTo/seekTo e stepOnce; secção Locomotion no Studio com controlos de perfil/intenção/solo/seek/impulso e diagnósticos; 16 canais no Animation Studio; HumanLocomotionValidationProject de 18 sequências e cena de validação de quatro faixas; 205 verificações de locomoção e 1.738 de personagem; capturas Maximum e medições CPU sob logs/human-locomotion-animation-upgrade/.",
+    "tags": [
+      "Anatomia Humana",
+      "Locomoção",
+      "Marcha",
+      "IK",
+      "Equilíbrio",
+      "Animação",
+      "Validação",
+      "Vulkan"
+    ],
+    "pages": 11,
+    "bytes": 292597
+  },
+  "2026-12-27-handbook-locomotion": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Manual ilustrado definitivo incluindo os capítulos de locomoção humana procedural, equilíbrio, marcha e animação de corpo inteiro, ADR-44, controlos de runtime e gráficos regenerados",
+    "summary": "Manual LaTeX definitivo actual compilado após a actualização de locomoção humana procedural, equilíbrio, marcha, IK, gestos e animação de passo fixo: arquitectura, renderização, geometria, materiais, sistemas de mundo, capítulos de qualidade/testes, registo de decisões (ADR-44), controlos de runtime, contagens actualizadas da biblioteca de cenas incorporadas (34 cenas, 408 verificações de cenas) e gráficos determinísticos regenerados.",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 512,
+    "bytes": 5046112
   }
 }
