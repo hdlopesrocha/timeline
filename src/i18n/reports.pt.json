@@ -780,6 +780,22 @@
       "Artigo"
     ]
   },
+  "2026-12-27-sdf-compression-technical-report": {
+    "title": "Compressão de Campos de Distância com Sinal Multi-Algoritmo com Nível de Detalhe Acelerado por GPU e Comparação em Tempo Real",
+    "subtitle": "Artigo científico unificado actualizado: 24 codecs de produção, 13 protótipos de investigação medidos, interpolação contínua de LoD, movimento temporal e resultados medidos",
+    "summary": "Artigo científico unificado actualizado de 213 páginas que apresenta um sistema C++20/Vulkan que comprime malhas triangulares em recursos SDF hierárquicos executáveis e mede 24 codecs de produção mais 13 algoritmos protótipo de investigação implementados (CASL, MESP, GLDCL, CPSR, HRRC, SAIT, PRDL, SDF-IR, OER, SRHP, TACP, MVT, XDF). Abrange payloads medidos, erro de superfície, validação por LoD, destilação neural, interpolação contínua de campo L0→Ln com 48 ciclos MP4 ping-pong Basic/Glass, o Photosphere & Material Lab, 63 figuras e 212 métricas de protótipos, e movimento contínuo rígido/similaridade em GPU.",
+    "tags": [
+      "Compressão SDF",
+      "Vulkan",
+      "Codecs",
+      "Protótipos de Investigação",
+      "Destilação Neural",
+      "LoD",
+      "Movimento Temporal",
+      "Benchmarks",
+      "Artigo"
+    ]
+  },
   "2026-12-22-handbook": {
     "title": "Vulkan Engine — Manual Técnico",
     "subtitle": "Arquitectura, Algoritmos e Decisões · edição docs (449 pp)",
