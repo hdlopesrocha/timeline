@@ -2234,5 +2234,70 @@
       "Progressive LOD",
       "GPU Runtime"
     ]
+  },
+  {
+    "id": "2026-12-27-human-facial-anatomy-upgrade",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Procedural Human Facial Anatomy and Expression System Upgrade",
+    "subtitle": "47 facial landmarks, 46 continuous actions, CSG nostrils/oral cavity/ear canals, LipVermilion lips, 28 teeth and 87-view/143-frame Maximum-mode evidence",
+    "summary": "Procedural human facial anatomy and expression system report: coherent 47-anchor facial landmarks, 46 continuous left/right facial actions and 18 action-composed presets, landmark-anchored directional brows/nose/mouth/ears, genuine CSG nostril/nasal-vestibule, oral-cavity and ear concha/canal cavities, LipVermilion lips with Cupid's bow and inner mucosa, 28 teeth/gums/tongue, six added facial muscle types / 11 entries (230 total), CPU/GPU subtractive CSG parity, compact GPU cut evaluator with conservative rejection, grouped Studio facial workflow, 19 new facial validation views (87 total) and 36 facial sweep frames (143 total) with Maximum-mode before/after evidence under logs/human-facial-anatomy-upgrade/.",
+    "date": "2026-12-27T20:53:00Z",
+    "category": "Implementation",
+    "status": "Implemented & verified",
+    "pages": 7,
+    "bytes": 283467,
+    "file": "reports/2026-12-27_human_facial_anatomy_upgrade.pdf",
+    "source": "logs/human-facial-anatomy-upgrade/report/human_facial_anatomy_upgrade.pdf",
+    "tags": [
+      "Human Anatomy",
+      "Facial Anatomy",
+      "CSG",
+      "Expressions",
+      "Validation",
+      "Vulkan"
+    ]
+  },
+  {
+    "id": "2026-12-27-human-full-body-biomechanics-upgrade",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Full-Body Anatomical Integration, Biomechanical Deformation and Realistic Character Movement Upgrade",
+    "subtitle": "Coherent articulation, pose-derived activation with antagonist co-contraction, soft-tissue/joint folds, 36 pose presets, running gait approximation, self-intersection diagnostics, partial rebuilds and Maximum-mode evidence",
+    "summary": "Full-body anatomical integration report: coordinate transforms, coupled skeletal articulation (scapulothoracic rhythm, spine/neck follow-through, radius/ulna forearm twist, subtalar/patella tracking), deterministic activation with antagonist co-contraction and explicit override priority, soft-tissue compliance and joint folds, hand/foot/facial integration, 36 pose presets, running gait approximation, region-pair self-intersection diagnostics with corrective offsets, dependency-driven partial deformer rebuilds with root-motion fast path, Studio Biomechanics & Movement controls, 42 appended biomech sweep frames (185 total), tests, Maximum-mode before/after evidence and CPU/GPU measurements under logs/human-full-body-biomechanics-upgrade/.",
+    "date": "2026-12-27T20:53:01Z",
+    "category": "Implementation",
+    "status": "Implemented & verified",
+    "pages": 12,
+    "bytes": 312903,
+    "file": "reports/2026-12-27_human_full_body_biomechanics_upgrade.pdf",
+    "source": "logs/human-full-body-biomechanics-upgrade/report/human_full_body_biomechanics_upgrade.pdf",
+    "tags": [
+      "Human Anatomy",
+      "Biomechanics",
+      "Deformation",
+      "Movement",
+      "Validation",
+      "Vulkan"
+    ]
+  },
+  {
+    "id": "2026-12-27-handbook-biomechanics",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Technical Handbook",
+    "subtitle": "Definitive illustrated handbook including the full-body anatomical integration and biomechanics upgrade chapters and charts",
+    "summary": "Current definitive LaTeX handbook compiled after the facial anatomy and full-body biomechanics integration: architecture, rendering, geometry, materials, world systems, quality/test chapters, decision register (ADR-43) and runtime controls with regenerated deterministic charts.",
+    "date": "2026-12-27T20:53:02Z",
+    "category": "Handbook",
+    "status": "Current",
+    "pages": 509,
+    "bytes": 5029539,
+    "file": "reports/2026-12-27_handbook_biomechanics.pdf",
+    "source": "logs/handbook/main.pdf",
+    "tags": [
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Vulkan",
+      "Current"
+    ]
   }
 ]

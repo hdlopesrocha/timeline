@@ -1506,5 +1506,49 @@
     ],
     "pages": 10,
     "bytes": 235649
+  },
+  "2026-12-27-human-facial-anatomy-upgrade": {
+    "title": "Vulkan Engine — Melhoria do Sistema de Anatomia Facial e Expressões Humanas Procedurais",
+    "subtitle": "47 pontos de referência faciais, 46 acções contínuas, narinas/cavidade oral/canais auditivos CSG, lábios LipVermilion, 28 dentes e evidência Maximum de 87 vistas/143 fotogramas",
+    "summary": "Relatório do sistema de anatomia facial e expressões humanas procedurais: 47 pontos de referência faciais coerentes, 46 acções contínuas independentes esquerda/direita e 18 predefinições compostas por acções, sobrancelhas/nariz/boca/orelhas ancorados em pontos de referência, cavidades CSG de narinas/vestíbulo nasal, cavidade oral e concha/canal auditivo, lábios LipVermilion com arco de Cupido e mucosa interna, 28 dentes/gengivas/língua, seis novos tipos de músculos faciais / 11 entradas (230 no total), paridade CSG subtrativa CPU/GPU, avaliador CSG compacto na GPU com rejeição conservadora, fluxo facial agrupado no Studio, 19 novas vistas de validação facial (87 no total) e 36 fotogramas faciais da varrimento (143 no total) com evidência antes/depois em Maximum sob logs/human-facial-anatomy-upgrade/.",
+    "tags": [
+      "Anatomia Humana",
+      "Anatomia Facial",
+      "CSG",
+      "Expressões",
+      "Validação",
+      "Vulkan"
+    ],
+    "pages": 7,
+    "bytes": 283467
+  },
+  "2026-12-27-human-full-body-biomechanics-upgrade": {
+    "title": "Vulkan Engine — Integração Anatómica de Corpo Inteiro, Deformação Biomecânica e Movimento Realista",
+    "subtitle": "Articulação coerente, activação derivada da pose com co-contracção antagonista, tecidos moles/pregas articulares, 36 poses, marcha/corrida aproximada, diagnóstico de auto-interseções, reconstruções parciais e evidência Maximum",
+    "summary": "Relatório de integração anatómica de corpo inteiro: transformações de coordenadas, articulação esquelética acoplada (ritmo escapulotorácico, seguimento da coluna/pescoço, torção rádio/cúbito e antebraço, seguimento subtalar/patela), activação determinística com co-contracção antagonista e prioridade a valores explícitos, complacência de tecidos moles e pregas articulares, integração de mãos/pés/rosto, 36 predefinições de pose, aproximação de corrida, diagnóstico de auto-interseções entre regiões com correcções ligeiras, reconstruções parciais do deformer orientadas por dependências e caminho rápido de movimento da raiz, controlos Biomechanics & Movement no Studio, 42 fotogramas biomech_* acrescentados (185 no total), testes, evidência antes/depois em Maximum e medições CPU/GPU sob logs/human-full-body-biomechanics-upgrade/.",
+    "tags": [
+      "Anatomia Humana",
+      "Biomecânica",
+      "Deformação",
+      "Movimento",
+      "Validação",
+      "Vulkan"
+    ],
+    "pages": 12,
+    "bytes": 312903
+  },
+  "2026-12-27-handbook-biomechanics": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Manual ilustrado definitivo incluindo os capítulos e gráficos da integração anatómica de corpo inteiro e biomecânica",
+    "summary": "Manual LaTeX definitivo actual compilado após a anatomia facial e a integração biomecânica de corpo inteiro: arquitectura, renderização, geometria, materiais, sistemas de mundo, capítulos de qualidade/testes, registo de decisões (ADR-43) e controlos de runtime com gráficos determinísticos regenerados.",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 509,
+    "bytes": 5029539
   }
 }
