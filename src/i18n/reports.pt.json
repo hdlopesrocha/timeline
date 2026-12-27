@@ -1019,5 +1019,284 @@
       "Auditoria",
       "Plano"
     ]
+  },
+  "2026-12-27-sdf-compression-certified-sdf-compression": {
+    "title": "Compressão SDF Matematicamente Certificada",
+    "subtitle": "De Geometria Aproximada a Garantias Demonstráveis, Activos com Certificados e Percurso Certificado",
+    "summary": "Relatório de investigação e desenho com o protótipo CASL medido para compressão SDF com certificados: limites de intervalo, Lipschitz corrigido e Bernstein sobre células residuais locais, auditoria do raio de cobertura dos construtores existentes, custo dos registos de certificado e percurso e classificação conservadores sob limites certificados.",
+    "tags": [
+      "Compressão SDF",
+      "Limites Certificados",
+      "Intervalos",
+      "Bernstein",
+      "Lipschitz",
+      "Percurso",
+      "Protótipo"
+    ]
+  },
+  "2026-12-27-sdf-compression-evolutionary-minimal-sdf": {
+    "title": "Descoberta Evolutiva de Representações SDF Executáveis Mínimas",
+    "subtitle": "Síntese Hierárquica de Programas Matemáticos, Bibliotecas de Funções Reutilizáveis, Simetria, Orientação Neural e Compilação GPU",
+    "summary": "Relatório de investigação e desenho com o protótipo MESP medido para evoluir programas SDF executáveis compactos: DAGs tipados com hash-consing, busca limitada de programas, bibliotecas de funções reutilizáveis, simetria e orientação neural, serialização, ajuste analítico e no coelho, e compilação GPU.",
+    "tags": [
+      "Compressão SDF",
+      "Síntese de Programas",
+      "Evolução",
+      "Programas Mínimos",
+      "Compilação GPU",
+      "Protótipo"
+    ]
+  },
+  "2026-12-27-sdf-compression-geometric-language-discovery": {
+    "title": "Descoberta Automática de uma Linguagem Geométrica para Compressão SDF",
+    "subtitle": "Operadores Reutilizáveis, Evolução de Vocabulário, Dicionários Canónicos e Programas SDF Executáveis em GPU",
+    "summary": "Relatório de investigação e desenho com o protótipo GLDCL medido para descobrir operadores geométricos reutilizáveis e um vocabulário canónico para compressão SDF, incluindo descoberta de candidatos, definições de operadores compiladas, reutilização entre formas e validação de união suave em dados não vistos.",
+    "tags": [
+      "Compressão SDF",
+      "Descoberta de Linguagem",
+      "Operadores",
+      "Dicionários Canónicos",
+      "Compilação GPU",
+      "Protótipo"
+    ]
+  },
+  "2026-12-27-sdf-compression-gpu-native-sdf-architecture": {
+    "title": "Arquitectura de Compressão e Execução SDF Nativa em GPU",
+    "subtitle": "Programas Compilados Offline, Layouts Paginados, Gestão de Uploads e Avaliação de Runtime Portátil Vulkan",
+    "summary": "Relatório de investigação e desenho com o protótipo CPSR medido para compilar offline activos .sdfc existentes em pacotes GPU locais por página: metadados canónicos, layouts paginados compactos, redução de bytes de runtime e upload, plano de upload num único lote e validação de equivalência de campo em onze activos.",
+    "tags": [
+      "Compressão SDF",
+      "Arquitectura GPU",
+      "Páginas Compiladas",
+      "Uploads",
+      "Vulkan",
+      "Protótipo"
+    ]
+  },
+  "2026-12-27-sdf-compression-heterogeneous-sdf-representation": {
+    "title": "Representação SDF Heterogénea e Optimização Regional Automática",
+    "subtitle": "Classificação de Regiões, Carteiras de Representação, Selecção Pareto, Segurança de Fronteiras e Compilação GPU",
+    "summary": "Relatório de investigação e desenho com o protótipo HRRC medido para carteiras regionais de codecs guiadas por características, selecção Pareto taxa–distorção sob orçamentos fixos de bytes, planeamento de dicionários partilhados e reconstrução regional com consciência de fronteiras.",
+    "tags": [
+      "Compressão SDF",
+      "Regiões Heterogéneas",
+      "Selecção Pareto",
+      "Optimização Regional",
+      "Fronteiras",
+      "Protótipo"
+    ]
+  },
+  "2026-12-27-sdf-compression-intelligent-sdf-traversal": {
+    "title": "Percurso SDF Inteligente e Salto Conservador de Espaço Vazio",
+    "subtitle": "Percurso de Raios Hierárquico, Classificação Espacial Sensível à Superfície, Níveis de Avaliador Adaptativos e Políticas GPU",
+    "summary": "Relatório de desenho com o protótipo SAIT medido para classificação conservadora de intervalos em octree e percurso de raios hierárquico, reduzindo avaliações de campo mantendo máscaras de impacto e PSNR em renders do coelho e auditando violações conservadoras.",
+    "tags": [
+      "Compressão SDF",
+      "Percurso",
+      "Classificação por Intervalos",
+      "Salto de Espaço Vazio",
+      "Renderização",
+      "Protótipo"
+    ]
+  },
+  "2026-12-27-sdf-compression-multi-codec-sdf-compression-design": {
+    "title": "Seis Codecs de Compressão SDF e uma Arquitectura Multi-Codec Adaptativa",
+    "subtitle": "Predição Vectorial, Transformadas por Blocos, BC4 em Hardware, Wavelets Lifting, Dicionários de Símbolos, Tensor Trains e Selecção Taxa-Distorção por Região",
+    "summary": "Relatório de desenho para a extensão de codecs v1.5: predição vectorial causal, transformadas 3D esparsas por blocos, blocos de textura BC4 em hardware, wavelets lifting, tensor trains e uma octree multi-codec adaptativa por região seleccionada por programação dinâmica global limitada.",
+    "tags": [
+      "Compressão SDF",
+      "Multi-Codec",
+      "Transformadas por Blocos",
+      "BC4",
+      "Wavelets Lifting",
+      "Tensor Train",
+      "Hierarquia Adaptativa"
+    ]
+  },
+  "2026-12-27-sdf-compression-perceptual-sdf-compression": {
+    "title": "Compressão SDF Perceptualmente Óptima",
+    "subtitle": "Comprimir o Que o Olho Realmente Vê: Importância Perceptiva, Avaliação Multi-Vista, Robustez à Iluminação e Optimização Taxa-Distorção",
+    "summary": "Relatório de investigação e desenho com o protótipo PRDL medido para importância perceptiva e pontuação de qualidade multi-vista/multi-material entre codecs, comparando alocação perceptiva com selecção geométrica por RMS de superfície e relatando o comportamento em alocação restrita.",
+    "tags": [
+      "Compressão SDF",
+      "Qualidade Perceptiva",
+      "Multi-Vista",
+      "Taxa-Distorção",
+      "Alocação",
+      "Protótipo"
+    ]
+  },
+  "2026-12-27-sdf-compression-photosphere-material-lab-design": {
+    "title": "Photosphere & Material Lab",
+    "subtitle": "Relatório de Desenho e Implementação: Ambiente Interestelar Procedural, Materiais PBR Procedurais, Refração Multi-Passo Limitada, Reflexão Multi-Ressalto e Mistura de Materiais em Tempo Real",
+    "summary": "Relatório de desenho e implementação do Photosphere e Material Lab apenas de renderização: céu estelar procedural, treze materiais PBR procedurais, refração multi-passo limitada, reflexão multi-ressalto, mistura de duas camadas de material e predefinições de renderização GPU.",
+    "tags": [
+      "Photosphere",
+      "Material Lab",
+      "PBR",
+      "Materiais Procedurais",
+      "Refração",
+      "Reflexão",
+      "Vulkan"
+    ]
+  },
+  "2026-12-27-sdf-compression-recursive-design-report": {
+    "title": "Compressão SDF Recursiva com Predição do Pai",
+    "subtitle": "Desenho do Algoritmo, Certificação de Erro, Representação GPU e Plano de Avaliação",
+    "summary": "Relatório de desenho para compressão SDF recursiva com predição do pai: regiões da octree adicionam modelos locais quantizados compactos a campos herdados do pai, com mistura suave entre octantes, limites de erro certificados e empíricos, e avaliação FLDD na GPU.",
+    "tags": [
+      "Compressão SDF",
+      "Modelos Recursivos",
+      "Predição do Pai",
+      "Certificados de Erro",
+      "Octree",
+      "FLDD"
+    ]
+  },
+  "2026-12-27-sdf-compression-sdf-compiler-architecture": {
+    "title": "O Compilador SDF: De Geometria Arbitrária a Programas GPU Óptimos",
+    "subtitle": "Análise Geométrica, Representação Intermédia SDF, Passes de Optimização, Selecção de Representação, Compilação de Derivadas e Backend GPU Multi-Alvo",
+    "summary": "Relatório de investigação e desenho com o protótipo SDF-IR medido: representação intermédia tipada, passes de canonicalização/CSE/DCE/dobragem de constantes, compilação de derivadas, validação de equivalência exacta e tamanho e tempo de programas base versus optimizados.",
+    "tags": [
+      "Compressão SDF",
+      "Compilador",
+      "Representação Intermédia",
+      "Passes de Optimização",
+      "Derivadas",
+      "Backend GPU"
+    ]
+  },
+  "2026-12-27-sdf-compression-sdf-symbol-dictionary-design": {
+    "title": "Compressão SDF com Dicionário de Símbolos Inspirado em JPEG",
+    "subtitle": "Símbolos Geométricos Aprendidos e Reutilizáveis, Codificação no Domínio da Transformada, Refinamento Residual e Avaliação GPU",
+    "summary": "Relatório de desenho para o codec de dicionário de símbolos SDF aprendido: símbolos de bloco e cosseno partilhados, transformações de quaternião alinhadas ao gradiente, camadas residuais DCT 4³ progressivas, alternativas locais e avaliação FLDD na GPU.",
+    "tags": [
+      "Compressão SDF",
+      "Dicionário de Símbolos",
+      "DCT",
+      "Camadas Residuais",
+      "Vocabulário Aprendido",
+      "Avaliação GPU"
+    ]
+  },
+  "2026-12-27-sdf-compression-self-optimizing-sdf": {
+    "title": "Compressão SDF Hierárquica Auto-Optimizante",
+    "subtitle": "Descoberta Automática de Representação Matemática, Optimização Global da Hierarquia, Certificação de Erro e Avaliação GPU",
+    "summary": "Relatório de desenho para compressão SDF hierárquica auto-optimizante: descoberta de modelos por região entre famílias analíticas, polinomiais, espectrais, wavelets e compostas, selecção Pareto e optimização global limitada da hierarquia.",
+    "tags": [
+      "Compressão SDF",
+      "Auto-Optimização",
+      "Descoberta de Modelos",
+      "Pareto",
+      "Optimização da Hierarquia",
+      "FLDD"
+    ]
+  },
+  "2026-12-27-sdf-compression-self-optimizing-sdf-runtime": {
+    "title": "SDFs Auto-Optimizantes: Aprendizagem em Runtime, Compilação Adaptativa e Execução GPU Autónoma",
+    "subtitle": "Activos Canónicos, Representações de Execução GPU Derivadas, Perfilagem, Activação Segura e Políticas de Optimização em Runtime",
+    "summary": "Relatório de investigação e desenho com o protótipo OER medido comparando representações de execução GPU directas versus em cache em tensor trains, incluindo sobrecarga de memória GPU, latência, fotogramas de equilíbrio, equivalência de consultas aleatórias e política determinística no anfitrião.",
+    "tags": [
+      "Compressão SDF",
+      "Política de Runtime",
+      "Compilação Adaptativa",
+      "Tensor Train",
+      "Memória GPU",
+      "Equilíbrio",
+      "Protótipo"
+    ]
+  },
+  "2026-12-27-sdf-compression-self-refining-sdf-architecture": {
+    "title": "SDFs Auto-Refinantes e Reconstrução Geométrica sob Pedido",
+    "subtitle": "Programas Matemáticos Hierárquicos, Grafos de Dependência de Refinamento, Escalonamento GPU e Segurança do Ray Marching",
+    "summary": "Relatório de investigação e desenho com o protótipo SRHP medido: fundação compacta mais páginas de detalhe esparsas por estágios, refinamento determinístico por estágios, materialização de blocos sob pedido e comparações de erro de campo/superfície em orçamentos de refinamento.",
+    "tags": [
+      "Compressão SDF",
+      "Auto-Refinamento",
+      "Refinamento por Estágios",
+      "Sob Pedido",
+      "Páginas Esparsas",
+      "Protótipo"
+    ]
+  },
+  "2026-12-27-sdf-compression-temporal-sdf-compression": {
+    "title": "Compressão SDF Temporal: Movimento Matemático, Deformação e Geometria em Tempo Contínuo",
+    "subtitle": "Comprimir as Regras de Mudança de Forma para Geometria Implícita Ray-Marched em GPU",
+    "summary": "Relatório de investigação e desenho com o protótipo GPU MVT medido: sidecars de movimento contínuo rígido e de similaridade, parâmetros de runtime estendidos, consultas de campo endereçadas no tempo, validação contra referências transformadas, igualdade de acesso aleatório e comparação de armazenamento/tempo de renderização.",
+    "tags": [
+      "Compressão SDF",
+      "Movimento Temporal",
+      "Tempo Contínuo",
+      "Movimento Rígido",
+      "Similaridade",
+      "Validação GPU",
+      "Protótipo"
+    ]
+  },
+  "2026-12-27-sdf-compression-topology-aware-sdf-compression": {
+    "title": "Compressão SDF com Consciência Topológica",
+    "subtitle": "Preservar Componentes Ligadas, Cavidades, Túneis, Estruturas Finas e Identidade LOD Progressiva em Campos de Distância Executáveis",
+    "summary": "Relatório de desenho com o protótipo TACP medido para métricas topológicas, amostragem com consciência topológica e análise de características protegidas entre codecs, comparando correspondências exactas de Betti, pontuações semânticas e sensibilidade à resolução.",
+    "tags": [
+      "Compressão SDF",
+      "Topologia",
+      "Números de Betti",
+      "Cavidades",
+      "Túneis",
+      "Estruturas Finas",
+      "Protótipo"
+    ]
+  },
+  "2026-12-27-sdf-compression-ehsc-benchmark": {
+    "title": "Relatório de Benchmark EHSC: Compressão SDF Hierárquica Evoluída em rabbit.obj",
+    "subtitle": "Comparação Medida de Precisão, Compressão e Perfis da Estratégia de Treino EHSC Independente",
+    "summary": "Relatório de benchmark do EHSC em rabbit.obj nos perfis maximum_accuracy, balanced, high_compression e extreme_compression, reportando payload central, RMS e máximo de superfície, erro normal, IoU e compromissos face aos codecs existentes.",
+    "tags": [
+      "Compressão SDF",
+      "EHSC",
+      "Benchmark",
+      "Hierarquia Evoluída",
+      "Perfis de Precisão",
+      "Coelho"
+    ]
+  },
+  "2026-12-27-sdf-compression-evolved-hierarchical-sdf-compression": {
+    "title": "EHSC: Compressão SDF Hierárquica Evoluída",
+    "subtitle": "Plano de Desenho e Implementação para Evolução Estrutural de Expressões, Aprendizagem de Dicionários Compostos, Compressão Residual Hierárquica, Optimização Taxa-Distorção e LODs Progressivos Compatíveis com GPU",
+    "summary": "Plano de desenho e implementação da estratégia de treino EHSC independente: evolução estrutural de expressões, dicionários compostos, modelos residuais hierárquicos, ajuste com consciência de quantização, selecção Pareto e exportação de LODs progressivos compatíveis com GPU.",
+    "tags": [
+      "Compressão SDF",
+      "EHSC",
+      "Evolução Estrutural",
+      "Dicionários Compostos",
+      "Modelos Residuais",
+      "LOD Progressivo"
+    ]
+  },
+  "2026-12-27-sdf-compression-neural-evolution-advanced-optimization": {
+    "title": "Evolução Neural Avançada, Aprendizagem Híbrida e Optimização Evolutiva",
+    "subtitle": "Relatório de Desenho de Engenharia para Aprendizagem Híbrida, Busca Multi-Objectivo, Qualidade-Diversidade e Optimização Contínua de Compressão SDF Analítica",
+    "summary": "Relatório de desenho de engenharia para o treinador híbrido neural/evolutivo: busca NSGA-II/III e MOEA/D, refinamento CMA-ES/DE/L-BFGS/Adam, bandidos de mutação adaptativa, arquivos de qualidade-diversidade, propostas neurais, aprendizagem activa e avaliação multi-fidelidade.",
+    "tags": [
+      "Compressão SDF",
+      "Evolução Neural",
+      "NSGA-III",
+      "Qualidade-Diversidade",
+      "Optimização Híbrida",
+      "Aprendizagem Activa"
+    ]
+  },
+  "2026-12-27-sdf-compression-neural-evolutionary-sdf": {
+    "title": "Compressão SDF Evolutiva Neural",
+    "subtitle": "Evolução Analítica SDF Hierárquica Guiada por Rede Neuronal, Dicionários de Formas Reutilizáveis, Refinamento Adaptativo, LOD Progressivo e Execução GPU Autónoma",
+    "summary": "Relatório técnico do codec neural_evolutionary: proposta neural e busca evolutiva em tempo de treino, hierarquia analítica FLDD tipo 14, refinamento adaptativo em octree, LOD progressivo, resultados medidos no coelho e runtime GPU sem inferência neural em tempo de execução.",
+    "tags": [
+      "Compressão SDF",
+      "Evolução Neural",
+      "SDF Analítico",
+      "Dicionário de Formas",
+      "LOD Progressivo",
+      "Runtime GPU"
+    ]
   }
 }

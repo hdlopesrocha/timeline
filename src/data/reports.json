@@ -12,7 +12,15 @@
     "bytes": 576185,
     "file": "reports/2026-07-07_octree_sdf_adaptativas_pt.pdf",
     "source": "Documents/octree_pt.pdf",
-    "tags": ["Octree", "SDF", "CSG", "Surface Nets", "Terrain", "Portuguese", "Historical"]
+    "tags": [
+      "Octree",
+      "SDF",
+      "CSG",
+      "Surface Nets",
+      "Terrain",
+      "Portuguese",
+      "Historical"
+    ]
   },
   {
     "id": "2026-09-20-perf-report-18",
@@ -27,7 +35,14 @@
     "bytes": 272603,
     "file": "reports/2026-09-20_perf_report_18.pdf",
     "source": "docs/perf_report_18.pdf",
-    "tags": ["Ray Tracing", "Performance", "Reflection", "Refraction", "SSR", "BLAS"]
+    "tags": [
+      "Ray Tracing",
+      "Performance",
+      "Reflection",
+      "Refraction",
+      "SSR",
+      "BLAS"
+    ]
   },
   {
     "id": "2026-11-21-qef-gpu",
@@ -42,7 +57,14 @@
     "bytes": 486806,
     "file": "reports/2026-11-21_qef_gpu.pdf",
     "source": "docs/qef_gpu.pdf",
-    "tags": ["QEF", "Octree", "Ray Marching", "GPU", "Caching", "Performance"]
+    "tags": [
+      "QEF",
+      "Octree",
+      "Ray Marching",
+      "GPU",
+      "Caching",
+      "Performance"
+    ]
   },
   {
     "id": "2026-11-21-parallel-setup",
@@ -57,7 +79,14 @@
     "bytes": 325725,
     "file": "reports/2026-11-21_parallel_setup.pdf",
     "source": "docs/parallel_setup.pdf",
-    "tags": ["Setup", "Parallelism", "Loading", "Threading", "Boot", "Vulkan"]
+    "tags": [
+      "Setup",
+      "Parallelism",
+      "Loading",
+      "Threading",
+      "Boot",
+      "Vulkan"
+    ]
   },
   {
     "id": "2026-11-24-soccer-3d-specification",
@@ -72,7 +101,14 @@
     "bytes": 249556,
     "file": "reports/2026-11-24_soccer_3d_project_specification_fr.pdf",
     "source": "soccer-3d/specs.fr.pdf",
-    "tags": ["Specification", "WebGL2", "SDF", "Animation", "French", "Studio"]
+    "tags": [
+      "Specification",
+      "WebGL2",
+      "SDF",
+      "Animation",
+      "French",
+      "Studio"
+    ]
   },
   {
     "id": "2026-12-02-renderdoc-analysis",
@@ -87,7 +123,14 @@
     "bytes": 3764281,
     "file": "reports/2026-12-02_renderdoc_analysis.pdf",
     "source": "docs/renderdoc/renderdoc_analysis.pdf",
-    "tags": ["RenderDoc", "Ray Marching", "GPU", "Performance", "RADV", "Octree"]
+    "tags": [
+      "RenderDoc",
+      "Ray Marching",
+      "GPU",
+      "Performance",
+      "RADV",
+      "Octree"
+    ]
   },
   {
     "id": "2026-12-06-scene-forest-performance",
@@ -102,7 +145,14 @@
     "bytes": 4875812,
     "file": "reports/2026-12-06_scene_forest_performance.pdf",
     "source": "docs/renderdoc/scene_forest_performance.pdf",
-    "tags": ["Forest", "Vegetation", "Performance", "RenderDoc", "Lisbon", "Madeira"]
+    "tags": [
+      "Forest",
+      "Vegetation",
+      "Performance",
+      "RenderDoc",
+      "Lisbon",
+      "Madeira"
+    ]
   },
   {
     "id": "2026-12-11-raymarch-pipeline",
@@ -117,7 +167,14 @@
     "bytes": 309880,
     "file": "reports/2026-12-11_raymarch_pipeline.pdf",
     "source": "docs/raymarch_pipeline.pdf",
-    "tags": ["Ray Marching", "Octree", "LOD", "GLSL", "Vulkan", "Water"]
+    "tags": [
+      "Ray Marching",
+      "Octree",
+      "LOD",
+      "GLSL",
+      "Vulkan",
+      "Water"
+    ]
   },
   {
     "id": "2026-12-11-forest-density-limits",
@@ -132,7 +189,14 @@
     "bytes": 391813,
     "file": "reports/2026-12-11_forest_density_limits.pdf",
     "source": "docs/forest_density_limits.pdf",
-    "tags": ["Forest", "Scaling", "OSM", "Tree Instances", "Performance", "Octree"]
+    "tags": [
+      "Forest",
+      "Scaling",
+      "OSM",
+      "Tree Instances",
+      "Performance",
+      "Octree"
+    ]
   },
   {
     "id": "2026-12-11-sdf-analytic-normals",
@@ -147,7 +211,14 @@
     "bytes": 633457,
     "file": "reports/2026-12-11_sdf_analytic_normals.pdf",
     "source": "docs/sdf-analytic-normals.pdf",
-    "tags": ["SDF", "Normals", "Analytic Derivatives", "Feasibility", "Ray Marching", "Architecture"]
+    "tags": [
+      "SDF",
+      "Normals",
+      "Analytic Derivatives",
+      "Feasibility",
+      "Ray Marching",
+      "Architecture"
+    ]
   },
   {
     "id": "2026-12-13-video-performance-analysis",
@@ -162,7 +233,14 @@
     "bytes": 429094,
     "file": "reports/2026-12-13_video_performance_analysis.pdf",
     "source": "docs/video_performance_analysis.pdf",
-    "tags": ["Video", "Texture Pipeline", "FFmpeg", "VAAPI", "Performance", "SDF"]
+    "tags": [
+      "Video",
+      "Texture Pipeline",
+      "FFmpeg",
+      "VAAPI",
+      "Performance",
+      "SDF"
+    ]
   },
   {
     "id": "2026-12-15-microdose-vr-rendering-report",
@@ -177,7 +255,15 @@
     "bytes": 33219840,
     "file": "reports/2026-12-15_microdose_vr_rendering_technical_report.pdf",
     "source": "vibe-sessions/reference/microdose-vr-rendering-report/microdose_vr_rendering_technical_specifications.pdf",
-    "tags": ["Microdose VR", "Rendering", "Particle Systems", "VFX", "Shaders", "Vibe Sessions", "Research"]
+    "tags": [
+      "Microdose VR",
+      "Rendering",
+      "Particle Systems",
+      "VFX",
+      "Shaders",
+      "Vibe Sessions",
+      "Research"
+    ]
   },
   {
     "id": "2026-12-16-road-copilot-android-auto",
@@ -192,7 +278,12 @@
     "bytes": 144894,
     "file": "reports/2026-12-16_road_copilot_android_auto_integration.pdf",
     "source": "road-copilot/docs/ANDROID_AUTO_INTEGRATION.pdf",
-    "tags": ["Android Auto", "Car App Library", "Navigation", "Surface"]
+    "tags": [
+      "Android Auto",
+      "Car App Library",
+      "Navigation",
+      "Surface"
+    ]
   },
   {
     "id": "2026-12-16-road-copilot-architecture",
@@ -207,7 +298,13 @@
     "bytes": 145285,
     "file": "reports/2026-12-16_road_copilot_architecture.pdf",
     "source": "road-copilot/docs/ARCHITECTURE.pdf",
-    "tags": ["Architecture", "Gradle", "Kotlin", "Hilt", "Navigation"]
+    "tags": [
+      "Architecture",
+      "Gradle",
+      "Kotlin",
+      "Hilt",
+      "Navigation"
+    ]
   },
   {
     "id": "2026-12-16-road-copilot-curve-classification",
@@ -222,7 +319,12 @@
     "bytes": 181294,
     "file": "reports/2026-12-16_road_copilot_curve_classification.pdf",
     "source": "road-copilot/docs/CURVE_CLASSIFICATION.pdf",
-    "tags": ["Curve Analysis", "Classification", "Road Geometry", "Safety"]
+    "tags": [
+      "Curve Analysis",
+      "Classification",
+      "Road Geometry",
+      "Safety"
+    ]
   },
   {
     "id": "2026-12-16-road-copilot-driving-profiles",
@@ -237,7 +339,13 @@
     "bytes": 177286,
     "file": "reports/2026-12-16_road_copilot_driving_profiles.pdf",
     "source": "road-copilot/docs/DRIVING_PROFILES.pdf",
-    "tags": ["Driving Profiles", "Policy", "Voice", "Gear Advisor", "Analytics"]
+    "tags": [
+      "Driving Profiles",
+      "Policy",
+      "Voice",
+      "Gear Advisor",
+      "Analytics"
+    ]
   },
   {
     "id": "2026-12-16-road-copilot-engine-operating-model",
@@ -252,7 +360,13 @@
     "bytes": 189000,
     "file": "reports/2026-12-16_road_copilot_engine_operating_model.pdf",
     "source": "road-copilot/docs/ENGINE_OPERATING_MODEL.pdf",
-    "tags": ["Engine", "Powertrain", "RPM", "Torque", "Gear Advisor"]
+    "tags": [
+      "Engine",
+      "Powertrain",
+      "RPM",
+      "Torque",
+      "Gear Advisor"
+    ]
   },
   {
     "id": "2026-12-16-road-copilot-gear-shift-advisor",
@@ -267,7 +381,13 @@
     "bytes": 170359,
     "file": "reports/2026-12-16_road_copilot_gear_shift_advisor.pdf",
     "source": "road-copilot/docs/GEAR_SHIFT_ADVISOR.pdf",
-    "tags": ["Gear Advisor", "OBD-II", "RPM", "Profiles", "Coaching"]
+    "tags": [
+      "Gear Advisor",
+      "OBD-II",
+      "RPM",
+      "Profiles",
+      "Coaching"
+    ]
   },
   {
     "id": "2026-12-16-road-copilot-hazard-detection",
@@ -282,7 +402,12 @@
     "bytes": 155590,
     "file": "reports/2026-12-16_road_copilot_hazard_detection.pdf",
     "source": "road-copilot/docs/HAZARD_DETECTION.pdf",
-    "tags": ["Hazards", "OpenStreetMap", "Safety", "Road Analysis"]
+    "tags": [
+      "Hazards",
+      "OpenStreetMap",
+      "Safety",
+      "Road Analysis"
+    ]
   },
   {
     "id": "2026-12-16-road-copilot-obdii-integration",
@@ -297,7 +422,13 @@
     "bytes": 151715,
     "file": "reports/2026-12-16_road_copilot_obdii_integration.pdf",
     "source": "road-copilot/docs/OBDII_INTEGRATION.pdf",
-    "tags": ["OBD-II", "ELM327", "Bluetooth", "Telemetry", "Diagnostics"]
+    "tags": [
+      "OBD-II",
+      "ELM327",
+      "Bluetooth",
+      "Telemetry",
+      "Diagnostics"
+    ]
   },
   {
     "id": "2026-12-16-road-copilot-road-geometry-analysis",
@@ -312,7 +443,12 @@
     "bytes": 181903,
     "file": "reports/2026-12-16_road_copilot_road_geometry_analysis.pdf",
     "source": "road-copilot/docs/ROAD_GEOMETRY_ANALYSIS.pdf",
-    "tags": ["Road Geometry", "Curvature", "Savitzky–Golay", "Algorithms"]
+    "tags": [
+      "Road Geometry",
+      "Curvature",
+      "Savitzky–Golay",
+      "Algorithms"
+    ]
   },
   {
     "id": "2026-12-16-road-copilot-vehicle-health",
@@ -327,7 +463,12 @@
     "bytes": 154988,
     "file": "reports/2026-12-16_road_copilot_vehicle_health.pdf",
     "source": "road-copilot/docs/VEHICLE_HEALTH.pdf",
-    "tags": ["Diagnostics", "DTC", "Vehicle Health", "Alerts"]
+    "tags": [
+      "Diagnostics",
+      "DTC",
+      "Vehicle Health",
+      "Alerts"
+    ]
   },
   {
     "id": "2026-12-16-road-copilot-vehicle-telemetry",
@@ -342,7 +483,12 @@
     "bytes": 173151,
     "file": "reports/2026-12-16_road_copilot_vehicle_telemetry.pdf",
     "source": "road-copilot/docs/VEHICLE_TELEMETRY.pdf",
-    "tags": ["Telemetry", "OBD-II", "GPS", "Persistence"]
+    "tags": [
+      "Telemetry",
+      "OBD-II",
+      "GPS",
+      "Persistence"
+    ]
   },
   {
     "id": "2026-12-17-road-copilot-advanced-intelligence",
@@ -357,7 +503,13 @@
     "bytes": 203993,
     "file": "reports/2026-12-17_road_copilot_advanced_intelligence.pdf",
     "source": "road-copilot/docs/ADVANCED_INTELLIGENCE.pdf",
-    "tags": ["Intelligence", "Predictive", "Confidence Engine", "Simulator", "Advisory"]
+    "tags": [
+      "Intelligence",
+      "Predictive",
+      "Confidence Engine",
+      "Simulator",
+      "Advisory"
+    ]
   },
   {
     "id": "2026-12-17-road-copilot-offline-map-management",
@@ -372,7 +524,12 @@
     "bytes": 202414,
     "file": "reports/2026-12-17_road_copilot_offline_map_management.pdf",
     "source": "road-copilot/docs/OFFLINE_MAP_MANAGEMENT.pdf",
-    "tags": ["Offline Maps", "Tiles", "Storage", "Policy"]
+    "tags": [
+      "Offline Maps",
+      "Tiles",
+      "Storage",
+      "Policy"
+    ]
   },
   {
     "id": "2026-12-17-road-copilot-predictive-tts",
@@ -387,7 +544,13 @@
     "bytes": 168556,
     "file": "reports/2026-12-17_road_copilot_predictive_tts.pdf",
     "source": "road-copilot/docs/PREDICTIVE_TTS.pdf",
-    "tags": ["TTS", "Voice", "Announcements", "Queue", "Safety"]
+    "tags": [
+      "TTS",
+      "Voice",
+      "Announcements",
+      "Queue",
+      "Safety"
+    ]
   },
   {
     "id": "2026-12-17-road-copilot-offline-navigation",
@@ -402,7 +565,12 @@
     "bytes": 166129,
     "file": "reports/2026-12-17_road_copilot_offline_navigation.pdf",
     "source": "road-copilot/docs/OFFLINE_NAVIGATION.pdf",
-    "tags": ["Offline", "Navigation", "Route Snapshots", "OSM"]
+    "tags": [
+      "Offline",
+      "Navigation",
+      "Route Snapshots",
+      "OSM"
+    ]
   },
   {
     "id": "2026-12-18-road-copilot-specification",
@@ -417,7 +585,14 @@
     "bytes": 445984,
     "file": "reports/2026-12-18_road_copilot_specification.pdf",
     "source": "road-copilot/docs/ROAD_COPILOT_SPECIFICATION.pdf",
-    "tags": ["Specification", "Navigation", "OBD-II", "Android Auto", "Safety", "Offline"]
+    "tags": [
+      "Specification",
+      "Navigation",
+      "OBD-II",
+      "Android Auto",
+      "Safety",
+      "Offline"
+    ]
   },
   {
     "id": "2026-12-18-road-copilot-testing-strategy",
@@ -432,7 +607,12 @@
     "bytes": 161209,
     "file": "reports/2026-12-18_road_copilot_testing_strategy.pdf",
     "source": "road-copilot/docs/TESTING_STRATEGY.pdf",
-    "tags": ["Testing", "Unit Tests", "Gradle", "Verification"]
+    "tags": [
+      "Testing",
+      "Unit Tests",
+      "Gradle",
+      "Verification"
+    ]
   },
   {
     "id": "2026-12-18-road-copilot-performance-analysis",
@@ -447,7 +627,13 @@
     "bytes": 146920,
     "file": "reports/2026-12-18_road_copilot_performance_analysis.pdf",
     "source": "road-copilot/docs/PERFORMANCE_ANALYSIS.pdf",
-    "tags": ["Performance", "Caching", "Spatial Index", "Telemetry", "TTS"]
+    "tags": [
+      "Performance",
+      "Caching",
+      "Spatial Index",
+      "Telemetry",
+      "TTS"
+    ]
   },
   {
     "id": "2026-12-18-infinity-edge-modern-renderer-audit",
@@ -462,7 +648,13 @@
     "bytes": 253788,
     "file": "reports/2026-12-18_infinity_edge_modern_renderer_audit.pdf",
     "source": "infinity-edge-web/docs/modern_renderer_audit.pdf",
-    "tags": ["WebGL2", "Vulkan", "Rendering", "Audit", "Android"]
+    "tags": [
+      "WebGL2",
+      "Vulkan",
+      "Rendering",
+      "Audit",
+      "Android"
+    ]
   },
   {
     "id": "2026-12-18-infinity-edge-modern-renderer-results",
@@ -477,7 +669,13 @@
     "bytes": 233766,
     "file": "reports/2026-12-18_infinity_edge_modern_renderer_results.pdf",
     "source": "infinity-edge-web/docs/modern_renderer_results.pdf",
-    "tags": ["WebGL2", "Vulkan", "Shaders", "Performance", "Validation"]
+    "tags": [
+      "WebGL2",
+      "Vulkan",
+      "Shaders",
+      "Performance",
+      "Validation"
+    ]
   },
   {
     "id": "2026-12-18-infinity-edge-android-migration",
@@ -492,7 +690,13 @@
     "bytes": 375392,
     "file": "reports/2026-12-18_infinity_edge_android_migration_architecture.pdf",
     "source": "infinity-edge-web/docs/ANDROID_MIGRATION_ARCHITECTURE.pdf",
-    "tags": ["Android", "Migration", "Shared Engine", "C++", "Vulkan"]
+    "tags": [
+      "Android",
+      "Migration",
+      "Shared Engine",
+      "C++",
+      "Vulkan"
+    ]
   },
   {
     "id": "2026-12-18-pdf-reader-performance",
@@ -507,7 +711,13 @@
     "bytes": 216687,
     "file": "reports/2026-12-18_pdf_reader_performance.pdf",
     "source": "readme/docs/android_pdf_reader_performance.pdf",
-    "tags": ["Performance", "Android", "Benchmarks", "FTS5", "TTS"]
+    "tags": [
+      "Performance",
+      "Android",
+      "Benchmarks",
+      "FTS5",
+      "TTS"
+    ]
   },
   {
     "id": "2026-12-19-terrain-sdf-learning-architecture",
@@ -522,7 +732,14 @@
     "bytes": 324802,
     "file": "reports/2026-12-19_terrain_sdf_learning_architecture.pdf",
     "source": "Desktop/terrain-sdf-learning-reports/terrain_sdf_learning_architecture.pdf",
-    "tags": ["Architecture", "SDF Grammar", "Neural Octree", "LoD", "Vulkan", "Studio"]
+    "tags": [
+      "Architecture",
+      "SDF Grammar",
+      "Neural Octree",
+      "LoD",
+      "Vulkan",
+      "Studio"
+    ]
   },
   {
     "id": "2026-12-19-terrain-sdf-learning-dataset-strategy",
@@ -537,7 +754,13 @@
     "bytes": 252872,
     "file": "reports/2026-12-19_terrain_sdf_learning_dataset_strategy.pdf",
     "source": "Desktop/terrain-sdf-learning-reports/terrain_sdf_learning_dataset_strategy.pdf",
-    "tags": ["Datasets", "Catalogue", "Licensing", "Coordinates", "Splits"]
+    "tags": [
+      "Datasets",
+      "Catalogue",
+      "Licensing",
+      "Coordinates",
+      "Splits"
+    ]
   },
   {
     "id": "2026-12-19-terrain-sdf-learning-engine-analysis",
@@ -552,7 +775,13 @@
     "bytes": 286203,
     "file": "reports/2026-12-19_terrain_sdf_learning_engine_analysis.pdf",
     "source": "Desktop/terrain-sdf-learning-reports/terrain_sdf_learning_engine_analysis.pdf",
-    "tags": ["Vulkan Engine", "Reuse Strategy", "SDF", "Octree", "Analysis"]
+    "tags": [
+      "Vulkan Engine",
+      "Reuse Strategy",
+      "SDF",
+      "Octree",
+      "Analysis"
+    ]
   },
   {
     "id": "2026-12-19-terrain-sdf-learning-final-report",
@@ -567,7 +796,13 @@
     "bytes": 283653,
     "file": "reports/2026-12-19_terrain_sdf_learning_final_report.pdf",
     "source": "Desktop/terrain-sdf-learning-reports/terrain_sdf_learning_final_report.pdf",
-    "tags": ["Final Report", "Terrain", "Baseline", "Hybrid Models", "Limitations"]
+    "tags": [
+      "Final Report",
+      "Terrain",
+      "Baseline",
+      "Hybrid Models",
+      "Limitations"
+    ]
   },
   {
     "id": "2026-12-19-terrain-sdf-learning-implementation-plan",
@@ -582,7 +817,12 @@
     "bytes": 215761,
     "file": "reports/2026-12-19_terrain_sdf_learning_implementation_plan.pdf",
     "source": "Desktop/terrain-sdf-learning-reports/terrain_sdf_learning_implementation_plan.pdf",
-    "tags": ["Plan", "Milestones", "Validation", "Roadmap"]
+    "tags": [
+      "Plan",
+      "Milestones",
+      "Validation",
+      "Roadmap"
+    ]
   },
   {
     "id": "2026-12-19-terrain-sdf-learning-research",
@@ -597,7 +837,13 @@
     "bytes": 314045,
     "file": "reports/2026-12-19_terrain_sdf_learning_research.pdf",
     "source": "Desktop/terrain-sdf-learning-reports/terrain_sdf_learning_research.pdf",
-    "tags": ["Terrain", "Research", "SDF", "Evolution", "Evaluation"]
+    "tags": [
+      "Terrain",
+      "Research",
+      "SDF",
+      "Evolution",
+      "Evaluation"
+    ]
   },
   {
     "id": "2026-12-19-animation-studio",
@@ -612,7 +858,13 @@
     "bytes": 385609,
     "file": "reports/2026-12-19_animation_studio_offline_rendering.pdf",
     "source": "logs/animation-studio/animation_studio.pdf (worktree 7cd596)",
-    "tags": ["Animation Studio", "Offline Rendering", "Deterministic Clock", "Camera", "FFmpeg"]
+    "tags": [
+      "Animation Studio",
+      "Offline Rendering",
+      "Deterministic Clock",
+      "Camera",
+      "FFmpeg"
+    ]
   },
   {
     "id": "2026-12-19-terrain-sdf-learning-all-reports",
@@ -627,7 +879,13 @@
     "bytes": 1784120,
     "file": "reports/2026-12-19_terrain_sdf_learning_all_reports.pdf",
     "source": "Desktop/terrain-sdf-learning-reports/terrain_sdf_learning_all_reports.pdf",
-    "tags": ["Compendium", "Terrain", "Research", "Architecture", "Final Report"]
+    "tags": [
+      "Compendium",
+      "Terrain",
+      "Research",
+      "Architecture",
+      "Final Report"
+    ]
   },
   {
     "id": "2026-12-19-handbook-worktree",
@@ -642,7 +900,12 @@
     "bytes": 4553617,
     "file": "reports/2026-12-19_handbook_worktree_snapshot.pdf",
     "source": "logs/handbook/main.pdf (worktree 7cd596)",
-    "tags": ["Handbook", "Architecture", "Algorithms", "Vulkan"]
+    "tags": [
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Vulkan"
+    ]
   },
   {
     "id": "2026-12-19-road-copilot-navigation-audit",
@@ -657,7 +920,13 @@
     "bytes": 215185,
     "file": "reports/2026-12-19_road_copilot_navigation_audit.pdf",
     "source": "road-copilot/docs/navigation_copilot_audit.pdf",
-    "tags": ["Audit", "Navigation", "Copilot Engine", "Speech", "Android Auto"]
+    "tags": [
+      "Audit",
+      "Navigation",
+      "Copilot Engine",
+      "Speech",
+      "Android Auto"
+    ]
   },
   {
     "id": "2026-12-19-road-copilot-navigation-architecture",
@@ -672,7 +941,13 @@
     "bytes": 185421,
     "file": "reports/2026-12-19_road_copilot_navigation_architecture.pdf",
     "source": "road-copilot/docs/navigation_copilot_architecture.pdf",
-    "tags": ["Navigation Pipeline", "Map Matching", "State Machine", "Announcements", "Android Auto"]
+    "tags": [
+      "Navigation Pipeline",
+      "Map Matching",
+      "State Machine",
+      "Announcements",
+      "Android Auto"
+    ]
   },
   {
     "id": "2026-12-19-road-copilot-navigation-validation",
@@ -687,7 +962,13 @@
     "bytes": 187683,
     "file": "reports/2026-12-19_road_copilot_navigation_validation.pdf",
     "source": "road-copilot/docs/navigation_copilot_validation.pdf",
-    "tags": ["Validation", "Simulation", "Navigation", "Copilot Engine", "Testing"]
+    "tags": [
+      "Validation",
+      "Simulation",
+      "Navigation",
+      "Copilot Engine",
+      "Testing"
+    ]
   },
   {
     "id": "2026-12-19-rendering-optimization",
@@ -702,7 +983,13 @@
     "bytes": 292349,
     "file": "reports/2026-12-19_rendering_optimization.pdf",
     "source": "docs/reports/rendering_optimization_2026-12-19.pdf",
-    "tags": ["Rendering", "Performance", "Raymarching", "Octree", "Weather"]
+    "tags": [
+      "Rendering",
+      "Performance",
+      "Raymarching",
+      "Octree",
+      "Weather"
+    ]
   },
   {
     "id": "2026-12-19-pdf-reader-architecture",
@@ -717,7 +1004,14 @@
     "bytes": 392053,
     "file": "reports/2026-12-19_pdf_reader_architecture.pdf",
     "source": "readme/docs/android_pdf_reader_architecture.pdf",
-    "tags": ["Architecture", "Kotlin", "Jetpack Compose", "OCR", "TTS", "Offline"]
+    "tags": [
+      "Architecture",
+      "Kotlin",
+      "Jetpack Compose",
+      "OCR",
+      "TTS",
+      "Offline"
+    ]
   },
   {
     "id": "2026-12-19-neural-sdf-audit-implementation",
@@ -732,7 +1026,14 @@
     "bytes": 283523,
     "file": "reports/2026-12-19_neural_sdf_audit_implementation_report.pdf",
     "source": "neural-sdf/build/tex/neural_sdf_audit_implementation_report.pdf",
-    "tags": ["Audit", "Implementation", "Eikonal", "Topology", "LoD", "Deduplication"]
+    "tags": [
+      "Audit",
+      "Implementation",
+      "Eikonal",
+      "Topology",
+      "LoD",
+      "Deduplication"
+    ]
   },
   {
     "id": "2026-12-19-neural-sdf-deep-audit",
@@ -747,7 +1048,14 @@
     "bytes": 416397,
     "file": "reports/2026-12-19_neural_sdf_deep_audit.pdf",
     "source": "neural-sdf/build/tex/neural_sdf_deep_audit.pdf",
-    "tags": ["Audit", "SDF Mathematics", "Octree", "Topology", "Evolution", "Roadmap"]
+    "tags": [
+      "Audit",
+      "SDF Mathematics",
+      "Octree",
+      "Topology",
+      "Evolution",
+      "Roadmap"
+    ]
   },
   {
     "id": "2026-12-19-neural-sdf-terrain-dataset",
@@ -762,7 +1070,14 @@
     "bytes": 247435,
     "file": "reports/2026-12-19_neural_sdf_terrain_dataset_report.pdf",
     "source": "neural-sdf/build/tex/neural_terrain_dataset_report.pdf",
-    "tags": ["Datasets", "LiDAR", "DGT", "Geomorphology", "Ground Truth", "Alignment"]
+    "tags": [
+      "Datasets",
+      "LiDAR",
+      "DGT",
+      "Geomorphology",
+      "Ground Truth",
+      "Alignment"
+    ]
   },
   {
     "id": "2026-12-19-neural-sdf-terrain-final",
@@ -777,7 +1092,13 @@
     "bytes": 363768,
     "file": "reports/2026-12-19_neural_sdf_terrain_final_report.pdf",
     "source": "neural-sdf/build/tex/neural_terrain_final_report.pdf",
-    "tags": ["Terrain Reconstruction", "Hierarchical TSLM", "Vulkan", "GPU Ray Marching", "Final"]
+    "tags": [
+      "Terrain Reconstruction",
+      "Hierarchical TSLM",
+      "Vulkan",
+      "GPU Ray Marching",
+      "Final"
+    ]
   },
   {
     "id": "2026-12-19-neural-sdf-terrain-raymarch",
@@ -792,7 +1113,14 @@
     "bytes": 271324,
     "file": "reports/2026-12-19_neural_sdf_terrain_raymarch_report.pdf",
     "source": "neural-sdf/build/tex/neural_terrain_raymarch_report.pdf",
-    "tags": ["Ray Marching", "Vulkan", "GPU", "Performance", "Parity", "Interval Bounds"]
+    "tags": [
+      "Ray Marching",
+      "Vulkan",
+      "GPU",
+      "Performance",
+      "Parity",
+      "Interval Bounds"
+    ]
   },
   {
     "id": "2026-12-19-neural-sdf-terrain-realism-plan",
@@ -807,7 +1135,12 @@
     "bytes": 234201,
     "file": "reports/2026-12-19_neural_sdf_terrain_realism_plan.pdf",
     "source": "neural-sdf/build/tex/neural_terrain_realism_plan.pdf",
-    "tags": ["Terrain Reconstruction", "Plan", "Training Data", "GPU Ray Marching"]
+    "tags": [
+      "Terrain Reconstruction",
+      "Plan",
+      "Training Data",
+      "GPU Ray Marching"
+    ]
   },
   {
     "id": "2026-12-19-neural-sdf-terrain-training",
@@ -822,7 +1155,13 @@
     "bytes": 326825,
     "file": "reports/2026-12-19_neural_sdf_terrain_training_report.pdf",
     "source": "neural-sdf/build/tex/neural_terrain_training_report.pdf",
-    "tags": ["Training", "Hierarchical Models", "Losses", "Experiments", "LoD"]
+    "tags": [
+      "Training",
+      "Hierarchical Models",
+      "Losses",
+      "Experiments",
+      "LoD"
+    ]
   },
   {
     "id": "2026-12-19-neural-sdf-terrain-learning-architecture",
@@ -837,7 +1176,14 @@
     "bytes": 324378,
     "file": "reports/2026-12-19_neural_sdf_terrain_sdf_learning_architecture.pdf",
     "source": "neural-sdf/build/tex/terrain_sdf_learning_architecture.pdf",
-    "tags": ["Architecture", "SDF Grammar", "Neural Octree", "LoD", "Vulkan", "Studio"]
+    "tags": [
+      "Architecture",
+      "SDF Grammar",
+      "Neural Octree",
+      "LoD",
+      "Vulkan",
+      "Studio"
+    ]
   },
   {
     "id": "2026-12-19-neural-sdf-terrain-learning-dataset-strategy",
@@ -852,7 +1198,13 @@
     "bytes": 252872,
     "file": "reports/2026-12-19_neural_sdf_terrain_sdf_learning_dataset_strategy.pdf",
     "source": "neural-sdf/build/tex/terrain_sdf_learning_dataset_strategy.pdf",
-    "tags": ["Datasets", "Catalogue", "Licensing", "Coordinates", "Splits"]
+    "tags": [
+      "Datasets",
+      "Catalogue",
+      "Licensing",
+      "Coordinates",
+      "Splits"
+    ]
   },
   {
     "id": "2026-12-19-neural-sdf-engine-analysis",
@@ -867,7 +1219,13 @@
     "bytes": 286203,
     "file": "reports/2026-12-19_neural_sdf_terrain_sdf_learning_engine_analysis.pdf",
     "source": "neural-sdf/build/tex/terrain_sdf_learning_engine_analysis.pdf",
-    "tags": ["Vulkan Engine", "Reuse Strategy", "SDF", "Octree", "Analysis"]
+    "tags": [
+      "Vulkan Engine",
+      "Reuse Strategy",
+      "SDF",
+      "Octree",
+      "Analysis"
+    ]
   },
   {
     "id": "2026-12-19-neural-sdf-terrain-learning-final",
@@ -882,7 +1240,13 @@
     "bytes": 283368,
     "file": "reports/2026-12-19_neural_sdf_terrain_sdf_learning_final_report.pdf",
     "source": "neural-sdf/build/tex/terrain_sdf_learning_final_report.pdf",
-    "tags": ["Final Report", "Terrain", "Baseline", "Hybrid Models", "Limitations"]
+    "tags": [
+      "Final Report",
+      "Terrain",
+      "Baseline",
+      "Hybrid Models",
+      "Limitations"
+    ]
   },
   {
     "id": "2026-12-19-neural-sdf-terrain-learning-implementation-plan",
@@ -897,7 +1261,12 @@
     "bytes": 215532,
     "file": "reports/2026-12-19_neural_sdf_terrain_sdf_learning_implementation_plan.pdf",
     "source": "neural-sdf/build/tex/terrain_sdf_learning_implementation_plan.pdf",
-    "tags": ["Plan", "Milestones", "Validation", "Roadmap"]
+    "tags": [
+      "Plan",
+      "Milestones",
+      "Validation",
+      "Roadmap"
+    ]
   },
   {
     "id": "2026-12-19-neural-sdf-terrain-learning-research",
@@ -912,7 +1281,13 @@
     "bytes": 313609,
     "file": "reports/2026-12-19_neural_sdf_terrain_sdf_learning_research.pdf",
     "source": "neural-sdf/build/tex/terrain_sdf_learning_research.pdf",
-    "tags": ["Terrain", "Research", "SDF", "Evolution", "Evaluation"]
+    "tags": [
+      "Terrain",
+      "Research",
+      "SDF",
+      "Evolution",
+      "Evaluation"
+    ]
   },
   {
     "id": "2026-12-19-pdf-reader-implementation",
@@ -927,7 +1302,14 @@
     "bytes": 319912,
     "file": "reports/2026-12-19_pdf_reader_implementation.pdf",
     "source": "readme/docs/android_pdf_reader_implementation.pdf",
-    "tags": ["Implementation", "Kotlin", "Android", "Testing", "TTS", "FTS5"]
+    "tags": [
+      "Implementation",
+      "Kotlin",
+      "Android",
+      "Testing",
+      "TTS",
+      "FTS5"
+    ]
   },
   {
     "id": "2026-12-19-neural-sdf-earth-intelligence",
@@ -942,7 +1324,14 @@
     "bytes": 3289404,
     "file": "reports/2026-12-19_neural_sdf_earth_intelligence_report.pdf",
     "source": "neural-sdf/docs/neural_sdf_earth_intelligence_report.pdf",
-    "tags": ["Earth Intelligence", "Terrain", "Research", "Benchmarks", "Vulkan", "Multimodal"]
+    "tags": [
+      "Earth Intelligence",
+      "Terrain",
+      "Research",
+      "Benchmarks",
+      "Vulkan",
+      "Multimodal"
+    ]
   },
   {
     "id": "2026-12-22-sdf-compression-technical-report",
@@ -957,7 +1346,15 @@
     "bytes": 6236068,
     "file": "reports/2026-12-22_sdf_compression_technical_report.pdf",
     "source": "sdf-compression/docs/report/technical_report.pdf",
-    "tags": ["SDF Compression", "Vulkan", "Codecs", "Neural Distillation", "LoD", "Benchmarks", "Paper"]
+    "tags": [
+      "SDF Compression",
+      "Vulkan",
+      "Codecs",
+      "Neural Distillation",
+      "LoD",
+      "Benchmarks",
+      "Paper"
+    ]
   },
   {
     "id": "2026-12-27-sdf-compression-technical-report",
@@ -972,7 +1369,17 @@
     "bytes": 7439428,
     "file": "reports/2026-12-27_sdf_compression_technical_report.pdf",
     "source": "sdf-compression/docs/report/technical_report.pdf",
-    "tags": ["SDF Compression", "Vulkan", "Codecs", "Research Prototypes", "Neural Distillation", "LoD", "Temporal Motion", "Benchmarks", "Paper"]
+    "tags": [
+      "SDF Compression",
+      "Vulkan",
+      "Codecs",
+      "Research Prototypes",
+      "Neural Distillation",
+      "LoD",
+      "Temporal Motion",
+      "Benchmarks",
+      "Paper"
+    ]
   },
   {
     "id": "2026-12-22-handbook",
@@ -987,7 +1394,12 @@
     "bytes": 4784647,
     "file": "reports/2026-12-22_handbook.pdf",
     "source": "docs/handbook/main.pdf",
-    "tags": ["Handbook", "Architecture", "Algorithms", "Vulkan"]
+    "tags": [
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Vulkan"
+    ]
   },
   {
     "id": "2026-12-23-handbook-descriptor-cleanup",
@@ -1002,7 +1414,12 @@
     "bytes": 4847399,
     "file": "reports/2026-12-23_handbook_descriptor_cleanup.pdf",
     "source": "logs/descriptor-cleanup/handbook-main.pdf",
-    "tags": ["Handbook", "Descriptors", "Verification", "Vulkan"]
+    "tags": [
+      "Handbook",
+      "Descriptors",
+      "Verification",
+      "Vulkan"
+    ]
   },
   {
     "id": "2026-12-23-tree-lab-early",
@@ -1017,7 +1434,14 @@
     "bytes": 264231,
     "file": "reports/2026-12-23_tree_lab_botanical_evolution_early.pdf",
     "source": "logs/trees/report/tree_lab_botanical_evolution.pdf",
-    "tags": ["Tree Lab", "SDF", "Botany", "Species", "VK Model", "LOD"]
+    "tags": [
+      "Tree Lab",
+      "SDF",
+      "Botany",
+      "Species",
+      "VK Model",
+      "LOD"
+    ]
   },
   {
     "id": "2026-12-23-water-overhaul",
@@ -1032,7 +1456,14 @@
     "bytes": 302425,
     "file": "reports/2026-12-23_water_rendering_overhaul.pdf",
     "source": "logs/water-overhaul/report/water_rendering_overhaul.pdf",
-    "tags": ["Water", "Shoreline", "Spectral Waves", "Optics", "Weather", "Vulkan"]
+    "tags": [
+      "Water",
+      "Shoreline",
+      "Spectral Waves",
+      "Optics",
+      "Weather",
+      "Vulkan"
+    ]
   },
   {
     "id": "2026-12-23-tree-lab",
@@ -1047,7 +1478,14 @@
     "bytes": 262529,
     "file": "reports/2026-12-23_tree_lab_botanical_evolution.pdf",
     "source": "logs/tree-lab/report/tree_lab_botanical_evolution.pdf",
-    "tags": ["Tree Lab", "SDF", "Botany", "Species", "VK Model", "LOD"]
+    "tags": [
+      "Tree Lab",
+      "SDF",
+      "Botany",
+      "Species",
+      "VK Model",
+      "LOD"
+    ]
   },
   {
     "id": "2026-12-23-brick-destruction",
@@ -1062,7 +1500,14 @@
     "bytes": 277472,
     "file": "reports/2026-12-23_brick_destruction_lighting_and_masonry.pdf",
     "source": "logs/brick-destruction/report/brick_destruction_lighting_and_masonry.pdf",
-    "tags": ["Animation Studio", "Destruction", "Physics", "Lighting", "Voronoi", "ACES"]
+    "tags": [
+      "Animation Studio",
+      "Destruction",
+      "Physics",
+      "Lighting",
+      "Voronoi",
+      "ACES"
+    ]
   },
   {
     "id": "2026-12-23-human-anatomy-multilayer-v1",
@@ -1077,7 +1522,13 @@
     "bytes": 299495,
     "file": "reports/2026-12-23_human_anatomy_multilayer_v1.pdf",
     "source": "logs/human-anatomy/report/human_anatomy_multilayer.pdf",
-    "tags": ["Human Anatomy", "Multilayer SDF", "Deformation", "Editor", "Vulkan"]
+    "tags": [
+      "Human Anatomy",
+      "Multilayer SDF",
+      "Deformation",
+      "Editor",
+      "Vulkan"
+    ]
   },
   {
     "id": "2026-12-23-dynamic-materials",
@@ -1092,7 +1543,13 @@
     "bytes": 250875,
     "file": "reports/2026-12-23_dynamic_materials_true_displacement.pdf",
     "source": "logs/procedural-materials/report/dynamic_materials_true_displacement.pdf",
-    "tags": ["Procedural Materials", "Displacement", "SDF", "Shaders", "Validation"]
+    "tags": [
+      "Procedural Materials",
+      "Displacement",
+      "SDF",
+      "Shaders",
+      "Validation"
+    ]
   },
   {
     "id": "2026-12-23-football-stadium",
@@ -1107,7 +1564,13 @@
     "bytes": 280941,
     "file": "reports/2026-12-23_football_stadium_scene.pdf",
     "source": "logs/stadium-pitch/report/football_stadium_scene.pdf",
-    "tags": ["Stadium", "Procedural Scene", "Impostors", "Animation Studio", "SDF"]
+    "tags": [
+      "Stadium",
+      "Procedural Scene",
+      "Impostors",
+      "Animation Studio",
+      "SDF"
+    ]
   },
   {
     "id": "2026-12-23-human-anatomy-multilayer-v2",
@@ -1122,7 +1585,13 @@
     "bytes": 293765,
     "file": "reports/2026-12-23_human_anatomy_multilayer_v2.pdf",
     "source": "logs/human-anatomy/complete-report/human_anatomy_multilayer.pdf",
-    "tags": ["Human Anatomy", "Multilayer SDF", "Deformation", "Editor", "Vulkan"]
+    "tags": [
+      "Human Anatomy",
+      "Multilayer SDF",
+      "Deformation",
+      "Editor",
+      "Vulkan"
+    ]
   },
   {
     "id": "2026-12-23-human-anatomy-complete-sdf",
@@ -1137,7 +1606,13 @@
     "bytes": 304776,
     "file": "reports/2026-12-23_human_anatomy_complete_sdf.pdf",
     "source": "logs/human-anatomy/complete-report/human_anatomy_complete_sdf.pdf",
-    "tags": ["Human Anatomy", "SDF", "Swept Primitives", "Architecture", "Plan"]
+    "tags": [
+      "Human Anatomy",
+      "SDF",
+      "Swept Primitives",
+      "Architecture",
+      "Plan"
+    ]
   },
   {
     "id": "2026-12-24-human-anatomy-realism",
@@ -1152,7 +1627,15 @@
     "bytes": 310735,
     "file": "reports/2026-12-24_human_anatomy_realism.pdf",
     "source": "logs/human-anatomy-realism/report/human_anatomy_realism.pdf",
-    "tags": ["Human Anatomy", "SDF", "Realism", "Swept Tubes", "Superellipsoids", "GPU", "Validation"]
+    "tags": [
+      "Human Anatomy",
+      "SDF",
+      "Realism",
+      "Swept Tubes",
+      "Superellipsoids",
+      "GPU",
+      "Validation"
+    ]
   },
   {
     "id": "2026-12-25-dj-mixing-studio",
@@ -1167,7 +1650,15 @@
     "bytes": 352263,
     "file": "reports/2026-12-25_dj_mixing_studio.pdf",
     "source": "logs/dj-studio/report/dj_mixing_studio.pdf",
-    "tags": ["DJ Mixing Studio", "Audio", "DSP", "Vulkan", "ImGui", "Neural Mix", "Testing"]
+    "tags": [
+      "DJ Mixing Studio",
+      "Audio",
+      "DSP",
+      "Vulkan",
+      "ImGui",
+      "Neural Mix",
+      "Testing"
+    ]
   },
   {
     "id": "2026-12-26-rendering-performance-audit",
@@ -1182,7 +1673,15 @@
     "bytes": 368252,
     "file": "reports/2026-12-26_rendering_performance_audit.pdf",
     "source": "logs/reports/rendering-performance-2026-12-26/rendering_performance_2026-12-26.pdf",
-    "tags": ["Performance", "Rendering", "Displacement", "Water", "CPU Update", "Maximum Quality", "Audit"]
+    "tags": [
+      "Performance",
+      "Rendering",
+      "Displacement",
+      "Water",
+      "CPU Update",
+      "Maximum Quality",
+      "Audit"
+    ]
   },
   {
     "id": "2026-12-26-handbook",
@@ -1197,7 +1696,13 @@
     "bytes": 4953948,
     "file": "reports/2026-12-26_handbook.pdf",
     "source": "logs/handbook/main.pdf",
-    "tags": ["Handbook", "Architecture", "Algorithms", "Vulkan", "Snapshot"]
+    "tags": [
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Vulkan",
+      "Snapshot"
+    ]
   },
   {
     "id": "2026-12-27-handbook",
@@ -1212,7 +1717,13 @@
     "bytes": 4974386,
     "file": "reports/2026-12-27_handbook.pdf",
     "source": "logs/handbook/main.pdf",
-    "tags": ["Handbook", "Architecture", "Algorithms", "Vulkan", "Current"]
+    "tags": [
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Vulkan",
+      "Current"
+    ]
   },
   {
     "id": "2026-12-27-human-anatomy-visual-quality",
@@ -1227,7 +1738,13 @@
     "bytes": 389634,
     "file": "reports/2026-12-27_human_anatomy_visual_quality.pdf",
     "source": "logs/human-anatomy-visual-quality/report/human_anatomy_visual_quality.pdf",
-    "tags": ["Human Anatomy", "Rendering Quality", "CPU/GPU Parity", "Validation", "Vulkan"]
+    "tags": [
+      "Human Anatomy",
+      "Rendering Quality",
+      "CPU/GPU Parity",
+      "Validation",
+      "Vulkan"
+    ]
   },
   {
     "id": "2026-12-27-human-anatomy-quality-upgrade",
@@ -1242,6 +1759,480 @@
     "bytes": 293731,
     "file": "reports/2026-12-27_human_anatomy_quality_upgrade.pdf",
     "source": "logs/human-anatomy-quality-upgrade/report/human_anatomy_quality_upgrade.pdf",
-    "tags": ["Human Anatomy", "Surface Construction", "Lofts", "Audit", "Plan"]
+    "tags": [
+      "Human Anatomy",
+      "Surface Construction",
+      "Lofts",
+      "Audit",
+      "Plan"
+    ]
+  },
+  {
+    "id": "2026-12-27-sdf-compression-certified-sdf-compression",
+    "project": "SDF Compression",
+    "title": "Mathematically Certified SDF Compression",
+    "subtitle": "From Approximate Geometry to Provable Guarantees, Certificate-Bearing Assets and Certified Traversal",
+    "summary": "Research and design report with the measured CASL prototype for certificate-bearing SDF compression: interval, corrected-Lipschitz and Bernstein bounds over local residual cells, a covering-radius audit of existing builders, certificate record overhead, and conservative traversal and classification under certified bounds.",
+    "date": "2026-12-27T16:20:00Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 37,
+    "bytes": 362037,
+    "file": "reports/2026-12-27_sdf_compression_certified_sdf_compression.pdf",
+    "source": "sdf-compression/docs/report/certified_sdf_compression.pdf",
+    "tags": [
+      "SDF Compression",
+      "Certified Bounds",
+      "Intervals",
+      "Bernstein",
+      "Lipschitz",
+      "Traversal",
+      "Prototype"
+    ]
+  },
+  {
+    "id": "2026-12-27-sdf-compression-evolutionary-minimal-sdf",
+    "project": "SDF Compression",
+    "title": "Evolutionary Discovery of Minimal Executable SDF Representations",
+    "subtitle": "Hierarchical Mathematical Program Synthesis, Reusable Function Libraries, Symmetry, Neural Guidance and GPU Compilation",
+    "summary": "Research and design report with the measured MESP prototype for evolving compact executable SDF programs: typed hash-consed DAGs, bounded program search, reusable function libraries, symmetry and neural guidance, serialization, analytic and rabbit fitting, and GPU compilation.",
+    "date": "2026-12-27T16:20:01Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 28,
+    "bytes": 270405,
+    "file": "reports/2026-12-27_sdf_compression_evolutionary_minimal_sdf.pdf",
+    "source": "sdf-compression/docs/report/evolutionary_minimal_sdf.pdf",
+    "tags": [
+      "SDF Compression",
+      "Program Synthesis",
+      "Evolution",
+      "Minimal Programs",
+      "GPU Compilation",
+      "Prototype"
+    ]
+  },
+  {
+    "id": "2026-12-27-sdf-compression-geometric-language-discovery",
+    "project": "SDF Compression",
+    "title": "Automatic Discovery of a Geometric Language for SDF Compression",
+    "subtitle": "Reusable Operators, Vocabulary Evolution, Canonical Dictionaries and GPU-Executable SDF Programs",
+    "summary": "Research and design report with the measured GLDCL prototype for discovering reusable geometric operators and a canonical vocabulary for SDF compression, including candidate discovery, compiled operator definitions, reuse across shapes and held-out smooth-union validation.",
+    "date": "2026-12-27T16:20:02Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 33,
+    "bytes": 286670,
+    "file": "reports/2026-12-27_sdf_compression_geometric_language_discovery.pdf",
+    "source": "sdf-compression/docs/report/geometric_language_discovery.pdf",
+    "tags": [
+      "SDF Compression",
+      "Language Discovery",
+      "Operators",
+      "Canonical Dictionaries",
+      "GPU Compilation",
+      "Prototype"
+    ]
+  },
+  {
+    "id": "2026-12-27-sdf-compression-gpu-native-sdf-architecture",
+    "project": "SDF Compression",
+    "title": "GPU-Native SDF Compression and Execution Architecture",
+    "subtitle": "Offline-Compiled Programs, Paged Layouts, Upload Management and Vulkan-Portable Runtime Evaluation",
+    "summary": "Research and design report with the measured CPSR prototype for offline-compiling existing .sdfc assets into page-local GPU bundles: canonical metadata, packed paged layouts, reduced runtime and upload bytes, one-batch upload planning and field-equivalence validation across eleven assets.",
+    "date": "2026-12-27T16:20:03Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 41,
+    "bytes": 347498,
+    "file": "reports/2026-12-27_sdf_compression_gpu_native_sdf_architecture.pdf",
+    "source": "sdf-compression/docs/report/gpu_native_sdf_architecture.pdf",
+    "tags": [
+      "SDF Compression",
+      "GPU Architecture",
+      "Compiled Pages",
+      "Uploads",
+      "Vulkan",
+      "Prototype"
+    ]
+  },
+  {
+    "id": "2026-12-27-sdf-compression-heterogeneous-sdf-representation",
+    "project": "SDF Compression",
+    "title": "Heterogeneous SDF Representation and Automatic Regional Optimization",
+    "subtitle": "Region Classification, Representation Portfolios, Pareto Selection, Boundary Safety and GPU Compilation",
+    "summary": "Research and design report with the measured HRRC prototype for feature-guided regional codec portfolios, Pareto rate–distortion selection under fixed byte budgets, shared-dictionary planning and boundary-aware regional reconstruction.",
+    "date": "2026-12-27T16:20:04Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 38,
+    "bytes": 334708,
+    "file": "reports/2026-12-27_sdf_compression_heterogeneous_sdf_representation.pdf",
+    "source": "sdf-compression/docs/report/heterogeneous_sdf_representation.pdf",
+    "tags": [
+      "SDF Compression",
+      "Heterogeneous Regions",
+      "Pareto Selection",
+      "Regional Optimization",
+      "Boundaries",
+      "Prototype"
+    ]
+  },
+  {
+    "id": "2026-12-27-sdf-compression-intelligent-sdf-traversal",
+    "project": "SDF Compression",
+    "title": "Intelligent SDF Traversal and Conservative Empty-Space Skipping",
+    "subtitle": "Hierarchy-First Ray Traversal, Surface-Aware Spatial Classification, Adaptive Evaluator Tiers and GPU Policies",
+    "summary": "Design report with the measured SAIT prototype for conservative octree interval classification and hierarchy-first ray traversal, cutting field evaluations while preserving hit masks and PSNR on rabbit renders and auditing conservative violations.",
+    "date": "2026-12-27T16:20:05Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 28,
+    "bytes": 289081,
+    "file": "reports/2026-12-27_sdf_compression_intelligent_sdf_traversal.pdf",
+    "source": "sdf-compression/docs/report/intelligent_sdf_traversal.pdf",
+    "tags": [
+      "SDF Compression",
+      "Traversal",
+      "Interval Classification",
+      "Empty-Space Skipping",
+      "Rendering",
+      "Prototype"
+    ]
+  },
+  {
+    "id": "2026-12-27-sdf-compression-multi-codec-sdf-compression-design",
+    "project": "SDF Compression",
+    "title": "Six SDF Compression Codecs and an Adaptive Multi-Codec Architecture",
+    "subtitle": "Vector Prediction, Block Transforms, Hardware BC4, Lifting Wavelets, Symbol Dictionaries, Tensor Trains and Region-Level Rate-Distortion Selection",
+    "summary": "Design report for the v1.5 codec extension: causal vector prediction, sparse 3D block transforms, hardware BC4 texture blocks, lifting wavelets, tensor trains and an adaptive per-region multi-codec octree selected by bounded global dynamic programming.",
+    "date": "2026-12-27T16:20:06Z",
+    "category": "Specification",
+    "status": "Design",
+    "pages": 14,
+    "bytes": 438456,
+    "file": "reports/2026-12-27_sdf_compression_multi_codec_sdf_compression_design.pdf",
+    "source": "sdf-compression/docs/report/multi_codec_sdf_compression_design.pdf",
+    "tags": [
+      "SDF Compression",
+      "Multi-Codec",
+      "Block Transforms",
+      "BC4",
+      "Lifting Wavelets",
+      "Tensor Train",
+      "Adaptive Hierarchy"
+    ]
+  },
+  {
+    "id": "2026-12-27-sdf-compression-perceptual-sdf-compression",
+    "project": "SDF Compression",
+    "title": "Perceptually Optimal SDF Compression",
+    "subtitle": "Compress What the Eye Can Actually See: Perceptual Importance, Multi-View Evaluation, Lighting Robustness and Rate-Distortion Optimization",
+    "summary": "Research and design report with the measured PRDL prototype for perceptual importance and multi-view/multi-material quality scoring across codecs, comparing perceptual allocation against geometric surface-RMS selection and reporting constrained-allocation behavior.",
+    "date": "2026-12-27T16:20:07Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 29,
+    "bytes": 321876,
+    "file": "reports/2026-12-27_sdf_compression_perceptual_sdf_compression.pdf",
+    "source": "sdf-compression/docs/report/perceptual_sdf_compression.pdf",
+    "tags": [
+      "SDF Compression",
+      "Perceptual Quality",
+      "Multi-View",
+      "Rate-Distortion",
+      "Allocation",
+      "Prototype"
+    ]
+  },
+  {
+    "id": "2026-12-27-sdf-compression-photosphere-material-lab-design",
+    "project": "SDF Compression",
+    "title": "Photosphere & Material Lab",
+    "subtitle": "Design and Implementation Report: Procedural Interstellar Environment, Physically Based Procedural Materials, Bounded Multi-Step Refraction, Multi-Bounce Reflection and Live Material Mixing",
+    "summary": "Design and implementation report for the render-only Photosphere and Material Lab: procedural stellar sky, thirteen PBR procedural materials, bounded multi-step refraction, multi-bounce reflection, two-layer material mixing and GPU render presets.",
+    "date": "2026-12-27T16:20:08Z",
+    "category": "Implementation",
+    "status": "Design",
+    "pages": 9,
+    "bytes": 322160,
+    "file": "reports/2026-12-27_sdf_compression_photosphere_material_lab_design.pdf",
+    "source": "sdf-compression/docs/report/photosphere_material_lab_design.pdf",
+    "tags": [
+      "Photosphere",
+      "Material Lab",
+      "PBR",
+      "Procedural Materials",
+      "Refraction",
+      "Reflection",
+      "Vulkan"
+    ]
+  },
+  {
+    "id": "2026-12-27-sdf-compression-recursive-design-report",
+    "project": "SDF Compression",
+    "title": "Recursive Parent-Predicted SDF Compression",
+    "subtitle": "Algorithm Design, Error Certification, GPU Representation and Evaluation Plan",
+    "summary": "Design report for recursive parent-predicted SDF compression: octree regions add compact quantized local models to inherited parent fields, with smooth octant blending, certified and empirical error bounds, and GPU FLDD evaluation.",
+    "date": "2026-12-27T16:20:09Z",
+    "category": "Specification",
+    "status": "Design",
+    "pages": 8,
+    "bytes": 163840,
+    "file": "reports/2026-12-27_sdf_compression_recursive_design_report.pdf",
+    "source": "sdf-compression/docs/report/recursive_design_report.pdf",
+    "tags": [
+      "SDF Compression",
+      "Recursive Models",
+      "Parent Prediction",
+      "Error Certificates",
+      "Octree",
+      "FLDD"
+    ]
+  },
+  {
+    "id": "2026-12-27-sdf-compression-sdf-compiler-architecture",
+    "project": "SDF Compression",
+    "title": "The SDF Compiler: From Arbitrary Geometry to Optimal GPU Programs",
+    "subtitle": "Geometric Analysis, SDF Intermediate Representation, Optimization Passes, Representation Selection, Derivative Compilation and Multi-Target GPU Backend",
+    "summary": "Research and design report with the measured SDF-IR prototype: typed intermediate representation, canonicalization/CSE/DCE/constant-folding passes, derivative compilation, exact equivalence validation and baseline-vs-optimized program size and timing.",
+    "date": "2026-12-27T16:20:10Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 35,
+    "bytes": 326856,
+    "file": "reports/2026-12-27_sdf_compression_sdf_compiler_architecture.pdf",
+    "source": "sdf-compression/docs/report/sdf_compiler_architecture.pdf",
+    "tags": [
+      "SDF Compression",
+      "Compiler",
+      "Intermediate Representation",
+      "Optimization Passes",
+      "Derivatives",
+      "GPU Backend"
+    ]
+  },
+  {
+    "id": "2026-12-27-sdf-compression-sdf-symbol-dictionary-design",
+    "project": "SDF Compression",
+    "title": "JPEG-Inspired SDF Symbol Dictionary Compression",
+    "subtitle": "Learned Reusable Geometric Symbols, Transform-Domain Encoding, Residual Refinement and GPU Evaluation",
+    "summary": "Design report for the learned SDF symbol dictionary codec: shared block and cosine symbols, gradient-aligned quaternion transforms, progressive 4³ DCT residual layers, local fallbacks and GPU FLDD evaluation.",
+    "date": "2026-12-27T16:20:11Z",
+    "category": "Specification",
+    "status": "Design",
+    "pages": 10,
+    "bytes": 173906,
+    "file": "reports/2026-12-27_sdf_compression_sdf_symbol_dictionary_design.pdf",
+    "source": "sdf-compression/docs/report/sdf_symbol_dictionary_design.pdf",
+    "tags": [
+      "SDF Compression",
+      "Symbol Dictionary",
+      "DCT",
+      "Residual Layers",
+      "Learned Vocabulary",
+      "GPU Evaluation"
+    ]
+  },
+  {
+    "id": "2026-12-27-sdf-compression-self-optimizing-sdf",
+    "project": "SDF Compression",
+    "title": "Self-Optimizing Hierarchical SDF Compression",
+    "subtitle": "Automatic Mathematical Representation Discovery, Global Hierarchy Optimization, Error Certification and GPU Evaluation",
+    "summary": "Design report for self-optimizing hierarchical SDF compression: per-region model discovery across analytical, polynomial, spectral, wavelet and composed families, Pareto selection and bounded global hierarchy optimization.",
+    "date": "2026-12-27T16:20:12Z",
+    "category": "Specification",
+    "status": "Design",
+    "pages": 7,
+    "bytes": 124076,
+    "file": "reports/2026-12-27_sdf_compression_self_optimizing_sdf.pdf",
+    "source": "sdf-compression/docs/report/self_optimizing_sdf.pdf",
+    "tags": [
+      "SDF Compression",
+      "Self-Optimizing",
+      "Model Discovery",
+      "Pareto",
+      "Hierarchy Optimization",
+      "FLDD"
+    ]
+  },
+  {
+    "id": "2026-12-27-sdf-compression-self-optimizing-sdf-runtime",
+    "project": "SDF Compression",
+    "title": "Self-Optimizing SDFs: Runtime Learning, Adaptive Compilation and Autonomous GPU Execution",
+    "subtitle": "Canonical Assets, Derived GPU Execution Representations, Profiling, Safe Activation and Runtime Optimization Policies",
+    "summary": "Research and design report with the measured OER prototype comparing direct versus cached GPU execution representations on tensor trains, including GPU memory overhead, latency, break-even frames, random-query equivalence and deterministic host policy.",
+    "date": "2026-12-27T16:20:13Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 38,
+    "bytes": 348198,
+    "file": "reports/2026-12-27_sdf_compression_self_optimizing_sdf_runtime.pdf",
+    "source": "sdf-compression/docs/report/self_optimizing_sdf_runtime.pdf",
+    "tags": [
+      "SDF Compression",
+      "Runtime Policy",
+      "Adaptive Compilation",
+      "Tensor Train",
+      "GPU Memory",
+      "Break-Even",
+      "Prototype"
+    ]
+  },
+  {
+    "id": "2026-12-27-sdf-compression-self-refining-sdf-architecture",
+    "project": "SDF Compression",
+    "title": "Self-Refining SDFs and On-Demand Geometric Reconstruction",
+    "subtitle": "Hierarchical Mathematical Programs, Refinement Dependency Graphs, GPU Scheduling and Ray-Marching Safety",
+    "summary": "Research and design report with the measured SRHP prototype: compact foundation plus staged sparse detail pages, deterministic staged refinement, on-demand block materialisation and field/surface error comparisons across refinement budgets.",
+    "date": "2026-12-27T16:20:14Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 31,
+    "bytes": 279074,
+    "file": "reports/2026-12-27_sdf_compression_self_refining_sdf_architecture.pdf",
+    "source": "sdf-compression/docs/report/self_refining_sdf_architecture.pdf",
+    "tags": [
+      "SDF Compression",
+      "Self-Refining",
+      "Staged Refinement",
+      "On-Demand",
+      "Sparse Pages",
+      "Prototype"
+    ]
+  },
+  {
+    "id": "2026-12-27-sdf-compression-temporal-sdf-compression",
+    "project": "SDF Compression",
+    "title": "Temporal SDF Compression: Mathematical Motion, Deformation and Continuous-Time Geometry",
+    "subtitle": "Compressing the Rules of Shape Change for GPU Ray-Marched Implicit Geometry",
+    "summary": "Research and design report with the measured MVT GPU prototype: continuous-time rigid and similarity motion sidecars, extended runtime parameters, time-addressed field queries, validation against transformed references, random-access equality and storage/render-time comparison.",
+    "date": "2026-12-27T16:20:15Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 44,
+    "bytes": 456489,
+    "file": "reports/2026-12-27_sdf_compression_temporal_sdf_compression.pdf",
+    "source": "sdf-compression/docs/report/temporal_sdf_compression.pdf",
+    "tags": [
+      "SDF Compression",
+      "Temporal Motion",
+      "Continuous-Time",
+      "Rigid Motion",
+      "Similarity",
+      "GPU Validation",
+      "Prototype"
+    ]
+  },
+  {
+    "id": "2026-12-27-sdf-compression-topology-aware-sdf-compression",
+    "project": "SDF Compression",
+    "title": "Topology-Aware SDF Compression",
+    "subtitle": "Preserving Connected Components, Cavities, Tunnels, Thin Structures and Progressive LOD Identity in Executable Distance Fields",
+    "summary": "Design report with the measured TACP prototype for topology metrics, topology-aware sampling and protected-feature analysis across codecs, comparing exact Betti matches, semantic scores and resolution sensitivity.",
+    "date": "2026-12-27T16:20:16Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 30,
+    "bytes": 276737,
+    "file": "reports/2026-12-27_sdf_compression_topology_aware_sdf_compression.pdf",
+    "source": "sdf-compression/docs/report/topology_aware_sdf_compression.pdf",
+    "tags": [
+      "SDF Compression",
+      "Topology",
+      "Betti Numbers",
+      "Cavities",
+      "Tunnels",
+      "Thin Structures",
+      "Prototype"
+    ]
+  },
+  {
+    "id": "2026-12-27-sdf-compression-ehsc-benchmark",
+    "project": "SDF Compression",
+    "title": "EHSC Benchmark Report: Evolved Hierarchical SDF Compression on rabbit.obj",
+    "subtitle": "Measured Accuracy, Compression and Profile Comparison of the Independent EHSC Training Strategy",
+    "summary": "Benchmark report for EHSC on rabbit.obj across maximum_accuracy, balanced, high_compression and extreme_compression profiles, reporting core payload, surface RMS and maximum, normal error, IoU and trade-offs against existing codecs.",
+    "date": "2026-12-27T16:20:17Z",
+    "category": "Research",
+    "status": "Measured",
+    "pages": 5,
+    "bytes": 99751,
+    "file": "reports/2026-12-27_sdf_compression_ehsc_benchmark.pdf",
+    "source": "sdf-compression/docs/ehsc_benchmark.pdf",
+    "tags": [
+      "SDF Compression",
+      "EHSC",
+      "Benchmark",
+      "Evolved Hierarchy",
+      "Accuracy Profiles",
+      "Rabbit"
+    ]
+  },
+  {
+    "id": "2026-12-27-sdf-compression-evolved-hierarchical-sdf-compression",
+    "project": "SDF Compression",
+    "title": "EHSC: Evolved Hierarchical SDF Compression",
+    "subtitle": "Design and Implementation Plan for Structural Expression Evolution, Composite Dictionary Learning, Hierarchical Residual Compression, Rate-Distortion Optimization and Progressive GPU-Compatible LODs",
+    "summary": "Design and implementation plan for the independent EHSC training strategy: structural expression evolution, composite dictionaries, hierarchical residual templates, quantization-aware fitting, Pareto selection and GPU-compatible progressive LOD export.",
+    "date": "2026-12-27T16:20:18Z",
+    "category": "Specification",
+    "status": "Design",
+    "pages": 14,
+    "bytes": 175447,
+    "file": "reports/2026-12-27_sdf_compression_evolved_hierarchical_sdf_compression.pdf",
+    "source": "sdf-compression/docs/evolved_hierarchical_sdf_compression.pdf",
+    "tags": [
+      "SDF Compression",
+      "EHSC",
+      "Structural Evolution",
+      "Composite Dictionaries",
+      "Residual Templates",
+      "Progressive LOD"
+    ]
+  },
+  {
+    "id": "2026-12-27-sdf-compression-neural-evolution-advanced-optimization",
+    "project": "SDF Compression",
+    "title": "Advanced Neural Evolution, Hybrid Learning and Evolutionary Optimization",
+    "subtitle": "Engineering Design Report for Hybrid Learning, Multi-Objective Search, Quality-Diversity and Continuous Optimization of Analytical SDF Compression",
+    "summary": "Engineering design report for the hybrid neural/evolutionary trainer: NSGA-II/III and MOEA/D search, CMA-ES/DE/L-BFGS/Adam refinement, adaptive mutation bandits, quality-diversity archives, neural proposals, active learning and multi-fidelity evaluation.",
+    "date": "2026-12-27T16:20:19Z",
+    "category": "Specification",
+    "status": "Design",
+    "pages": 16,
+    "bytes": 286501,
+    "file": "reports/2026-12-27_sdf_compression_neural_evolution_advanced_optimization.pdf",
+    "source": "sdf-compression/docs/neural_evolution_advanced_optimization.pdf",
+    "tags": [
+      "SDF Compression",
+      "Neural Evolution",
+      "NSGA-III",
+      "Quality-Diversity",
+      "Hybrid Optimization",
+      "Active Learning"
+    ]
+  },
+  {
+    "id": "2026-12-27-sdf-compression-neural-evolutionary-sdf",
+    "project": "SDF Compression",
+    "title": "Neural Evolutionary SDF Compression",
+    "subtitle": "Neural-Guided Hierarchical Analytical SDF Evolution, Reusable Shape Dictionaries, Adaptive Refinement, Progressive LOD and Standalone GPU Execution",
+    "summary": "Technical report on the neural_evolutionary codec: training-time neural proposal and evolutionary search, analytical FLDD type-14 hierarchy, adaptive octree refinement, progressive LOD, measured rabbit results and GPU runtime with no runtime neural inference.",
+    "date": "2026-12-27T16:20:20Z",
+    "category": "Implementation",
+    "status": "Implemented",
+    "pages": 10,
+    "bytes": 234912,
+    "file": "reports/2026-12-27_sdf_compression_neural_evolutionary_sdf.pdf",
+    "source": "sdf-compression/docs/neural_evolutionary_sdf.pdf",
+    "tags": [
+      "SDF Compression",
+      "Neural Evolution",
+      "Analytical SDF",
+      "Shape Dictionary",
+      "Progressive LOD",
+      "GPU Runtime"
+    ]
   }
 ]
