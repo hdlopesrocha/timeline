@@ -1,0 +1,1007 @@
+{
+  "2026-07-07-octree-sdf-adaptativas-pt": {
+    "title": "Octrees SDF Adaptativas para CSG de Terreno em Tempo Real e Geração de Malhas Surface Nets",
+    "subtitle": "Estrutura, Operações e Extracção de Triângulos · Relatório Técnico do Motor Vulkan",
+    "summary": "Relatório técnico português inicial sobre a octree SDF adaptativa do Motor Vulkan para CSG de terreno em tempo real e geração de malhas Surface Nets: definições de SDF e operações CSG, amostragem trilinear nos cantos e colocação de vértices por QEF, organização adaptativa dos nós da octree e hierarquia de blocos/threads, percurso apply/expand/shape, extracção de superfície com reconhecimento de LOD, tesselação e mapeamento UV, limitações e conclusões.",
+    "tags": [
+      "Octree",
+      "SDF",
+      "CSG",
+      "Surface Nets",
+      "Terreno",
+      "Português",
+      "Histórico"
+    ]
+  },
+  "2026-09-20-perf-report-18": {
+    "title": "Relatório de Desempenho 18: Vulkan Engine",
+    "subtitle": "Análise de Desempenho de Ray Tracing II — Travessias Desperdiçadas, Passagens de Enumeração e Sobrecustos Residuais",
+    "summary": "Auditoria de seguimento ao ray tracing após a migração do caminho inline para geometria real da cena: doze problemas que abrangem raios de refracção iniciais descartados, refracção não opaca com enumeração completa, cadeias de três raios de reflexão, ramificação em reflexos de espelho, saída de reflexão não utilizada, construções BLAS de proxy sobre 202 752 triângulos, SSR após falha, instantâneos CPU por fotograma e infraestrutura SSR/UBO morta, cada um acompanhado por uma técnica e uma proposta de implementação.",
+    "tags": [
+      "Ray Tracing",
+      "Desempenho",
+      "Reflexão",
+      "Refracção",
+      "SSR",
+      "BLAS"
+    ]
+  },
+  "2026-11-21-qef-gpu": {
+    "title": "Guarda do QEF em Cache — Recomputação por Fotograma versus Posição e Normal Armazenadas no Ray Marcher de Octree SDF",
+    "subtitle": "Análise de impacto de um payload QEF armazenado versus recomputação dual-contouring por fotograma",
+    "summary": "Análise de impacto que compara a resolução QEF por fotograma do ray marcher com um payload de posição e normal de 32 B/nó (ou 24 B compactado) escrito uma única vez por OctreeDerive.comp, incluindo o custo do buffer de nós, contagens de resoluções por pixel a 720p e 4K e a recomendação de invalidação exacta.",
+    "tags": [
+      "QEF",
+      "Octree",
+      "Ray Marching",
+      "GPU",
+      "Cache",
+      "Desempenho"
+    ]
+  },
+  "2026-11-21-parallel-setup": {
+    "title": "Relatório de Paralelismo do Arranque",
+    "subtitle": "O Que o Motor Constrói em Paralelo, O Que Serializa e um Caminho de Arranque Faseado",
+    "summary": "Mapeia o caminho de arranque desde o início do processo até aos primeiros fotogramas interactivos, separando a descodificação de texturas, a inicialização do renderizador e o despacho de blocos em paralelo do setup sequencial, aplicação de pincéis, viagens de ida e volta à GPU bloqueadas por mutex e cópias de publicação; identifica 11 conclusões e propõe um agendador de arranque faseado, um construtor de conteúdo em segundo plano e um plano de validação.",
+    "tags": [
+      "Arranque",
+      "Paralelismo",
+      "Carregamento",
+      "Threads",
+      "Boot",
+      "Vulkan"
+    ]
+  },
+  "2026-11-24-soccer-3d-specification": {
+    "title": "Anime Football Studio — Especificação do Projecto (FR)",
+    "subtitle": "26 personagens, simulação 3D e renderização anime 2D · Studio de football animé",
+    "summary": "Especificação de referência completa em francês para o Anime Football Studio: visão criativa, direcção anime 2D sobre uma simulação WebGL2 3D, pilha tecnológica, plantel de 26 jogadores, anatomia das personagens e modelação SDF, identidade de Eusébio 'Pantera Negra', categorias de animação, deslizamento infinito, IK, física, efeitos de bola, poeira, desfoque de movimento, estádio, relva, iluminação, árbitro, VAR e sistemas de câmara.",
+    "tags": [
+      "Especificação",
+      "WebGL2",
+      "SDF",
+      "Animação",
+      "Francês",
+      "Estúdio"
+    ]
+  },
+  "2026-12-02-renderdoc-analysis": {
+    "title": "Porque o Ray Marcher de Octree SDF É Lento",
+    "subtitle": "Uma captura RenderDoc e investigação de desempenho GPU do renderizador raymarching do Vulkan Engine",
+    "summary": "Captura RenderDoc e análise de marcas temporais da cena Main que mostram a passagem de raymarch da octree a 244,5 ms (aproximadamente 99% do fotograma), o shader RADV com 334 269 instruções, 256 VGPRs e derrames de registos, e cinco melhorias prioritárias lideradas pela separação entre travessia e sombreamento.",
+    "tags": [
+      "RenderDoc",
+      "Ray Marching",
+      "GPU",
+      "Desempenho",
+      "RADV",
+      "Octree"
+    ]
+  },
+  "2026-12-06-scene-forest-performance": {
+    "title": "Desempenho da Floresta de Cena e Auditoria RenderDoc",
+    "subtitle": "Main, Lisboa, Madeira e Test a 1280×720",
+    "summary": "Mede o regime de renderização da floresta local à cena em Main, Lisboa, Madeira e Test: orçamentos de GPU e carregamento por fotograma, fracção da floresta e baselines A/B sem árvores, cache partilhada de modelos de árvore e ganhos do corte da cauda de raízes/cartões, além de um inventário de captura RenderDoc de 1,51 GB e riscos remanescentes.",
+    "tags": [
+      "Floresta",
+      "Vegetação",
+      "Desempenho",
+      "RenderDoc",
+      "Lisboa",
+      "Madeira"
+    ]
+  },
+  "2026-12-11-raymarch-pipeline": {
+    "title": "Ray Marching de Sólidos e Água",
+    "subtitle": "Travessia da octree, orçamentos de raios, LOD e os algoritmos por trás do impacto sombreado",
+    "summary": "Relatório técnico que deriva as contagens de raios primários e secundários, percorre o pipeline CPU-para-GLSL e documenta a tabela partilhada de raymarch da octree de 96 b/48 b, a travessia explícita com pilha, as barreiras LOD em espaço de ecrã, o refinamento do impacto, o sombreamento de materiais, o acoplamento meteorológico, a construção incremental da tabela e as vistas de depuração.",
+    "tags": [
+      "Ray Marching",
+      "Octree",
+      "LOD",
+      "GLSL",
+      "Vulkan",
+      "Água"
+    ]
+  },
+  "2026-12-11-forest-density-limits": {
+    "title": "Limites de Densidade da Floresta",
+    "subtitle": "Escalar o bosque OSM de 7 200 para 39 300 instâncias de árvores, e onde a implementação actual pára",
+    "summary": "Analisa o escalamento da floresta bioma local à cena em Madeira e Lisboa de 7 200 para 39 300 instâncias na grelha de bosque mapeado de 32 m, combinando a base de 9 de Dezembro com uma repetição de 11 de Dezembro da implementação de união única, sem QEF e com cartões de folhas partilhados, e classifica as alavancas restantes.",
+    "tags": [
+      "Floresta",
+      "Escalamento",
+      "OSM",
+      "Instâncias de Árvores",
+      "Desempenho",
+      "Octree"
+    ]
+  },
+  "2026-12-11-sdf-analytic-normals": {
+    "title": "Normais SDF Analíticas",
+    "subtitle": "Viabilidade de substituir gradientes derivados de deltas por virtual glm::vec3 normal(const glm::vec3&) const = 0;",
+    "summary": "Avalia normais SDF analíticas face aos actuais gradientes trilineares, de diferenças centrais e de diferenças finitas: existem derivadas fechadas para todas as primitivas de pincel, combinações CSG, poliedros de malha e deformações, nove implementações necessitam de suporte nas dependências, e o relatório recomenda um padrão não puro de diferenças finitas com substituições fechadas faseadas e uma consulta fundida de amostragem.",
+    "tags": [
+      "SDF",
+      "Normais",
+      "Derivadas Analíticas",
+      "Viabilidade",
+      "Ray Marching",
+      "Arquitectura"
+    ]
+  },
+  "2026-12-13-video-performance-analysis": {
+    "title": "Pipeline de Texturas de Vídeo — Análise de Desempenho Independente",
+    "subtitle": "Descodificação FFmpeg/VAAPI, agendamento de workers, envio de fotogramas, passagens de forma SDF deslocada e composição",
+    "summary": "Análise de desempenho independente ao nível da linha do pipeline de texturas de vídeo: descodificação, agendamento de workers, empacotamento de fotogramas, envio para staging, conversão YUV-para-RGBA, mapas derivados, geração de mips, shaders de forma SDF deslocada e composição pós-processamento, com centros de custo medidos e planos de medição prioritários.",
+    "tags": [
+      "Vídeo",
+      "Pipeline de Texturas",
+      "FFmpeg",
+      "VAAPI",
+      "Desempenho",
+      "SDF"
+    ]
+  },
+  "2026-12-15-microdose-vr-rendering-report": {
+    "title": "Microdose VR: Arquitectura de Renderização, Sistemas de Partículas, Efeitos Visuais e Técnicas de Sombreamento",
+    "subtitle": "Relatório de investigação técnica baseado em evidências (MDVR-RT-2026-01) · companheiro do Vibe Sessions #01",
+    "summary": "Relatório de investigação técnica independente de 218 páginas sobre a arquitectura de renderização, sistemas de partículas, efeitos visuais e técnicas de sombreamento do Microdose VR, construído a partir de documentação pública primária, entrevistas a criadores, demonstrações e documentação do Unreal Engine, com cada afirmação etiquetada por nível de evidência e acompanhada por 18 figuras de diagramas e placas processuais.",
+    "tags": [
+      "Microdose VR",
+      "Renderização",
+      "Sistemas de Partículas",
+      "VFX",
+      "Shaders",
+      "Vibe Sessions",
+      "Investigação"
+    ]
+  },
+  "2026-12-16-road-copilot-android-auto": {
+    "title": "Integração com Android Auto",
+    "subtitle": "Superfície de navegação projectada da Car App Library e bridge",
+    "summary": "Descreve a integração app-projected do Android Auto no Road Copilot sobre o Car App Library 1.7.0 NavigationTemplate, a renderização SurfaceCallback com NavSurfaceRenderer e o instantâneo seguro para condução CarNavigationBridge publicado pelo coordenador do telemóvel.",
+    "tags": [
+      "Android Auto",
+      "Car App Library",
+      "Navegação",
+      "Surface"
+    ]
+  },
+  "2026-12-16-road-copilot-architecture": {
+    "title": "Road Copilot — Arquitectura",
+    "subtitle": "26 módulos Gradle, regras de dependências e threads",
+    "summary": "Visão geral da arquitectura dos 26 módulos Gradle do Road Copilot: motores de domínio Kotlin/JVM puros versus módulos de infraestrutura Android, ligação Hilt confinada ao módulo app e NavigationSessionManager a orquestrar planeamento, seguimento, fala do copiloto, aconselhamento de mudanças, gravação de viagens e bridge Android Auto.",
+    "tags": [
+      "Arquitectura",
+      "Gradle",
+      "Kotlin",
+      "Hilt",
+      "Navegação"
+    ]
+  },
+  "2026-12-16-road-copilot-curve-classification": {
+    "title": "Classificação de Curvas",
+    "subtitle": "Categorias baseadas em raio, modificadores e escalada de severidade",
+    "summary": "Define as cinco categorias de curva baseadas em raio, de VERY_SLIGHT a VERY_SHARP, usando o raio mínimo da curva em vez do ângulo de viragem, mais modificadores de grande mudança de rumo, largura estreita e gradiente de aproximação que escalam a severidade.",
+    "tags": [
+      "Análise de Curvas",
+      "Classificação",
+      "Geometria da Estrada",
+      "Segurança"
+    ]
+  },
+  "2026-12-16-road-copilot-driving-profiles": {
+    "title": "Perfis de Condução e Motor de Perfis",
+    "subtitle": "Configuração imutável, limites do sanitizador e predefinições integradas",
+    "summary": "Documenta o modelo DrivingProfile, os grupos imutáveis ProfileConfiguration, as predefinições integradas Smooth, Defensive e Dynamic, os limites de segurança impostos por ProfileSanitizer, os perfis personalizados e a mudança de perfil em tempo real em política do copiloto, aconselhamento de mudanças, análise e segmentos de viagem.",
+    "tags": [
+      "Perfis de Condução",
+      "Política",
+      "Voz",
+      "Aconselhamento de Mudanças",
+      "Análise"
+    ]
+  },
+  "2026-12-16-road-copilot-engine-operating-model": {
+    "title": "Modelo de Funcionamento do Motor",
+    "subtitle": "Configuração do veículo, faixa de funcionamento e modelo de binário",
+    "summary": "Especifica a configuração e regras de validação do veículo, as faixas de RPM de funcionamento do fabricante ou por omissão consoante o tipo de trem de potência, e o tratamento da curva de binário e relações de caixa para a banda de funcionamento do conselheiro de mudanças.",
+    "tags": [
+      "Motor",
+      "Trem de Potência",
+      "RPM",
+      "Binário",
+      "Conselheiro de Mudanças"
+    ]
+  },
+  "2026-12-16-road-copilot-gear-shift-advisor": {
+    "title": "Conselheiro Inteligente de Mudanças",
+    "subtitle": "Limiares de mudança sensíveis ao perfil e recomendações estabilizadas",
+    "summary": "Documenta o módulo puro de aconselhamento de mudanças: limiares de subida e descida deslocados pelo perfil, limites de arrastamento do motor, bandas-alvo de RPM e recomendações estabilizadas alimentadas por telemetria OBD e contexto da estrada, com entrega de voz informativa.",
+    "tags": [
+      "Conselheiro de Mudanças",
+      "OBD-II",
+      "RPM",
+      "Perfis",
+      "Coaching"
+    ]
+  },
+  "2026-12-16-road-copilot-hazard-detection": {
+    "title": "Detecção de Perigos",
+    "subtitle": "Extracção OSM, perigos inferidos e pontuação de severidade",
+    "summary": "Cobre o modelo de perigos, a extracção de etiquetas OpenStreetMap para perigos explicitamente mapeados (superfície da estrada, pontes estreitas, vias únicas, passagens, obras, gradientes íngremes) e riscos ambientais inferidos, com linguagem que separa factos mapeados de estimativas.",
+    "tags": [
+      "Perigos",
+      "OpenStreetMap",
+      "Segurança",
+      "Análise da Estrada"
+    ]
+  },
+  "2026-12-16-road-copilot-obdii-integration": {
+    "title": "Integração OBD-II",
+    "subtitle": "Lógica de protocolo, transportes ELM327 e abstracção de gateway",
+    "summary": "Descreve a lógica de protocolo core:vehicle (registo de PID, analisador ASCII ELM327, codec DTC, agendador de polling, conversões de unidades) e os transportes Android Bluetooth Classic SPP e BLE GATT por trás da abstracção ObdGateway.",
+    "tags": [
+      "OBD-II",
+      "ELM327",
+      "Bluetooth",
+      "Telemetria",
+      "Diagnóstico"
+    ]
+  },
+  "2026-12-16-road-copilot-road-geometry-analysis": {
+    "title": "Análise da Geometria da Estrada",
+    "subtitle": "Reamostragem, suavização Savitzky–Golay e estimativa de curvatura",
+    "summary": "Resumo do algoritmo para análise da geometria da estrada derivada do mapa: reamostragem uniforme de 5 m num plano tangente local, suavização cúbica Savitzky–Golay, estimativa de curvatura por rumo desenrolado e segmentação de curvas a partir da geometria do percurso em vez de traços GPS.",
+    "tags": [
+      "Geometria da Estrada",
+      "Curvatura",
+      "Savitzky–Golay",
+      "Algoritmos"
+    ]
+  },
+  "2026-12-16-road-copilot-vehicle-health": {
+    "title": "Saúde e Diagnóstico do Veículo",
+    "subtitle": "Sessões de diagnóstico, explicações de DTC e alertas deduplicados",
+    "summary": "Documenta sessões de diagnóstico e prontidão dos monitores, explicações bilingues para 24 códigos de avaria comuns do trem de potência com linguagem explícita de incerteza, alertas deduplicados por severidade e limpeza de códigos condicionada a confirmação.",
+    "tags": [
+      "Diagnóstico",
+      "DTC",
+      "Saúde do Veículo",
+      "Alertas"
+    ]
+  },
+  "2026-12-16-road-copilot-vehicle-telemetry": {
+    "title": "Telemetria do Veículo",
+    "subtitle": "Amostras de telemetria, persistência em lote e fallback da fonte de velocidade",
+    "summary": "Cobre o modelo de telemetria com estados de disponibilidade e marcas de proveniência, persistência em lote no repositório com retenção e limitação de taxa, e gestão separada das fontes de velocidade GPS/OBD com motivos de fallback explícitos.",
+    "tags": [
+      "Telemetria",
+      "OBD-II",
+      "GPS",
+      "Persistência"
+    ]
+  },
+  "2026-12-17-road-copilot-advanced-intelligence": {
+    "title": "Sistemas de Inteligência Avançada",
+    "subtitle": "Onze motores de aconselhamento para co-condução preditiva",
+    "summary": "Descreve os onze sistemas de inteligência avançada adicionados ao Road Copilot — Inteligência Preditiva da Estrada, Aprendizagem Personalizada do Comportamento de Condução, Previsão de Perigos Meteorológicos/Ambientais, Diagnóstico Preditivo do Veículo, Planeamento Inteligente de Rotas, Memória de Inteligência da Estrada, Gravação e Reprodução 3D de Viagens, Aprendizagem e Calibração do Veículo, Motor de Confiança, Motor de Contexto Preditivo e Simulador de Co-piloto.",
+    "tags": [
+      "Inteligência",
+      "Preditivo",
+      "Motor de Confiança",
+      "Simulador",
+      "Aconselhamento"
+    ]
+  },
+  "2026-12-17-road-copilot-offline-map-management": {
+    "title": "Gestão de Mapas Offline",
+    "subtitle": "Regiões, política de fontes de blocos e planeamento de descarregamentos",
+    "summary": "Documenta o armazenamento offline de regiões, tarefas por região de dados de estrada/construção de grafo/empacotamento de mapa, política de licenciamento das fontes de blocos (OpenFreeMap por omissão; servidores de blocos da OSM Foundation nunca usados) e validação de planos consciente do armazenamento em português.",
+    "tags": [
+      "Mapas Offline",
+      "Blocos",
+      "Armazenamento",
+      "Política"
+    ]
+  },
+  "2026-12-17-road-copilot-predictive-tts": {
+    "title": "Copiloto de Voz Preditivo (TTS)",
+    "subtitle": "Pipeline de anúncios, fases de curva e fila de prioridade",
+    "summary": "Cobre o pipeline de voz do copiloto desde a geometria do percurso, passando pelo CopilotEngine e pela AnnouncementQueue de prioridade, até ao AndroidTtsSpeaker, incluindo fórmulas de distância de antecipação das fases de curva dependentes do perfil, arredondamento da distância falada e política de verbosidade.",
+    "tags": [
+      "TTS",
+      "Voz",
+      "Anúncios",
+      "Fila",
+      "Segurança"
+    ]
+  },
+  "2026-12-17-road-copilot-offline-navigation": {
+    "title": "Navegação Offline",
+    "subtitle": "Instantâneos de rota guardados, encaminhamento local em grafo e TTS offline",
+    "summary": "Explica o que funciona sem conectividade: instantâneos de rota guardados com sidecars de corredor OSM em gzip, encaminhamento offline em grafo e análise local de perigos, tratamento da disponibilidade de TTS offline e telemetria OBD, saúde e análise de viagens apenas locais.",
+    "tags": [
+      "Offline",
+      "Navegação",
+      "Instantâneos de Rota",
+      "OSM"
+    ]
+  },
+  "2026-12-18-road-copilot-specification": {
+    "title": "Road Copilot — Especificação Técnica",
+    "subtitle": "Navegação inteligente, assistente de condução preditivo e telemetria do veículo · Versão 1.0",
+    "summary": "Especificação completa de engenharia escrita a partir da base anterior à implementação: navegação OSM, análise matemática da geometria da estrada, anúncios preditivos de curvas e perigos por TTS, telemetria OBD-II, saúde do veículo, funcionamento offline e Android Auto, com modelos de dados, interfaces, restrições de segurança e privacidade, fases e estratégia de testes.",
+    "tags": [
+      "Especificação",
+      "Navegação",
+      "OBD-II",
+      "Android Auto",
+      "Segurança",
+      "Offline"
+    ]
+  },
+  "2026-12-18-road-copilot-testing-strategy": {
+    "title": "Estratégia de Testes e Resultados",
+    "subtitle": "196 testes unitários únicos em 27 classes após a Fase 13",
+    "summary": "Resume a suite de testes automatizada após a Fase 13 — 196 testes unitários únicos em 27 classes de teste sem falhas — com detalhes de cobertura por módulo desde core:geo e análise de curvas/perigos até perfis e Android Auto.",
+    "tags": [
+      "Testes",
+      "Testes Unitários",
+      "Gradle",
+      "Verificação"
+    ]
+  },
+  "2026-12-18-road-copilot-performance-analysis": {
+    "title": "Análise de Desempenho",
+    "subtitle": "Cache, indexação espacial, lotes e serialização de TTS",
+    "summary": "Revisão de uma página das medidas de desempenho implementadas: análise geométrica O(n) com análises de percurso em cache LRU, correspondência de corredores em grelha uniforme, pedidos de elevação limitados, escritas de telemetria em lote, limitação de polling OBD e um único consumidor TTS serializado.",
+    "tags": [
+      "Desempenho",
+      "Cache",
+      "Índice Espacial",
+      "Telemetria",
+      "TTS"
+    ]
+  },
+  "2026-12-18-infinity-edge-modern-renderer-audit": {
+    "title": "Infinity Edge — Auditoria ao Renderizador Moderno",
+    "subtitle": "WebGL2 e Android Vulkan · Programa de modernização da renderização, Fase A",
+    "summary": "Auditoria da Fase A aos renderizadores WebGL2 e Android Vulkan do Infinity Edge: fluxos actuais de fotogramas e recursos, medições de base em Chrome headless e SwiftShader em emulador, estrangulamentos observados com evidência no código, enunciado do problema multiplataforma, arquitectura moderna proposta, fallbacks e plano de validação.",
+    "tags": [
+      "WebGL2",
+      "Vulkan",
+      "Renderização",
+      "Auditoria",
+      "Android"
+    ]
+  },
+  "2026-12-18-infinity-edge-modern-renderer-results": {
+    "title": "Infinity Edge — Resultados do Renderizador Moderno",
+    "subtitle": "Alterações WebGL2 e Android Vulkan implementadas, validação e medições · Fases B–E",
+    "summary": "Relatório de implementação e medição das Fases B–E do programa de renderização moderna: contrato partilhado de shaders e billboards, alterações no renderizador WebGL2 e Android Vulkan, resultados determinísticos antes/depois das sondas, medições de execução em emulador, resultados estruturais e validação.",
+    "tags": [
+      "WebGL2",
+      "Vulkan",
+      "Shaders",
+      "Desempenho",
+      "Validação"
+    ]
+  },
+  "2026-12-18-infinity-edge-android-migration": {
+    "title": "Infinity Edge — Migração para Android Nativo, Motor Partilhado e Arquitectura de Renderização de Alto Desempenho",
+    "subtitle": "Auditoria do repositório e plano técnico da Fase 0",
+    "summary": "Plano técnico da Fase 0 para migrar o Infinity Edge para Android nativo: inventários do repositório, motor de renderização, subsistema de jogo, shaders e recursos, análise de dependências do navegador, reutilização de C++ existente, arquitectura proposta de motor partilhado com abstracção de backend gráfico e estratégia de migração.",
+    "tags": [
+      "Android",
+      "Migração",
+      "Motor Partilhado",
+      "C++",
+      "Vulkan"
+    ]
+  },
+  "2026-12-18-pdf-reader-performance": {
+    "title": "Leitor de PDF para Android Nativo — Relatório de Desempenho",
+    "subtitle": "Resultados medidos no emulador Android 15",
+    "summary": "Relatório de desempenho instrumentado da aplicação PDF Reader: metodologia de benchmark, três execuções completas incluindo uma compilação final com o driver SQLite incluído a fornecer FTS5, latência ponta-a-ponta de TTS, análise dos custos dominantes e limites da extrapolação dos resultados do emulador.",
+    "tags": [
+      "Desempenho",
+      "Android",
+      "Benchmarks",
+      "FTS5",
+      "TTS"
+    ]
+  },
+  "2026-12-19-terrain-sdf-learning-architecture": {
+    "title": "Terrain SDF Learning — Arquitectura do Sistema",
+    "subtitle": "Edição inicial do projecto terrain-sdf-learning · pipeline de dados, modelos e runtime",
+    "summary": "Arquitectura de sistema da fase inicial do projecto de aprendizagem de SDF de terreno: organização do repositório, registo e normalização de conjuntos de dados, formulação de SDF neural, motor diferenciável, gramática SDF, motor evolutivo, octree neural, arquitectura LoD, runtime Vulkan, Studio e interfaces dos subsistemas.",
+    "tags": [
+      "Arquitectura",
+      "Gramática SDF",
+      "Octree Neural",
+      "LoD",
+      "Vulkan",
+      "Studio"
+    ]
+  },
+  "2026-12-19-terrain-sdf-learning-dataset-strategy": {
+    "title": "Terrain SDF Learning — Estratégia de Conjuntos de Dados: Catálogo, Formatos, Licenciamento, Coordenadas, Qualidade e Divisões",
+    "subtitle": "Edição inicial do projecto terrain-sdf-learning · governação de dados e catálogo",
+    "summary": "Estratégia inicial de conjuntos de dados que abrange fontes disponíveis localmente e catalogadas, formatos, sistemas de coordenadas e unidades, tratamento de nodata/incerteza, regras de qualidade dos dados e divisões geográficas concebidas para evitar fugas de informação.",
+    "tags": [
+      "Conjuntos de Dados",
+      "Catálogo",
+      "Licenciamento",
+      "Coordenadas",
+      "Divisões"
+    ]
+  },
+  "2026-12-19-terrain-sdf-learning-engine-analysis": {
+    "title": "Análise do Motor Fonte e Estratégia de Reutilização — Vulkan Engine → Terrain SDF Learning",
+    "subtitle": "Edição inicial do projecto terrain-sdf-learning · avaliação de reutilização do Vulkan Engine",
+    "summary": "Análise inicial dos subsistemas SDF, octree, terreno e raymarch do Vulkan Engine com uma estratégia de reutilização explícita — dados copiados apenas para leitura, fórmulas e disposições reutilizadas versus componentes implementados de forma independente — sem modificar a árvore do motor.",
+    "tags": [
+      "Vulkan Engine",
+      "Estratégia de Reutilização",
+      "SDF",
+      "Octree",
+      "Análise"
+    ]
+  },
+  "2026-12-19-terrain-sdf-learning-final-report": {
+    "title": "Terrain SDF Learning — Relatório Técnico Final: Implementação, Experiências, Resultados e Limitações",
+    "subtitle": "Edição inicial do projecto terrain-sdf-learning · implementação e resultados medidos",
+    "summary": "Relatório final da fase inicial do projecto: componentes do motor inspeccionados e decisões de reutilização, nova arquitectura, instruções de compilação e execução, conjuntos de dados processados, linha de base neural e resultados híbridos/evolutivos, e limitações explícitas.",
+    "tags": [
+      "Relatório Final",
+      "Terreno",
+      "Linha de Base",
+      "Modelos Híbridos",
+      "Limitações"
+    ]
+  },
+  "2026-12-19-terrain-sdf-learning-implementation-plan": {
+    "title": "Terrain SDF Learning — Plano de Implementação, Marcos, Testes e Critérios de Validação",
+    "subtitle": "Edição inicial do projecto terrain-sdf-learning · pacotes de trabalho e portas de validação",
+    "summary": "Plano de implementação inicial que define marcos, dependências e pacotes de trabalho desde a fundação, gestor de conjuntos de dados e verdade de terreno até à linha de base neural, modelos de gramática/híbridos, evolução, aprendizagem activa, octree neural e LoD.",
+    "tags": [
+      "Plano",
+      "Marcos",
+      "Validação",
+      "Roteiro"
+    ]
+  },
+  "2026-12-19-terrain-sdf-learning-research": {
+    "title": "Terrain SDF Learning — Objectivos de Investigação, Métodos, Dados, Representações, Evolução e Avaliação",
+    "subtitle": "Edição inicial do projecto terrain-sdf-learning · carta de investigação",
+    "summary": "Relatório de investigação inicial que define o problema da aprendizagem de SDF de terreno, representações de distância com sinal e neurais/híbridas, abordagens de ML relevantes, conjuntos de dados reais disponíveis, aprendizagem evolutiva, avaliação geométrica/topológica, restrições de runtime, riscos e critérios de sucesso.",
+    "tags": [
+      "Terreno",
+      "Investigação",
+      "SDF",
+      "Evolução",
+      "Avaliação"
+    ]
+  },
+  "2026-12-19-animation-studio": {
+    "title": "Animation Studio e Renderização Offline Determinística a 30 FPS",
+    "subtitle": "Relatório de Arquitectura e Implementação",
+    "summary": "Arquitectura e implementação do Animation Studio: relógio determinístico a 30 FPS, linha de tempo de keyframes, caminhos de câmara cinematográficos, registo de propriedades e pipeline offline de renderização/leitura de volta do Vulkan.",
+    "tags": [
+      "Animation Studio",
+      "Renderização Offline",
+      "Relógio Determinístico",
+      "Câmara",
+      "FFmpeg"
+    ]
+  },
+  "2026-12-19-terrain-sdf-learning-all-reports": {
+    "title": "Terrain SDF Learning — Colecção Completa de Relatórios",
+    "subtitle": "Edição combinada de 48 páginas dos seis relatórios do projecto terrain-sdf-learning",
+    "summary": "Compêndio único que reúne a carta de investigação, arquitectura do sistema, estratégia de conjuntos de dados, análise de reutilização do motor, plano de implementação e relatório técnico final do projecto inicial terrain-sdf-learning.",
+    "tags": [
+      "Compêndio",
+      "Terreno",
+      "Investigação",
+      "Arquitectura",
+      "Relatório Final"
+    ]
+  },
+  "2026-12-19-handbook-worktree": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Arquitectura, Algoritmos e Decisões · instantâneo de 19 de Dez (394 pp)",
+    "summary": "Instantâneo inicial da worktree do manual técnico visual definitivo que cobre a arquitectura, os algoritmos de renderização e as decisões de engenharia do Vulkan Engine.",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Vulkan"
+    ]
+  },
+  "2026-12-19-road-copilot-navigation-audit": {
+    "title": "Road Copilot — Auditoria à Navegação e ao Copiloto",
+    "subtitle": "Auditoria ao nível do código do caminho de execução da navegação até à fala",
+    "summary": "Auditoria ao caminho de produção da navegação, desde a aquisição da localização, passando pela correspondência ao mapa, ciclo de vida das manobras, estado do instantâneo e bridge Android Auto, até à reprodução de fala do CopilotEngine, classificando defeitos confirmados, fragilidades arquitecturais e validação em falta.",
+    "tags": [
+      "Auditoria",
+      "Navegação",
+      "Copilot Engine",
+      "Fala",
+      "Android Auto"
+    ]
+  },
+  "2026-12-19-road-copilot-navigation-architecture": {
+    "title": "Road Copilot — Arquitectura da Navegação e do Copiloto",
+    "subtitle": "Pipeline única e autoritária de navegação e fluxo de instantâneos",
+    "summary": "Documenta o pipeline unificado de navegação — GpsPositionFilter, RouteTracker, MapMatcher, ManeuverLifecycleTracker, ManeuverSelector, NavigationStateMachine e o imutável NavigationSnapshot — e os seus consumidores na UI, no Android Auto e na fila de anúncios do copiloto.",
+    "tags": [
+      "Pipeline de Navegação",
+      "Correspondência ao Mapa",
+      "Máquina de Estados",
+      "Anúncios",
+      "Android Auto"
+    ]
+  },
+  "2026-12-19-road-copilot-navigation-validation": {
+    "title": "Road Copilot — Validação da Navegação e do Copiloto",
+    "subtitle": "Testes unitários, de integração e simulações determinísticas de viagens",
+    "summary": "Relatório de validação que abrange testes unitários, testes de integração através da cadeia real de produção (filtro GPS, tracker/correspondência ao mapa, pipeline, motor do copiloto, agendador e TTS simulado) e simulações determinísticas de viagens com ruído GPS semeado e verificações automáticas de violações.",
+    "tags": [
+      "Validação",
+      "Simulação",
+      "Navegação",
+      "Copilot Engine",
+      "Testes"
+    ]
+  },
+  "2026-12-19-rendering-optimization": {
+    "title": "Relatório de Optimização do Desempenho de Renderização",
+    "subtitle": "Ray marcher de octree SDF, passagens de fotograma, clima e pipeline de recursos",
+    "summary": "Auditoria verificada no código ao ray marcher da octree e às passagens de fotograma, com optimizações de travessia exacta e sombreamento comutáveis em runtime, alterações às nuvens/sondas de céu, riscos de correcção e resultados antes/depois medidos.",
+    "tags": [
+      "Renderização",
+      "Desempenho",
+      "Raymarching",
+      "Octree",
+      "Meteorologia"
+    ]
+  },
+  "2026-12-19-pdf-reader-architecture": {
+    "title": "Leitor de PDF para Android Nativo — Relatório de Arquitectura",
+    "subtitle": "Leitura de PDF offline-first, reconhecimento de estrutura, OCR, TTS incremental e pesquisa",
+    "summary": "Base arquitectural anterior à implementação do leitor de PDF offline-first e multi-módulo em Kotlin/Compose: rasterização de PDF, extracção de texto, OCR, reconhecimento da estrutura do documento, TTS incremental, reprodução de áudio, pesquisa, anotações e biblioteca como subsistemas coordenados.",
+    "tags": [
+      "Arquitectura",
+      "Kotlin",
+      "Jetpack Compose",
+      "OCR",
+      "TTS",
+      "Offline"
+    ]
+  },
+  "2026-12-19-neural-sdf-audit-implementation": {
+    "title": "Relatório de Auditoria Profunda e Implementação do Neural SDF",
+    "subtitle": "Trabalho concluído, parcial e adiado com medições antes/depois",
+    "summary": "Acompanhamento de implementação da auditoria profunda: modos Eikonal e metadados de validade de distância, escadas topológicas certificadas de espaço vazio e multi-resolução da octree, genomas evolutivos estendidos, deduplicação de instâncias partilhadas por baldes e transições espaciais LoD com medições antes/depois.",
+    "tags": [
+      "Auditoria",
+      "Implementação",
+      "Eikonal",
+      "Topologia",
+      "LoD",
+      "Deduplicação"
+    ]
+  },
+  "2026-12-19-neural-sdf-deep-audit": {
+    "title": "Neural SDF — Auditoria Técnica Profunda, Melhorias Matemáticas e Arquitectura Evolutiva",
+    "subtitle": "Relatório de auditoria da Fase 1 (apenas documentação)",
+    "summary": "Auditoria anterior à implementação do repositório neural-sdf no commit 21b4bd2: base verificada de 386 verificações C++ e 49 testes Python, matriz de estado requisito por requisito, revisão da matemática SDF e da octree/topologia, registo de problemas e plano de implementação com critérios de aceitação.",
+    "tags": [
+      "Auditoria",
+      "Matemática SDF",
+      "Octree",
+      "Topologia",
+      "Evolução",
+      "Roteiro"
+    ]
+  },
+  "2026-12-19-neural-sdf-terrain-dataset": {
+    "title": "Neural SDF — Conjunto de Dados de Terreno de Alta Resolução, Geomorfologia e Relatório de Verdade de Terreno",
+    "subtitle": "Catálogo DGT LiDAR, fluxo de aquisição, malhas adaptativas e SDF exacto",
+    "summary": "Documenta o pipeline de dados de terreno de alta resolução: consulta ao catálogo DGT STAC e fluxo de importação explícito, streaming LAS/LAZ e correcção de coordenadas, triangulação adaptativa com verdade de terreno exacta por BVH, geomorfologia e hidrologia, conversão de datum vertical e alinhamento não rígido.",
+    "tags": [
+      "Conjuntos de Dados",
+      "LiDAR",
+      "DGT",
+      "Geomorfologia",
+      "Verdade de Terreno",
+      "Alinhamento"
+    ]
+  },
+  "2026-12-19-neural-sdf-terrain-final": {
+    "title": "Neural SDF — Reconstrução Realista de Terreno, Dados de Alta Resolução e Ray Marching em GPU",
+    "subtitle": "Relatório técnico final",
+    "summary": "Relatório técnico final sobre reconstrução realista de terreno: ingestão de LAZ reais, runtime hierárquico TSLM, cabeças de incerteza heteroscedástica, conversão de geóide, alinhamento não rígido por RBF, limites de Lipschitz intervalares certificados, LoD espacial em octree e experiências A–G medidas.",
+    "tags": [
+      "Reconstrução de Terreno",
+      "TSLM Hierárquico",
+      "Vulkan",
+      "Ray Marching em GPU",
+      "Final"
+    ]
+  },
+  "2026-12-19-neural-sdf-terrain-raymarch": {
+    "title": "Neural SDF — Ray Marching Conservador, Renderizador Vulkan GPU Completo, Paridade e Desempenho",
+    "subtitle": "Limites intervalares certificados, normais adaptativas e paridade CPU/GPU",
+    "summary": "Cobre o ray marcher conservador em CPU e o renderizador Vulkan GPU completo num único despacho, limites de Lipschitz locais ao intervalo certificados automaticamente, normais geométricas adaptativas, testes de paridade CPU/GPU, desempenho medido do ray march e saídas visuais.",
+    "tags": [
+      "Ray Marching",
+      "Vulkan",
+      "GPU",
+      "Desempenho",
+      "Paridade",
+      "Limites Intervalares"
+    ]
+  },
+  "2026-12-19-neural-sdf-terrain-realism-plan": {
+    "title": "Neural SDF — Reconstrução Realista de Terreno, Dados de Treino de Alta Resolução e Ray Marching em GPU",
+    "subtitle": "Plano de implementação",
+    "summary": "Plano anterior à implementação que identifica erros e limitações verificados no código-fonte — troca do eixo de elevação na grelha da nuvem de pontos, banda fixa de amostragem junto à superfície, aproximação da verdade de terreno escalada pela inclinação, geomorfologia em falta e renderização apenas em CPU — e propõe o conjunto de dados melhorado, treino hierárquico e arquitectura de ray marching em GPU.",
+    "tags": [
+      "Reconstrução de Terreno",
+      "Plano",
+      "Dados de Treino",
+      "Ray Marching em GPU"
+    ]
+  },
+  "2026-12-19-neural-sdf-terrain-training": {
+    "title": "Neural SDF — Treino, Arquitectura Hierárquica, Perdas e Experiências Controladas",
+    "subtitle": "Treino progressivo multi-escala e resultados medidos",
+    "summary": "Documenta a arquitectura hierárquica de SDF neural global/médio/fino, o treino progressivo por fases, perdas Eikonal e multi-escala, paridade com o runtime C++, o protocolo de experiências controladas A–G e resultados medidos incluindo validação LoD do modelo final.",
+    "tags": [
+      "Treino",
+      "Modelos Hierárquicos",
+      "Perdas",
+      "Experiências",
+      "LoD"
+    ]
+  },
+  "2026-12-19-neural-sdf-terrain-learning-architecture": {
+    "title": "Terrain SDF Learning — Arquitectura do Sistema",
+    "subtitle": "Pipeline de dados, modelos neurais, gramática SDF, LoD e runtime Vulkan",
+    "summary": "Arquitectura de sistema da pilha neural-sdf: organização do repositório, registo e normalização de conjuntos de dados, formulação de SDF neural e motor diferenciável, gramática SDF tipada, motor evolutivo, octree neural, arquitectura LoD, runtime Vulkan, Studio e interfaces dos subsistemas.",
+    "tags": [
+      "Arquitectura",
+      "Gramática SDF",
+      "Octree Neural",
+      "LoD",
+      "Vulkan",
+      "Studio"
+    ]
+  },
+  "2026-12-19-neural-sdf-terrain-learning-dataset-strategy": {
+    "title": "Terrain SDF Learning — Estratégia de Conjuntos de Dados: Catálogo, Formatos, Licenciamento, Coordenadas, Qualidade e Divisões",
+    "subtitle": "Governação de dados, catálogo e prevenção de fugas",
+    "summary": "Estratégia de conjuntos de dados que abrange fontes disponíveis localmente e catalogadas, formatos, sistemas de coordenadas e unidades, tratamento de nodata/incerteza, regras de qualidade dos dados e divisões geográficas concebidas para prevenir fugas de informação.",
+    "tags": [
+      "Conjuntos de Dados",
+      "Catálogo",
+      "Licenciamento",
+      "Coordenadas",
+      "Divisões"
+    ]
+  },
+  "2026-12-19-neural-sdf-engine-analysis": {
+    "title": "Análise do Motor Fonte e Estratégia de Reutilização — Vulkan Engine → Terrain SDF Learning",
+    "subtitle": "O que reutilizar dos subsistemas SDF e de octree do Vulkan Engine",
+    "summary": "Análise dos subsistemas SDF, octree, terreno e raymarch do Vulkan Engine com uma estratégia de reutilização explícita — dados copiados apenas para leitura, fórmulas e disposições reutilizadas versus componentes implementados de forma independente — sem modificar a árvore do motor.",
+    "tags": [
+      "Vulkan Engine",
+      "Estratégia de Reutilização",
+      "SDF",
+      "Octree",
+      "Análise"
+    ]
+  },
+  "2026-12-19-neural-sdf-terrain-learning-final": {
+    "title": "Terrain SDF Learning — Relatório Técnico Final: Implementação, Experiências, Resultados e Limitações",
+    "subtitle": "Reutilização do motor, implementação e resultados medidos",
+    "summary": "Relatório final da fase original do Terrain SDF Learning: componentes do motor inspeccionados e decisões de reutilização, nova arquitectura, instruções de compilação e execução, conjuntos de dados processados, linha de base neural e resultados híbridos/evolutivos, e limitações explícitas.",
+    "tags": [
+      "Relatório Final",
+      "Terreno",
+      "Linha de Base",
+      "Modelos Híbridos",
+      "Limitações"
+    ]
+  },
+  "2026-12-19-neural-sdf-terrain-learning-implementation-plan": {
+    "title": "Terrain SDF Learning — Plano de Implementação, Marcos, Testes e Critérios de Validação",
+    "subtitle": "Pacotes de trabalho M1–M9 e portas de validação",
+    "summary": "Plano de implementação que define marcos, dependências e pacotes de trabalho desde a fundação, gestor de conjuntos de dados e verdade de terreno até à linha de base neural, modelos de gramática/híbridos, evolução, aprendizagem activa, octree neural e LoD.",
+    "tags": [
+      "Plano",
+      "Marcos",
+      "Validação",
+      "Roteiro"
+    ]
+  },
+  "2026-12-19-neural-sdf-terrain-learning-research": {
+    "title": "Terrain SDF Learning — Objectivos de Investigação, Métodos, Dados, Representações, Evolução e Avaliação",
+    "subtitle": "Carta de investigação para aprender SDFs de terreno compactas",
+    "summary": "Relatório de investigação que define o problema da aprendizagem de SDF de terreno, representações de distância com sinal e neurais/híbridas, abordagens de ML relevantes, conjuntos de dados reais disponíveis, aprendizagem evolutiva, avaliação geométrica/topológica, restrições de runtime, riscos e critérios de sucesso.",
+    "tags": [
+      "Terreno",
+      "Investigação",
+      "SDF",
+      "Evolução",
+      "Avaliação"
+    ]
+  },
+  "2026-12-19-pdf-reader-implementation": {
+    "title": "Leitor de PDF para Android Nativo — Relatório de Implementação",
+    "subtitle": "Fases 1–8: o que foi construído, como foi verificado e o que permanece em aberto",
+    "summary": "Relatório de implementação do PDF Reader de 18 módulos: 84 ficheiros-fonte Kotlin, 74 testes unitários JVM, 34 testes instrumentados num emulador Android 15 com cartão SD virtual, pesquisa FTS5 real, tratamento de títulos com espaçamento entre letras, backends TTS ponta-a-ponta, testes do visualizador Compose e itens em aberto remanescentes.",
+    "tags": [
+      "Implementação",
+      "Kotlin",
+      "Android",
+      "Testes",
+      "TTS",
+      "FTS5"
+    ]
+  },
+  "2026-12-19-neural-sdf-earth-intelligence": {
+    "title": "Neural SDF — Earth Intelligence, Implementação e Benchmarks",
+    "subtitle": "Relatório consolidado: reconstrução de terreno, aprendizagem de processos naturais e galeria de resultados",
+    "summary": "Relatório técnico consolidado de 125 páginas que combina os resultados medidos e a galeria de capturas de ecrã, a arquitectura actual e auditoria à implementação, a arquitectura Earth Intelligence, aprendizagem de processos naturais e paisagens temporais, dados multimodais, modelação espectral/anisotrópica de terreno, modelação causal geológica, descoberta de características naturais e benchmarks.",
+    "tags": [
+      "Earth Intelligence",
+      "Terreno",
+      "Investigação",
+      "Benchmarks",
+      "Vulkan",
+      "Multimodal"
+    ]
+  },
+  "2026-12-22-sdf-compression-technical-report": {
+    "title": "Compressão de Campos de Distância com Sinal Multi-Algoritmo com Nível de Detalhe Acelerado por GPU e Comparação em Tempo Real",
+    "subtitle": "Artigo científico unificado sobre vinte e quatro codecs SDF analíticos, destilação neural, renderização e ferramentas interactivas",
+    "summary": "Artigo técnico abrangente de 188 páginas que apresenta um sistema C++20/Vulkan que comprime malhas triangulares em recursos SDF hierárquicos executáveis e compara vinte e quatro codecs — grelhas densas e esparsas, wavelets, CSG analítico, hierarquias adaptativas multi-codec, modelos auto-optimizantes e SDFs neurais-evolutivos incluindo um codec ancorado no esqueleto de um coelho — com payloads medidos, erro de superfície, avaliação LoD e benchmarks de renderização.",
+    "tags": [
+      "Compressão SDF",
+      "Vulkan",
+      "Codecs",
+      "Destilação Neural",
+      "LoD",
+      "Benchmarks",
+      "Artigo"
+    ]
+  },
+  "2026-12-22-handbook": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Arquitectura, Algoritmos e Decisões · edição docs (449 pp)",
+    "summary": "Edição definitiva do manual técnico visual que cobre a arquitectura C++23/Vulkan 1.3–1.4, SDF procedural, ray marching em octree e decisões de renderização em tempo real.",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Vulkan"
+    ]
+  },
+  "2026-12-23-handbook-descriptor-cleanup": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Compilação de verificação da limpeza de descritores (461 pp)",
+    "summary": "Recompilação do manual produzida durante a verificação da limpeza de conjuntos de descritores, capturando a arquitectura expandida, as interfaces de shaders e os capítulos de validação nesse momento.",
+    "tags": [
+      "Manual",
+      "Descritores",
+      "Verificação",
+      "Vulkan"
+    ]
+  },
+  "2026-12-23-tree-lab-early": {
+    "title": "Evolução Botânica do Tree Lab (rascunho inicial)",
+    "subtitle": "Biblioteca de espécies botânicas, modelação SDF avançada e exportação VK Model",
+    "summary": "Relatório de engenharia anterior à implementação do Tree Lab: registo de espécies com preservação de compatibilidade, cinco fases de idade, modelação de tronco/casca/raízes, ramos hierárquicos, folhagem e flores, limites SDF, estratégia LOD e extensões à exportação VK Model.",
+    "tags": [
+      "Tree Lab",
+      "SDF",
+      "Botânica",
+      "Espécies",
+      "VK Model",
+      "LOD"
+    ]
+  },
+  "2026-12-23-water-overhaul": {
+    "title": "Revisão da Renderização da Água",
+    "subtitle": "Perfis de ambiente, ondas espectrais, física da linha de costa, óptica e espuma",
+    "summary": "Contrato de arquitectura anterior à implementação e resultado da revisão da água: perfis de ambiente, sistema de ondas espectrais, física da linha de costa, normais, óptica/cáusticas, espuma, fluxo e integração meteorológica renderizados através do ray marcher de octree existente.",
+    "tags": [
+      "Água",
+      "Linha de Costa",
+      "Ondas Espectrais",
+      "Óptica",
+      "Meteorologia",
+      "Vulkan"
+    ]
+  },
+  "2026-12-23-tree-lab": {
+    "title": "Evolução Botânica do Tree Lab",
+    "subtitle": "Biblioteca de espécies botânicas, modelação SDF avançada e exportação VK Model",
+    "summary": "Relatório de engenharia da evolução botânica do Tree Lab, documentando o pipeline de árvores existente, o modelo proposto de espécie/idade/casca/raízes/folhagem, extensões ao formato de exportação, regras de migração e plano de validação.",
+    "tags": [
+      "Tree Lab",
+      "SDF",
+      "Botânica",
+      "Espécies",
+      "VK Model",
+      "LOD"
+    ]
+  },
+  "2026-12-23-brick-destruction": {
+    "title": "Destruição Cinematográfica de Tijolos: Iluminação e Alvenaria de Tijolo Individual",
+    "subtitle": "Dois filmes do Animation Studio e infraestrutura partilhada de renderização/física",
+    "summary": "Relatório de implementação de dois filmes do Animation Studio: destruição melhorada de paredes de tijolo Voronoi com iluminação cinematográfica, HDR fílmico e poeira volumétrica, mais uma parede de alvenaria de 310 tijolos em junta corrida com física de passo fixo e colapso estrutural.",
+    "tags": [
+      "Animation Studio",
+      "Destruição",
+      "Física",
+      "Iluminação",
+      "Voronoi",
+      "ACES"
+    ]
+  },
+  "2026-12-23-human-anatomy-multilayer-v1": {
+    "title": "Anatomia Humana Realista Avançada — SDF Multicamada (v1)",
+    "subtitle": "Arquitectura, deformação e especificação do editor",
+    "summary": "Especifica a representação SDF humana multicamada com estrutura anatómica: camadas de tecido, regiões granulares, catálogos de esqueleto e anatomia, deformação com preservação de volume, rosto/mãos/pés, expressões e modos de editor/visualização.",
+    "tags": [
+      "Anatomia Humana",
+      "SDF Multicamada",
+      "Deformação",
+      "Editor",
+      "Vulkan"
+    ]
+  },
+  "2026-12-23-dynamic-materials": {
+    "title": "Revisão de Materiais Dinâmicos e Deslocamento SDF Verdadeiro",
+    "subtitle": "Avaliação técnica, implementação e relatório de validação",
+    "summary": "Auditoria e revisão do deslocamento SDF verdadeiro dos materiais processuais: detalhe multi-escala 3D contínuo, ganhos positivos/negativos independentes, gradientes do campo por diferenças centrais, biblioteca alargada de receitas e predefinições de renderização em GPU.",
+    "tags": [
+      "Materiais Processuais",
+      "Deslocamento",
+      "SDF",
+      "Shaders",
+      "Validação"
+    ]
+  },
+  "2026-12-23-football-stadium": {
+    "title": "Estádio de Futebol SDF Procedural e Voo de Primavera",
+    "subtitle": "Cena octree SDF orientada por documentos e animação determinística de 4 segundos",
+    "summary": "Implementação de um estádio de futebol procedural renderizado inteiramente através do ray marcher de octree/SDF, com grafos de pincéis pertencentes ao documento, campos SDF reutilizáveis, atlas partilhado de impostores de bancada, materiais processuais e um voo de primavera determinístico de 120 fotogramas.",
+    "tags": [
+      "Estádio",
+      "Cena Procedural",
+      "Impostores",
+      "Animation Studio",
+      "SDF"
+    ]
+  },
+  "2026-12-23-human-anatomy-multilayer-v2": {
+    "title": "Anatomia Humana Realista Avançada — SDF Multicamada (revista)",
+    "subtitle": "Arquitectura, deformação e especificação do editor · compilação do relatório completo",
+    "summary": "Compilação companheira revista no pacote completo do relatório de anatomia, especificando representação multicamada de tecidos, composição SDF agrupada, catálogos de esqueleto/pontos de referência, biomecânica, rosto, mãos, pés e integração com o editor Studio.",
+    "tags": [
+      "Anatomia Humana",
+      "SDF Multicamada",
+      "Deformação",
+      "Editor",
+      "Vulkan"
+    ]
+  },
+  "2026-12-23-human-anatomy-complete-sdf": {
+    "title": "Sistema Completo de Anatomia Humana SDF",
+    "subtitle": "Análise preliminar da arquitectura e plano de melhoria do corpo inteiro",
+    "summary": "Análise de arquitectura e plano de melhoria do corpo inteiro para o sistema completo de anatomia humana SDF: modelo de dados actual e bridge GPU, limitações geométricas, primitivas de perfil variável varridas, kit de construção anatómica e desenho anatómico do corpo inteiro.",
+    "tags": [
+      "Anatomia Humana",
+      "SDF",
+      "Primitivas Varridas",
+      "Arquitectura",
+      "Plano"
+    ]
+  },
+  "2026-12-24-human-anatomy-realism": {
+    "title": "Vulkan Engine — Revisão do Realismo da Anatomia Humana SDF",
+    "subtitle": "Relatório técnico: análise, especificação e implementação",
+    "summary": "Revisão do realismo da anatomia humana procedural: tubos elípticos varridos curvos, superelipsoides e entalhes locais com limites conservadores CPU/GPU, músculos, tendões, fáscias, esqueleto, pele e rosto/mãos/pés reformulados, anatomia com 1 223 primitivas, imagens de validação, testes CPU e limitações remanescentes dos drivers GPU.",
+    "tags": [
+      "Anatomia Humana",
+      "SDF",
+      "Realismo",
+      "Tubos Varridos",
+      "Superelipsoides",
+      "GPU",
+      "Validação"
+    ]
+  },
+  "2026-12-25-dj-mixing-studio": {
+    "title": "Vulkan Engine — DJ Mixing Studio Nativo em C++",
+    "subtitle": "Relatório de arquitectura, desenho DSP e implementação",
+    "summary": "Relatório de desenho e implementação do DJ Mixing Studio nativo em C++: motor de áudio e encaminhamento de dispositivos, decks/misturador/DSP/time-stretch/efeitos, análise de BPM/beatgrid/tonalidade/frases, Neural Mix de quatro pistas, biblioteca/sampler/looper/automix/gravação, renderizador de formas de onda Vulkan e espaço de trabalho ImGui, threads, testes (226 aprovados) e verificação em modo Maximum.",
+    "tags": [
+      "DJ Mixing Studio",
+      "Áudio",
+      "DSP",
+      "Vulkan",
+      "ImGui",
+      "Neural Mix",
+      "Testes"
+    ]
+  },
+  "2026-12-26-rendering-performance-audit": {
+    "title": "Auditoria ao Desempenho de Renderização: Custo do Fotograma em Qualidade Máxima",
+    "subtitle": "Deslocamento, água, actualização CPU e plano de correcções para a árvore de 26 de Dezembro de 2026",
+    "summary": "Auditoria de renderização em modo Maximum à árvore de 26 de Dezembro: Test com 2208,9 ms de GPU e 1855,1 ms (84,0%) em deslocamento/tesselação legados, Main com 1186,4 ms, Madeira com 2970,1 ms e 823,4 ms em sombreamento de água, linha de costa Realism com 4391,6 ms, cpu_update até 1574,9 ms, evidência de perda de dispositivo no carregamento de Lisboa e 13 novos problemas com propostas de correcção.",
+    "tags": [
+      "Desempenho",
+      "Renderização",
+      "Deslocamento",
+      "Água",
+      "Actualização CPU",
+      "Qualidade Máxima",
+      "Auditoria"
+    ]
+  },
+  "2026-12-26-handbook": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Arquitectura, Algoritmos e Decisões · compilação de 26 de Dez (493 pp)",
+    "summary": "Compilação local do manual com 493 páginas, cobrindo a arquitectura C++23/Vulkan 1.3/1.4, SDF procedural, ray marching em octree, materiais, sistemas de mundo, modos de qualidade de renderização e registos de decisões de engenharia anteriores ao instantâneo de 27 de Dezembro.",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Vulkan",
+      "Instantâneo"
+    ]
+  },
+  "2026-12-27-handbook": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Arquitectura, Algoritmos e Decisões · edição mais recente (492 pp)",
+    "summary": "Edição definitiva mais recente do manual, cobrindo a arquitectura do motor, algoritmos, materiais, sistemas de mundo, modos de qualidade de renderização e registos de decisões de engenharia.",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Vulkan",
+      "Actual"
+    ]
+  },
+  "2026-12-27-human-anatomy-visual-quality": {
+    "title": "Melhoria da Qualidade de Renderização da Anatomia Humana e SDF",
+    "subtitle": "Auditoria, arquitectura de composição, geometria anatómica e resultados de validação",
+    "summary": "Auditoria e melhoria de qualidade implementada para o Human Character Studio: paridade de composição SDF CPU/GPU, domínios de superfície agrupados, volumes anatómicos orientados por perfis, alterações à renderização GPU e aceleração espacial, com resultados de validação em modo Maximum e limitações remanescentes.",
+    "tags": [
+      "Anatomia Humana",
+      "Qualidade de Renderização",
+      "Paridade CPU/GPU",
+      "Validação",
+      "Vulkan"
+    ]
+  },
+  "2026-12-27-human-anatomy-quality-upgrade": {
+    "title": "Melhoria da Qualidade da Anatomia Humana",
+    "subtitle": "Auditoria técnica, plano de construção de superfícies e redesenho anatómico",
+    "summary": "Auditoria anterior à implementação e especificação de desenho para substituir a construção e proporções subjacentes das superfícies anatómicas: calibração antropométrica, lofts anatómicos em superelipse, desenho coerente de tronco/membros/mãos/pés/rosto e estratégia de validação.",
+    "tags": [
+      "Anatomia Humana",
+      "Construção de Superfícies",
+      "Lofts",
+      "Auditoria",
+      "Plano"
+    ]
+  }
+}

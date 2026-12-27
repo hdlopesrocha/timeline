@@ -165,6 +165,13 @@ a {
   color: var(--accent);
 }
 
+.hero-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}
+
 .theme-toggle {
   display: grid;
   place-items: center;

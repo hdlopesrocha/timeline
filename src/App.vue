@@ -1,6 +1,8 @@
 <script setup>
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
-import reports from './data/reports.json'
+import rawReports from './data/reports.json'
+import LanguageSwitcher from './components/LanguageSwitcher.vue'
+import { t, locale, localizeReport, localizeCategory } from './i18n'
 
 const search = ref('')
 const activeCategory = ref('All')
@@ -11,37 +13,50 @@ const theme = ref('dark')
 
 const categoryOrder = ['Handbook', 'Audit', 'Implementation', 'Specification', 'Research']
 
+const reports = computed(() => rawReports.map(localizeReport))
+
+const WEEKDAYS = {
+  en: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
+  pt: ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb']
+}
+const MONTHS = {
+  en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+  pt: ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez']
+}
+const languageKey = computed(() => (locale.value === 'pt' ? 'pt' : 'en'))
+
 const categories = computed(() => {
   const counts = new Map()
-  for (const report of reports) {
+  for (const report of reports.value) {
     counts.set(report.category, (counts.get(report.category) || 0) + 1)
   }
   return ['All', ...categoryOrder.filter((c) => counts.has(c))].map((name) => ({
     name,
-    count: name === 'All' ? reports.length : counts.get(name),
+    label: name === 'All' ? t('controls.all') : localizeCategory(name),
+    count: name === 'All' ? reports.value.length : counts.get(name),
   }))
 })
 
 const projects = computed(() => {
   const counts = new Map()
-  for (const report of reports) {
+  for (const report of reports.value) {
     counts.set(report.project, (counts.get(report.project) || 0) + 1)
   }
   const names = [...counts.keys()].sort(
     (a, b) => counts.get(b) - counts.get(a) || a.localeCompare(b),
   )
   return [
-    { name: 'All', count: reports.length },
+    { name: 'All', count: reports.value.length },
     ...names.map((name) => ({ name, count: counts.get(name) })),
   ]
 })
 
-const projectCount = computed(() => new Set(reports.map((report) => report.project)).size)
+const projectCount = computed(() => new Set(reports.value.map((report) => report.project)).size)
 
-const totalPages = computed(() => reports.reduce((sum, r) => sum + r.pages, 0))
+const totalPages = computed(() => reports.value.reduce((sum, r) => sum + r.pages, 0))
 
 const dateRange = computed(() => {
-  const sorted = [...reports].sort((a, b) => a.date.localeCompare(b.date))
+  const sorted = [...reports.value].sort((a, b) => a.date.localeCompare(b.date))
   if (!sorted.length) return '—'
   const first = new Date(sorted[0].date)
   const last = new Date(sorted[sorted.length - 1].date)
@@ -52,24 +67,22 @@ const dateRange = computed(() => {
     return `${first.getUTCDate()} – ${last.getUTCDate()} ${monthYear}`
   }
   if (first.getUTCFullYear() === last.getUTCFullYear()) {
-    const dayMonth = new Intl.DateTimeFormat('en-GB', {
-      day: 'numeric',
-      month: 'short',
-      timeZone: 'UTC',
-    })
-    return `${dayMonth.format(first)} – ${dayMonth.format(last)} ${last.getUTCFullYear()}`
+    const lang = languageKey.value
+    const firstDayMonth = `${first.getUTCDate()} ${MONTHS[lang][first.getUTCMonth()]}`
+    const lastDayMonth = `${last.getUTCDate()} ${MONTHS[lang][last.getUTCMonth()]}`
+    return `${firstDayMonth} – ${lastDayMonth} ${last.getUTCFullYear()}`
   }
   return `${formatFullDate(sorted[0].date)} – ${formatFullDate(sorted[sorted.length - 1].date)}`
 })
 
 const latestDate = computed(() => {
-  const latest = reports.reduce((a, b) => (a.date > b.date ? a : b))
+  const latest = reports.value.reduce((a, b) => (a.date > b.date ? a : b))
   return formatFullDate(latest.date)
 })
 
 const filtered = computed(() => {
   const query = search.value.trim().toLowerCase()
-  const list = reports.filter((report) => {
+  const list = reports.value.filter((report) => {
     if (activeCategory.value !== 'All' && report.category !== activeCategory.value) return false
     if (activeProject.value !== 'All' && report.project !== activeProject.value) return false
     if (!query) return true
@@ -79,7 +92,9 @@ const filtered = computed(() => {
       report.subtitle,
       report.summary,
       report.status,
+      report.statusLabel,
       report.category,
+      report.categoryLabel,
       report.source,
       ...report.tags,
     ]
@@ -109,26 +124,22 @@ const grouped = computed(() => {
 
 function formatDay(day) {
   const d = new Date(`${day}T00:00:00Z`)
+  const lang = languageKey.value
   return {
     day: String(d.getUTCDate()).padStart(2, '0'),
-    month: new Intl.DateTimeFormat('en-GB', { month: 'short', timeZone: 'UTC' }).format(d),
-    weekday: new Intl.DateTimeFormat('en-GB', { weekday: 'short', timeZone: 'UTC' }).format(d),
+    month: MONTHS[lang][d.getUTCMonth()],
+    weekday: WEEKDAYS[lang][d.getUTCDay()],
   }
 }
 
 function formatMonthYear(iso) {
-  return new Intl.DateTimeFormat('en-GB', { month: 'short', year: 'numeric', timeZone: 'UTC' }).format(
-    new Date(iso),
-  )
+  const d = new Date(iso)
+  return `${MONTHS[languageKey.value][d.getUTCMonth()]} ${d.getUTCFullYear()}`
 }
 
 function formatFullDate(iso) {
-  return new Intl.DateTimeFormat('en-GB', {
-    day: 'numeric',
-    month: 'short',
-    year: 'numeric',
-    timeZone: 'UTC',
-  }).format(new Date(iso))
+  const d = new Date(iso)
+  return `${d.getUTCDate()} ${MONTHS[languageKey.value][d.getUTCMonth()]} ${d.getUTCFullYear()}`
 }
 
 function formatTime(iso) {
@@ -197,53 +208,58 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
       <div class="hero-top">
         <div class="brand">
           <span class="brand-mark" aria-hidden="true"></span>
-          <span class="brand-text">PROJECT ARCHIVE</span>
-          <span class="brand-divider">/</span>
-          <span class="brand-sub">REPORT TIMELINE</span>
+          <span class="brand-text">{{ t('header.brandText') }}</span>
+          <span class="brand-divider">{{ t('header.brandDivider') }}</span>
+          <span class="brand-sub">{{ t('header.brandSub') }}</span>
         </div>
-        <button class="theme-toggle" type="button" @click="toggleTheme" :aria-label="`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`">
-          <span v-if="theme === 'dark'">☀</span>
-          <span v-else>☾</span>
-        </button>
+        <div class="hero-tools">
+          <LanguageSwitcher />
+          <button
+            class="theme-toggle"
+            type="button"
+            @click="toggleTheme"
+            :aria-label="t('theme.switchTo', { theme: t(theme === 'dark' ? 'theme.light' : 'theme.dark') })"
+          >
+            <span v-if="theme === 'dark'">☀</span>
+            <span v-else>☾</span>
+          </button>
+        </div>
       </div>
 
       <div class="hero-copy">
-        <p class="eyebrow">PDF reports &amp; technical investigations</p>
-        <h1>Project Report Timeline</h1>
-        <p class="lede">
-          Technical reports, audits, specifications, handbooks and research papers from the Vulkan Engine
-          and companion projects, organized chronologically with direct links to the PDFs.
-        </p>
+        <p class="eyebrow">{{ t('hero.eyebrow') }}</p>
+        <h1>{{ t('hero.title') }}</h1>
+        <p class="lede">{{ t('hero.lede') }}</p>
       </div>
 
       <dl class="stats">
         <div class="stat">
-          <dt>Documents</dt>
+          <dt>{{ t('stats.documents') }}</dt>
           <dd>{{ reports.length }}</dd>
         </div>
         <div class="stat">
-          <dt>Projects</dt>
+          <dt>{{ t('stats.projects') }}</dt>
           <dd>{{ projectCount }}</dd>
         </div>
         <div class="stat">
-          <dt>Total pages</dt>
-          <dd>{{ totalPages.toLocaleString('en-US') }}</dd>
+          <dt>{{ t('stats.totalPages') }}</dt>
+          <dd>{{ totalPages.toLocaleString(locale === 'pt' ? 'pt-PT' : 'en-US') }}</dd>
         </div>
         <div class="stat">
-          <dt>Latest report</dt>
+          <dt>{{ t('stats.latestReport') }}</dt>
           <dd>{{ latestDate }}</dd>
         </div>
         <div class="stat">
-          <dt>Date span</dt>
+          <dt>{{ t('stats.dateSpan') }}</dt>
           <dd>{{ dateRange }}</dd>
         </div>
       </dl>
     </header>
 
     <main class="content">
-      <aside class="controls" aria-label="Timeline filters">
+      <aside class="controls" :aria-label="t('controls.filtersLabel')">
         <div class="control-block">
-          <label class="control-label" for="report-search">Search reports</label>
+          <label class="control-label" for="report-search">{{ t('controls.searchLabel') }}</label>
           <div class="search-field">
             <span class="search-icon" aria-hidden="true">⌕</span>
             <input
@@ -251,16 +267,16 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
               ref="searchInput"
               v-model="search"
               type="search"
-              placeholder="Title, tag, topic…"
+              :placeholder="t('controls.searchPlaceholder')"
               autocomplete="off"
             />
-            <button v-if="search" class="clear-search" type="button" aria-label="Clear search" @click="search = ''">×</button>
+            <button v-if="search" class="clear-search" type="button" :aria-label="t('controls.clearSearch')" @click="search = ''">×</button>
             <kbd v-else>/</kbd>
           </div>
         </div>
 
         <div class="control-block">
-          <span class="control-label" id="project-filter-label">Project</span>
+          <span class="control-label" id="project-filter-label">{{ t('controls.project') }}</span>
           <div class="project-list" role="group" aria-labelledby="project-filter-label">
             <button
               v-for="project in projects"
@@ -272,14 +288,14 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
               @click="activeProject = project.name"
             >
               <span class="chip-dot" aria-hidden="true"></span>
-              <span class="project-name">{{ project.name }}</span>
+              <span class="project-name">{{ project.name === 'All' ? t('controls.all') : project.name }}</span>
               <span class="chip-count">{{ project.count }}</span>
             </button>
           </div>
         </div>
 
         <div class="control-block">
-          <span class="control-label" id="category-filter-label">Category</span>
+          <span class="control-label" id="category-filter-label">{{ t('controls.category') }}</span>
           <div class="category-list" role="group" aria-labelledby="category-filter-label">
             <button
               v-for="category in categories"
@@ -291,30 +307,30 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
               @click="activeCategory = category.name"
             >
               <span class="chip-dot" aria-hidden="true"></span>
-              <span>{{ category.name }}</span>
+              <span>{{ category.label }}</span>
               <span class="chip-count">{{ category.count }}</span>
             </button>
           </div>
         </div>
 
         <div class="control-block">
-          <span class="control-label">Order</span>
-          <div class="sort-toggle" role="group" aria-label="Sort order">
-            <button type="button" :class="{ active: sortOrder === 'newest' }" @click="sortOrder = 'newest'">Newest first</button>
-            <button type="button" :class="{ active: sortOrder === 'oldest' }" @click="sortOrder = 'oldest'">Oldest first</button>
+          <span class="control-label">{{ t('controls.order') }}</span>
+          <div class="sort-toggle" role="group" :aria-label="t('controls.order')">
+            <button type="button" :class="{ active: sortOrder === 'newest' }" @click="sortOrder = 'newest'">{{ t('controls.newestFirst') }}</button>
+            <button type="button" :class="{ active: sortOrder === 'oldest' }" @click="sortOrder = 'oldest'">{{ t('controls.oldestFirst') }}</button>
           </div>
         </div>
 
         <div class="control-note">
           <span class="note-dot" aria-hidden="true"></span>
-          Showing {{ filtered.length }} of {{ reports.length }} documents
+          {{ t('controls.showing', { shown: filtered.length, total: reports.length }) }}
         </div>
       </aside>
 
       <section class="timeline" aria-live="polite">
         <div v-if="!grouped.length" class="empty-state">
-          <p class="empty-title">No matching reports</p>
-          <p>Try a different search term or <button type="button" class="inline-link" @click="resetFilters">reset the filters</button>.</p>
+          <p class="empty-title">{{ t('timeline.emptyTitle') }}</p>
+          <p>{{ t('timeline.emptyBody') }} <button type="button" class="inline-link" @click="resetFilters">{{ t('controls.resetFilters') }}</button>.</p>
         </div>
 
         <section v-for="group in grouped" :key="group.day" class="day-group">
@@ -335,8 +351,8 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
             >
               <div class="card-topline">
                 <span class="badge project-badge" :class="projectClass(report.project)">{{ report.project }}</span>
-                <span class="badge category-badge">{{ report.category }}</span>
-                <span class="badge status-badge">{{ report.status }}</span>
+                <span class="badge category-badge">{{ report.categoryLabel }}</span>
+                <span class="badge status-badge">{{ report.statusLabel }}</span>
                 <time class="report-time" :datetime="report.date">{{ formatTime(report.date) }} UTC</time>
               </div>
 
@@ -346,19 +362,19 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
               <p class="card-subtitle">{{ report.subtitle }}</p>
               <p class="card-summary">{{ report.summary }}</p>
 
-              <ul class="tag-list" aria-label="Tags">
+              <ul class="tag-list" :aria-label="t('card.tagsLabel')">
                 <li v-for="tag in report.tags" :key="tag">{{ tag }}</li>
               </ul>
 
               <footer class="card-footer">
                 <div class="file-meta">
-                  <span>{{ report.pages }} pages</span>
+                  <span>{{ t('card.pages', { count: report.pages }) }}</span>
                   <span>{{ formatBytes(report.bytes) }}</span>
-                  <span class="source-path" :title="`Source: ${report.source}`">{{ report.source }}</span>
+                  <span class="source-path" :title="t('card.source', { source: report.source })">{{ report.source }}</span>
                 </div>
                 <a class="pdf-link" :href="report.file" target="_blank" rel="noopener">
                   <span class="pdf-icon" aria-hidden="true">PDF</span>
-                  Open report
+                  {{ t('card.openReport') }}
                   <span aria-hidden="true">↗</span>
                 </a>
               </footer>
@@ -369,8 +385,8 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
     </main>
 
     <footer class="page-footer">
-      <p>Multi-project report archive · PDFs are stored locally in <code>~/timeline/reports/</code></p>
-      <p>Sources: each project's <code>docs/</code> and <code>logs/</code> folders, plus Animation Studio worktree reports</p>
+      <p>{{ t('footer.archive') }} <code>~/timeline/reports/</code></p>
+      <p>{{ t('footer.sourcesPrefix') }} <code>docs/</code> {{ t('footer.sourcesMiddle') }} <code>logs/</code> {{ t('footer.sourcesSuffix') }}</p>
     </footer>
   </div>
 </template>

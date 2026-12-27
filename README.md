@@ -32,6 +32,10 @@ Categories: `Handbook`, `Audit`, `Implementation`, `Specification`, `Research`.
 Project and category filters combine with search and ordering; site duplicates
 under `site/public/docs`, `dist`, and `web/public` are not copied twice.
 
+The interface and report cards can be viewed in English or European Portuguese
+(pre-AO90 orthography) using the flag switch in the header; the choice is stored
+locally and mirrored in the URL hash (`#en` / `#pt`).
+
 ## Run
 
 ```sh
