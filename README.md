@@ -1,0 +1,71 @@
+# Project Reports — Timeline
+
+Local archive and Vue 3 timeline viewer for every PDF report, audit, specification,
+handbook edition and research paper produced across the projects in `~`.
+
+## Layout
+
+- `reports/` — organized copies of the PDF reports. Filenames are prefixed with
+  the report date; no original files were moved or modified.
+- `src/data/reports.json` — timeline manifest: project, title, subtitle, summary,
+  date, category, status, page count, size, tag list, local PDF path and original
+  source path.
+- `src/App.vue` — Vue 3 timeline UI with search, project filters, category
+  filters, ordering and direct links to each PDF.
+- `scripts/` — reserved for helper scripts.
+
+## Projects included
+
+| Project | Reports | Sources |
+| --- | --- | --- |
+| Vulkan Engine | 17 | `vulkan-engine/logs/**`, `vulkan-engine/docs/**`, Animation Studio worktree |
+| Road Copilot | 21 | `road-copilot/docs/*.pdf` |
+| Neural SDF | 14 | `neural-sdf/build/tex/*.pdf`, `neural-sdf/docs/neural_sdf_earth_intelligence_report.pdf` |
+| Terrain SDF Learning | 7 | `Desktop/terrain-sdf-learning-reports/*.pdf` (early project editions + complete collection) |
+| PDF Reader | 3 | `readme/docs/*.pdf` |
+| Infinity Edge | 3 | `infinity-edge-web/docs/*.pdf` |
+| SDF Compression | 1 | `sdf-compression/docs/report/technical_report.pdf` |
+| Soccer 3D | 1 | `soccer-3d/specs.fr.pdf` |
+| Vibe Sessions | 1 | `vibe-sessions/reference/microdose-vr-rendering-report/*.pdf` |
+
+Categories: `Handbook`, `Audit`, `Implementation`, `Specification`, `Research`.
+Project and category filters combine with search and ordering; site duplicates
+under `site/public/docs`, `dist`, and `web/public` are not copied twice.
+
+## Run
+
+```sh
+cd ~/timeline
+npm install
+npm run dev      # http://localhost:5173
+```
+
+Production build (copies `reports/` into `dist/reports/`):
+
+```sh
+npm run build
+npm run preview  # http://localhost:4173
+```
+
+The built `dist/` is self-contained and can also be served by any static file
+server, for example:
+
+```sh
+cd ~/timeline/dist && python3 -m http.server 8000
+```
+
+## Publish
+
+Pushing `main` runs `.github/workflows/pages.yml`, which builds `dist/`
+(including `reports/`) and force-pushes it to the `gh-pages` branch. GitHub
+Pages serves the archive at <https://hdlopesrocha.github.io/timeline/>.
+
+## Adding a report
+
+1. Copy the PDF into `reports/` with a dated descriptive filename.
+2. Add an entry to `src/data/reports.json` with `id`, `project`, `title`,
+   `subtitle`, `summary`, `date` (ISO UTC), `category`, `status`, `pages`,
+   `bytes`, `file`, `source` and `tags`.
+3. If the project or category is new, add its color variables in `src/style.css`
+   and (for categories) its name to `categoryOrder` in `src/App.vue`.
+4. Rebuild or restart the dev server.

@@ -1,0 +1,19 @@
+{
+  "name": "vulkan-engine-report-timeline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Timeline of Vulkan Engine PDF reports and investigations",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173"
+  },
+  "dependencies": {
+    "vue": "^3.5.48"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.2",
+    "vite": "^8.4.4"
+  }
+}
