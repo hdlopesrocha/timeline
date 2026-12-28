@@ -31,6 +31,7 @@
   --proj-infinity-edge: #fb923c;
   --proj-soccer-3d: #86efac;
   --proj-vibe-sessions: #fda4af;
+  --proj-web-gource: #93c5fd;
   color-scheme: dark;
 }
 
@@ -62,6 +63,7 @@
   --proj-infinity-edge: #c2410c;
   --proj-soccer-3d: #15803d;
   --proj-vibe-sessions: #be123c;
+  --proj-web-gource: #1e40af;
   --shadow: 0 16px 38px rgba(15, 23, 42, 0.08);
   color-scheme: light;
 }
@@ -454,6 +456,9 @@ a {
 }
 .proj-vibe-sessions {
   --project-color: var(--proj-vibe-sessions);
+}
+.proj-web-gource {
+  --project-color: var(--proj-web-gource);
 }
 
 .project-list {

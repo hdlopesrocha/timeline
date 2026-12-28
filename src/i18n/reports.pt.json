@@ -1853,5 +1853,26 @@
     ],
     "pages": 536,
     "bytes": 5138153
+  },
+  "2026-12-28-webxr-6dof-locomotion": {
+    "title": "WebXR Nativo com Acompanhamento 6DoF e Locomoção Física no Web Gource",
+    "subtitle": "Integração nativa de VR e AR imersivos, espaços de referência WebXR, conversão de coordenadas Y-up para Z-up, locomoção física à escala da sala, calibração, limites de área de jogo, ciclo de vida do rastreio e validação automatizada",
+    "summary": "Relatório técnico sobre o suporte WebXR nativo integrado na visualização Three.js existente do Web Gource: detecção de capacidades em tempo de execução para immersive-vr e immersive-ar, preferência e fallback de espaços de referência (local-floor, bounded-floor, local, unbounded), funcionalidades opcionais/obrigatórias, amostragem da pose do observador a partir do XRFrame, camada única de conversão de coordenadas por quaterniões de Y-up WebXR para Z-up Gource com testes de handedness e direcções de olhar, locomoção física num rig de jogador separado com origem de rastreio calibrada, sensibilidade de movimento físico e escala virtual configuráveis com rebase contínuo sem saltos, recalibração e recentragem, leitura de polígono bounded-floor e limites visuais/avisos mais fallback de fronteira virtual explicitamente definida pelo utilizador, máquina de estados de rastreio (indisponível, pronta, a iniciar, a rastrear, limitada, perdida, a recuperar, terminada), controlos XR no ecrã e no painel de configurações, suspensão/retoma/reset/erros, limpeza completa da sessão e restauro dos controlos não-XR, considerações de desempenho, 549 testes automatizados aprovados, resultados de build, procedimento manual de verificação em hardware e limitações honestas (não havia hardware XR físico disponível para validação).",
+    "tags": [
+      "WebXR",
+      "VR",
+      "AR",
+      "6DoF",
+      "Locomoção",
+      "Espaços de Referência",
+      "Conversão de Coordenadas",
+      "Bounded Floor",
+      "Three.js",
+      "Gource",
+      "Implementação",
+      "Actual"
+    ],
+    "pages": 11,
+    "bytes": 286765
   }
 }
