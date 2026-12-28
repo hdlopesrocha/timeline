@@ -467,6 +467,41 @@
     "pages": 19,
     "bytes": 396212
   },
+  "2026-12-18-vibe-sessions-01-the-effects-issue-pt": {
+    "title": "Vibe Sessions #01 — O Número dos Efeitos",
+    "subtitle": "Edição portuguesa (pré-AO90) · Revista técnica A4 de 56 páginas sobre efeitos e técnicas de renderização · Vibe Sessions Studio, 2026",
+    "summary": "Edição portuguesa (pré-AO90) do número fundador da Vibe Sessions: uma revista técnica A4 de 56 páginas sobre o aspecto da luz em tempo real, cobrindo dez efeitos originais (Hálito Cromático, Floração de Turing, Corola Cimática, Raízes de Luz, Coro Micelial, Flor de Splats Prismática, Corola de Einstein, Zome de Paralaxe, Tecelagem de Sonho e Aurora Micelial), gramática de pipeline, cor, anatomia de shaders e doze receitas GLSL anotadas, orçamentos de frame e conforto, padrões de implementação e uma matriz passagem a passagem, além de índice de técnicas, fontes, notas de estúdio, colofão e registo resumido — tudo construído a partir de arte procedural original com sementes e legendas localizadas.",
+    "tags": [
+      "Vibe Sessions",
+      "Revista",
+      "Número 01",
+      "Efeitos",
+      "Shaders",
+      "Renderização",
+      "Arte Procedural",
+      "Português",
+      "Pré-AO90"
+    ],
+    "pages": 56,
+    "bytes": 48996244
+  },
+  "2026-12-18-vibe-sessions-01-the-effects-issue-en": {
+    "title": "Vibe Sessions #01 — The Effects Issue",
+    "subtitle": "Edição inglesa · Revista técnica A4 de 56 páginas sobre efeitos e técnicas de renderização · Vibe Sessions Studio, 2026",
+    "summary": "Número fundador da Vibe Sessions: uma revista técnica A4 de 56 páginas sobre o aspecto da luz em tempo real, cobrindo dez efeitos originais (Hálito Cromático, Floração de Turing, Corola Cimática, Raízes de Luz, Coro Micelial, Flor de Splats Prismática, Corola de Einstein, Zome de Paralaxe, Tecelagem de Sonho e Aurora Micelial), gramática de pipeline, cor, anatomia de shaders e doze receitas GLSL anotadas, orçamentos de frame e conforto, padrões de implementação e uma matriz passagem a passagem, além de índice de técnicas, fontes, notas de estúdio, colofão e registo resumido — tudo construído a partir de arte procedural original com sementes.",
+    "tags": [
+      "Vibe Sessions",
+      "Revista",
+      "Número 01",
+      "Efeitos",
+      "Shaders",
+      "Renderização",
+      "Arte Procedural",
+      "Inglês"
+    ],
+    "pages": 56,
+    "bytes": 48229489
+  },
   "2026-12-18-pdf-reader-performance": {
     "title": "Leitor de PDF para Android Nativo — Relatório de Desempenho",
     "subtitle": "Resultados medidos no emulador Android 15",

@@ -5,7 +5,7 @@ export default {
   meta: {
     title: 'Relatórios de Projectos — Cronologia',
     description:
-      'Cronologia de relatórios PDF, auditorias, especificações e artigos de investigação do Vulkan Engine e projectos associados'
+      'Cronologia de relatórios PDF, auditorias, especificações, manuais, revistas e artigos de investigação do Vulkan Engine e projectos associados'
   },
   language: {
     label: 'Idioma',
@@ -24,7 +24,7 @@ export default {
   hero: {
     eyebrow: 'relatórios PDF e investigações técnicas',
     title: 'Cronologia de Relatórios de Projectos',
-    lede: 'Relatórios técnicos, auditorias, especificações, manuais e artigos de investigação do Vulkan Engine e projectos associados, organizados cronologicamente com ligações directas aos PDFs.'
+    lede: 'Relatórios técnicos, auditorias, especificações, manuais, revistas e artigos de investigação do Vulkan Engine e projectos associados, organizados cronologicamente com ligações directas aos PDFs.'
   },
   stats: {
     documents: 'Documentos',
@@ -52,7 +52,8 @@ export default {
     Audit: 'Auditoria',
     Implementation: 'Implementação',
     Specification: 'Especificação',
-    Research: 'Investigação'
+    Research: 'Investigação',
+    Magazine: 'Revista'
   },
   statuses: {
     Reference: 'Referência',

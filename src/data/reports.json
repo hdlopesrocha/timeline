@@ -699,6 +699,55 @@
     ]
   },
   {
+    "id": "2026-12-18-vibe-sessions-01-the-effects-issue-pt",
+    "project": "Vibe Sessions",
+    "title": "Vibe Sessions #01 — O Número dos Efeitos",
+    "subtitle": "European Portuguese edition (pre-AO90) · 56-page A4 technical magazine on effects and rendering techniques · Vibe Sessions Studio, 2026",
+    "summary": "European Portuguese (pre-AO90) edition of the founding issue of Vibe Sessions: a 56-page A4 technical magazine on the look of real-time light, covering ten original effects (Hálito Cromático, Floração de Turing, Corola Cimática, Raízes de Luz, Coro Micelial, Flor de Splats Prismática, Corola de Einstein, Zome de Paralaxe, Tecelagem de Sonho and Aurora Micelial), pipeline grammar, colour, shader anatomy and twelve annotated GLSL recipes, frame budgets and comfort, implementation patterns and a pass-by-pass matrix, plus a technique index, sources, studio notes, colophon and at-a-glance register — all built from original seeded procedural artwork with localized labels.",
+    "date": "2026-12-18T20:24:42Z",
+    "category": "Magazine",
+    "status": "Published",
+    "pages": 56,
+    "bytes": 48996244,
+    "file": "reports/2026-12-18_vibe_sessions_01_the_effects_issue_pt.pdf",
+    "source": "vibe-sessions/editions/01-the-effects-issue/pt/magazine.pdf",
+    "tags": [
+      "Vibe Sessions",
+      "Magazine",
+      "Issue 01",
+      "Effects",
+      "Shaders",
+      "Rendering",
+      "Procedural Art",
+      "European Portuguese",
+      "Pre-AO90"
+    ]
+  },
+  {
+    "id": "2026-12-18-vibe-sessions-01-the-effects-issue-en",
+    "project": "Vibe Sessions",
+    "title": "Vibe Sessions #01 — The Effects Issue",
+    "subtitle": "English edition · 56-page A4 technical magazine on effects and rendering techniques · Vibe Sessions Studio, 2026",
+    "summary": "Founding issue of Vibe Sessions: a 56-page A4 technical magazine on the look of real-time light, covering ten original effects (Chromatic Breath, Turing Bloom, Cymatic Corolla, Lumen Roots, Mycelial Choir, Prism Splat Blossom, Einstein Corolla, Parallax Zome, Dreamweave and Aurora Mycelium), pipeline grammar, colour, shader anatomy and twelve annotated GLSL recipes, frame budgets and comfort, implementation patterns and a pass-by-pass matrix, plus a technique index, sources, studio notes, colophon and at-a-glance register — all built from original seeded procedural artwork.",
+    "date": "2026-12-18T20:24:59Z",
+    "category": "Magazine",
+    "status": "Published",
+    "pages": 56,
+    "bytes": 48229489,
+    "file": "reports/2026-12-18_vibe_sessions_01_the_effects_issue_en.pdf",
+    "source": "vibe-sessions/editions/01-the-effects-issue/en/magazine.pdf",
+    "tags": [
+      "Vibe Sessions",
+      "Magazine",
+      "Issue 01",
+      "Effects",
+      "Shaders",
+      "Rendering",
+      "Procedural Art",
+      "English"
+    ]
+  },
+  {
     "id": "2026-12-18-pdf-reader-performance",
     "project": "PDF Reader",
     "title": "Native Android PDF Reader — Performance Report",

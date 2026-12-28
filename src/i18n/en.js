@@ -4,7 +4,7 @@ export default {
   meta: {
     title: 'Project Reports — Timeline',
     description:
-      'Timeline of PDF reports, audits, specifications and research papers across the Vulkan Engine and companion projects'
+      'Timeline of PDF reports, audits, specifications, handbooks, magazines and research papers across the Vulkan Engine and companion projects'
   },
   language: {
     label: 'Language',
@@ -23,7 +23,7 @@ export default {
   hero: {
     eyebrow: 'PDF reports & technical investigations',
     title: 'Project Report Timeline',
-    lede: 'Technical reports, audits, specifications, handbooks and research papers from the Vulkan Engine and companion projects, organized chronologically with direct links to the PDFs.'
+    lede: 'Technical reports, audits, specifications, handbooks, magazines and research papers from the Vulkan Engine and companion projects, organized chronologically with direct links to the PDFs.'
   },
   stats: {
     documents: 'Documents',
@@ -51,7 +51,8 @@ export default {
     Audit: 'Audit',
     Implementation: 'Implementation',
     Specification: 'Specification',
-    Research: 'Research'
+    Research: 'Research',
+    Magazine: 'Magazine'
   },
   statuses: {
     Reference: 'Reference',

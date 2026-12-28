@@ -20,6 +20,7 @@
   --cat-implementation: var(--teal);
   --cat-specification: var(--blue);
   --cat-research: #f472b6;
+  --cat-magazine: #e879f9;
   --proj-all: var(--accent);
   --proj-vulkan-engine: #6ee7d0;
   --proj-road-copilot: #f6b666;
@@ -50,6 +51,7 @@
   --teal: #0f766e;
   --blue: #1d4ed8;
   --cat-research: #be185d;
+  --cat-magazine: #a21caf;
   --proj-all: var(--accent);
   --proj-vulkan-engine: #0f766e;
   --proj-road-copilot: #b45309;
@@ -416,6 +418,9 @@ a {
 .category-chip.cat-research {
   --chip-color: var(--cat-research);
 }
+.category-chip.cat-magazine {
+  --chip-color: var(--cat-magazine);
+}
 .category-chip.cat-all {
   --chip-color: var(--accent);
 }
@@ -681,6 +686,9 @@ a {
 }
 .report-card.cat-research {
   --card-accent: var(--cat-research);
+}
+.report-card.cat-magazine {
+  --card-accent: var(--cat-magazine);
 }
 
 .card-topline {

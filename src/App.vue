@@ -11,7 +11,7 @@ const sortOrder = ref('newest')
 const searchInput = ref(null)
 const theme = ref('dark')
 
-const categoryOrder = ['Handbook', 'Audit', 'Implementation', 'Specification', 'Research']
+const categoryOrder = ['Handbook', 'Audit', 'Implementation', 'Specification', 'Research', 'Magazine']
 
 const reports = computed(() => rawReports.map(localizeReport))
 
