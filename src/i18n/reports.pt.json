@@ -1644,5 +1644,36 @@
     ],
     "pages": 523,
     "bytes": 5075159
+  },
+  "2026-12-28-human-voice-and-speech-upgrade": {
+    "title": "Vulkan Engine — Voz Humana Procedural, Fala, Sincronização Labial e Expressão Vocal",
+    "subtitle": "Perfis de voz independentes do fornecedor, síntese formante offline e mock/externa com cache assíncrono, reprodução áudio 3D, coarticulação fonema/visema, articulação anatómica de lábios/maxilar/língua, 13 expressões vocais, respiração e vocalizações não verbais, integração conversacional/social, reconhecimento de fala/captura de microfone opcional, diálogo, autoria no Animation Studio e Studio, validação de 12 demos em quatro vistas e evidência Maximum",
+    "summary": "Relatório de voz e fala humana procedural: preservação dos contratos SDF analítico/legados e layouts; CharacterVoiceProfile explícito persistente em CharacterDefinition; normalização inglesa/português europeu, dicionário de pronúncia, mapeamento fonémico por léxico/regras; 43 fonemas para 13 visemas sensíveis à língua com linha temporal coarticulada; fornecedor formante offline a 48 kHz, fornecedor mock determinístico e adaptador TTS opcional por comando; serviço de síntese assíncrono com cache WAV/timing; reprodução 3D miniaudio de 16 vozes e captura de microfone opt-in; sete controlos de fala em FacialParameters (por omissão zero) consumidos pela geometria existente de boca/língua sem novos primitivos SDF; runtime multi-personagem determinístico a 120 Hz com expressão vocal, respiração, vocalizações, tomada de vez, backchannels de ouvinte, eventos de diálogo e sincronização com o runtime social; reconhecimento de fala mock/ficheiro/externo e diálogo scripted/externo; fallback explicitamente EstimatedAudio e alinhamento manual; 23ª secção Voice & Speech no Studio e clipes Speech & Dialogue persistentes/pré-visualização/bake de pistas faciais no Animation Studio; cena/projecto de validação com 12 demos × quatro vistas close-up/médias (48 sequências); 246 verificações de voz e 79 de Studio, medianas de benchmark de 9 execuções e 48 imagens Maximum mais áudio inglês/português gerado sob logs/human-voice-and-speech-upgrade/.",
+    "tags": [
+      "Anatomia Humana",
+      "Voz",
+      "Fala",
+      "Sincronização Labial",
+      "Áudio",
+      "Animação",
+      "Validação",
+      "Vulkan"
+    ],
+    "pages": 9,
+    "bytes": 4912075
+  },
+  "2026-12-28-handbook-voice": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Manual ilustrado definitivo incluindo os capítulos de voz, fala, sincronização labial e expressão vocal, ADR-47, controlos de runtime e gráficos regenerados",
+    "summary": "Manual LaTeX definitivo actual compilado após a actualização de voz/fala/sincronização labial e expressão vocal: arquitectura, renderização, geometria, materiais, sistemas de mundo, capítulos de qualidade/testes, registo de decisões (ADR-47), controlos de runtime, contagens actualizadas da biblioteca de cenas incorporadas (37 cenas, 426 verificações de cenas) e gráficos determinísticos regenerados.",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 528,
+    "bytes": 5085436
   }
 }
