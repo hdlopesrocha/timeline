@@ -1581,5 +1581,37 @@
     ],
     "pages": 512,
     "bytes": 5046112
+  },
+  "2026-12-28-human-environment-interaction-upgrade": {
+    "title": "Vulkan Engine — Interacção Humano-Ambiente, Contacto Físico, Preensão, Manipulação de Objectos e Coordenação de Corpo Inteiro",
+    "subtitle": "Contactos unificados, affordances genéricas, alcance procedural/assistência tronco-cintura e IK com busca de cotovelo, fecho digital ciente do contacto em oito famílias, pegar/levantar/transportar/transferir/colocar/inspeccionar/empurrar/puxar/arrastar/articular, equilíbrio e resposta muscular ponderados pela massa, contactos ambientais, runtime de passo fixo, controlos no Studio e corpos SDF dinâmicos, validação de 12 demos em quatro vistas e evidência Maximum",
+    "summary": "Relatório de interacção humano-ambiente e contacto: preservação dos contratos SDF analítico/marcha legada/anatomia/locomoção e layouts; CharacterInteractionProfile persistente; regiões/fases/posse de contacto unificadas e filtragem de colisão; formas analíticas cilindro/cápsula/caixa arredondada e leitura de cena/raycast/suporte em CharacterInteractionEnvironment; controlador central com assistência de tronco/pélvis/cintura escapular, IK de dois ossos com busca de cotovelo em 12 amostras, fecho digital ciente do contacto em oito famílias com oposição do polegar, pegar/levantar/transportar/transferir/colocar/inspeccionar/empurrar/puxar/arrastar com atrito/força/bloqueado/limites/apoio, dobradiças articuladas, compensação massa-consciente de tronco/apoio/COM/polígono de suporte e 24 activações musculares agrupadas, inclinar/sentar/levantar/ajoelhar/apoio de mão/agachar/transporte em terreno irregular, coordenação ferramenta-peça, fallback de conflito/inalcançável e correcção de colisão; CharacterInteractionRuntime combinado a 120 Hz com lookahead/interpolação/pausa/seek/replay; 21ª secção Human Interaction no Studio, corpos dinâmicos SDF para objectos, pistas de transformação e 26 canais; HumanEnvironmentInteractionValidationProject (12 demos × quatro vistas = 48 sequências) e cena de validação com telha fina; 251 verificações de interacção e 26 de Studio, medianas CPU de 9 execuções e 48 imagens Maximum mais sequência completa de 69 fotogramas sob logs/human-environment-interaction-upgrade/.",
+    "tags": [
+      "Anatomia Humana",
+      "Interacção",
+      "Contacto",
+      "Preensão",
+      "Manipulação",
+      "Equilíbrio",
+      "Animação",
+      "Validação",
+      "Vulkan"
+    ],
+    "pages": 9,
+    "bytes": 3713507
+  },
+  "2026-12-28-handbook-interaction": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Manual ilustrado definitivo incluindo os capítulos de interacção humano-ambiente, contacto, preensão e manipulação, ADR-45, controlos de runtime e gráficos regenerados",
+    "summary": "Manual LaTeX definitivo actual compilado após a actualização de interacção humano-ambiente/contacto/preensão/manipulação: arquitectura, renderização, geometria, materiais, sistemas de mundo, capítulos de qualidade/testes, registo de decisões (ADR-45), controlos de runtime, contagens actualizadas da biblioteca de cenas incorporadas (35 cenas, 417 verificações de cenas), formas dinâmicas de interacção e gráficos determinísticos regenerados.",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 518,
+    "bytes": 5063326
   }
 }

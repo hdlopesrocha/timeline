@@ -2344,5 +2344,51 @@
       "Vulkan",
       "Current"
     ]
+  },
+  {
+    "id": "2026-12-28-human-environment-interaction-upgrade",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Human-Environment Interaction, Physical Contact, Grasp, Object Manipulation and Full-Body Coordination Upgrade",
+    "subtitle": "Unified contacts, generic affordances, procedural reach/torso-girdle assist and elbow-pole IK, contact-aware eight-family digit closure, pick/lift/carry/transfer/place/inspect/push/pull/drag/articulated manipulation, mass-aware balance and muscle response, environmental contacts, fixed-step runtime, Studio controls and dynamic prop bodies, 12-demo four-view validation project and Maximum-mode evidence",
+    "summary": "Human-environment interaction and contact report: preserved analytic SDF/legacy gait/anatomy/locomotion contracts and layouts; persistent CharacterInteractionProfile; unified contact regions/phases/ownership and collision filtering; analytic cylinder/capsule/rounded-box shapes and CharacterInteractionEnvironment scene parsing/raycast/support queries; central CharacterInteractionController with torso/pelvis/shoulder-girdle reach assist, 12-sample elbow-pole swivel IK, contact-aware per-digit closure across eight grasp families with thumb opposition, pick/lift/carry/transfer/place/inspect/push/pull/drag with friction/force/blocked/stop/support dynamics, articulated hinges, mass-aware trunk/brace/COM/support compensation and 24 grouped muscle activations, lean/sit/stand/kneel/hand-rest/squat/uneven carry, tool-workpiece coordination, target-conflict/unreachable fallback and collision correction; combined 120 Hz CharacterInteractionRuntime with lookahead/interpolation/pause/seek/replay; Studio 21st Human Interaction section, dynamic prop DynamicSdfBodyGpu bodies, per-object transform tracks and 26 live channels; HumanEnvironmentInteractionValidationProject (12 demos × four views = 48 sequences) with fine-tile validation scene; 251 interaction plus 26 Studio checks, 9-run CPU medians and 48 Maximum-mode stills plus a complete 69-frame sequence under logs/human-environment-interaction-upgrade/.",
+    "date": "2026-12-28T02:15:00Z",
+    "category": "Implementation",
+    "status": "Implemented & verified",
+    "pages": 9,
+    "bytes": 3713507,
+    "file": "reports/2026-12-28_human_environment_interaction_upgrade.pdf",
+    "source": "logs/human-environment-interaction-upgrade/report/human_environment_interaction_upgrade.pdf",
+    "tags": [
+      "Human Anatomy",
+      "Interaction",
+      "Contact",
+      "Grasp",
+      "Manipulation",
+      "Balance",
+      "Animation",
+      "Validation",
+      "Vulkan"
+    ]
+  },
+  {
+    "id": "2026-12-28-handbook-interaction",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Technical Handbook",
+    "subtitle": "Definitive illustrated handbook including the human-environment interaction, contact, grasp and manipulation chapters, ADR-45, runtime controls and regenerated charts",
+    "summary": "Current definitive LaTeX handbook compiled after the human-environment interaction/contact/grasp/manipulation upgrade: architecture, rendering, geometry, materials, world systems, quality/test chapters, decision register (ADR-45), runtime controls, updated built-in scene library counts (35 scenes, 417 scene checks), dynamic interaction shapes and regenerated deterministic charts.",
+    "date": "2026-12-28T02:15:00Z",
+    "category": "Handbook",
+    "status": "Current",
+    "pages": 518,
+    "bytes": 5063326,
+    "file": "reports/2026-12-28_handbook_interaction.pdf",
+    "source": "logs/handbook/main.pdf",
+    "tags": [
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Vulkan",
+      "Current"
+    ]
   }
 ]
