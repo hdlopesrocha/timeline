@@ -1613,5 +1613,36 @@
     ],
     "pages": 518,
     "bytes": 5063287
+  },
+  "2026-12-28-human-social-interaction-upgrade": {
+    "title": "Vulkan Engine — Interacção Social Humano-a-Humano e Comunicação Não Verbal",
+    "subtitle": "Modelo social unificado, runtime determinístico multi-personagem, olhar/contacto visual coordenado, postura conversacional e espaço pessoal, gestos procedurais, cumprimentos físicos com correcção de contacto, expressões faciais contínuas, tomada de vez, interacção em grupo, prioridades de eventos, variação comportamental, autoria/depuração no Studio, validação de 12 demos em quatro vistas e evidência Maximum",
+    "summary": "Relatório de interacção social humano-a-humano e comunicação não verbal: preservação dos contratos SDF analítico/marcha legada/anatomia/locomoção/interacção e layouts; CharacterSocialProfile e estilo de cumprimento persistentes; modelo social unificado (participantes, papéis, relações, intenção, atenção, estado de conversa, expressão, espaço pessoal, gestos, histórico, prioridades e 12 fases); CharacterSocialRuntime determinístico com atenção a 20 Hz, listas de vizinhos em cache, passo adaptativo de locomoção (60 Hz em movimento/30 Hz parado) e sobreposição social completa a 120 Hz; olhar/contacto visual coordenado com limites anatómicos, quebras de olhar e pestanejos assimétricos; postura conversacional, espaço pessoal e disposições de grupo; IK de gestos procedurais/articulação dos dedos com crossfade e interrupção; aperto de mão/choque de punhos/high five/mão-no-ombro/toque de apoio coordenados com correcção de penetração pós-postura; 12 estados faciais compostos por acções; tomada de vez e reacções de ouvinte; entrada/saída de grupo; prioridades de eventos e reactores limitados; variação comportamental explícita; HumanSocialInteractionValidationProject de 12 demos em quatro vistas (48 sequências) com redução de keyframes constantes/passo; 22ª secção Social Interaction no Studio com corpos SDF múltiplos empacotados, canais de participantes e visualização de depuração superior; 320 verificações sociais e 73 de Studio, medianas CPU de 9 execuções e 48 imagens Maximum mais uma sequência completa de 120 fotogramas sob logs/human-social-interaction-upgrade/.",
+    "tags": [
+      "Anatomia Humana",
+      "Interacção Social",
+      "Comunicação Não Verbal",
+      "Olhar",
+      "Gestos",
+      "Animação",
+      "Validação",
+      "Vulkan"
+    ],
+    "pages": 9,
+    "bytes": 5532023
+  },
+  "2026-12-28-handbook-social": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Manual ilustrado definitivo incluindo os capítulos de interacção social humano-a-humano e comunicação não verbal, ADR-46, controlos de runtime e gráficos regenerados",
+    "summary": "Manual LaTeX definitivo actual compilado após a actualização de interacção social humano-a-humano/comunicação não verbal: arquitectura, renderização, geometria, materiais, sistemas de mundo, capítulos de qualidade/testes, registo de decisões (ADR-46), controlos de runtime, contagens actualizadas da biblioteca de cenas incorporadas (36 cenas, 426 verificações de cenas), runtime social/controlos do Studio e gráficos determinísticos regenerados.",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 523,
+    "bytes": 5075159
   }
 }

@@ -2390,5 +2390,50 @@
       "Vulkan",
       "Current"
     ]
+  },
+  {
+    "id": "2026-12-28-human-social-interaction-upgrade",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Human-to-Human Social Interaction and Nonverbal Communication Upgrade",
+    "subtitle": "Unified social model, deterministic multi-character runtime, coordinated gaze/eye contact, conversational posture and personal space, procedural gestures, physical greetings with contact correction, continuous facial expressions, turn-taking, group interaction, event priorities, behavioural variation, Studio authoring/debug visualization, 12-demo four-view validation and Maximum-mode evidence",
+    "summary": "Human-to-human social interaction and nonverbal communication report: preserved analytic SDF/legacy gait/anatomy/locomotion/interaction contracts and layouts; persistent CharacterSocialProfile and greeting style; unified social model (participants, roles, relationships, intent, attention, conversation state, expression, personal space, gestures, history, priorities and 12 phases); deterministic CharacterSocialRuntime with 20 Hz attention, cached neighbor lists, adaptive locomotion stepping (60 Hz moving/30 Hz stationary) and full 120 Hz social overlay; coordinated gaze/eye contact with anatomical limits, gaze breaks and asymmetric blinks; conversational posture, personal space and group arrangements; procedural gesture IK/finger articulation with crossfade and interruption; coordinated handshake/fist bump/high five/hand-to-shoulder/supportive touch with post-pose penetration correction; 12 action-composed facial states; conversation turn-taking and listener reactions; group joining/leaving; event priorities and limited reactors; explicit behavioural variation; 12-demo four-view HumanSocialInteractionValidationProject (48 sequences) with constant/step keyframe reduction; Studio 22nd Social Interaction section with multi-character packed SDF bodies, participant channels and top-down debug visualization; 320 social plus 73 Studio checks, 9-run CPU medians and 48 Maximum-mode stills plus a complete 120-frame sequence under logs/human-social-interaction-upgrade/.",
+    "date": "2026-12-28T06:00:00Z",
+    "category": "Implementation",
+    "status": "Implemented & verified",
+    "pages": 9,
+    "bytes": 5532023,
+    "file": "reports/2026-12-28_human_social_interaction_upgrade.pdf",
+    "source": "logs/human-social-interaction-upgrade/report/human_social_interaction_upgrade.pdf",
+    "tags": [
+      "Human Anatomy",
+      "Social Interaction",
+      "Nonverbal Communication",
+      "Gaze",
+      "Gesture",
+      "Animation",
+      "Validation",
+      "Vulkan"
+    ]
+  },
+  {
+    "id": "2026-12-28-handbook-social",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Technical Handbook",
+    "subtitle": "Definitive illustrated handbook including the human-to-human social interaction and nonverbal communication chapters, ADR-46, runtime controls and regenerated charts",
+    "summary": "Current definitive LaTeX handbook compiled after the human social interaction/nonverbal communication upgrade: architecture, rendering, geometry, materials, world systems, quality/test chapters, decision register (ADR-46), runtime controls, updated built-in scene library counts (36 scenes, 426 scene checks), social runtime/Studio controls and regenerated deterministic charts.",
+    "date": "2026-12-28T06:00:00Z",
+    "category": "Handbook",
+    "status": "Current",
+    "pages": 523,
+    "bytes": 5075159,
+    "file": "reports/2026-12-28_handbook_social.pdf",
+    "source": "logs/handbook/main.pdf",
+    "tags": [
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Vulkan",
+      "Current"
+    ]
   }
 ]
