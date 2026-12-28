@@ -2674,5 +2674,59 @@
       "Vulkan",
       "Current"
     ]
+  },
+  {
+    "id": "2026-12-28-terrain-aware-linear-features",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Terrain-Aware Roads, Paths and Reusable Linear Landscape Features: Phase 4 Implementation Report",
+    "subtitle": "Deterministic variable-width Hermite curves/frames, grade/cut-fill vertical profiles, bounded A* route suitability/generation over the environmental field, conservative modified terrain grid/SDF, existing-material road painting and curved vegetation clearance over Classic fBM and Fibonacci Curves",
+    "summary": "Phase 4 terrain-aware roads, paths and linear landscape features report: prerequisite verification and existing RoadSpline/RoadDistanceFunction/PaintSignedDistanceOperation/LandBrush/TerrainColumnGrid/EnvironmentalField/VegetationDensityField audit; one-public-type-per-header module under src/world/linear with data-driven road/path types and styles, stable feature/control-point model and scene-local terrainConfiguration.linearFeatures JSON codec; variable-width Catmull-Rom/Hermite curves with arc-length sampling, robust duplicate/sharp-turn/explicit-up frames and closest-point/curvature queries; grade/cut-fill-bounded vertical profile with terrain/desired/adapted/cut-fill layers, elevation anchors, camber and signed banking; deterministic bounded A* route suitability using existing field properties with hard water/slope/grade constraints and soft slope/curvature/ridge/valley/geology/rock/moisture/elevation/corridor costs plus editable generated route features; conservative RoadModifiedTerrainSurface final TerrainColumnGrid/SDF with spatially limited dirty-feature node and slope-envelope updates; existing PaintSignedDistanceOperation + RoadPaintBrush material painting (Asphalt 13, Stone 75-77, geology/soil-aware dirt/gravel/pebble/rock indices) preserving stored SDF values; curved natural-edge vegetation clearance through existing density/tree/grass gates; Open World default-off load order/controls/route generation/seven-channel debug preview and nine-map offline fixtures for both generators; 136-check suite, regressions green (Phase 1 121, Phase 2 66, Phase 3 76, Fibonacci 322, scene documents 426, water 14, tree botanical 895, tree documents 2071, octree paint 18), zero-warning debug build, Maximum-mode Classic/Fibonacci enabled/disabled runtime runs exit 0 with zero validation errors and 3 features painted in 14.1/20.6 ms. Measured CPU (Ryzen 9 6900HX, g++ -O2): 0.007/0.924/1.035 ms curve/profile/network build, 101/114/124/103 ns frame/hit/delta/clearance queries, 0.415 ms route plan, 30.88 ms 263k-node wrapper bake with 0.70 ms incremental update (0.58% nodes, 44x), full 8.192 km Classic/Fibonacci wrapper bake 93/90 ms, 12.61 MB grid, 20-21 ns height and 36-37 ns conservative SDF queries, 8,931/1,050,625-node (0.85%) updates in 4.2/2.2 ms, network 50,513 B, peak RSS 35,484 KiB, zero new GPU resources. Excludes traffic/vehicles, AI navigation, complete networks, bridges/tunnels/railways, hydrology/erosion/landslides/planetary planning and replacement renderers/mixers; steep cross-island profiles report infeasible honestly; widget Apply still uses deferred full rebuild.",
+    "date": "2026-12-28T14:45:00Z",
+    "category": "Implementation",
+    "status": "Implemented & verified",
+    "pages": 11,
+    "bytes": 346316,
+    "file": "reports/2026-12-28_terrain_aware_linear_features.pdf",
+    "source": "logs/reports/terrain_aware_linear_features/terrain_aware_linear_features.pdf",
+    "tags": [
+      "Geology",
+      "Linear Features",
+      "Roads",
+      "Paths",
+      "Terrain Adaptation",
+      "Route Planning",
+      "SDF",
+      "Open World",
+      "Materials",
+      "Vegetation Clearance",
+      "CPU",
+      "Validation",
+      "Vulkan"
+    ]
+  },
+  {
+    "id": "2026-12-28-handbook-terrain-aware-linear-features",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Technical Handbook",
+    "subtitle": "Definitive illustrated handbook including the Phase 4 terrain-aware roads/paths linear landscape features section, TikZ figure and ADR-49, updated specs and regenerated charts",
+    "summary": "Current definitive LaTeX handbook compiled after the Phase 4 terrain-aware linear features implementation: architecture, rendering, geometry, materials, world systems and quality/test chapters, expanded Open World section covering the linear feature data model, variable-width curves/frames, vertical grade/cut-fill profiles, bounded deterministic route suitability/generation, conservative RoadModifiedTerrainSurface final grid/SDF and incremental updates, existing-material paint brush/resolver, curved vegetation clearance, Open World controls/debug preview and offline maps, added validation test row and ADR-49, updated terrain/environment/scene/vegetation specifications and regenerated deterministic source/dependency charts (536 pages).",
+    "date": "2026-12-28T14:45:00Z",
+    "category": "Handbook",
+    "status": "Current",
+    "pages": 536,
+    "bytes": 5138153,
+    "file": "reports/2026-12-28_handbook_terrain_aware_linear_features.pdf",
+    "source": "logs/handbook/main.pdf",
+    "tags": [
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Geology",
+      "Linear Features",
+      "Roads",
+      "Terrain Adaptation",
+      "Vulkan",
+      "Current"
+    ]
   }
 ]

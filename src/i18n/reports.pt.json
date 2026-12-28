@@ -1813,5 +1813,45 @@
     ],
     "pages": 533,
     "bytes": 5118407
+  },
+  "2026-12-28-terrain-aware-linear-features": {
+    "title": "Vulkan Engine — Estradas, Caminhos e Elementos Lineares de Paisagem Conscientes do Terreno: Relatório de Implementação da Fase 4",
+    "subtitle": "Curvas Hermite de largura variável e referenciais determinísticos, perfis verticais com limites de inclinação/corte-aterro, geração de rotas A* limitada sobre o campo ambiental, grelha/SDF conservadora de terreno modificado, pintura com materiais existentes e limpeza curva de vegetação sobre Classic fBM e Fibonacci Curves",
+    "summary": "Relatório das estradas, caminhos e elementos lineares conscientes do terreno da Fase 4: verificação de pré-requisitos e auditoria a RoadSpline/RoadDistanceFunction/PaintSignedDistanceOperation/LandBrush/TerrainColumnGrid/EnvironmentalField/VegetationDensityField; módulo com um tipo público por header em src/world/linear com tipos/estilos data-driven de estrada/caminho, modelo de funcionalidade/pontos de controlo com ids estáveis e codec JSON local à cena terrainConfiguration.linearFeatures; curvas Catmull-Rom/Hermite de largura variável com amostragem por comprimento de arco, referenciais estáveis para pontos duplicados/curvas acentuadas/up explícito e consultas de ponto mais próximo/curvatura; perfil vertical limitado por inclinação/corte-aterro com camadas terreno/desejado/adaptado/corte-aterro, âncoras de elevação, camber e inclinação transversal assinada; gerador de rotas A* determinístico e limitado usando apenas propriedades do campo existente, com restrições duras de água/inclinação/grau e custos suaves de inclinação/curvatura/crista-vale/geologia/rocha/humidade/elevação/corredor, devolvendo funcionalidades editáveis; RoadModifiedTerrainSurface conservadora com TerrainColumnGrid/SDF final e atualizações espacialmente limitadas de nós/envolvente de inclinação; pintura de materiais existente via PaintSignedDistanceOperation + RoadPaintBrush (Asfalto 13, Pedra 75-77, índices de terra/cascalho/calhaus/rocha adaptados à geologia/solo) preservando valores SDF guardados; limpeza curva de vegetação com bordo natural através dos caminhos existentes de densidade/árvores/erva; ordem de carregamento Open World desactivada por omissão, controlos/geração de rotas/pré-visualização de sete canais e nove mapas offline para ambos os geradores; 136 verificações dedicadas, regressões verdes (Fase 1 121, Fase 2 66, Fase 3 76, Fibonacci 322, documentos de cena 426, água 14, botânica de árvores 895, documentos de árvores 2071, pintura octree 18), build debug sem avisos e execuções Maximum Classic/Fibonacci activado/desactivado terminam com 0 e zero erros de validação, pintando 3 funcionalidades em 14,1/20,6 ms. Medições CPU (Ryzen 9 6900HX, g++ -O2): construção curva/perfil/rede 0,007/0,924/1,035 ms; consultas frame/impacto/delta/limpeza 101/114/124/103 ns; rota 0,415 ms; cozedura de invólucro sintético 263k nós 30,88 ms com atualização incremental 0,70 ms (0,58% nós, 44x); cozedura de invólucro completo 8,192 km Classic/Fibonacci 93/90 ms, grelha 12,61 MB, consultas de altura 20-21 ns e SDF conservador 36-37 ns, atualizações de 8 931/1 050 625 nós (0,85%) em 4,2/2,2 ms, rede 50 513 B, RSS máximo 35 484 KiB, zero novos recursos GPU. Exclui trânsito/veículos, navegação IA, redes completas, pontes/túneis/caminhos-de-ferro, hidrologia/erosão/deslizamentos/planeamento planetário e renderers/mixers substitutos; perfis íngremes entre ilhas reportam inviabilidade honestamente; Apply do widget continua a usar reconstrução diferida completa.",
+    "tags": [
+      "Geologia",
+      "Elementos Lineares",
+      "Estradas",
+      "Caminhos",
+      "Adaptação de Terreno",
+      "Planeamento de Rotas",
+      "SDF",
+      "Open World",
+      "Materiais",
+      "Limpeza de Vegetação",
+      "CPU",
+      "Validação",
+      "Vulkan"
+    ],
+    "pages": 11,
+    "bytes": 346316
+  },
+  "2026-12-28-handbook-terrain-aware-linear-features": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Manual ilustrado definitivo incluindo a secção, figura TikZ e ADR-49 de estradas/caminhos e elementos lineares conscientes do terreno da Fase 4, especificações actualizadas e gráficos regenerados",
+    "summary": "Manual LaTeX definitivo actual compilado após a implementação dos elementos lineares conscientes do terreno da Fase 4: arquitectura, renderização, geometria, materiais, sistemas de mundo e capítulos de qualidade/testes, secção Open World expandida cobrindo o modelo de dados linear, curvas/referenciais de largura variável, perfis verticais de inclinação/corte-aterro, geração determinística de rotas A* limitada, RoadModifiedTerrainSurface conservadora final e atualizações incrementais, pincel/material de pintura existente, limpeza curva de vegetação, controlos/pré-visualização Open World e mapas offline, nova linha de teste de validação e ADR-49, especificações de terreno/ambiente/cena/vegetação actualizadas e gráficos determinísticos de código/dependências regenerados (536 páginas).",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Geologia",
+      "Elementos Lineares",
+      "Estradas",
+      "Adaptação de Terreno",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 536,
+    "bytes": 5138153
   }
 }
