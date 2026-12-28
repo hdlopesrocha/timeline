@@ -2576,5 +2576,54 @@
       "Vulkan",
       "Current"
     ]
+  },
+  {
+    "id": "2026-12-28-vegetation-density-fields",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Geological and Environmental Vegetation Density Fields: Phase 3 Implementation Report",
+    "subtitle": "Deterministic environmental vegetation suitability and density over Classic fBM and Fibonacci Curves, data-driven profiles and coherent clustering, world-cell placement ownership, tree/grass/SDF integration, Open World controls and seven CPU debug modes",
+    "summary": "Phase 3 environmental vegetation density fields report: verified Phase 1/2 prerequisites; existing VegetationRenderer/VegetationSampler/VegetationPlacement.comp/SdfVegetationSceneBuilder/TreeImpostor/BiomeForestBuilder architecture audit; default-off scene-local VegetationDensityField driven by the shared EnvironmentalField with no second terrain sampler; eight data-driven profiles across tree/shrub/grass/ground-cover/rock layers; continuous elevation, slope, moisture, water proximity, rock exposure, soil depth/class, ridge/valley, geological class, formation and hardness suitability; coherent domain-warped multi-scale patch/clearing potential; deterministic world-cell VegetationSpatialSampler with floor ownership, density occupancy, minimum-spacing mutual exclusion and exact independent tile partition parity; Open World settings/codec, tree and grass/SDF placement integration, scene-local LOD hand-off, seven-mode CPU debug map and offline maps for both generators; 76-check suite, regressions green (Phase 1 121, Phase 2 66, Fibonacci 322, documents 426, water 14), zero-warning debug build, Maximum-mode Classic enabled/disabled and Fibonacci enabled runs validation-clean. Measured CPU (Ryzen 9 6900HX, g++ -O2): env sample 1.23 us, profile sample 1.60 us, grass layer max 1.93 us, spatial variation 0.27 us; 512 m pine sampler 373 points/11.04 ms; density scales 0.25/0.50/1.00 = 49/87/165 points; LOD 512/2048 m placement identical; profile 264 B, density sample 92 B, point 40 B, field 2,528 B + shared env field 1,016,080 B, RSS 5,240 KiB, zero new GPU bytes. Classic runtime thins 69,221->33,640 grass samples, SDF patches 60,000(cap)->28,164 and trees 750->353; Fibonacci enabled 34,106 grass samples/26,865 SDF patches; forest placement 2.23 s vs 1.18 s disabled after bounded 64-slot cache probe. Excludes full ecological simulation, growth/aging, erosion/rivers, new renderers/geometry, new GPU field/material parent; next phase hydraulic erosion/drainage or alternative packed GPU material integration.",
+    "date": "2026-12-28T13:06:00Z",
+    "category": "Implementation",
+    "status": "Implemented & verified",
+    "pages": 12,
+    "bytes": 386225,
+    "file": "reports/2026-12-28_vegetation_density_fields.pdf",
+    "source": "logs/reports/vegetation_density_fields/vegetation_density_fields.pdf",
+    "tags": [
+      "Geology",
+      "Vegetation Density",
+      "Profiles",
+      "Open World",
+      "Trees",
+      "Grass",
+      "SDF",
+      "CPU",
+      "Validation",
+      "Vulkan"
+    ]
+  },
+  {
+    "id": "2026-12-28-handbook-vegetation-density",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Technical Handbook",
+    "subtitle": "Definitive illustrated handbook including the Phase 3 environmental vegetation density fields section, updated specs and regenerated charts",
+    "summary": "Current definitive LaTeX handbook compiled after the Phase 3 environmental vegetation density fields implementation: architecture, rendering, geometry, materials, world systems and quality/test chapters, an expanded vegetation chapter covering data-driven profiles, continuous environmental/geological suitability, coherent multi-scale density, deterministic world-cell ownership, tree/grass/SDF integration, scene-local Open World controls/debug modes and measured results, updated terrain/environment/scene specifications and regenerated deterministic source/dependency charts (533 pages).",
+    "date": "2026-12-28T13:06:00Z",
+    "category": "Handbook",
+    "status": "Current",
+    "pages": 533,
+    "bytes": 5118407,
+    "file": "reports/2026-12-28_handbook_vegetation_density.pdf",
+    "source": "logs/handbook/main.pdf",
+    "tags": [
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Geology",
+      "Vegetation Density",
+      "Vulkan",
+      "Current"
+    ]
   }
 ]

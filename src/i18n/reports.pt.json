@@ -1743,5 +1743,40 @@
     ],
     "pages": 532,
     "bytes": 5111318
+  },
+  "2026-12-28-vegetation-density-fields": {
+    "title": "Vulkan Engine — Campos de Densidade de Vegetação Geológicos e Ambientais: Relatório de Implementação da Fase 3",
+    "subtitle": "Aptidão e densidade de vegetação ambiental determinísticas sobre Classic fBM e Fibonacci Curves, perfis data-driven e agrupamento coerente, propriedade de células mundiais, integração árvores/erva/SDF, controlos Open World e sete modos de depuração CPU",
+    "summary": "Relatório dos campos de densidade de vegetação ambiental da Fase 3: pré-requisitos das Fases 1/2 verificados; auditoria à arquitectura existente VegetationRenderer/VegetationSampler/VegetationPlacement.comp/SdfVegetationSceneBuilder/TreeImpostor/BiomeForestBuilder; VegetationDensityField opcional e desactivado por omissão, local à cena, alimentado pelo EnvironmentalField partilhado sem segundo amostrador de terreno; oito perfis data-driven para camadas árvore/arbusto/erva/cob. solo/rocha; funções contínuas de elevação, inclinação, humidade, proximidade à água, exposição rochosa, profundidade/classe de solo, crista/vale, classe geológica, formação e dureza; potencial coerente multi-escala com domain warp para manchas/clareiras; VegetationSpatialSampler determinístico de células mundiais com propriedade por floor, ocupação por densidade, exclusão mútua por espaçamento mínimo e paridade exacta de partições independentes; definições/codec Open World, integração em árvores e erva/SDF, hand-off LOD local à cena, mapa de depuração CPU de sete modos e mapas offline para ambos os geradores; 76 verificações, regressões verdes (Fase 1 121, Fase 2 66, Fibonacci 322, documentos 426, água 14), build debug sem avisos e execuções Maximum Classic activado/desactivado e Fibonacci activado sem erros de validação. Medições CPU (Ryzen 9 6900HX, g++ -O2): amostra ambiental 1,23 us, amostra de perfil 1,60 us, máximo camada erva 1,93 us, variação espacial 0,27 us; região pinheiro 512 m 373 pontos/11,04 ms; densidades 0,25/0,50/1,00 = 49/87/165 pontos; LOD 512/2048 m com colocação idêntica; perfil 264 B, amostra de densidade 92 B, ponto 40 B, campo 2 528 B + campo ambiental partilhado 1 016 080 B, RSS 5 240 KiB, zero novos bytes GPU. Runtime Classic reduz 69 221->33 640 amostras de erva, patches SDF 60 000(tecto)->28 164 e árvores 750->353; Fibonacci activado 34 106 amostras/26 865 patches SDF; colocação de floresta 2,23 s vs 1,18 s desactivada após sondagem de cache limitada a 64 slots. Exclui simulação ecológica completa, crescimento/idade, erosão/rios, novos renderers/geometria e novo campo GPU/material; próxima fase erosão hídrica/drenagem ou integração alternativa de material/campo GPU compactado.",
+    "tags": [
+      "Geologia",
+      "Densidade de Vegetação",
+      "Perfis",
+      "Open World",
+      "Árvores",
+      "Erva",
+      "SDF",
+      "CPU",
+      "Validação",
+      "Vulkan"
+    ],
+    "pages": 12,
+    "bytes": 386225
+  },
+  "2026-12-28-handbook-vegetation-density": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Manual ilustrado definitivo incluindo a secção de campos de densidade de vegetação ambiental da Fase 3, especificações actualizadas e gráficos regenerados",
+    "summary": "Manual LaTeX definitivo actual compilado após a implementação dos campos de densidade de vegetação ambiental da Fase 3: arquitectura, renderização, geometria, materiais, sistemas de mundo e capítulos de qualidade/testes, capítulo de vegetação expandido cobrindo perfis data-driven, aptidão ambiental/geológica contínua, densidade coerente multi-escala, propriedade determinística de células mundiais, integração árvores/erva/SDF, controlos/modos de depuração Open World e medições, especificações de terreno/ambiente/cenas actualizadas e gráficos determinísticos de código/dependências regenerados (533 páginas).",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Geologia",
+      "Densidade de Vegetação",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 533,
+    "bytes": 5118407
   }
 }
