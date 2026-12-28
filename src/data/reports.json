@@ -2860,5 +2860,83 @@
       "Vulkan",
       "Current"
     ]
+  },
+  {
+    "id": "2026-12-28-climate-weather-seasonal-systems",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Climate, Weather and Seasonal Landscape Systems: Phase 8 Implementation Report",
+    "subtitle": "Deterministic spatial climate, orographic precipitation/rain shadows, seasonal state, snow accumulation/melting, weather-state mapping, hydrology/vegetation/material integration and Open World controls over Classic fBM and Fibonacci Curves",
+    "summary": "Phase 8 climate/weather/seasonal landscape implementation report: repository audit of terrain/environmental/geological/hydrology/vegetation/linear/weather/material systems with documented missing Phase 6/7 dependencies at implementation time; one-public-type-per-header CPU module under src/world/climate/ with scene-local ClimateConfig JSON codec, six procedural presets, deterministic world-space ClimateField bake (terrain heights/slope/normals, 5 upwind transects for windward/rain shadow, wind exposure, height/hydrology water proximity) and O(1) no-rebake query state (temperature/latitude/season/lapse/solar, precipitation, rain shadow, humidity/moisture/wetness, wind/gust, snow probability/snowline/accumulation/melt, runoff, seasonal vegetation); nine weather states mapped onto existing WeatherSystem presets/precipitation/cloud/wind/snow overrides; continuous four-season transition; EnvironmentalField bits 25-31 + ClimateSample/attachClimateField cache invalidation with zero extra terrain height calls; optional HydrologyRunoffInput rainfall/snowmelt/soil-moisture grid modulating existing HydrologyField runoff (no duplicate hydrology/feedback); VegetationProfile/VegetationDensityField climate preferences, suitability, snow suppression and seasonal density diagnostics (existing placement/LOD/impostor unchanged); existing material mixer/LandBrush/procedural SDF/mapping/Surface Effects untouched, compact 4-vec4 climate tail in SkyUniform (1168 B, binding 6 unchanged) driving bounded Snow.glsl spatial snow modulation + expanded conservative Lipschitz/depth bounds and SolidSurface wet-material response; Open World terrainConfiguration.climate/load order/logs/controls/10-mode cached CPU debug preview; MyApp climate bridge to WeatherSystem/sky; 157-check CPU suite; fresh synthetic benchmark (16/32/64/128 m 2.12/0.63/0.15/0.05 ms, 599,508/152,532/39,636/10,836 B; sample/seasonal query ~201/215 ns; renderSettings 16.55 us; runoff grid 0.22 ms; hydrology/vegetation overhead measured; Open World 8.192 km 64 m 5.31/3.53 ms climate build, 599,508 B, deterministic; peak RSS 9,504 KiB); runtime Maximum Classic/Fibonacci enabled logs climate 96.8/39.3 ms, 16,641 cells, hydrology climate runoff input 129x129, exit 0 validation-clean; both-generator 10-map fixtures; procedural approximation limitations and next-phase recommendation. Excludes full meteorology/Navier-Stokes atmosphere, external weather APIs, planetary/ocean/tide, growth/mortality, dynamic erosion/groundwater, replacement material/hydrology/terrain renderers and high-res weather textures.",
+    "date": "2026-12-28T21:20:00Z",
+    "category": "Implementation",
+    "status": "Implemented & verified",
+    "pages": 11,
+    "bytes": 321187,
+    "file": "reports/2026-12-28_climate_weather_seasonal_systems.pdf",
+    "source": "logs/reports/climate_weather_seasonal_systems/climate_weather_seasonal_systems.pdf",
+    "tags": [
+      "Climate",
+      "Weather",
+      "Seasons",
+      "Snow",
+      "Orography",
+      "Open World",
+      "Hydrology",
+      "Vegetation",
+      "Materials",
+      "Vulkan",
+      "Validation"
+    ]
+  },
+  {
+    "id": "2026-12-28-landscape-evolution-erosion",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Geological Erosion, Sediment Transport and Landscape Evolution: Phase 6 Implementation Report",
+    "subtitle": "Deterministic world-space hydraulic incision, thermal talus/multi-scale relaxation, geological weathering/resistance, D8 sediment transport/deposition, preserved original terrain and conservative ErodedTerrainSurface SDF",
+    "summary": "Phase 6 landscape evolution/erosion report: prerequisite audit of Phases 1-5 and live fields; confirmed no pre-existing CPU water erosion solver (only static erosion proxies/material masks) and documented reusable terrain/SDF wrappers; new default-disabled one-public-type-per-header CPU module under src/world/erosion/ (ErosionConfig JSON/codec, ErosionSample POD, ErosionField, ErodedTerrainSurface); preserved original and evolved heights separately; deterministic grid sampling of terrain/environmental geology/soil/rock and existing HydrologyField D8 flow/accumulation/channels/runoff/erosion-sediment potential/lakes/wetlands; hydraulic detachment with channel downstream-profile constraint and lake/ocean protection; thermal 8-neighbour talus transfer plus optional stride-2 multi-scale pass with deterministic scratch deltas; geological weathering and resistance from existing hardness/formation/exposure/soil; sediment supply/capacity routing in stable upstream-to-downstream order, flatness/lake/wetland-deposition and explicit export/height-sediment accounting residuals; synthetic inclined plane/isolated mountain/mountain range/V-valley/river channel/closed basin/alluvial fan/steep cliff/resistance fixtures; regional bounds exact outside preservation; negative/large coordinates; evolved environmental/vegetation/linear-feature/hydrology recalculation and cache invalidation; conservative TerrainColumnGrid ErodedTerrainSurface SDF sign/magnitude/probe/containment tests; Open World terrainConfiguration.erosion load order/logs/controls/regional bounds/14-mode cached CPU debug preview and explicit recalculateHydrology/road preservation policy; MyApp/widget sync; 84-check CPU suite; fresh benchmark (synthetic 16/32/64/128 m erosion 14.73/3.61/0.94/0.25 ms, memory 1.81/0.46/0.12/0.03 MB; iteration sweep 0.660/0.734/0.889/1.232 ms; sample query 50 ns; wrapper 0.235 ms/34,144 B; Open World 8.192 km 64 m Classic erosion 61.0 ms + wrap 19.9 ms, 12,357 changed, 3.27M/2.39M m3, accounting 0; Fibonacci 25.2 ms + 16.8 ms, 13,858 changed, 6.22M/5.65M m3, error 0; peak RSS 18,388 KiB; CPU-only no GPU resources); both-generator 14-map fixtures; Maximum runtime Classic/Fibonacci enabled logs exit 0 validation-clean (Classic 12,356 changed / 4.06M/3.03M m3 / accounting 2.7e-9 / 1030 ms simulation + hydrology rebuild; Fibonacci 13,859 changed / 7.73M/7.08M m3 / 4.7e-10 / 196 ms) and Classic disabled parity. Clearly distinguishes heuristic approximations from physical simulation; documents single-grid/static strata/no fluid/particle/implicit PDE/feedback/incremental limits.",
+    "date": "2026-12-28T21:20:00Z",
+    "category": "Implementation",
+    "status": "Implemented & verified",
+    "pages": 7,
+    "bytes": 255791,
+    "file": "reports/2026-12-28_landscape_evolution_erosion.pdf",
+    "source": "logs/reports/landscape_evolution_erosion/landscape_evolution_erosion.pdf",
+    "tags": [
+      "Erosion",
+      "Landscape Evolution",
+      "Sediment Transport",
+      "Hydrology",
+      "Geology",
+      "Terrain",
+      "Open World",
+      "SDF",
+      "Vulkan",
+      "Validation"
+    ]
+  },
+  {
+    "id": "2026-12-28-handbook-climate-and-erosion",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Technical Handbook",
+    "subtitle": "Definitive illustrated handbook updated with Phase 6 landscape evolution/erosion and Phase 8 climate/weather/seasonal sections, TikZ figures, ADR-52/53, specs and regenerated charts",
+    "summary": "Current definitive LaTeX handbook compiled after Phase 6 and Phase 8 implementations: covers architecture, runtime, geometry, materials, world and quality chapters; Chapter 18 now includes Phase 6 deterministic hydraulic/thermal/weathering/sediment landscape evolution with preserved original heights and conservative ErodedTerrainSurface SDF, and Phase 8 spatial climate/weather/seasonal fields with orographic rain shadows, snow/weather-state mapping, hydrology runoff input, vegetation coupling and SkyUniform snow/wetness material reuse; Weather/Water/Vegetation chapters cross-reference both; Chapter 24 adds 84-check erosion and 157-check climate validation rows; Chapter 25 adds fresh benchmark/memory sections; decision register adds ADR-52/53; module map/figure provenance updated; deterministic charts regenerated (554 pages).",
+    "date": "2026-12-28T21:20:00Z",
+    "category": "Handbook",
+    "status": "Current",
+    "pages": 554,
+    "bytes": 5211122,
+    "file": "reports/2026-12-28_handbook_climate_and_erosion.pdf",
+    "source": "logs/handbook/main.pdf",
+    "tags": [
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Erosion",
+      "Climate",
+      "Weather",
+      "Terrain",
+      "Vulkan",
+      "Current"
+    ]
   }
 ]

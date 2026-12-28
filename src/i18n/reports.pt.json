@@ -1946,5 +1946,56 @@
       "Vulkan",
       "Actual"
     ]
+  },
+  "2026-12-28-climate-weather-seasonal-systems": {
+    "title": "Vulkan Engine — Sistemas de Clima, Meteorologia e Paisagem Sazonal: Relatório de Implementação da Fase 8",
+    "subtitle": "Clima espacial determinístico, precipitação orográfica/sombras de chuva, estados sazonais, acumulação/derretimento de neve, mapeamento de estados meteorológicos, integração com hidrologia/vegetação/materiais e controlos Open World sobre Classic fBM e Fibonacci Curves",
+    "summary": "Relatório de implementação de clima/meteorologia/paisagem sazonal da Fase 8: auditoria do terreno/campos ambientais/geológicos/hidrologia/vegetação/estradas/weather/materiais com dependências Fases 6/7 ausentes documentadas na altura da implementação; módulo CPU com um tipo público por header em src/world/climate/ com ClimateConfig/codec, seis presets, grelha ClimateField mundial determinística (alturas/inclinação/normais, 5 transectos a montante para barlavento/sombra de chuva, exposição ao vento, proximidade à água/altura/hidrologia) e consulta O(1) sem rebake (temperatura/latitude/estação/lapse/solar, precipitação, sombra de chuva, humidade/moistura/molhagem, vento/rajadas, probabilidade/linha de neve/acumulação/derretimento, runoff, vegetação sazonal); nove estados meteorológicos mapeados nos presets/precipitação/nuvosidade/vento/neve existentes; transição contínua de quatro estações; bits 25-31 do EnvironmentalField + ClimateSample/attachClimateField com invalidação de cache e zero chamadas extra de altura; HydrologyRunoffInput opcional chuva/neve/derretimento/humidade do solo a modular runoff existente (sem duplicar hidrologia/feedback); preferências climáticas/perfis de vegetação/supressão de neve/fatores sazonais no VegetationDensityField (colocação/LOD/impostores existentes inalterados); mixer materiais/LandBrush/SDF procedural/mapeamento/Surface Effects intactos, cauda climática de 4 vec4 no SkyUniform (1168 B, binding 6 inalterado) a modular neve espacial limitada em Snow.glsl + limites conservadores Lipschitz/profundidade e resposta de molhagem em SolidSurface; terrainConfiguration.climate/ordem de carregamento/logs/controlos/pré-visualização CPU de 10 modos em cache; ponte MyApp para WeatherSystem/sky; 157 verificações CPU; benchmark fresco (16/32/64/128 m 2,12/0,63/0,15/0,05 ms; 599 508/152 532/39 636/10 836 B; consulta ~201/215 ns; renderSettings 16,55 µs; runoff 0,22 ms; overhead hidrologia/vegetação medido; Open World 8,192 km 64 m 5,31/3,53 ms; RSS pico 9 504 KiB); runtime Maximum Classic/Fibonacci clima 96,8/39,3 ms, 16 641 células, runoff climático 129x129, exit 0 sem validação; mapas 10 por gerador; limitações de aproximação procedural e próxima fase. Exclui meteorologia/Navier-Stokes atmosférico, APIs externas, planetário/oceanos/marés, crescimento/mortalidade, erosão/águas subterrâneas dinâmicas, renderers substitutos e texturas meteorológicas grandes.",
+    "tags": [
+      "Clima",
+      "Meteorologia",
+      "Estações",
+      "Neve",
+      "Orografia",
+      "Open World",
+      "Hidrologia",
+      "Vegetação",
+      "Materiais",
+      "Vulkan",
+      "Validação"
+    ]
+  },
+  "2026-12-28-landscape-evolution-erosion": {
+    "title": "Vulkan Engine — Erosão Geológica, Transporte de Sedimentos e Evolução da Paisagem: Relatório de Implementação da Fase 6",
+    "subtitle": "Incisão hidráulica, tálus térmico/relaxamento multi-escala, meteorização/resistência geológica, transporte/deposição de sedimentos D8, terreno original preservado e SDF conservador ErodedTerrainSurface determinísticos em espaço mundial",
+    "summary": "Relatório de evolução da paisagem/erosão da Fase 6: auditoria de pré-requisitos das Fases 1-5; confirmado que não existia solução CPU de erosão (apenas proxies estáticos/máscaras de material) e documentados wrappers reutilizáveis terreno/SDF; novo módulo CPU desactivado por omissão com um tipo público por header em src/world/erosion/ (ErosionConfig/codec JSON, ErosionSample POD, ErosionField, ErodedTerrainSurface); alturas originais e evoluídas separadas; amostragem determinística de terreno/campos ambientais geologia/solo/rocha e HydrologyField existente D8/fluxo/acumulação/canais/runoff/potenciais/erosão/sedimento/lagos/zonas húmidas; desprendimento hidráulico com restrição de perfil a jusante e protecção lagos/oceanos; transferência térmica 8-vizinhos + passagem multi-escala stride-2 opcional com deltas scratch determinísticos; meteorização/resistência geológica a partir de dureza/formação/exposição/solo existentes; transporte de sedimentos por capacidade/ordem estável montante-jusante, deposição planície/lago/zona húmida e exportação explícita com resíduos de contabilidade altura/sedimento; fixtures planície inclinada/montanha isolada/cordilheira/vale em V/canal fluvial/bacia fechada/leque aluvial/escarpamento/resistência; limites regionais preservam exterior exacto; coordenadas negativas/grandes; recálculo explícito de ambiente/vegetação/estradas/hidrologia e invalidação de cache; testes de sinal/magnitude/probe/containment do SDF conservador TerrainColumnGrid ErodedTerrainSurface; integração Open World terrainConfiguration.erosion/ordem/logs/controlos/limites regionais/pré-visualização CPU 14 modos em cache e política explícita recalculateHydrology/estradas preservadas; sincronização MyApp/widget; 84 verificações CPU; benchmark fresco (sintético 16/32/64/128 m erosão 14,73/3,61/0,94/0,25 ms, memória 1,81/0,46/0,12/0,03 MB; iterações 0,660/0,734/0,889/1,232 ms; consulta 50 ns; wrapper 0,235 ms/34 144 B; Open World 8,192 km 64 m Classic erosão 61,0 ms + wrap 19,9 ms, 12 357 alteradas, 3,27M/2,39M m3, erro 0; Fibonacci 25,2 ms + 16,8 ms, 13 858 alteradas, 6,22M/5,65M m3, erro 0; RSS pico 18 388 KiB; apenas CPU sem recursos GPU); mapas 14 por gerador; runtime Maximum Classic/Fibonacci activado exit 0 sem validação (Classic 12 356 alteradas / 4,06M/3,03M m3 / erro 2,7e-9 / 1030 ms + hidrologia; Fibonacci 13 859 / 7,73M/7,08M m3 / 4,7e-10 / 196 ms) e paridade Classic desactivado. Distingue claramente aproximações heurísticas de simulação física; documenta grelha única/estratos estáticos/sem fluidos/partículas/EDP implícita/feedback/incremental.",
+    "tags": [
+      "Erosão",
+      "Evolução da Paisagem",
+      "Transporte de Sedimentos",
+      "Hidrologia",
+      "Geologia",
+      "Terreno",
+      "Open World",
+      "SDF",
+      "Vulkan",
+      "Validação"
+    ]
+  },
+  "2026-12-28-handbook-climate-and-erosion": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Manual ilustrado definitivo actualizado com secções, figuras TikZ e ADR-52/53 de evolução da paisagem/erosão da Fase 6 e clima/meteorologia/estações da Fase 8, especificações e gráficos regenerados",
+    "summary": "Manual LaTeX definitivo actual compilado após as implementações das Fases 6 e 8: arquitectura, runtime, geometria, materiais, mundo e qualidade; Capítulo 18 inclui evolução da paisagem determinística hidráulica/térmica/meteorização/sedimentos da Fase 6 com alturas originais preservadas e SDF conservador ErodedTerrainSurface, e campos espaciais de clima/meteorologia/estações da Fase 8 com orografia/sombras de chuva, neve/estados meteorológicos, runoff de hidrologia, acoplamento de vegetação e reutilização de neve/molhagem SkyUniform; capítulos Meteorologia/Água/Vegetação referenciam ambos; Capítulo 24 adiciona linhas de validação 84 erosão e 157 clima; Capítulo 25 adiciona secções frescas de benchmark/memória; registo de decisões adiciona ADR-52/53; mapa de módulos/proveniência de figuras actualizados; gráficos determinísticos regenerados (554 páginas).",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Erosão",
+      "Clima",
+      "Meteorologia",
+      "Terreno",
+      "Vulkan",
+      "Actual"
+    ]
   }
 }
