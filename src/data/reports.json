@@ -2528,5 +2528,53 @@
       "Vulkan",
       "Current"
     ]
+  },
+  {
+    "id": "2026-12-28-geological-terrain-formation",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Geological Terrain Formation and Multi-Scale Refinement: Phase 2 Implementation Report",
+    "subtitle": "Four-band deterministic geological formation over Classic fBM and Fibonacci Curves, bounded bake-time 2D horizontal warp, strata terraces/cliffs, shared Phase 1 environmental-field metadata, conservative final TerrainColumnGrid SDF, Open World controls and CPU debug maps",
+    "summary": "Phase 2 geological terrain formation and multi-scale refinement report: verified Phase 1 prerequisites; optional default-off GeologicalFormation with four ordered wavelength bands (regional uplift/basin/mountain systems, major ridges/valleys/escarpments, medium detail + analytic strata terraces/hardness, bounded fine rock fractures/channels); safely clipped bi-Lipschitz bake-time 2D horizontal warp (measured Jacobian < 0.35); GeologicalTerrainSurface wrapping either unchanged generator, baking one final TerrainColumnGrid with recomputed conservative slope/SDF; bit-exact disabled forwarding and zero wrapper/grid allocation; shared Phase 1 EnvironmentalField metadata via five new selective property bits (formation class, structure influences, layer id, geological orientation, refinement band); Open World formation controls plus cached CPU debug-map preview and offline PPM/PNG maps for both generators and refinement levels 1..4; 66-check suite, all 16 affected regression suites green (including 121 Phase1 and 322 Fibonacci checks), Classic/Fibonacci/disabled Maximum-mode runtime validation clean. Measured CPU (Ryzen 9 6900HX, g++ -O2): base construction 572.26 ms Classic / 149.41 ms Fibonacci; refinement-4 wrapper construction 34.84/35.21 ms; baked height 14.38/14.24 ns vs original 13.19/13.21 ns; SDF 34.93/34.86 ns; refinement 1..4 construction 20.79/27.26/32.30/34.84 ms Classic and 20.37/27.76/33.10/35.21 ms Fibonacci; final grid 2,105,432 B, wrapper+formation 2,105,896 B, formation object 200 B, sample 108 B, RSS 12.83 MiB. Explicitly excludes full erosion/drainage/river simulation, runtime 3D warping, new material mixers and GPU field upload; next phase material/GPU field integration.",
+    "date": "2026-12-28T11:45:00Z",
+    "category": "Implementation",
+    "status": "Implemented & verified",
+    "pages": 14,
+    "bytes": 409214,
+    "file": "reports/2026-12-28_geological_terrain_formation.pdf",
+    "source": "logs/reports/geological_terrain_formation/geological_terrain_formation.pdf",
+    "tags": [
+      "Geology",
+      "Terrain Formation",
+      "Multi-Scale Refinement",
+      "Strata",
+      "Open World",
+      "CPU",
+      "SDF",
+      "Validation",
+      "Vulkan"
+    ]
+  },
+  {
+    "id": "2026-12-28-handbook-geological-formation",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Technical Handbook",
+    "subtitle": "Definitive illustrated handbook including the Phase 2 geological terrain formation and multi-scale refinement section, figure and ADR-48, updated specs and regenerated charts",
+    "summary": "Current definitive LaTeX handbook compiled after the Phase 2 geological terrain formation implementation: architecture, rendering, geometry, materials, world systems, quality/test chapters, expanded Open World section covering four-band geological formation, final conservative TerrainColumnGrid/SDF wrapper, horizontal warp safety, strata terraces, Phase 1 metadata integration, Open World controls/debug maps and measured CPU results, a new TikZ figure, ADR-48, updated specification/README indexes and regenerated deterministic source/dependency charts (532 pages).",
+    "date": "2026-12-28T11:45:00Z",
+    "category": "Handbook",
+    "status": "Current",
+    "pages": 532,
+    "bytes": 5111318,
+    "file": "reports/2026-12-28_handbook_geological_formation.pdf",
+    "source": "logs/handbook/main.pdf",
+    "tags": [
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Geology",
+      "Terrain Formation",
+      "Vulkan",
+      "Current"
+    ]
   }
 ]

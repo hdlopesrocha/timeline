@@ -1709,5 +1709,39 @@
     ],
     "pages": 530,
     "bytes": 5099864
+  },
+  "2026-12-28-geological-terrain-formation": {
+    "title": "Vulkan Engine — Formação Geológica do Terreno e Refinamento Multi-Escala: Relatório de Implementação da Fase 2",
+    "subtitle": "Formação geológica determinística em quatro bandas sobre Classic fBM e Fibonacci Curves, deformação horizontal 2D limitada em tempo de bake, terraços/cliffas estratificados, metadados partilhados do campo ambiental da Fase 1, SDF conservador final em TerrainColumnGrid, controlos Open World e mapas de depuração CPU",
+    "summary": "Relatório da formação geológica do terreno e refinamento multi-escala da Fase 2: pré-requisitos da Fase 1 verificados; GeologicalFormation opcional e desactivado por omissão com quatro bandas de comprimento de onda ordenadas (uplift/bacias/sistemas montanhosos regionais, cristas/vales/escarpas maiores, detalhe médio + terraços estratificados analíticos/dureza, fracturas/canais finos limitados); deformação horizontal 2D bi-Lipschitz limitada em tempo de bake (Jacobiano medido < 0,35); GeologicalTerrainSurface envolvendo qualquer gerador inalterado, cozendo um TerrainColumnGrid final com inclinação/SDF conservador recalculado; encaminhamento desactivado bit-exacto e zero alocação de wrapper/grelha; metadados partilhados no EnvironmentalField da Fase 1 através de cinco novos bits selectivos (classe de formação, influências estruturais, id de camada, orientação geológica, banda de refinamento); controlos de formação Open World, pré-visualização CPU em cache e mapas PPM/PNG offline para ambos os geradores e níveis de refinamento 1..4; 66 verificações, todas as 16 suites de regressão afectadas verdes (incluindo 121 da Fase 1 e 322 Fibonacci), validação Maximum sem erros em Classic/Fibonacci/desactivado. Medições CPU (Ryzen 9 6900HX, g++ -O2): construção base 572,26 ms Classic / 149,41 ms Fibonacci; construção wrapper refinamento 4 34,84/35,21 ms; altura cozida 14,38/14,24 ns vs original 13,19/13,21 ns; SDF 34,93/34,86 ns; construção refinamento 1..4 20,79/27,26/32,30/34,84 ms Classic e 20,37/27,76/33,10/35,21 ms Fibonacci; grelha final 2 105 432 B, wrapper+formação 2 105 896 B, objecto de formação 200 B, amostra 108 B, RSS 12,83 MiB. Exclui explicitamente erosão/drenagem/rios completos, deformação 3D em runtime, novos mixers de material e upload de campo GPU; próxima fase integração de material/campo GPU.",
+    "tags": [
+      "Geologia",
+      "Formação de Terreno",
+      "Refinamento Multi-Escala",
+      "Estratos",
+      "Open World",
+      "CPU",
+      "SDF",
+      "Validação",
+      "Vulkan"
+    ],
+    "pages": 14,
+    "bytes": 409214
+  },
+  "2026-12-28-handbook-geological-formation": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Manual ilustrado definitivo incluindo a secção, figura e ADR-48 da formação geológica do terreno e refinamento multi-escala da Fase 2, especificações actualizadas e gráficos regenerados",
+    "summary": "Manual LaTeX definitivo actual compilado após a implementação da formação geológica do terreno da Fase 2: arquitectura, renderização, geometria, materiais, sistemas de mundo, capítulos de qualidade/testes, secção expandida de Open World sobre formação geológica em quatro bandas, wrapper TerrainColumnGrid/SDF conservador final, segurança da deformação horizontal, terraços estratificados, integração de metadados da Fase 1, controlos/mapas de depuração Open World e medições CPU, nova figura TikZ, ADR-48, índices de especificações/README actualizados e gráficos determinísticos de código/dependências regenerados (532 páginas).",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Geologia",
+      "Formação de Terreno",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 532,
+    "bytes": 5111318
   }
 }

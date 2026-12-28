@@ -18,7 +18,7 @@ handbook edition and research paper produced across the projects in `~`.
 
 | Project | Reports | Sources |
 | --- | --- | --- |
-| Vulkan Engine | 44 | `vulkan-engine/logs/**`, `vulkan-engine/docs/**`, Animation Studio worktree, `Documents/octree_pt.pdf` |
+| Vulkan Engine | 46 | `vulkan-engine/logs/**`, `vulkan-engine/docs/**`, Animation Studio worktree, `Documents/octree_pt.pdf` |
 | Road Copilot | 21 | `road-copilot/docs/*.pdf` |
 | Neural SDF | 14 | `neural-sdf/build/tex/*.pdf`, `neural-sdf/docs/neural_sdf_earth_intelligence_report.pdf` |
 | Terrain SDF Learning | 7 | `Desktop/terrain-sdf-learning-reports/*.pdf` (early project editions + complete collection) |
