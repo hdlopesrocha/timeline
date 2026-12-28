@@ -2805,5 +2805,60 @@
       "Android",
       "Testing"
     ]
+  },
+  {
+    "id": "2026-12-28-terrain-aware-hydrology",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Terrain-Aware Hydrology: Watersheds, Drainage, Rivers, Lakes and Wetlands: Phase 5 Implementation Report",
+    "subtitle": "Deterministic terrain-derived priority-flood/D8-MFD flow and accumulation, stable watershed/drainage ids, continuous river networks and widths, explicit depression lakes/shorelines/static surfaces, wetlands/moisture/flood/erosion fields, road and vegetation integration and existing-water paint/prism reuse over Classic fBM and Fibonacci Curves",
+    "summary": "Phase 5 terrain-aware hydrology report: prerequisite verification and existing terrain/SDF/EnvironmentalField/GeologicalFormation/LinearFeatureNetwork/VegetationDensityField/water architecture audit; one-public-type-per-header CPU module under src/world/hydrology with config/codec, priority-flood PreserveBasins/FillOnly/RawSinks routing, D8/MFD accumulation, stable SplitMix64 watershed/lake/segment ids, channel initiation/Strahler/variable widths/confluence widening, Catmull-Rom monotone river centerlines with reciprocal links, explicit lakes with shoreline/water surface/bed volume and closed detection, Dijkstra water distance/proximity and continuous moisture/wetland/flood/drainage/erosion influence fields; EnvironmentalField bits 17-24 and HydrologySample/available with attach/cache invalidation and zero extra height queries; road route wetland/flood/proximity/channel soft weights, crossing/flood/wetland diagnostics and vegetation riparian boost/channel/open-water suppression; existing-water reuse via PaintSignedDistanceOperation + RiverPaintBrush for rivers and SimpleBrush(1) + AddSignedDistanceOperation for transparent lake prisms (no new renderer/shader/material/GPU resource); Open World default-off load order, controls, 13-channel CPU debug preview/readout/trace, both-generator 3,977 px-class offline maps, 135+15 checks, regressions green, zero-warning debug build and Maximum Classic/Fibonacci enabled/disabled runtime runs exit 0 validation-clean with 99/91 painted river ribbons and 2/17 lake prisms; active-material displacement gating fix (not SDF compression) removes missing-land raymarch holes in Maximum captures. Measured CPU (Ryzen 9 6900HX, g++ -O2): synthetic resolution sweep 16/32/64 m 5.50/1.43/0.37 ms and 1.61/0.42/0.11 MB, watersheds 512/256/128, channels 100/46/25, segments 8/7/4, lakes 3 each; bowl preserve/MFD/fill/raw 1.32/1.49/1.27/1.27 ms; local rebuild 1.45 ms; sample/route/trace 49/1,010/66 ns; Open World 8.192 km 32 m 66,049 cells 160.8 ms Classic / 100.0 ms Fibonacci (60.0/22.9 ms at 64 m), 6.52/6.53 MB, 1,780/1,495 channels, 250/227 segments, 2/17 lakes, 59.6/50.3 km river, deterministic; runtime integrated hydrology 6.44/0.59 s, river paint 1.71/1.91 s, lake stamp 0.16/1.83 s; peak benchmark RSS 29,420 KiB, zero new GPU resources. Excludes fluid/Navier-Stokes, groundwater, climate/seasonal simulation, hydraulic erosion/sediment transport, dynamic flood, tides/planetary models, engineering bridges/culverts and replacement terrain/octree/water/vegetation renderers; no partial hydrology rebuild yet.",
+    "date": "2026-12-28T18:50:00Z",
+    "category": "Implementation",
+    "status": "Implemented & verified",
+    "pages": 12,
+    "bytes": 311271,
+    "file": "reports/2026-12-28_terrain_aware_hydrology.pdf",
+    "source": "logs/reports/terrain_aware_hydrology/terrain_aware_hydrology.pdf",
+    "tags": [
+      "Hydrology",
+      "Watersheds",
+      "Drainage",
+      "Flow Routing",
+      "Rivers",
+      "Lakes",
+      "Wetlands",
+      "Geology",
+      "Open World",
+      "Water Rendering",
+      "Vegetation",
+      "Roads",
+      "CPU",
+      "Validation",
+      "Vulkan"
+    ]
+  },
+  {
+    "id": "2026-12-28-handbook-terrain-aware-hydrology",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Technical Handbook",
+    "subtitle": "Definitive illustrated handbook including the Phase 5 terrain-aware hydrology section, TikZ figure and ADR-50/ADR-51, updated specs and regenerated charts",
+    "summary": "Current definitive LaTeX handbook compiled after the Phase 5 terrain-aware hydrology implementation: architecture, rendering, geometry, materials, world and quality/test chapters; expanded Open World section covering deterministic priority-flood/D8-MFD hydrology, watershed/drainage ids, river network/widths, lakes/wetlands/wetness fields, EnvironmentalField/road/vegetation integration, existing-water PaintSignedDistanceOperation/RiverPaintBrush and transparent-prism reuse, Open World controls/13 debug modes and offline maps, active-material displacement gating fix for Maximum land captures (not SDF compression), added validation test rows and ADR-50/ADR-51, updated terrain/environment/water/vegetation specifications and regenerated deterministic charts (544 pages).",
+    "date": "2026-12-28T18:50:00Z",
+    "category": "Handbook",
+    "status": "Current",
+    "pages": 544,
+    "bytes": 5166436,
+    "file": "reports/2026-12-28_handbook_terrain_aware_hydrology.pdf",
+    "source": "logs/handbook/main.pdf",
+    "tags": [
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Hydrology",
+      "Terrain",
+      "Water",
+      "Vulkan",
+      "Current"
+    ]
   }
 ]

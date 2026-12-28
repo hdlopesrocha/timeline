@@ -1909,5 +1909,42 @@
     ],
     "pages": 10,
     "bytes": 282620
+  },
+  "2026-12-28-terrain-aware-hydrology": {
+    "title": "Vulkan Engine — Hidrologia Consciente do Terreno: Bacias Hidrográficas, Drenagem, Rios, Lagos e Zonas Húmidas: Relatório de Implementação da Fase 5",
+    "subtitle": "Fluxo e acumulação determinísticos de terreno com priority-flood/D8-MFD, ids estáveis de bacias/drenagem, redes contínuas de rios e larguras, lagos explícitos de depressão com linhas de costa/superfícies estáticas, campos de zonas húmidas/humidade/inundação/erosão, integração com estradas e vegetação e reutilização da água existente sobre Classic fBM e Fibonacci Curves",
+    "summary": "Relatório da hidrologia consciente do terreno da Fase 5: verificação de pré-requisitos e auditoria à arquitectura existente de terreno/SDF/EnvironmentalField/GeologicalFormation/LinearFeatureNetwork/VegetationDensityField/água; módulo CPU com um tipo público por header em src/world/hydrology com configuração/codec, encaminhamento priority-flood PreserveBasins/FillOnly/RawSinks, acumulação D8/MFD, ids estáveis SplitMix64 de bacias/lagos/segmentos, iniciação de canais/ordem Strahler/larguras variáveis/alargamento em confluências, linhas centrais de rios Catmull-Rom monótonas com ligações recíprocas, lagos explícitos com linha de costa/superfície de água/leito/volume e detecção de bacia fechada, distância/proximidade à água por Dijkstra e campos contínuos de humidade/zonas húmidas/inundação/densidade de drenagem/erosão; bits 17-24 do EnvironmentalField e HydrologySample/disponibilidade com attach/invalidação de cache e zero chamadas extra de altura; pesos suaves de zonas húmidas/inundação/proximidade/canais nas rotas, diagnósticos de travessias/zonas húmidas e reforço ribeirinho/supressão de canais/água aberta na vegetação; reutilização da água existente via PaintSignedDistanceOperation + RiverPaintBrush para rios e SimpleBrush(1) + AddSignedDistanceOperation para prismas transparentes de lagos (sem novo renderer/shader/material/recurso GPU); ordem de carregamento Open World desactivada por omissão, controlos, pré-visualização CPU de 13 canais/leitura/traço, mapas offline para ambos os geradores, 135+15 verificações, regressões verdes, build debug sem avisos e execuções Maximum Classic/Fibonacci activado/desactivado terminam com 0 e zero erros de validação com 99/91 fitas de rio pintadas e 2/17 prismas de lago; correcção de activação de deslocamento por materiais activos (não compressão SDF) elimina buracos de terreno em capturas Maximum. Medições CPU (Ryzen 9 6900HX, g++ -O2): varrimento sintético 16/32/64 m 5,50/1,43/0,37 ms e 1,61/0,42/0,11 MB; bacia preserve/MFD/fill/raw 1,32/1,49/1,27/1,27 ms; reconstrução local 1,45 ms; amostra/rota/traço 49/1 010/66 ns; Open World 8,192 km 32 m 66 049 células 160,8 ms Classic / 100,0 ms Fibonacci (60,0/22,9 ms a 64 m), 6,52/6,53 MB, 1 780/1 495 canais, 250/227 segmentos, 2/17 lagos, 59,6/50,3 km rio; runtime hidrologia integrada 6,44/0,59 s, pintura de rios 1,71/1,91 s, carimbo de lagos 0,16/1,83 s; RSS máximo do benchmark 29 420 KiB, zero novos recursos GPU. Exclui fluidos/Navier-Stokes, águas subterrâneas, simulação climática/sazonal, erosão hidráulica/transporte de sedimentos, inundação dinâmica, marés/modelos planetários, engenharia de pontes/culverts e substitutos de terreno/octree/água/vegetação; ainda sem reconstrução parcial da hidrologia.",
+    "tags": [
+      "Hidrologia",
+      "Bacias Hidrográficas",
+      "Drenagem",
+      "Encaminhamento de Fluxo",
+      "Rios",
+      "Lagos",
+      "Zonas Húmidas",
+      "Geologia",
+      "Open World",
+      "Renderização de Água",
+      "Vegetação",
+      "Estradas",
+      "CPU",
+      "Validação",
+      "Vulkan"
+    ]
+  },
+  "2026-12-28-handbook-terrain-aware-hydrology": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Manual ilustrado definitivo incluindo a secção, figura TikZ e ADR-50/ADR-51 de hidrologia consciente do terreno da Fase 5, especificações actualizadas e gráficos regenerados",
+    "summary": "Manual LaTeX definitivo actual compilado após a implementação da hidrologia consciente do terreno da Fase 5: arquitectura, renderização, geometria, materiais, sistemas de mundo e capítulos de qualidade/testes; secção Open World expandida cobrindo hidrologia determinística priority-flood/D8-MFD, ids de bacias/drenagem, rede de rios/larguras, lagos/zonas húmidas/campos de humidade, integração EnvironmentalField/estradas/vegetação, reutilização de água existente PaintSignedDistanceOperation/RiverPaintBrush e prismas transparentes, controlos Open World/13 modos de depuração e mapas offline, correcção de activação de deslocamento por materiais activos para capturas Maximum (não compressão SDF), novas linhas de teste de validação e ADR-50/ADR-51, especificações de terreno/ambiente/água/vegetação actualizadas e gráficos determinísticos regenerados (544 páginas).",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Hidrologia",
+      "Terreno",
+      "Água",
+      "Vulkan",
+      "Actual"
+    ]
   }
 }
