@@ -2756,5 +2756,54 @@
       "Implementation",
       "Current"
     ]
+  },
+  {
+    "id": "2026-12-28-pdf-reader-spatial-architecture",
+    "project": "PDF Reader",
+    "title": "Native Android PDF Reader — Spatial Architecture Report",
+    "subtitle": "ARCore, camera-less immersive reading, 6-DoF navigation and rotational 360° navigation",
+    "summary": "Pre-implementation spatial architecture assessment for the existing offline-first Android PDF Reader: repository audit, proposed feature:spatial module, ARCore session/world tracking and lifecycle, honest 3-DoF vs ARCore 6-DoF vs software locomotion capability model, sensor fusion, GLES2 page rendering with lazy bounded cache, six-degree-of-freedom and spatial layout mathematics, relative-yaw circular 360° navigation with wrap/discontinuity/drift rules, persistence, phases, testing strategy and verification boundaries.",
+    "date": "2026-12-28T17:10:00Z",
+    "category": "Specification",
+    "status": "Baseline",
+    "pages": 13,
+    "bytes": 321796,
+    "file": "reports/2026-12-28_pdf_reader_spatial_architecture.pdf",
+    "source": "readme/docs/android_pdf_reader_spatial_architecture.pdf",
+    "tags": [
+      "Architecture",
+      "Spatial",
+      "ARCore",
+      "AR",
+      "VR",
+      "6DoF",
+      "Kotlin",
+      "Android"
+    ]
+  },
+  {
+    "id": "2026-12-28-pdf-reader-spatial-implementation",
+    "project": "PDF Reader",
+    "title": "Native Android PDF Reader — Spatial Implementation Report",
+    "subtitle": "AR, camera-less immersive reading, 6-DoF navigation, rotational 360° navigation and verification boundary",
+    "summary": "Spatial implementation report for the 19-module PDF Reader: preserved standard reader, feature:spatial module, ARCore optional integration and session/anchor/plane pipeline, camera-less 3-DoF orientation tracker with sensor fusion and labelled software locomotion, GLES2 renderer and byte-bounded page cache, spatial layouts and world-locked/reader-facing pages, rotational 360° navigator, full integration of search/OCR/annotations/bookmarks/TTS, spatial menu and persistence; 106 JVM unit tests (32 new spatial) pass, signed release v1.1.0 built and verified, while ARCore/6-DoF/headset/UI runtime behaviour is explicitly hardware-unverified because no emulator, device or headset was available.",
+    "date": "2026-12-28T17:25:00Z",
+    "category": "Implementation",
+    "status": "Implemented · JVM tested · hardware-unverified",
+    "pages": 10,
+    "bytes": 282620,
+    "file": "reports/2026-12-28_pdf_reader_spatial_implementation.pdf",
+    "source": "readme/docs/android_pdf_reader_spatial_implementation.pdf",
+    "tags": [
+      "Implementation",
+      "Spatial",
+      "ARCore",
+      "AR",
+      "VR",
+      "6DoF",
+      "360°",
+      "Android",
+      "Testing"
+    ]
   }
 ]

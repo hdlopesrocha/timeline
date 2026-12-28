@@ -1874,5 +1874,40 @@
     ],
     "pages": 11,
     "bytes": 286765
+  },
+  "2026-12-28-pdf-reader-spatial-architecture": {
+    "title": "Leitor de PDF para Android Nativo — Relatório de Arquitectura Espacial",
+    "subtitle": "ARCore, leitura imersiva sem câmara, navegação 6DoF e navegação rotacional 360°",
+    "summary": "Avaliação arquitectural espacial anterior à implementação do leitor de PDF offline-first existente: auditoria do repositório, módulo feature:spatial proposto, sessão/rastreio mundial/ciclo de vida ARCore, modelo honesto de capacidades 3DoF vs 6DoF ARCore vs locomoção por software, fusão sensorial, renderização GLES2 com cache preguiçosa limitada, matemática de seis graus de liberdade e disposição espacial, navegação circular 360° por guinada relativa com regras de envolvimento/descontinuidade/deriva, persistência, fases, estratégia de testes e fronteiras de verificação.",
+    "tags": [
+      "Arquitectura",
+      "Espacial",
+      "ARCore",
+      "RA",
+      "RV",
+      "6DoF",
+      "Kotlin",
+      "Android"
+    ],
+    "pages": 13,
+    "bytes": 321796
+  },
+  "2026-12-28-pdf-reader-spatial-implementation": {
+    "title": "Leitor de PDF para Android Nativo — Relatório de Implementação Espacial",
+    "subtitle": "RA, leitura imersiva sem câmara, navegação 6DoF, navegação rotacional 360° e fronteira de verificação",
+    "summary": "Relatório de implementação espacial do PDF Reader de 19 módulos: leitor padrão preservado, módulo feature:spatial, integração opcional ARCore e pipeline de sessão/âncoras/planos, rastreador de orientação 3DoF sem câmara com fusão sensorial e locomoção por software claramente identificada, renderizador GLES2 e cache de páginas limitada em bytes, disposições espaciais e páginas fixas ao mundo/orientadas ao leitor, navegador rotacional 360°, integração completa de pesquisa/OCR/anotações/marcadores/TTS, menu espacial e persistência; 106 testes unitários JVM (32 novos espaciais) passam, versão assinada v1.1.0 compilada e verificada, enquanto o comportamento em execução de ARCore/6DoF/auscultadores/UI permanece explicitamente não verificado em hardware por não existir emulador, dispositivo ou auscultador disponível.",
+    "tags": [
+      "Implementação",
+      "Espacial",
+      "ARCore",
+      "RA",
+      "RV",
+      "6DoF",
+      "360°",
+      "Android",
+      "Testes"
+    ],
+    "pages": 10,
+    "bytes": 282620
   }
 }

@@ -22,7 +22,7 @@ handbook edition, magazine and research paper produced across the projects in `~
 | Road Copilot | 21 | `road-copilot/docs/*.pdf` |
 | Neural SDF | 14 | `neural-sdf/build/tex/*.pdf`, `neural-sdf/docs/neural_sdf_earth_intelligence_report.pdf` |
 | Terrain SDF Learning | 7 | `Desktop/terrain-sdf-learning-reports/*.pdf` (early project editions + complete collection) |
-| PDF Reader | 3 | `readme/docs/*.pdf` |
+| PDF Reader | 5 | `readme/docs/*.pdf` |
 | Infinity Edge | 3 | `infinity-edge-web/docs/*.pdf` |
 | SDF Compression | 23 | `sdf-compression/docs/report/technical_report.pdf` (2026-12-22 188 pp edition + 2026-12-27 213 pp update) and 21 individual report PDFs under `sdf-compression/docs/report/` and `sdf-compression/docs/` |
 | Soccer 3D | 1 | `soccer-3d/specs.fr.pdf` |
