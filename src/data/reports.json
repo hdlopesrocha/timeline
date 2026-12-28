@@ -2480,5 +2480,53 @@
       "Vulkan",
       "Current"
     ]
+  },
+  {
+    "id": "2026-12-28-geological-environmental-fields-implementation",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Geological and Environmental Field Core: Phase 1 Implementation Report",
+    "subtitle": "Scene-local CPU environmental field, selective property masks, terrain-derived geometry, analytic strata/lithology, deterministic geology/soil/exposure/static-moisture heuristics, optional exact-point cache and region invalidation, Open World integration, diagnostics, tests and measured CPU benchmark",
+    "summary": "Phase 1 geological and environmental field core report: scene-local immutable CPU EnvironmentalField wrapping the selected Classic fBM or Fibonacci Curves HeightFunction and water level without changing terrain, SDF or rendering; EnvironmentProperty bitmask queries with explicit units and dependency stencils (0/1/5/9 height calls); central-difference slope/normal/aspect/curvature/ridge-valley; analytic bedding strata and SplitMix64 lithology/hardness; deterministic geological and soil classes, rock exposure and static-moisture heuristics with semantic material keys; optional open-addressed exact-point cache (disabled by default) with clear/region invalidation, concurrency and memory accounting; Open World settings/codec/builder/widget readout integration; CPU diagnostic maps, 121-check tests, 15 regression suites and measured benchmark (65,536-point Classic all-properties 21.12 ms / 322.20 ns/sample, Fibonacci 20.65 ms / 315.08 ns/sample, cache hit 30.98–31.13 ns/query with 14.65–15.67x speedup, 216 B direct vs 688,344 B cached field); CPU/GPU boundary, limitations and Phase 2+ roadmap.",
+    "date": "2026-12-28T10:18:00Z",
+    "category": "Implementation",
+    "status": "Implemented & verified",
+    "pages": 16,
+    "bytes": 402188,
+    "file": "reports/2026-12-28_geological_environmental_fields_implementation.pdf",
+    "source": "logs/reports/geological_environmental_fields_implementation/geological_environmental_fields_implementation.pdf",
+    "tags": [
+      "Geology",
+      "Environment",
+      "Terrain",
+      "CPU",
+      "Open World",
+      "Classification",
+      "Cache",
+      "Validation",
+      "Vulkan"
+    ]
+  },
+  {
+    "id": "2026-12-28-handbook-environmental-fields",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Technical Handbook",
+    "subtitle": "Definitive illustrated handbook including the Phase 1 CPU geological and environmental field section and figure, updated terrain/scene specifications and regenerated charts",
+    "summary": "Current definitive LaTeX handbook compiled after the Phase 1 geological/environmental field core implementation: architecture, rendering, geometry, materials, world systems, quality/test chapters, expanded Open World terrain/environmental field section with a new TikZ figure, updated specification/README indexes, regenerated deterministic source/dependency charts and current editor/help documentation (530 pages).",
+    "date": "2026-12-28T10:18:00Z",
+    "category": "Handbook",
+    "status": "Current",
+    "pages": 530,
+    "bytes": 5099864,
+    "file": "reports/2026-12-28_handbook_environmental_fields.pdf",
+    "source": "logs/handbook/main.pdf",
+    "tags": [
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Geology",
+      "Environment",
+      "Vulkan",
+      "Current"
+    ]
   }
 ]

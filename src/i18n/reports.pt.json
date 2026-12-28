@@ -1675,5 +1675,39 @@
     ],
     "pages": 528,
     "bytes": 5085436
+  },
+  "2026-12-28-geological-environmental-fields-implementation": {
+    "title": "Vulkan Engine — Núcleo de Campos Geológicos e Ambientais: Relatório de Implementação da Fase 1",
+    "subtitle": "Campo ambiental CPU local à cena, máscaras selectivas de propriedades, geometria derivada do terreno, estratos/litologia analíticos, heurísticas determinísticas de geologia/solo/exposição/humidade estática, cache exacto opcional e invalidação regional, integração Open World, diagnósticos, testes e benchmark CPU medido",
+    "summary": "Relatório do núcleo de campos geológicos e ambientais da Fase 1: EnvironmentalField CPU imutável e local à cena, envolvendo o HeightFunction seleccionado Classic fBM ou Fibonacci Curves e o nível da água sem alterar terreno, SDF ou renderização; consultas por máscara EnvironmentProperty com unidades explícitas e estênceis de dependência (0/1/5/9 chamadas de altura); inclinação/normal/aspecto/curvatura/crista-vale por diferenças centrais; estratos analíticos de acamamento e litologia/dureza por SplitMix64; classes geológicas e de solo, exposição rochosa e humidade estática determinísticas com chaves semânticas de material; cache exacto opcional com endereçamento aberto (desactivado por omissão) com limpeza/invalidação regional, concorrência e contabilização de memória; integração em definições/codec/construtor/widget Open World; mapas de diagnóstico CPU, 121 verificações, 15 suites de regressão e benchmark medido (65 536 pontos Classic com todas as propriedades 21,12 ms / 322,20 ns/amostra, Fibonacci 20,65 ms / 315,08 ns/amostra, acerto de cache 30,98–31,13 ns/consulta com ganho 14,65–15,67x, campo directo 216 B vs 688 344 B com cache); fronteira CPU/GPU, limitações e roteiro Fase 2+.",
+    "tags": [
+      "Geologia",
+      "Ambiente",
+      "Terreno",
+      "CPU",
+      "Open World",
+      "Classificação",
+      "Cache",
+      "Validação",
+      "Vulkan"
+    ],
+    "pages": 16,
+    "bytes": 402188
+  },
+  "2026-12-28-handbook-environmental-fields": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Manual ilustrado definitivo incluindo a secção e figura do núcleo de campos geológicos e ambientais da Fase 1, especificações de terreno/cenas actualizadas e gráficos regenerados",
+    "summary": "Manual LaTeX definitivo actual compilado após a implementação do núcleo de campos geológicos/ambientais da Fase 1: arquitectura, renderização, geometria, materiais, sistemas de mundo, capítulos de qualidade/testes, secção expandida de terreno Open World/campo ambiental com uma nova figura TikZ, índices de especificações/README actualizados e gráficos determinísticos de código/dependências regenerados (530 páginas).",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Geologia",
+      "Ambiente",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 530,
+    "bytes": 5099864
   }
 }
