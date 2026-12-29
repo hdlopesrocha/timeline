@@ -3042,5 +3042,58 @@
       "Vulkan",
       "Current"
     ]
+  },
+  {
+    "id": "2026-12-29-integrated-world-generation",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Integrated Procedural World Formation: Phase 11 Implementation Report",
+    "subtitle": "Unified deterministic world-generation architecture with dependency DAG, world identity/compact manifest, independent stage streams, Stage F surface formation, existing terrain/geology/climate/hydrology/erosion/ecosystem/linear integration, selective/regional regeneration, chunk sampling and Open World controls/debug",
+    "summary": "Phase 11 integrated procedural world formation report: repository audit of Open World settings/loader/widget, terrain SDF wrappers/octree raymarching, Phase 1--6/8--10 systems and existing cache/cancel/document seams, documenting missing Phase 7 geological material formation without fabricating it; new Vulkan-free src/world/worldgen/ module with WorldGenesisConfig/WorldGenerationConfig snapshot and terrainConfiguration.worldGenesis/surfaceFormation codec, WorldGenerationDependencyGraph canonical A--I chain with prerequisite closure/missing/cycle validation/transitive invalidation, deterministic WorldIdentity/configHash/stage seeds (SplitMix64 independent streams), compact reproducible manifest (format v1, no octree/timings), WorldGenerationData bundle, thread-safe WorldGenerationCache/progress/cooperative cancel, WorldGenerationChunkGrid/WorldChunkSampler, WorldGenerationDebugChannel and WorldGenerationCoordinator full/selective/forced/regional generation/reuse; new Stage F SurfaceFormationField under src/world/environment/ consuming environment/hydrology/erosion/climate for bounded exposed-rock/soil-depth/fertility/moisture/wetness/organic/alluvium/sand/gravel/clay/loam/forest-soil-potential and normalized substrate/material weights with regional rebuild; optional bounded Stage F->G ecosystem soil/moisture input; Open World integration builds coordinator outputs before layer mutation, assigns existing stamping/water/forest fields/surfaces, exposes surfaceFormationField/manifest/progress through SceneContentBuilder/SceneDocumentScene, MyApp shared cache/cancel/persistence write-back and widget controls (enable/seed/quality/resolution/chunk/stage toggles, Generate World, Regenerate Selected Stages, Rebuild Invalidated Stages, Reset to Original Generated Terrain, Restore Saved Configuration, Cancel Generation, progress/manifest, 13-channel CPU preview); existing terrain/SDF/hydrology/erosion/ecosystem/linear/material/weather/atmosphere renderers reused with default-off legacy parity; 229-check CPU suite plus fresh regressions (ecosystem 312, environment 121, vegetation 76, scene docs 426, climate 157, erosion 84, hydrology 135+15, tree botanical 895, atmosphere 92, Fibonacci 322, model docs 142, linear 136); fresh quality/selective/regional/both-generator benchmark JSON (quality Draft/Standard/High 7.081/8.057/12.865 ms; unchanged reuse 0.251 ms; climate seed 3.851 ms C--I; vegetation 1.102 ms I; material appearance 0.232 ms/no stage; Open World Classic/Fibonacci 813.294/321.458 ms, 11.2 MB, deterministic true) and 13-channel 384x384 maps/manifests both generators; Maximum-quality 1280x720 validation-clean Classic/Fibonacci runtime scenes with all stages enabled; limitations (Phase 7 missing, Stage F heuristic substrate/soil not material renderer/geochemistry, regional rebuild limited to F/G derived fields, Stage I prepares existing runtime consumers, host-dependent CPU timings).",
+    "date": "2026-12-29T03:35:00Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 11,
+    "bytes": 416689,
+    "file": "reports/2026-12-29_integrated_world_generation.pdf",
+    "source": "logs/reports/integrated_world_generation/integrated_world_generation.pdf",
+    "tags": [
+      "World Generation",
+      "Procedural",
+      "Dependency Graph",
+      "Terrain",
+      "Geology",
+      "Hydrology",
+      "Erosion",
+      "Ecosystems",
+      "Open World",
+      "Vulkan",
+      "Current"
+    ]
+  },
+  {
+    "id": "2026-12-29-handbook-integrated-world-generation",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Technical Handbook",
+    "subtitle": "Definitive illustrated handbook updated with the Phase 11 integrated world-generation section, TikZ architecture figure, ADR-56, specification, tests/benchmark evidence and regenerated charts",
+    "summary": "Current definitive LaTeX handbook compiled after the Phase 11 integrated world-generation implementation: covers architecture, runtime, geometry, materials, world and quality chapters; Chapter 18 adds the Phase 11 integrated procedural world formation subsection and TikZ architecture/data-flow figure covering WorldGenesisConfig/WorldGenerationConfig snapshot, A--I dependency DAG, deterministic WorldIdentity/independent stage streams, compact manifest, WorldGenerationData/cache/cancel/progress, Stage F SurfaceFormationField and optional ecosystem soil input, existing terrain/environment/climate/hydrology/erosion/ecosystem/linear/vegetation integration, chunk/regional sampling, selective reuse, Open World widget controls and 13-channel CPU debug preview, benchmark/quality/selective/Open World timings and Maximum-quality runtime evidence; Chapters 19--21 cross-reference environment/weather/water/vegetation integration; Chapter 24 adds the 229-check world-generation suite row and validation paragraph; Chapter 25 adds Phase 11 measurements; decision register adds ADR-56; module map, figure provenance and deterministic charts updated (569 pages).",
+    "date": "2026-12-29T03:40:00Z",
+    "category": "Handbook",
+    "status": "Current",
+    "pages": 569,
+    "bytes": 5281407,
+    "file": "reports/2026-12-29_handbook_integrated_world_generation.pdf",
+    "source": "logs/handbook/main.pdf",
+    "tags": [
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "World Generation",
+      "Procedural",
+      "Terrain",
+      "Ecosystems",
+      "Open World",
+      "Vulkan",
+      "Current"
+    ]
   }
 ]

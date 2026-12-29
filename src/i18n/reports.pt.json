@@ -2065,5 +2065,40 @@
       "Vulkan",
       "Actual"
     ]
+  },
+  "2026-12-29-integrated-world-generation": {
+    "title": "Vulkan Engine — Formação Procedural Integrada de Mundos: Relatório de Implementação da Fase 11",
+    "subtitle": "Arquitectura unificada e determinística de geração de mundos com grafo de dependências, identidade de mundo/manifesto compacto, fluxos independentes por etapa, formação de superfície da Fase F, integração com terreno/geologia/clima/hidrologia/erosão/ecossistemas/lineares existentes, regeneração selectiva/regional, amostragem por blocos e controlos/depuração Open World",
+    "summary": "Relatório da Fase 11 de formação procedural integrada de mundos: auditoria às definições/carregador/widget Open World, wrappers SDF de terreno/octree, sistemas das Fases 1--6/8--10 e mecanismos existentes de cache/cancelamento/documentos, documentando a ausência da Fase 7 de formação de materiais geológicos sem a fabricar; novo módulo Vulkan-free src/world/worldgen/ com snapshot WorldGenesisConfig/WorldGenerationConfig e codec terrainConfiguration.worldGenesis/surfaceFormation, WorldGenerationDependencyGraph com cadeia canónica A--I, fecho de pré-requisitos, validação de ausências/ciclos e invalidação transitiva, WorldIdentity/configHash/seeds de etapa determinísticos (fluxos independentes SplitMix64), manifesto compacto reproduzível (formato v1 sem octree/tempos), WorldGenerationData, WorldGenerationCache/progresso/cancelamento cooperativo thread-safe, WorldGenerationChunkGrid/WorldChunkSampler, WorldGenerationDebugChannel e WorldGenerationCoordinator para geração/reutilização completa/selectiva/forçada/regional; novo campo Stage F SurfaceFormationField em src/world/environment/ consumindo ambiente/hidrologia/erosão/clima para rocha exposta/profundidade/fertilidade do solo/humidade/molhagem/matéria orgânica/alúvio/areia/cascalho/argila/limo/potencial de solo florestal e pesos normalizados de substrato/materiais com reconstrução regional; input opcional e limitado Fase F->G para solo/humidade do ecossistema; integração Open World constrói resultados do coordenador antes de mutar octrees, atribui superfícies/campos existentes de estampagem/água/floresta, expõe surfaceFormationField/manifesto/progresso via SceneContentBuilder/SceneDocumentScene, cache/cancelamento/persistência em MyApp e controlos do widget (activar/seed/qualidade/resolução/blocos/etapas, Generate World, Regenerate Selected Stages, Rebuild Invalidated Stages, Reset to Original Generated Terrain, Restore Saved Configuration, Cancel Generation, progresso/manifesto e pré-visualização CPU de 13 canais); renderers existentes de terreno/SDF/hidrologia/erosão/ecossistema/lineares/materiais/meteorologia/atmosfera reutilizados com paridade legada desactivada por omissão; suite CPU de 229 verificações e regressões frescas (ecossistema 312, ambiente 121, vegetação 76, cenas 426, clima 157, erosão 84, hidrologia 135+15, botânica de árvores 895, atmosfera 92, Fibonacci 322, modelos 142, lineares 136); JSON de benchmark fresco de qualidade/selectiva/regional/ambos geradores (Draft/Standard/High 7,081/8,057/12,865 ms; reutilização inalterada 0,251 ms; seed de clima 3,851 ms C--I; vegetação 1,102 ms I; aparência de material 0,232 ms/sem etapa; Open World Classic/Fibonacci 813,294/321,458 ms, 11,2 MB, determinístico true) e mapas/manifestos 384x384 de 13 canais em ambos geradores; cenas runtime Maximum 1280x720 Classic/Fibonacci sem erros de validação com todas as etapas activas; limitações (Fase 7 ausente, Fase F substrato/solo heurístico não renderer de materiais/geoquímica, reconstrução regional limitada a campos derivados F/G, Fase I prepara consumidores runtime existentes, tempos CPU dependentes do anfitrião).",
+    "tags": [
+      "Geração de Mundos",
+      "Procedural",
+      "Grafo de Dependências",
+      "Terreno",
+      "Geologia",
+      "Hidrologia",
+      "Erosão",
+      "Ecossistemas",
+      "Open World",
+      "Vulkan",
+      "Actual"
+    ]
+  },
+  "2026-12-29-handbook-integrated-world-generation": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Manual ilustrado definitivo actualizado com a secção, figura TikZ, ADR-56, especificação, testes/benchmark e gráficos regenerados de formação procedural integrada de mundos da Fase 11",
+    "summary": "Manual LaTeX definitivo actual compilado após a implementação da Fase 11 de geração integrada de mundos: cobre arquitectura, runtime, geometria, materiais, mundo e qualidade; o Capítulo 18 acrescenta a subsecção e figura TikZ de arquitectura/fluxo de dados da Fase 11 cobrindo o snapshot WorldGenesisConfig/WorldGenerationConfig, DAG de dependências A--I, WorldIdentity/fluxos independentes por etapa, manifesto compacto, WorldGenerationData/cache/cancelamento/progresso, Stage F SurfaceFormationField e input opcional de solo para ecossistema, integração com terreno/ambiente/clima/hidrologia/erosão/ecossistema/lineares/vegetação, amostragem por blocos/regional, reutilização selectiva, controlos Open World e pré-visualização CPU de 13 canais, timings de benchmark/qualidade/selectiva/Open World e evidência runtime Maximum; os Capítulos 19--21 referenciam a integração ambiente/meteorologia/água/vegetação; o Capítulo 24 acrescenta a linha da suite de 229 verificações e parágrafo de validação; o Capítulo 25 acrescenta medições da Fase 11; o registo de decisões acrescenta ADR-56; mapa de módulos, proveniência de figuras e gráficos determinísticos actualizados (569 páginas).",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Geração de Mundos",
+      "Procedural",
+      "Terreno",
+      "Ecossistemas",
+      "Open World",
+      "Vulkan",
+      "Actual"
+    ]
   }
 }
