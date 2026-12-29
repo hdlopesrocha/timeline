@@ -2100,5 +2100,41 @@
       "Vulkan",
       "Actual"
     ]
+  },
+  "2026-12-29-geological-time-machine": {
+    "title": "Vulkan Engine — Máquina do Tempo Geológico: Relatório de Implementação da Fase 12",
+    "subtitle": "Evolução de paisagens em tempo geológico profundo com linha temporal/eventos explícitos, agendamento determinístico, tectónica/dobras/falhas/estratos/sedimentação/compactação, integração com o ErosionField existente, aproximações glaciares/nível do mar/litoral/vulcânicas, superfície SDF evoluída conservadora, cortes transversais/mapas de depuração e controlos Open World/World Genesis",
+    "summary": "Relatório da Fase 12 da máquina do tempo geológico: auditoria ao repositório confirmando World Genesis, sistemas de terreno/ambiente/geologia/clima/hidrologia/erosão/ecossistemas e documentando a ausência da Fase 7 de formação de materiais geológicos sem a fabricar; novo módulo Vulkan-free src/world/geotime/ com GeologicalTime/Unit, GeologicalTimelineConfig, GeologicalEvent/Type, formas de influência espacial, GeologicalDepositType/GeologicalFold/Fault, oito presets reais de sequências de eventos, GeologicalLayer/coluna/amostras, GeologicalState (alturas/campos de processos/estratos/dobras/falhas/histórico de eventos e nível do mar, amostragem O(1) superfície/coluna/elevação), GeologicalStateComparison, GeologicalTimeMachine (agendamento determinístico topológico/início Kahn, avanço/idade selecionada/pausa/retoma/passo/reset/replay, checkpoints limitados, restauro, cancelamento cooperativo/progresso, edição de eventos), GeologicalEvolvedTerrainSurface SDF conservadora com TerrainColumnGrid e reconstrução regional, GeologicalCrossSection e GeologicalDebugMap de 18 canais; integração estreita via ErosionResistanceProvider/ErosionSampleProvider opcionais no ErosionField, GeologicalExposureProvider no EnvironmentalField, provider de erosão opcional no SurfaceFormationField; codec terrainConfiguration.geologicalTime; World Genesis Fase E corre a linha temporal quando activa substituindo erosão directa da Fase 6, evolui superfície/nível do mar efectivo/exposição/erosão para F-I, regista dados geológicos em WorldGenerationData; carregador Open World legado corre a linha temporal antes de ambiente/hidrologia/água/floresta finais; widget adiciona editor de preset/eventos, navegação temporal/checkpoints, histórico de localização, corte transversal e pré-visualização CPU de 18 canais; suite CPU de 227 verificações e regressões frescas (geração de mundos 229, documentos de cena 426, ecossistemas 312, ambiente 121, clima 157, erosão 84, hidrologia 135+15, vegetação 76, botânica de árvores 895, atmosfera 92, Fibonacci 322, modelos 142, lineares 136); JSON de benchmark de todos os presets/varredura de resolução/retoma de checkpoint/RSS (pico 36,948 KiB) e integração World Genesis; 18 canais × 4 presets em 384x384 (todos 147,456 píxeis não nulos) mais dados reais de colunas de corte transversal/figura TikZ; evidência runtime Maximum 1280x720 sem erros de validação Classic/Fibonacci Glacial Alpine, Classic Coastal e Open World Coastal legado; limitações (aproximações fisicamente motivadas, Fase 7 ausente, estratos semânticos em grelhas de espessura não mineralogia 3D voxel, erosão à resolução da linha temporal, checkpoints em fronteiras de evento, tempos CPU dependentes do anfitrião/smoke runtime debug).",
+    "tags": [
+      "Tempo Geológico",
+      "Geração de Mundos",
+      "Terreno",
+      "Geologia",
+      "Hidrologia",
+      "Erosão",
+      "Glaciação",
+      "Vulcanismo",
+      "Open World",
+      "Vulkan",
+      "Actual"
+    ]
+  },
+  "2026-12-29-handbook-geological-time-machine": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Manual ilustrado definitivo actualizado com a secção, figura TikZ, ADR-57, especificação, testes/benchmark/mapas/evidência runtime e gráficos regenerados da máquina do tempo geológico da Fase 12",
+    "summary": "Manual LaTeX definitivo actual compilado após a implementação da Fase 12 da máquina do tempo geológico: cobre arquitectura, runtime, geometria, materiais, mundo e qualidade; o Capítulo 18 acrescenta a subsecção e figura TikZ de arquitectura/fluxo de dados da Fase 12 cobrindo linha temporal/eventos/presets, agendamento determinístico, GeologicalState/estratos/dobras/falhas/campos de processos, delegação ao ErosionField existente e costuras de providers, GeologicalEvolvedTerrainSurface conservadora, integração World Genesis Fase E/Open World legado, controlos do widget timeline/eventos/corte transversal/localização/depuração e diagnósticos de 18 canais; os Capítulos 19-21 referenciam integração clima/água/vegetação/exposição geológica; o Capítulo 24 acrescenta a linha da suite de 227 verificações e parágrafo de validação/runtime; o Capítulo 25 acrescenta medições Fase 12 presets/resolução/corte transversal/World Genesis; o registo de decisões acrescenta ADR-57; mapa de módulos, proveniência de figuras e gráficos determinísticos actualizados (574 páginas).",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Tempo Geológico",
+      "Geração de Mundos",
+      "Terreno",
+      "Erosão",
+      "Glaciação",
+      "Open World",
+      "Vulkan",
+      "Actual"
+    ]
   }
 }

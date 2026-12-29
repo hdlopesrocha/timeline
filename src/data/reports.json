@@ -3095,5 +3095,59 @@
       "Vulkan",
       "Current"
     ]
+  },
+  {
+    "id": "2026-12-29-geological-time-machine",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Geological Time Machine: Phase 12 Implementation Report",
+    "subtitle": "Deep-time landscape evolution with explicit geological timeline/events, deterministic schedule, tectonic/folding/faulting/strata/sedimentation/compaction, existing ErosionField resistance and erosion integration, glacial/sea-level/coastal/volcanic approximations, conservative evolved SDF wrapper, cross-sections/debug maps and Open World/World Genesis controls",
+    "summary": "Phase 12 geological time machine report: repository audit confirming World Genesis, terrain/environment/geology/climate/hydrology/erosion/ecosystem systems and documenting missing Phase 7 geological material formation without fabricating it; new Vulkan-free src/world/geotime/ module with GeologicalTime/Unit, GeologicalTimelineConfig, GeologicalEvent/Type, spatial influence shapes, GeologicalDepositType/GeologicalFold/Fault, eight real event-sequence presets, GeologicalLayer/column/sample records, GeologicalState (heights/process fields/strata/folds/faults/event and sea-level history, O(1) surface/column/elevation sampling), GeologicalStateComparison, GeologicalTimeMachine (deterministic Kahn topological/start schedule, forward/selected-age/pause/resume/step/reset/replay, bounded checkpoints, restore, cooperative cancel/progress, event editing), conservative GeologicalEvolvedTerrainSurface TerrainColumnGrid SDF wrapper with regional rebuild, GeologicalCrossSection and 18-channel GeologicalDebugMap; narrow integration with existing systems via optional ErosionResistanceProvider/ErosionSampleProvider on ErosionField, GeologicalExposureProvider on EnvironmentalField, optional erosion provider on SurfaceFormationField; terrainConfiguration.geologicalTime codec; World Genesis Stage E runs timeline when enabled replacing direct Phase 6 erosion, evolves surface/effective sea level/exposure/erosion providers into F-I, records WorldGenerationData geology; legacy Open World loader runs timeline before final environment/hydrology/water/forest; widget adds preset/event editor, timeline/checkpoint navigation, location history, cross-section and 18-channel CPU debug preview; 227-check CPU suite and fresh regressions (world generation 229, scene docs 426, ecosystem 312, environment 121, climate 157, erosion 84, hydrology 135+15, vegetation 76, tree botanical 895, atmosphere 92, Fibonacci 322, model docs 142, linear 136); benchmark JSON all presets/resolution sweep/checkpoint resume/RSS (peak 36,948 KiB) and World Genesis integration; 18 channels × 4 presets at 384x384 (all 147,456 pixels nonzero) plus cross-section actual column data/TikZ figure; Maximum-quality 1280x720 validation-clean Classic/Fibonacci Glacial Alpine, Classic Coastal and legacy Open World Coastal runtime evidence; limitations (physically motivated approximations, Phase 7 missing, semantic strata thickness grids not 3D voxel mineralogy, timeline-grid erosion, event-boundary checkpoints, host-dependent CPU timings/debug runtime smoke).",
+    "date": "2026-12-29T05:30:00Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 15,
+    "bytes": 463638,
+    "file": "reports/2026-12-29_geological_time_machine.pdf",
+    "source": "logs/reports/geological_time_machine/geological_time_machine.pdf",
+    "tags": [
+      "Geological Time",
+      "World Generation",
+      "Terrain",
+      "Geology",
+      "Hydrology",
+      "Erosion",
+      "Glaciation",
+      "Volcanism",
+      "Open World",
+      "Vulkan",
+      "Current"
+    ]
+  },
+  {
+    "id": "2026-12-29-handbook-geological-time-machine",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Technical Handbook",
+    "subtitle": "Definitive illustrated handbook updated with the Phase 12 geological time machine section, TikZ architecture figure, ADR-57, specification, tests/benchmark/map/runtime evidence and regenerated charts",
+    "summary": "Current definitive LaTeX handbook compiled after the Phase 12 geological time machine implementation: covers architecture, runtime, geometry, materials, world and quality chapters; Chapter 18 adds the Phase 12 geological time machine subsection and TikZ architecture/data-flow figure covering timeline/events/presets, deterministic schedule, GeologicalState strata/folds/faults/process fields, existing ErosionField delegation and provider seams, conservative GeologicalEvolvedTerrainSurface, World Genesis Stage E/legacy Open World integration, widget timeline/event/cross-section/location/debug controls and 18-channel diagnostics; Chapters 19-21 cross-reference climate/water/vegetation/geological exposure integration; Chapter 24 adds the 227-check suite row and validation/runtime paragraph; Chapter 25 adds Phase 12 preset/resolution/cross-section/World Genesis measurements; decision register adds ADR-57; module map, figure provenance and deterministic charts updated (574 pages).",
+    "date": "2026-12-29T05:35:00Z",
+    "category": "Handbook",
+    "status": "Current",
+    "pages": 574,
+    "bytes": 5306098,
+    "file": "reports/2026-12-29_handbook_geological_time_machine.pdf",
+    "source": "logs/handbook/main.pdf",
+    "tags": [
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Geological Time",
+      "World Generation",
+      "Terrain",
+      "Erosion",
+      "Glaciation",
+      "Open World",
+      "Vulkan",
+      "Current"
+    ]
   }
 ]
