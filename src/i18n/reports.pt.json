@@ -2177,5 +2177,42 @@
       "Vulkan",
       "Actual"
     ]
+  },
+  "2026-12-29-persistent-living-worlds": {
+    "title": "Vulkan Engine — Mundos Vivos Persistentes e Evolução Ecológica de Longo Prazo: Relatório de Implementação da Fase 14",
+    "subtitle": "Estado ecológico persistente determinístico de indivíduos/coortes, crescimento/competição/stress, dispersão de sementes e regeneração por modo, mortalidade/madeira morta/manta morta/decomposição/reciclagem de nutrientes, sucessão emergente, resposta climática/perturbações, transições hierárquicas e instantâneo imutável para renderização sobre os sistemas existentes Open World/World Genesis/árvores/relva/SDF",
+    "summary": "Relatório da Fase 14 de mundos vivos persistentes e evolução ecológica de longo prazo: auditoria aos sistemas existentes ambiental/clima/hidrologia/superfície/ecossistemas/catálogo de espécies, colocação de árvores/relva/SDF e World Genesis/Open World, documentando a ausência da Fase 7 de formação de materiais geológicos sem a fabricar; novo módulo Vulkan-free src/world/ecology/ desactivado por omissão com EcologicalEvolutionConfig/codec (presets, seis condições iniciais, passos efectivos limitados/dias-estações-anos-longos períodos, orçamentos de crescimento/regeneração/stress/população/perturbação/decomposição/clima/hierarquia/máscara de espécies), EcologicalWorld persistente com árvores/arbustos individuais e coortes agregadas de cobertura do solo/regiões distantes, banco de sementes, manta morta/madeira morta, nutrientes do solo, histórico de perturbações/representação/checkpoints e IDs estáveis de mundo/região; crescimento não linear decrescente, stress limitado de água/nutrientes/temperatura/competição 3x3/inundação/vento/neve, dispersão de sementes/germinação/recrutamento determinístico por vento/animal/gravidade/água, mortalidade por idade/stress com vegetação morta persistente/decomposição de madeira/manta e reciclagem limitada de nutrientes, sucessão estrutural emergente (não troca de bioma), forçamento/drift climático e interface/histórico comum de eventos de perturbação, métricas espaciais em cache e amostras O(1), transições de representação detalhada/coorte/estatística com cadência macro estatística determinística de dois passos e preservação de propriedades, actualização regional incremental equivalente à reconstrução completa, serialização versionada com validação de identidade/catálogo, checkpoints/reset/replay/pausa/cancelamento/progresso, EcologicalRenderSnapshot imutável e mapas CPU de 12 canais; novos traços de história de vida em EcosystemSpeciesProfile com omissões da Fase 10; colocação por instantâneo em TreeImpostor/BiomeForestBuilder e amostragem de relva/SDF por instantâneo em VegetationSampler/PendingRaymarchSamples/MyApp sem novo renderer/recursos GPU; codec Open World terrainConfiguration.ecologicalEvolution, integração World Genesis Fase G e Open World legado (stream de seed 1, hash/cache/reutilização/invalidação/cancelamento/memória), encaminhamento SceneContentBuilder/SceneDocumentScene/MyApp/widget e controlos/inspecção/mapas de depuração; suite CPU dedicada de 149 verificações e regressões frescas (ecossistemas 312, paisagens hidrológicas 178, World Genesis 229); benchmark CPU (escala 512/1024/2048 m, varrimentos de resolução/densidade/hierarquia/condições iniciais, latência de consulta/instantâneo/região/checkpoint, World Genesis Classic/Fibonacci, RSS máximo 78,308 KiB, repetições determinísticas), mapas de depuração 12 canais 384x384 e evidência runtime Maximum 1280x720 sem erros de validação Classic/Fibonacci/legado com paridade desactivada Classic; limitações (aproximações ecológicas limitadas, não ecofisiologia calibrada, 12 perfis, competição local 3x3, proxies de dispersão com seed, perturbações instantâneas limitadas, cadência macro estatística, representantes de coorte limitados, único reservatório de nutrientes, Fase 7 ausente).",
+    "tags": [
+      "Ecologia",
+      "Mundos Persistentes",
+      "Vegetação",
+      "Árvores",
+      "Relva",
+      "Sucessão",
+      "Dispersão de Sementes",
+      "Decomposição",
+      "Open World",
+      "Geração de Mundos",
+      "SDF",
+      "Vulkan",
+      "Actual"
+    ]
+  },
+  "2026-12-29-handbook-persistent-living-worlds": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Manual ilustrado definitivo actualizado com a secção, figura TikZ, ADR-59, especificação, testes/benchmark/mapas/evidência runtime e gráficos regenerados dos mundos vivos persistentes da Fase 14",
+    "summary": "Manual LaTeX definitivo actual compilado após a implementação dos mundos vivos persistentes da Fase 14: cobre arquitectura, runtime, geometria, materiais, mundo e qualidade; o Capítulo 18 acrescenta a subsecção e figura TikZ de arquitectura/fluxo de dados da Fase 14 cobrindo config/presets/condições, entradas existentes ambiental/clima/hidrologia/superfície/ecossistemas/catálogo de espécies, árvores/arbustos individuais persistentes e coortes agregadas de solo/regiões distantes, crescimento/stress/competição 3x3, dispersão determinística vento/animal/gravidade/água e regeneração, mortalidade/madeira morta/manta/decomposição/reciclagem de nutrientes, sucessão emergente, resposta climática/perturbações, transições hierárquicas e instantâneo imutável consumido pela colocação existente de árvores/relva/SDF, World Genesis Fase G/Open World legado/controlos do widget, persistência/identidade/determinismo e mapas CPU de 12 canais; o Capítulo 21 referencia o acoplamento de instantâneos árvores/relva/SDF; o Capítulo 24 acrescenta a linha da suite de 149 verificações e evidência de validação/regressões/benchmark/mapas/runtime; o Capítulo 25 acrescenta medições da Fase 14 e gráfico persistent-living-worlds; o registo de decisões acrescenta ADR-59; mapa de módulos, proveniência de figuras e gráficos determinísticos actualizados (589 páginas).",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Ecologia",
+      "Mundos Persistentes",
+      "Vegetação",
+      "Open World",
+      "Geração de Mundos",
+      "Vulkan",
+      "Actual"
+    ]
   }
 }

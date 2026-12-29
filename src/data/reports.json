@@ -3208,5 +3208,60 @@
       "Vulkan",
       "Current"
     ]
+  },
+  {
+    "id": "2026-12-29-persistent-living-worlds",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Persistent Living Worlds and Long-Term Ecological Evolution: Phase 14 Implementation Report",
+    "subtitle": "Deterministic persistent individual/cohort ecological state, growth/competition/stress, mode-specific seed dispersal and regeneration, mortality/deadwood/litter/decomposition/nutrient recycling, emergent succession, climate/disturbance response, hierarchical representation transitions and immutable renderer snapshot over existing Open World/World Genesis/tree/grass/SDF systems",
+    "summary": "Phase 14 persistent living worlds and long-term ecological evolution report: repository audit of existing environmental/climate/hydrology/surface/ecosystem/species-catalogue, tree/grass/SDF placement and World Genesis/Open World systems, documenting missing Phase 7 geological material formation without fabricating it; new default-disabled Vulkan-free src/world/ecology/ module with EcologicalEvolutionConfig/codec (presets, six initial conditions, bounded effective steps/days-seasons-years-long spans, growth/regeneration/stress/population/disturbance/decomposition/climate/hierarchy/species-mask budgets), persistent EcologicalWorld owning individual trees/shrubs plus aggregate ground/distant cohorts, seed bank, litter/deadwood, soil nutrient, disturbance history/representation/checkpoints and stable world/region IDs; nonlinear diminishing growth, bounded water/nutrient/temperature/3x3 competition/flood/wind/snow stress, deterministic wind/animal/gravity/water seed dispersal/germination/recruitment, age/stress mortality with persistent dead vegetation/deadwood/litter decomposition and bounded nutrient recycling, emergent structural succession (not biome switching), climate forcing/drift and common disturbance event interface/history, spatial-scale cached metrics and O(1) samples, detailed/cohort/statistical representation transitions with deterministic two-step statistical macro cadence and property preservation, incremental region refresh matching full rebuild, versioned serialization with identity/catalogue validation, checkpoints/reset/replay/pause/cancel/progress, immutable EcologicalRenderSnapshot, and 12-channel CPU debug maps; existing EcosystemSpeciesProfile life-history traits with Phase 10 defaults; TreeImpostor/BiomeForestBuilder snapshot placement and VegetationSampler/PendingRaymarchSamples/MyApp snapshot grass/SDF sampling with no new renderer/GPU resources; Open World terrainConfiguration.ecologicalEvolution codec, World Genesis Stage G and legacy Open World integration (seed stream 1, hash/cache/reuse/invalidation/cancel/memory), SceneContentBuilder/SceneDocumentScene/MyApp/widget forwarding and controls/inspection/debug maps; 149-check dedicated CPU suite and fresh regressions (ecosystem 312, hydrological landscapes 178, World Genesis 229); CPU benchmark (512/1024/2048 m scaling, resolution/density/hierarchy/initial-condition sweeps, query/snapshot/region/checkpoint latency, World Genesis Classic/Fibonacci, peak RSS 78,308 KiB, deterministic repeats), 12-channel 384x384 debug maps, and Maximum-quality 1280x720 validation-clean Classic/Fibonacci/legacy runtime evidence with disabled-parity Classic placement; limitations (bounded ecological approximations not calibrated ecophysiology, 12 profiles, 3x3 local competition, seeded dispersal proxies, instantaneous bounded disturbances, statistical macro cadence, capped cohort render representatives, single nutrient pool, missing Phase 7).",
+    "date": "2026-12-29T08:45:00Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 10,
+    "bytes": 359885,
+    "file": "reports/2026-12-29_persistent_living_worlds.pdf",
+    "source": "logs/reports/persistent_living_worlds/persistent_living_worlds.pdf",
+    "tags": [
+      "Ecology",
+      "Persistent Worlds",
+      "Vegetation",
+      "Trees",
+      "Grass",
+      "Succession",
+      "Seed Dispersal",
+      "Decomposition",
+      "Open World",
+      "World Generation",
+      "SDF",
+      "Vulkan",
+      "Current"
+    ]
+  },
+  {
+    "id": "2026-12-29-handbook-persistent-living-worlds",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Technical Handbook",
+    "subtitle": "Definitive illustrated handbook updated with the Phase 14 persistent living worlds section, TikZ architecture figure, ADR-59, specification, tests/benchmark/map/runtime evidence and regenerated charts",
+    "summary": "Current definitive LaTeX handbook compiled after the Phase 14 persistent living worlds implementation: covers architecture, runtime, geometry, materials, world and quality chapters; Chapter 18 adds the Phase 14 persistent living worlds/long-term ecological evolution subsection and TikZ architecture/data-flow figure covering config/presets/conditions, existing environmental/climate/hydrology/surface/ecosystem/species-catalogue inputs, persistent individual trees/shrubs and aggregate ground/distant cohorts, growth/stress/3x3 competition, deterministic wind/animal/gravity/water dispersal and regeneration, mortality/deadwood/litter/decomposition/nutrient recycling, emergent succession, climate/disturbance response, hierarchical representation transitions and immutable render snapshot consumed by existing tree/grass/SDF placement, World Genesis Stage G/legacy Open World/widget controls, persistence/identity/determinism and 12-channel CPU debug maps; Chapter 21 cross-references tree/grass/SDF snapshot coupling; Chapter 24 adds the 149-check suite row and validation/regression/benchmark/map/runtime evidence; Chapter 25 adds Phase 14 measurements and persistent-living-worlds chart; decision register adds ADR-59; module map, figure provenance and deterministic charts updated (589 pages).",
+    "date": "2026-12-29T08:50:00Z",
+    "category": "Handbook",
+    "status": "Current",
+    "pages": 589,
+    "bytes": 5524618,
+    "file": "reports/2026-12-29_handbook_persistent_living_worlds.pdf",
+    "source": "logs/handbook/main.pdf",
+    "tags": [
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Ecology",
+      "Persistent Worlds",
+      "Vegetation",
+      "Open World",
+      "World Generation",
+      "Vulkan",
+      "Current"
+    ]
   }
 ]
