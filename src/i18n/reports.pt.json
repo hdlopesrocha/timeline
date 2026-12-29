@@ -2294,5 +2294,43 @@
     ],
     "pages": 606,
     "bytes": 5741000
+  },
+  "2026-12-29-brush-showcase-animation": {
+    "title": "Vulkan Engine — Brush Showcase: Animação Cinematográfica e Voz Gerada Anatomicamente: Relatório de Implementação",
+    "subtitle": "Vale autoral dedicado, sete secções narradas de pincel (7 pincéis / 23 operações ApplyBrush reais em ADD/REMOVE/PAINT, efeitos de ruído e arco composto recursivo), faixas sincronizadas de pré-visualização SDF, narração anatómica incorporada medida, legendas temporárias/SRT, exportação MP4 1920x1080 30 FPS Maximum em streaming e validação",
+    "summary": "Relatório de implementação do Brush Showcase: cena dedicada incorporada assets/scenes/brush-showcase.vkscene (18 objetos SDF, painterScale 0.1, erva SDF, água superficial desativada, neve e perfil meteorológico desativados, quatro luzes quentes e ambiente vespertino com faixas explícitas de revelação); narração anatómica medida gerada pelo BuiltinFormantSpeechProvider existente através do SpeechSynthesisService (sete segmentos, 15,604083 s de fala, WAVs 48 kHz, tempos de fonemas/palavras/visemas, narrator.vkvoice e manifesto; o render reutiliza os recursos sem ressíntese). BrushShowcaseProject constrói o projeto determinístico de 700 quadros / 23,3333 s / 30 FPS (1,8 s iniciais, 0,55 s entre frases, 2,6 s finais) com sete secções narradas (Arrival, Sculpting, Weathering, Carving, Painting, Composite, Reveal), 7 pincéis estáveis e 23 comandos ApplyBrush reais cobrindo ADD/REMOVE/PAINT, primitivas esfera/caixa/octaedro/pirâmide/toro/cápsula afunilada, efeitos RidgedNoiseDistort, pintura de areia/musgo/pedra e arco composto recursivo (toro + dois pilares menos caixa de base), 20 MoveBrush/9 SetBrushMaterial/3 SetBrushFalloff/3 SetBrushOperation/4 ScaleBrush/2 RotateBrush, 16 legendas/título com janelas temporais e fades a substituir a faixa de marca, sete clips de áudio + sete de fala e SRT externo exato. Adições ao motor: janelas temporais/fades opcionais em OverlayLayer avaliadas pelo OverlayCompositor, 19 propriedades brush.preview.* aplicadas ao MyApp::brushManager para pré-visualização SDF real offline, bloco surfaceWater e espelho de pré-visualização de pincel em AnimationAppSceneHost, suporte initialEnvironment.surfaceWater em SceneInitialEnvironmentApplicator com saída antecipada em SurfaceWaterController e propagação do painterScale da cena ativa em applyBrushWithEffect. Validação: contrato CPU de 101 verificações, 436 verificações de documentos de 38 cenas, 897 verificações de documentos meteorológicos, contratos CPU de Animação (331/367/67), make -j8 debug sem avisos, render Maximum em streaming 1920x1080 30 FPS H.264/AAC para output/animations/brush_showcase.mp4 e verificações de a exportação Maximum final (700/700 quadros, 0 ignorados/falhados, registo sem erros de validação, 5815,09 s totais / 8,31 s por quadro 1920x1080, MP4 em streaming de 299,3 MiB: H.264 1080p30 + AAC 48 kHz estéreo, contentor 23,338 s) e as 57 verificações aprovadas de validate_brush_showcase.py (streams ffprobe, descodificação completa, sete desvios de narração +0,0 ms com correlação mínima 0,994, janelas de silêncio, SRT/comandos/legendas/proveniência de voz, título inicial/ausência final e legendas visíveis por secção). Limitações honestas: voz formante sintética incorporada, corte compacto de ~23 s para render Maximum 1080p prático no Radeon 680M, vale SDF estilizado de 18 objetos com pixels de raio 2x2 e facetas voxel no arco, ausência da Phase 7 de formação geológica, opção de codificação em streaming devido ao disco limitado.",
+    "tags": [
+      "Pincel",
+      "Materiais",
+      "Animation Studio",
+      "Renderização Offline",
+      "Fala Anatómica",
+      "Voz",
+      "Legendas Temporais",
+      "Pincel Composto",
+      "Vulkan",
+      "Atual"
+    ],
+    "pages": 9,
+    "bytes": 257976
+  },
+  "2026-12-29-handbook-brush-showcase": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Manual ilustrado definitivo atualizado com o Brush Showcase, suporte a sobreposições temporais/pré-visualização, encanamento de água superficial seca/escala de textura, ADR-62, especificação, contagens de testes e evidência de validação",
+    "summary": "Manual LaTeX definitivo compilado após o Brush Showcase: o Capítulo 18 adiciona a 38.ª cena incorporada e a descrição do filme (vale autoral, narração anatómica medida, sete secções de pincel, 23 ApplyBrush reais, arco composto, legendas temporais e exportação Maximum em streaming); o Capítulo 20 documenta initialEnvironment.surfaceWater e a saída antecipada do SurfaceWaterController; o Capítulo 22 documenta BrushShowcaseProject, janelas/fades temporais de OverlayLayer, 19 faixas brush.preview.* aplicadas offline, espelho de pré-visualização e o caminho de cena seca; o Capítulo 24 adiciona a linha do teste de 101 verificações, atualiza contagens de cenas/meteorologia/Animation Studio (436/897/331/367/67) e registra scripts/evidência de validação; o Capítulo 26 adiciona ADR-62 e atualiza notas de escala de textura/exceções; os apêndices A/B registram BrushShowcaseProject, modos de autoteste e a reafirmação de VULKAN_TEXTURE_ARRAY_SIZE; o Capítulo 25 registra a exportação Maximum final de 700 quadros 1080p (5815,09 s / 8,31 s por quadro, MP4 em streaming de 299,3 MiB, 57/57 verificações). Gráficos determinísticos regenerados para o novo inventário de código-fonte.",
+    "tags": [
+      "Manual",
+      "Arquitetura",
+      "Algoritmos",
+      "Animation Studio",
+      "Pincel",
+      "Voz",
+      "Fala Anatómica",
+      "Materiais",
+      "Vulkan",
+      "Atual"
+    ],
+    "pages": 612,
+    "bytes": 5756522
   }
 }

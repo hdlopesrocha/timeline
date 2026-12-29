@@ -3375,5 +3375,57 @@
       "Vulkan",
       "Current"
     ]
+  },
+  {
+    "id": "2026-12-29-brush-showcase-animation",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Brush Showcase Cinematic Animation and Anatomically Generated Voice: Implementation Report",
+    "subtitle": "Dedicated authored valley, seven narrated brush sections (7 brushes / 23 real ApplyBrush operations covering ADD/REMOVE/PAINT, ridged-noise effects and a recursive composite arch), synchronized SDF brush preview tracks, measured builtin anatomical narration, timed captions/SRT, Maximum streaming 1920x1080 30 FPS MP4 export and validation",
+    "summary": "Brush Showcase cinematic implementation report: dedicated authored 38th built-in scene document assets/scenes/brush-showcase.vkscene (18 real SDF landscape objects, painterScale 0.1, SDF grass, dry surface water disabled, snow/weather-profile driver disabled, warm four-light rig and afternoon environment with explicit reveal tracks); measured anatomically generated narration from the existing builtin BuiltinFormantSpeechProvider through SpeechSynthesisService (seven segments, 15.604083 s total speech, 48 kHz WAVs, full phoneme/word/viseme timing, narrator.vkvoice and manifest; renders reuse assets without re-synthesis). BrushShowcaseProject builds the deterministic 700-frame / 23.3333 s / 30 FPS timeline (1.8 s lead-in, 0.55 s gaps, 2.6 s tail) with seven narrated sections (Arrival, Sculpting, Weathering, Carving, Painting, Composite, Reveal), 7 stable brushes and 23 real ApplyBrush commands covering ADD/REMOVE/PAINT, sphere/box/octahedron/pyramid/torus/tapered-capsule primitives, RidgedNoiseDistort weathering/detail, sand/moss/stone material painting and a recursive smooth-union torus + two pillars minus base-box composite arch, 20 MoveBrush/9 SetBrushMaterial/3 SetBrushFalloff/3 SetBrushOperation/4 ScaleBrush/2 RotateBrush edits, 16 timed title/section caption overlays with fade windows replacing the branding banner, seven audio + seven speech clips and exact external SRT. Engine additions: optional OverlayLayer start/end/fade windows evaluated by OverlayCompositor, 19 brush.preview.* animation properties applied to MyApp::brushManager for real offline SDF preview rendering, AnimationAppSceneHost surfaceWater block + brush preview mirror, SceneInitialEnvironmentApplicator initialEnvironment.surfaceWater support and SurfaceWaterController disabled early-out, and active-scene painterScale plumbing through applyBrushWithEffect. Validation: 101-check brush showcase CPU contract, 436-check 38-scene document suite, 897-check weather document suite, 331/367/67-check Animation Studio CPU contracts, warning-free make -j8 debug, Maximum-quality streaming 1920x1080 30 FPS H.264/AAC render to output/animations/brush_showcase.mp4 and the final Maximum export (700/700 frames, 0 skipped/failed, validation-clean log, 5815.09 s total / 8.31 s per 1920x1080 frame, 299.3 MiB streaming MP4: H.264 1080p30 + AAC 48 kHz stereo, 23.338 s container) and the 57-check validate_brush_showcase.py pass (ffprobe streams, full decode, all seven narration offsets +0.0 ms with minimum cross-correlation 0.994, silence windows, SRT/commands/overlays/voice provenance, opening title/final absence and visible section captions). Honest limitations: synthetic builtin formant voice, compact ~23 s cut for practical Maximum 1080p rendering on the Radeon 680M host, stylized 18-object SDF valley with 2x2 raycast pixels and voxel-scale arch facets, no Phase 7 geological formation, streaming encode trade-off for constrained disk. Full evidence under logs/brush-showcase/.",
+    "date": "2026-12-29T19:35:53Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 9,
+    "bytes": 257976,
+    "file": "reports/2026-12-29_brush_showcase_animation.pdf",
+    "source": "logs/reports/brush-showcase/brush_showcase_animation.pdf",
+    "tags": [
+      "Brush",
+      "Materials",
+      "Animation Studio",
+      "Offline Rendering",
+      "Anatomical Speech",
+      "Voice",
+      "Timed Overlays",
+      "Composite Brush",
+      "Vulkan",
+      "Current"
+    ]
+  },
+  {
+    "id": "2026-12-29-handbook-brush-showcase",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Technical Handbook",
+    "subtitle": "Definitive illustrated handbook updated with the Brush Showcase cinematic, timed overlay/preview support, dry surface-water/painter-scale plumbing, ADR-62, specification, test counts and validation evidence",
+    "summary": "Current definitive LaTeX handbook compiled after the Brush Showcase cinematic: Chapter 18 adds the 38th built-in scene row and Brush Showcase cinematic description with the authored valley, measured anatomical narration, seven narrated brush sections, 23 real ApplyBrush strokes, composite arch, timed captions and streaming Maximum export; Chapter 20 documents initialEnvironment.surfaceWater and the disabled SurfaceWaterController early-out; Chapter 22 documents BrushShowcaseProject, timed OverlayLayer windows/fades, 19 brush.preview.* tracks applied offline, brush-preview host mirroring and the dry-scene water path; Chapter 24 adds the 101-check brush_showcase_test row, updates scene/weather/Animation Studio test counts (436/897/331/367/67) and records validation scripts and evidence; Chapter 26 adds ADR-62 and updates painter-scale/exception notes; appendix A adds BrushShowcaseProject/applicator notes and appendix B adds brush_showcase autotest modes and VULKAN_TEXTURE_ARRAY_SIZE reassertion; Chapter 25 records the final 700-frame Maximum 1080p export (5815.09 s / 8.31 s per frame, 299.3 MiB streaming MP4, 57/57 validator checks). Deterministic charts regenerated for the new source inventory.",
+    "date": "2026-12-29T19:35:54Z",
+    "category": "Handbook",
+    "status": "Current",
+    "pages": 612,
+    "bytes": 5756522,
+    "file": "reports/2026-12-29_handbook_brush_showcase.pdf",
+    "source": "logs/handbook/main.pdf",
+    "tags": [
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Animation Studio",
+      "Brush",
+      "Voice",
+      "Anatomical Speech",
+      "Materials",
+      "Vulkan",
+      "Current"
+    ]
   }
 ]
