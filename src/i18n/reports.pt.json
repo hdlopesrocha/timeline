@@ -2214,8 +2214,7 @@
       "Vulkan",
       "Actual"
     ]
-  }
-,
+  },
   "2026-12-29-wildlife-ecosystem-simulation": {
     "title": "Vulkan Engine — Simulação Persistente de Vida Selvagem e Ecossistema Animal: Relatório de Implementação da Fase 15",
     "subtitle": "Espécies/animais/coortes/grupos/carcaças/rotas persistentes determinísticos, IA utilitária de 22 comportamentos movida por necessidades, navegação consciente do terreno, predador-presa/defesa/necrófagos, retorno ecológico limitado de alimentação/sementes/polonização/nutrientes/raízes, reprodução/regulação de capacidade, migração/transferências entre regiões, persistência hierárquica, renderização procedural com LOD/batching em SDF dinâmico, integração Open World/World Genesis/widget/MyApp e evidência Maximum",
@@ -2254,5 +2253,46 @@
       "Vulkan",
       "Actual"
     ]
+  },
+  "2026-12-29-insect-ecology-pollination-soil-networks": {
+    "title": "Vulkan Engine — Ecologia de Insectos, Polinização, Organismos do Solo e Redes Micorrízicas: Relatório de Implementação da Fase 16",
+    "subtitle": "Ecologia determinística persistente de invertebrados/polinizadores/decompositores/organismos do solo e redes micorrízicas com retorno de floração/polinização, decomposição/mineralização/carbono orgânico, transferência de teia alimentar, resposta climática/perturbações, hierarquia/persistência, renderização procedural com LOD/batching em SDF dinâmico, integração Open World/World Genesis e evidência Maximum",
+    "summary": "Relatório da Fase 16 de ecologia de insectos, polinização, organismos do solo e redes micorrízicas: auditoria aos sistemas existentes ambiental/clima/hidrologia/superfície/ecossistemas/ecologia/vida selvagem/catálogo de espécies e override de corpos SDF dinâmicos, documentando a ausência da Fase 7 de formação de materiais geológicos sem a fabricar; novo módulo Vulkan-free src/world/insects/ desactivado por omissão com InvertebrateSpeciesProfile sanitizado orientado por dados e catálogo de 18 perfis/12 categorias cobrindo insectos polinizadores/abelhas/borboletas/traças/escaravelhos/formigas/moscas/herbívoros/predadores/decompositores/minhocas/microrganismos do solo/fungos saprófitos e micorrízicos; codec InsectEcologyConfig (seed/resolução/regiões/passo temporal/aquecimento/escala runtime/velocidade/escalas de processos/interruptores/limites/intervalos de actualização/hierarquia/foco/qualidade de render/LOD/limite de corpos/forçamento climático/máscara de espécies/escalas por espécie); InsectEcologyWorld persistente com indivíduos de ID estável, colónias sociais, populações espaciais, células/biomassa agregadas do solo, nós/arestas da rede micorrízica, recursos florais, perturbações, representação de regiões e checkpoints; traços de floração/polinização em EcosystemSpeciesProfile (estratégias auto/vento/insecto/mista, janelas sazonais, néctar/pólen/atractividade/tamanho/fruto/dependência/cor) e controlo pollinationRequired desactivado por omissão em EcologicalWorld, APIs de serviço de polinização/carbono orgânico do solo/impacto de invertebrados; recursos florais/visitação/transporte de pólen/serviço de polinização; forrageamento/retorno/alimentação/caça/necrófagos/abrigo individuais determinísticos, cria/recrutamento/enxameação de colónias, populações logísticas espaciais, decomposição/mineralização/carbono orgânico/perturbação periódica do solo, crescimento/decadência/conectividade/intercâmbio limitado da rede micorrízica local (sem alegações de sinalização), predador-presa e transferência de teia alimentar via WildlifeInsectFoodProvider; resposta climática/sazonal/seca/perturbação; conversões hierárquicas preservando contagem/biomassa; serialização versionada/checkpoints/reset/replay/pausa/cancelamento/progresso e igualdade concorrente determinística; InsectRenderSnapshot imutável e InsectRenderer CPU com frustum culling/LOD próximo-médio-distante/corpos procedurais cápsula-elipsóide/montes de colónia/marcadores de enxame escalados por contagem/cache de poses por ID estável/limite de corpos partilhado no override DynamicSdfBodyGpu existente sem novo passe/recurso GPU; codec terrainConfiguration.insectEcology, World Genesis Fase G (stream de seed 3, hash/cache/invalidação/cancelamento/memória, ligação ao fornecedor de vida selvagem), Open World legado, SceneContentBuilder/SceneDocumentScene/widget com controlos/inspecção/mapas de depuração de 14 canais e MyApp com passagem de tempo runtime limitada/override combinado de animais; correcção latente de leitura fora de limites deadMask de recém-nascidos da Fase 15; suite de 126 verificações/cenário de remoção de polinizadores e regressões (ecossistemas 312, mundos vivos persistentes 149, vida selvagem 197); benchmark CPU fresco (RSS máximo 44,300 KiB), mapas de 14 canais 128x128 e evidência runtime Maximum 1280x720 sem erros de validação Classic/Fibonacci/legado com paridade desactivada Classic; limitações (aproximações biológicas limitadas, 18 perfis, modelo sazonal/ciclo de vida/hibernação simplificado, organismos pequenos/organismos do solo agregados, intervalos grossos, proxies de intercâmbio micorrízico/sem sinalização, impactos limitados por célula, visuais procedurais primitivos, Fase 7 ausente).",
+    "tags": [
+      "Ecologia",
+      "Insectos",
+      "Polinização",
+      "Solo",
+      "Micorrizas",
+      "Decomposição",
+      "Open World",
+      "Geração de Mundos",
+      "SDF",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 8,
+    "bytes": 274072
+  },
+  "2026-12-29-handbook-insect-ecology": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Manual ilustrado definitivo actualizado com a secção, figura TikZ de arquitectura, ADR-61, especificação, testes/benchmark/mapas/evidência runtime e gráficos regenerados da ecologia de insectos, polinização, organismos do solo e redes micorrízicas da Fase 16",
+    "summary": "Manual LaTeX definitivo actual compilado após a implementação da Fase 16 de ecologia de insectos, polinização, organismos do solo e redes micorrízicas: cobre arquitectura, runtime, geometria, materiais, mundo e qualidade; o Capítulo 18 acrescenta a subsecção e figura TikZ de arquitectura/fluxo de dados da Fase 16 cobrindo catálogo/config de 18 perfis/12 categorias orientado por dados, entradas existentes ambiental/clima/hidrologia/ecologia e impactos limitados de invertebrados em EcologicalWorld, indivíduos/colónias/populações/células do solo/rede micorrízica persistentes, processos determinísticos de polinização/herbivoria/decomposição/mineralização/carbono orgânico/teia alimentar, resposta climática/perturbações, hierarquia/persistência/serialização/checkpoints, instantâneo imutável e InsectRenderer CPU com batching/LOD/frustum/cache de poses em corpos SDF dinâmicos partilhados, Open World/World Genesis Fase G/legado/widget com controlos/14 canais de depuração e passagem de tempo MyApp; o Capítulo 21 referencia o acoplamento de floração/polinização e solo/fungos; o Capítulo 23 documenta a secção do widget; o Capítulo 24 acrescenta a linha da suite de 126 verificações e evidência de validação/regressões/benchmark/mapas/runtime; o Capítulo 25 acrescenta medições da Fase 16 e gráfico insect-ecology; o registo de decisões acrescenta ADR-61; mapa de módulos, controlos runtime, catálogo de depuração, proveniência de figuras e gráficos determinísticos actualizados (606 páginas).",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Ecologia",
+      "Insectos",
+      "Polinização",
+      "Solo",
+      "Micorrizas",
+      "Open World",
+      "Geração de Mundos",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 606,
+    "bytes": 5741000
   }
 }
