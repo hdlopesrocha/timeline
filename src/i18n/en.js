@@ -15,6 +15,10 @@ export default {
     dark: 'dark',
     switchTo: 'Switch to {theme} theme'
   },
+  feed: {
+    label: 'RSS feed',
+    subscribe: 'Subscribe via RSS'
+  },
   header: {
     brandText: 'PROJECT ARCHIVE',
     brandDivider: '/',

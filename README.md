@@ -12,7 +12,11 @@ handbook edition, magazine and research paper produced across the projects in `~
   source path.
 - `src/App.vue` — Vue 3 timeline UI with search, project filters, category
   filters, ordering and direct links to each PDF.
-- `scripts/` — reserved for helper scripts.
+- `scripts/rss.mjs` — RSS 2.0 feed generator. `vite build` emits `dist/feed.xml`
+  automatically from `src/data/reports.json` (newest first, all reports), and
+  the dev server serves `/feed.xml`; `npm run feed` writes `dist/feed.xml`
+  on demand. Set `TIMELINE_SITE_URL` to override the default
+  `https://hdlopesrocha.github.io/timeline/` base URL.
 
 ## Projects included
 
@@ -36,6 +40,16 @@ under `site/public/docs`, `dist`, and `web/public` are not copied twice.
 The interface and report cards can be viewed in English or European Portuguese
 (pre-AO90 orthography) using the flag switch in the header; the choice is stored
 locally and mirrored in the URL hash (`#en` / `#pt`).
+
+## Subscribe via RSS
+
+The live feed is available at
+<https://hdlopesrocha.github.io/timeline/feed.xml> and is advertised in the
+page head for feed-reader autodiscovery. Every report appears as an RSS item
+with its absolute PDF link, publication date, summary, categories/tags and PDF
+enclosure, ordered newest first. The feed is regenerated from
+`src/data/reports.json` on every build, so adding a report automatically
+notifies subscribers.
 
 ## Run
 
@@ -73,4 +87,5 @@ Pages serves the archive at <https://hdlopesrocha.github.io/timeline/>.
    `bytes`, `file`, `source` and `tags`.
 3. If the project or category is new, add its color variables in `src/style.css`
    and (for categories) its name to `categoryOrder` in `src/App.vue`.
-4. Rebuild or restart the dev server.
+4. Rebuild or restart the dev server. The build regenerates `dist/feed.xml`
+   from `reports.json`; verify the new report appears in the feed.

@@ -194,6 +194,37 @@ a {
   transform: translateY(-1px);
 }
 
+.rss-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 38px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border-strong);
+  background: color-mix(in srgb, var(--bg-card) 82%, transparent);
+  color: var(--accent);
+  font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: border-color 160ms ease, transform 160ms ease, background 160ms ease;
+}
+
+.rss-link:hover {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  transform: translateY(-1px);
+}
+
+.rss-link:focus-visible,
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
 .hero-copy {
   position: relative;
   max-width: 880px;
@@ -941,6 +972,16 @@ a {
 }
 
 @media (max-width: 720px) {
+  .rss-link {
+    width: 38px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .rss-link span {
+    display: none;
+  }
+
   .stats {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }

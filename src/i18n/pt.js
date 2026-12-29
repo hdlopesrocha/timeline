@@ -16,6 +16,10 @@ export default {
     dark: 'escuro',
     switchTo: 'Mudar para o tema {theme}'
   },
+  feed: {
+    label: 'Feed RSS',
+    subscribe: 'Subscrever por RSS'
+  },
   header: {
     brandText: 'ARQUIVO DE PROJECTOS',
     brandDivider: '/',

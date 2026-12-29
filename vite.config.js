@@ -3,6 +3,7 @@ import vue from '@vitejs/plugin-vue'
 import { createReadStream, cpSync, existsSync, statSync } from 'node:fs'
 import { extname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { buildRssFeed } from './scripts/rss.mjs'
 
 const root = fileURLToPath(new URL('.', import.meta.url))
 const reportsDir = resolve(root, 'reports')
@@ -29,11 +30,36 @@ function serveReports() {
   }
 }
 
+function rssFeed() {
+  return {
+    name: 'timeline-rss-feed',
+    configureServer(server) {
+      server.middlewares.use((req, res, next) => {
+        const pathname = decodeURIComponent((req.url || '/').split('?')[0])
+        if (pathname !== '/feed.xml' || (req.method !== 'GET' && req.method !== 'HEAD')) {
+          return next()
+        }
+        const xml = buildRssFeed()
+        res.statusCode = 200
+        res.setHeader('Content-Type', 'application/rss+xml; charset=utf-8')
+        res.setHeader('Cache-Control', 'no-cache')
+        res.setHeader('Content-Length', Buffer.byteLength(xml))
+        if (req.method === 'HEAD') return res.end()
+        res.end(xml)
+      })
+    },
+    generateBundle() {
+      this.emitFile({ type: 'asset', fileName: 'feed.xml', source: buildRssFeed() })
+    },
+  }
+}
+
 export default defineConfig({
   base: './',
   plugins: [
     vue(),
     serveReports(),
+    rssFeed(),
     {
       name: 'timeline-copy-reports',
       closeBundle() {
