@@ -2031,5 +2031,39 @@
       "Vulkan",
       "Actual"
     ]
+  },
+  "2026-12-29-advanced-ecosystems-emergent-biomes": {
+    "title": "Vulkan Engine — Ecossistemas Avançados, Nichos Ecológicos e Biomas Emergentes: Relatório de Implementação da Fase 10",
+    "subtitle": "Nichos contínuos de espécies, competição, sucessão, perturbação/recuperação, estrutura/pavimento florestal, feedback radicular/solo limitado e unidireccional, biomas contínuos, consultas sazonais sem rebake e integração com colocação existente de árvores/relva/SDF no Open World",
+    "summary": "Relatório de implementação da Fase 10 de ecossistemas avançados, nichos ecológicos e biomas emergentes: auditoria aos sistemas existentes das Fases 1-6/8-9 e à colocação de árvores/relva/SDF; confirmada a ausência da Fase 7 de formação de materiais geológicos, não fabricada; todos os 32 bits EnvironmentProperty ocupados, sem nova máscara nem campo substituto. Novo módulo CPU Vulkan-free desactivado por omissão em src/world/ecosystem/ (um tipo público por header): nove predefinições ecológicas, catálogo imutável de 12 perfis de espécies (ecologia/estrutura/visual/reprodução/raiz-solo e afinidades geológicas/solo/formação/biomas), EcosystemConfig com codec JSON, PODs de amostra e EcosystemField determinístico. Nichos contínuos por média geométrica sobre temperatura/precipitação/humidade/elevação/declive/solar/luz de sub-bosque/vento/água/fertilidade/rocha/classe/inundação/neve; 1-64 passos determinísticos amortecidos com competição local até 3 células, progresso/estádios de sucessão, perturbação espacial coerente leve de mortalidade/queda de vento/seca/modo opcional de mortalidade por fogo e recuperação; copa/sub-bosque/camadas estruturais/pavimento florestal (litter/lenha morta/musgo/fetos/solo/rocha/clareiras); saídas limitadas e faseadas unidireccionais de raiz/solo (humidade/fertilidade/retenção/orgânico/runoff/resistência à erosão) sem mutar campos fonte; pesos normalizados de nove biomas contínuos; consulta sazonal analítica sem rebake nem regeneração estrutural; consistência de rebuildRegion incremental; consultas O(1) bilineares de comunidade/espécie/família de árvore/cobertura do solo. Integração na colocação existente multiplica densidade das Fases 3/8 por colocação/espaçamento/geração/escala da família de ecossistema e mapeia predefinições para TreeSpeciesId existentes via useSpeciesProfiles/familySpecies preservando camadas/activos/impostores/LOD; amostragem de relva/SDF multiplica densidade/gates com seed em espaço mundial; sem renderer substituto nem recursos/passos/bindings/texturas GPU. Codec OpenWorld terrainConfiguration.ecosystem, ordem de carregamento/logs, encaminhamento SceneContentBuilder/SceneDocumentScene, controlos/predefinições/espécies e pré-visualização CPU em cache de 12 canais, sincronização MyApp. Suite CPU dedicada de 312 verificações e regressões ambiente/vegetação/cenas/clima/erosão/hidrologia/botânica de árvores/atmosfera Fase 9; benchmark CPU fresco 16/32/64/128 m (270.034/67.300/15.889/3.999 ms; 6,258,640/1,590,224/411,088/110,288 B), custos de consulta/sazonal/incremental/desactivado, varrimento de nove predefinições, ambos geradores Open World Classic/Fibonacci (4.225 células, 1.590.224 B, 80,2/61,1 ms ecossistema, determinístico), mapas de 12 canais 384x384 nos dois geradores e execução Maximum 1280x720 sem erros de validação para cenas desactivada/Temperate/Grassland/Alpine/Fibonacci; limitações documentadas (ecologia heurística agregada por grelha, 12 perfis representativos, sem crescimento/mortalidade individual, sem propagação/combustível de fogo, resposta sazonal analítica, mapas apenas CPU, Fase 7 ausente).",
+    "tags": [
+      "Ecossistemas",
+      "Ecologia",
+      "Biomas",
+      "Vegetação",
+      "Florestas",
+      "Relva",
+      "Open World",
+      "Procedural",
+      "Vulkan",
+      "Actual"
+    ]
+  },
+  "2026-12-29-handbook-advanced-ecosystems": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Manual ilustrado definitivo actualizado com a secção, figura TikZ, ADR-55, especificação, testes/benchmark e gráficos regenerados de ecossistemas avançados, nichos ecológicos e biomas emergentes da Fase 10",
+    "summary": "Manual LaTeX definitivo actual compilado após a implementação da Fase 10 de ecossistemas: cobre arquitectura, runtime, geometria, materiais, mundo e qualidade; o Capítulo 18 acrescenta a subsecção e figura TikZ de fluxo de dados da Fase 10 com EcosystemConfig opcional desactivado por omissão, catálogo de 12 perfis, EcosystemField determinístico (nichos contínuos, competição/sucessão amortecidas, perturbação/recuperação coerente, estrutura/pavimento florestal, feedback radicular/solo unidireccional limitado, nove pesos contínuos de biomas, consultas sazonais sem rebake, rebuildRegion incremental e consultas O(1)), integração com colocação existente de árvores/relva/SDF; o Capítulo 21 acrescenta o acoplamento de ecossistema; o Capítulo 24 acrescenta a linha da suite CPU de 312 verificações e evidência de validação Maximum; o Capítulo 25 acrescenta tabelas frescas de benchmark de resolução/predefinições/consultas/incremental/desactivado/Open World (Classic/Fibonacci); o registo de decisões acrescenta ADR-55; mapa de módulos, proveniência de figuras e gráficos determinísticos actualizados (564 páginas).",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Ecossistemas",
+      "Ecologia",
+      "Biomas",
+      "Vegetação",
+      "Open World",
+      "Vulkan",
+      "Actual"
+    ]
   }
 }

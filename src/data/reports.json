@@ -2990,5 +2990,57 @@
       "Vulkan",
       "Current"
     ]
+  },
+  {
+    "id": "2026-12-29-advanced-ecosystems-emergent-biomes",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Advanced Ecosystems, Ecological Niches and Emergent Biomes: Phase 10 Implementation Report",
+    "subtitle": "Deterministic CPU species niches, competition, succession, disturbance/recovery, forest structure/floor, bounded one-way root/soil feedback, continuous biomes, seasonal no-rebake queries and existing tree/grass/SDF placement integration over Open World",
+    "summary": "Phase 10 advanced ecosystems, ecological niches and emergent biomes implementation report: repository audit of existing Phase 1-6/8-9 environmental/terrain/vegetation/linear/hydrology/climate/erosion/atmosphere systems and existing tree/grass/SDF placement, with Phase 7 geological material formation confirmed absent and not fabricated; all 32 EnvironmentProperty bits occupied, so no new mask or replacement field. New default-disabled Vulkan-free CPU module under src/world/ecosystem/ with one public type per header: nine ecological presets, immutable 12-profile species catalogue (ecological/structural/visual/reproduction/root-soil traits and geological/soil/formation/biome affinities), EcosystemConfig JSON/codec, sample PODs and deterministic EcosystemField. Continuous geometric-mean niches over temperature/precipitation/moisture/elevation/slope/solar/understory light/wind/water/fertility/rock/class/flood/snow factors; 1-64 deterministic damped simulation steps with at most 3-cell local competition, succession progress/stages, spatially coherent lightweight mortality/windthrow/drought/optional fire-mortality disturbance and recovery; canopy/understory/structural layers/forest-floor litter/deadwood/moss/fern/soil/rock/clearings; bounded staged one-way root/soil moisture/fertility/retention/organic/runoff/erosion-resistance outputs without mutating source fields; normalized continuous nine-biome weights; analytic seasonal query without rebake or structure regeneration; incremental rebuildRegion consistency; O(1) bilinear sample/species/tree-family/ground-cover queries. Existing placement integration multiplies Phase 3/8 tree density with ecosystem family placement/spacing/generation/scale guidance and maps presets to existing TreeSpeciesId via useSpeciesProfiles/familySpecies preserving nine-layer assets/impostors/LOD; grass/SDF sampling multiplies ground-cover density/gates with world-space seeding; no replacement renderer or GPU resources/passes/bindings/textures. Open World terrainConfiguration.ecosystem codec, load order/logging, SceneContentBuilder/SceneDocumentScene forwarding, widget controls/presets/species toggles and 12-channel cached CPU debug preview/readout, MyApp sync. 312-check dedicated CPU suite plus environment/vegetation/scene/climate/erosion/hydrology/tree-botanical/Phase 9 atmosphere regressions; fresh benchmark CPU sweep 16/32/64/128 m (270.034/67.300/15.889/3.999 ms; 6,258,640/1,590,224/411,088/110,288 B), query/seasonal/incremental/disabled costs, nine-preset sweep, both Open World generators Classic/Fibonacci (4,225 cells, 1,590,224 B, 80.2/61.1 ms ecosystem, deterministic), 12-channel 384x384 maps both generators, Maximum-quality 1280x720 validation-clean runtime for disabled/Temperate/Grassland/Alpine/Fibonacci scenes; documents limitations (grid aggregate heuristic ecology, 12 representative profiles, no individual growth/mortality, no fire spread/fuel, analytic seasonal response, CPU maps only, missing Phase 7).",
+    "date": "2026-12-29T02:15:00Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 12,
+    "bytes": 380534,
+    "file": "reports/2026-12-29_advanced_ecosystems_emergent_biomes.pdf",
+    "source": "logs/reports/advanced_ecosystems_emergent_biomes/advanced_ecosystems_emergent_biomes.pdf",
+    "tags": [
+      "Ecosystems",
+      "Ecology",
+      "Biomes",
+      "Vegetation",
+      "Forests",
+      "Grass",
+      "Open World",
+      "Procedural",
+      "Vulkan",
+      "Current"
+    ]
+  },
+  {
+    "id": "2026-12-29-handbook-advanced-ecosystems",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Technical Handbook",
+    "subtitle": "Definitive illustrated handbook updated with the Phase 10 advanced ecosystems, ecological niches and emergent biomes section, TikZ figure, ADR-55, specification, tests/benchmark evidence and regenerated charts",
+    "summary": "Current definitive LaTeX handbook compiled after the Phase 10 ecosystem implementation: covers architecture, runtime, geometry, materials, world and quality chapters; Chapter 18 adds the Phase 10 advanced ecosystems/ecological niches/emergent biomes subsection and TikZ data-flow figure covering optional default-off EcosystemConfig, 12-profile species catalogue, deterministic EcosystemField continuous niches/damped competition/succession/coherent disturbance-recovery/forest structure-floor/bounded one-way root-soil feedback/continuous nine-biome weights, analytic no-rebake seasonal queries, incremental rebuildRegion and O(1) placement/debug queries; existing tree density/spacing/generation/species-profile and grass/SDF placement integration; Chapter 21 adds ecosystem coupling; Chapter 24 adds the 312-check CPU suite row and Maximum-quality validation evidence; Chapter 25 adds fresh resolution/preset/query/incremental/disabled/Open World benchmark tables (Classic/Fibonacci); decision register adds ADR-55; module map, figure provenance and deterministic charts updated (564 pages).",
+    "date": "2026-12-29T02:20:00Z",
+    "category": "Handbook",
+    "status": "Current",
+    "pages": 564,
+    "bytes": 5255025,
+    "file": "reports/2026-12-29_handbook_advanced_ecosystems.pdf",
+    "source": "logs/handbook/main.pdf",
+    "tags": [
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Ecosystems",
+      "Ecology",
+      "Biomes",
+      "Vegetation",
+      "Open World",
+      "Vulkan",
+      "Current"
+    ]
   }
 ]
