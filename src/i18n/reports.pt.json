@@ -2215,4 +2215,44 @@
       "Actual"
     ]
   }
+,
+  "2026-12-29-wildlife-ecosystem-simulation": {
+    "title": "Vulkan Engine — Simulação Persistente de Vida Selvagem e Ecossistema Animal: Relatório de Implementação da Fase 15",
+    "subtitle": "Espécies/animais/coortes/grupos/carcaças/rotas persistentes determinísticos, IA utilitária de 22 comportamentos movida por necessidades, navegação consciente do terreno, predador-presa/defesa/necrófagos, retorno ecológico limitado de alimentação/sementes/polonização/nutrientes/raízes, reprodução/regulação de capacidade, migração/transferências entre regiões, persistência hierárquica, renderização procedural com LOD/batching em SDF dinâmico, integração Open World/World Genesis/widget/MyApp e evidência Maximum",
+    "summary": "Relatório da Fase 15 de simulação persistente de vida selvagem e ecossistema animal: auditoria aos sistemas existentes ambiental/clima/hidrologia/superfície/ecossistemas/ecologia, override de corpos SDF dinâmicos e encanamento World Genesis/Open World, documentando a ausência da Fase 7 de formação de materiais geológicos sem a fabricar; novo módulo Vulkan-free src/world/wildlife/ desactivado por omissão com WildlifeSpeciesProfile sanitizado orientado por dados + catálogo de 13 perfis cobrindo categorias herbívoro/carnívoro/omnívoro/insectívoro/ave/pequeno mamífero/grande mamífero/réptil-anfíbio, WildlifeConfig/codec (seed/resolução/regiões/passo temporal/aquecimento/escala runtime/velocidade/densidade/limites/hierarquia/movimento/reprodução/predador-presa/migração/percepção/qualidade de render/LOD/limite de corpos/forçamento climático/seca/máscara de espécies/escalas por espécie), WildlifeWorld persistente com indivíduos estáveis, coortes agregadas, grupos sociais, carcaças, rotas de migração, histórico de perturbações e representação/checkpoints de regiões; necessidades/saúde/energia/hidratação/fome/stress/medo/reprodução/idade/massa com inanição/desidratação/doença/ferimento/morte por idade e carcaças persistentes; comportamentos utilitários hierárquicos determinísticos com histerese cobrindo 22 comportamentos (todos exercitados), movimento/navegabilidade local consciente do terreno sobre elevação/inclinação/normal/água com suporte a escalada/natação/voo e sem teleporte; grupos persistentes com coesão/separação/alinhamento/líder/alarme/fuga colectiva/defesa/cuidado parental; detecção/perseguição/emboscada/fuga/defesa/ataque/abandono/morte/carcaça/necrotrofia predador-presa determinísticos; impactos ecológicos limitados por célula via EcologicalWorld::applyAnimalImpact() com biomassa por camada/perturbação do solo em EcologicalSample e correcção de reconstrução regional; maturidade/gestação/nascimento/identidade de crias/crescimento/regulação por capacidade de suporte/recuperação; rotas de migração e transferências de fronteira de região preservando identidade/estado; conversões hierárquicas detalhado/coorte/estatístico preservando contagens/biomassa/massa por classe de idade e persistência de regiões descarregadas; resposta climática/sazonal/perturbações; WildlifeRenderSnapshot imutável e WildlifeRenderer CPU com frustum culling/LOD por distância-qualidade/poses procedurais cápsula-elipsóide/marcadores agregados/cache de poses por ID estável/limite de corpos partilhado no override DynamicSdfBodyGpu existente sem novo passe/recurso GPU; codec terrainConfiguration.wildlife, World Genesis Fase G (stream de seed 2, hash/cache/invalidação/cancelamento/memória), Open World legado, SceneContentBuilder/SceneDocumentScene/widget com controlos/inspecção/mapas de depuração de 12 canais e MyApp com passagem de tempo runtime limitada/instantâneo/override; serialização versionada/checkpoints/reset/replay/pausa/cancelamento/progresso e igualdade concorrente determinística; suite dedicada de 197 verificações/22 comportamentos e regressões frescas (ecossistemas 312, geração de mundos 229, paisagens hidrológicas 178, mundos vivos persistentes 149, documentos de cena 426); benchmark CPU (hierárquico vs plano 2048 m, denso 4096 m, acoplado à ecologia 512 m; RSS máximo 30,608 KiB), mapas de depuração 12 canais 128x128 e evidência runtime Maximum 1280x720 sem erros de validação Classic/Fibonacci/legado com paridade desactivada Classic; limitações (aproximações biológicas limitadas, 13 perfis, amostragem local do terreno sem navmesh, compressão de movimento/escala de forragem por passo grosso, impactos ecológicos agregados, indivíduos reconstruídos em coortes, primitivas procedurais sem malhas com pele, ecologia acoplada não rebobinada por checkpoints de vida selvagem, Fase 7 ausente).",
+    "tags": [
+      "Vida Selvagem",
+      "Animais",
+      "Ecossistema",
+      "Simulação",
+      "Predador-Presa",
+      "Comportamento",
+      "Navegação",
+      "Grupos Sociais",
+      "Ecologia",
+      "Open World",
+      "Geração de Mundos",
+      "SDF",
+      "Vulkan",
+      "Actual"
+    ]
+  },
+  "2026-12-29-handbook-wildlife-ecosystem-simulation": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Manual ilustrado definitivo actualizado com a secção, figura TikZ, ADR-60, especificação, testes/benchmark/mapas/evidência runtime e gráficos regenerados da vida selvagem e ecossistema animal persistentes da Fase 15",
+    "summary": "Manual LaTeX definitivo actual compilado após a implementação da Fase 15 de vida selvagem e ecossistema animal persistentes: cobre arquitectura, runtime, geometria, materiais, mundo e qualidade; o Capítulo 18 acrescenta a subsecção e figura TikZ de arquitectura/fluxo de dados da Fase 15 cobrindo catálogo/config de 13 perfis orientado por dados, entradas existentes ambiental/clima/hidrologia/ecologia e impactos animais limitados em EcologicalWorld, indivíduos/coortes/grupos/carcaças/rotas de migração persistentes, necessidades/22 comportamentos determinísticos, movimento/navegabilidade consciente do terreno, interacções sociais/predador-presa/defesa/necrotrofia, retorno de alimentação/sementes/polonização/nutrientes/raízes, reprodução/regulação por capacidade, migração/transferências entre regiões, hierarquia/resposta climática/perturbações, métricas/serialização/checkpoints, WildlifeRenderSnapshot imutável e WildlifeRenderer CPU com batching/LOD/frustum/cache de poses em corpos SDF dinâmicos partilhados, Open World/World Genesis Fase G/legado/widget/12 canais de depuração e passagem de tempo MyApp; o Capítulo 21 referencia o acoplamento de biomassa ecológica e renderização independente; o Capítulo 23 documenta a nova secção do widget; o Capítulo 24 acrescenta a linha da suite de 197 verificações e evidência de validação/regressões/benchmark/mapas/runtime; o Capítulo 25 acrescenta medições da Fase 15 e gráfico wildlife-ecosystem; o registo de decisões acrescenta ADR-60; mapa de módulos, controlos runtime, catálogo de depuração, proveniência de figuras e gráficos determinísticos actualizados (598 páginas).",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Vida Selvagem",
+      "Animais",
+      "Ecossistema",
+      "Simulação",
+      "Open World",
+      "Geração de Mundos",
+      "Vulkan",
+      "Actual"
+    ]
+  }
 }

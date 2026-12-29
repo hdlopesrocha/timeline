@@ -3264,4 +3264,62 @@
       "Current"
     ]
   }
+,
+{
+  "id": "2026-12-29-wildlife-ecosystem-simulation",
+  "project": "Vulkan Engine",
+  "title": "Vulkan Engine — Persistent Wildlife and Animal Ecosystem Simulation: Phase 15 Implementation Report",
+  "subtitle": "Deterministic persistent wildlife species/animals/cohorts/groups/carcasses/routes, needs-driven 22-behavior utility AI, terrain-aware navigation, predator-prey/defence/scavenging, bounded ecological feeding/seed/pollination/nutrient/rooting feedback, reproduction/carrying regulation, migration/region transfers, hierarchical persistence, procedural LOD/batched dynamic-SDF rendering, Open World/World Genesis/widget/MyApp integration and Maximum-quality evidence",
+  "summary": "Phase 15 persistent wildlife and animal ecosystem simulation report: repository audit of existing environmental/climate/hydrology/surface/ecosystem/ecology fields, dynamic-SDF body override and World Genesis/Open World plumbing, documenting missing Phase 7 geological material formation without fabricating it; new default-disabled Vulkan-free src/world/wildlife/ module with data-driven sanitized WildlifeSpeciesProfile + 13-profile catalogue covering herbivore/carnivore/omnivore/insectivore/bird/small-mammal/large-mammal/reptile-amphibian categories, WildlifeConfig/codec (seed/resolution/regions/time step/warm-up/runtime scale/speed/density/caps/hierarchy/movement/reproduction/predator-prey/migration/perception/render quality/LOD/body cap/climate forcing/drought/species mask/per-species scales), persistent WildlifeWorld owning stable-ID individuals, aggregate cohorts, social groups, carcasses, migration routes, disturbance history and region representation/checkpoints; needs/health/energy/hydration/hunger/stress/fear/reproduction/age/mass with starvation/dehydration/disease/injury/age mortality and persistent carcasses; deterministic hierarchical utility behaviors with hysteresis covering 22 behaviors (all exercised), terrain-aware local movement/traversability over elevation/slope/normal/water with climbing/swimming/flying support and no teleporting; persistent groups with cohesion/separation/alignment/leader/alarm/collective escape/defence/parental care; deterministic predator-prey detection/stalking/pursuit/escape/defence/attack/abandonment/kill/carcass/scavenging; bounded per-cell ecological impacts through EcologicalWorld::applyAnimalImpact() with EcologicalSample per-layer biomass/soil disturbance plus a regional rebuild reset fix; maturity/gestation/birth/offspring identity/growth/carrying-capacity regulation/recovery; migration routes and region-boundary transfers preserving identity/state; detailed/cohort/statistical hierarchy conversions preserving counts/biomass/age-bin mass and unloaded-region persistence; climate/season/disturbance response; immutable WildlifeRenderSnapshot and CPU WildlifeRenderer frustum culling/distance-quality LOD/procedural capsule-ellipsoid poses/aggregate markers/stable-id pose cache/shared body cap into existing DynamicSdfBodyGpu override with no new GPU pass/resource; Open World terrainConfiguration.wildlife codec, World Genesis Stage G (seed stream 2, hash/cache/invalidation/cancel/memory), legacy Open World, SceneContentBuilder/SceneDocumentScene/widget controls/inspection/12-channel debug maps and MyApp bounded runtime stepping/snapshot/override; versioned serialization/deserialization/checkpoints/reset/replay/pause/cancel/progress and deterministic concurrent equality; 197-check dedicated suite/22 behaviors and fresh regressions (ecosystem 312, world generation 229, hydrological landscapes 178, persistent living worlds 149, scene documents 426); CPU benchmark (hierarchical vs flat 2048 m, dense 4096 m, ecology-coupled 512 m; peak RSS 30,608 KiB), 12-channel 128x128 debug maps and Maximum-quality 1280x720 validation-clean Classic/Fibonacci/legacy runtime evidence with disabled-parity Classic; limitations (bounded biological approximations, 13 profiles, local terrain sampling not navmesh, coarse-step motion compression/forage scaling, aggregated ecological impacts, reconstructed cohort individuals, procedural primitives/no skinned meshes, coupled ecology not rewound by wildlife checkpoints, missing Phase 7).",
+  "date": "2026-12-29T12:25:00Z",
+  "category": "Implementation",
+  "status": "Current",
+  "pages": 9,
+  "bytes": 1309854,
+  "file": "reports/2026-12-29_wildlife_ecosystem_simulation.pdf",
+  "source": "logs/reports/wildlife_ecosystem_simulation/wildlife_ecosystem_simulation.pdf",
+  "tags": [
+    "Wildlife",
+    "Animals",
+    "Ecosystem",
+    "Simulation",
+    "Predator Prey",
+    "Behavior",
+    "Navigation",
+    "Social Groups",
+    "Ecology",
+    "Open World",
+    "World Generation",
+    "SDF",
+    "Vulkan",
+    "Current"
+  ]
+},
+{
+  "id": "2026-12-29-handbook-wildlife-ecosystem-simulation",
+  "project": "Vulkan Engine",
+  "title": "Vulkan Engine — Technical Handbook",
+  "subtitle": "Definitive illustrated handbook updated with the Phase 15 persistent wildlife and animal ecosystem section, TikZ architecture figure, ADR-60, specification, tests/benchmark/map/runtime evidence and regenerated charts",
+  "summary": "Current definitive LaTeX handbook compiled after the Phase 15 persistent wildlife and animal ecosystem implementation: covers architecture, runtime, geometry, materials, world and quality chapters; Chapter 18 adds the Phase 15 persistent wildlife/animal ecosystem subsection and TikZ architecture/data-flow figure covering data-driven 13-profile species catalogue/config, existing environmental/climate/hydrology/ecology inputs and bounded EcologicalWorld animal impacts, persistent individuals/cohorts/groups/carcasses/migration routes, needs/22 deterministic behaviors, terrain-aware movement/traversability, social/predator-prey/defence/scavenging interactions, feeding/seed/pollination/nutrient/rooting feedback, reproduction/carrying regulation, migration/region transfers, hierarchy/climate/disturbance response, metrics/serialization/checkpoints, immutable WildlifeRenderSnapshot and CPU WildlifeRenderer batching/LOD/frustum/pose cache into shared dynamic-SDF bodies, Open World/World Genesis Stage G/legacy/widget controls/12-channel debug maps and MyApp runtime stepping; Chapter 21 cross-references ecological biomass coupling and independent wildlife rendering; Chapter 23 documents the new widget section; Chapter 24 adds the 197-check suite row and validation/regression/benchmark/map/runtime evidence; Chapter 25 adds Phase 15 measurements and wildlife-ecosystem chart; decision register adds ADR-60; module map, runtime controls, debug catalogue, figure provenance and deterministic charts updated (598 pages).",
+  "date": "2026-12-29T12:30:00Z",
+  "category": "Handbook",
+  "status": "Current",
+  "pages": 598,
+  "bytes": 5629580,
+  "file": "reports/2026-12-29_handbook_wildlife_ecosystem_simulation.pdf",
+  "source": "logs/handbook/main.pdf",
+  "tags": [
+    "Handbook",
+    "Architecture",
+    "Algorithms",
+    "Wildlife",
+    "Animals",
+    "Ecosystem",
+    "Simulation",
+    "Open World",
+    "World Generation",
+    "Vulkan",
+    "Current"
+  ]
+}
 ]
