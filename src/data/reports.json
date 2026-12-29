@@ -3149,5 +3149,64 @@
       "Vulkan",
       "Current"
     ]
+  },
+  {
+    "id": "2026-12-29-dynamic-hydrological-landscapes",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Dynamic Hydrological Landscapes and River Evolution: Phase 13 Implementation Report",
+    "subtitle": "Deterministic dynamic river networks, meander migration/cutoffs/oxbows, floodplains/levees/soil, conserved grain-sorted sediment transport and provenance, river incision/waterfall retreat, lake/groundwater/wetland evolution, delta/coastal growth and conservative SDF/World Genesis/Open World integration",
+    "summary": "Phase 13 dynamic hydrological landscapes report: repository audit of existing water renderer/hydrology/erosion/geological/worldgen/SDF systems and documented missing Phase 7 geological material formation; new Vulkan-free src/world/hydrology/ module with HydrologyEvolutionConfig/presets (6), sediment/lake/waterfall/delta/history/sample/budget records, HydrologyEvolutionSimulator (bounded effective time steps, step/simulate/simulateToStep/pause/resume/reset/replay/checkpoints/cancel/progress, persistent channels with seeded curvature/resistance-driven meander migration, cutoff/oxbow lakes, point bars/bank erosion, flood BFS/natural levees/soil, conserved grain-sorted sediment with provenance and separate delegated ErosionField accounting, base-level-capped incision and waterfall upstream retreat, lakes with water balance/filling/shoreline/status, chamfer groundwater/wetlands and delta lobes/distributaries/coastal redistribution), HydrologyEvolutionField implementing HydrologicalLandscapeProvider and ErosionSampleProvider, conservative HydrologyEvolvedTerrainSurface TerrainColumnGrid SDF wrapper with regional rebuild, 12-channel CPU debug maps/widget preview/readout/history; integration via HydrologyChannelClass::Distributary/dynamic river fields, optional provider on EnvironmentalField/SurfaceFormationField, GeologicalState::applySurfaceDeltaField, terrainConfiguration.hydrologicalEvolution codec, World Genesis Stage E (after optional geotime or hydro-only owner, stage seed stream 3, quality-scaled 8-128 m, cache/invalidation/cancel), legacy Open World loader, scene-document/MyApp/widget forwarding; 178-check CPU suite and fresh regressions (environment 121, climate 157, hydrology 135+15, erosion 84, geological time 227, world generation 229, ecosystem 312, linear 136, vegetation 76, scene docs 426, model docs 142, Fibonacci 322, geological formation 66, atmosphere 92); benchmark six presets/128-64-32 m sweep/RSS 13,288 KiB/World Genesis Classic-Fibonacci integration; 12 channels × 4 presets at 384x384 (all 147,456 pixels nonzero) maps/manifests/history; Maximum-quality 1280x720 validation-clean Classic+geotime, Fibonacci hydro-only, Classic Coastal+geotime and legacy geotime+hydro runtime evidence separating CPU Stage E/simulation from GPU means; limitations (procedural approximations, Phase 7 missing, persistent initial network topology, no full 3D fluid/ocean circulation/tides/groundwater PDE, final geotime sea level base level without inside-step sea-level curve, bulk-volume sediment proxies, bounded session checkpoints, host-dependent CPU/debug smoke timings).",
+    "date": "2026-12-29T07:10:00Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 12,
+    "bytes": 400021,
+    "file": "reports/2026-12-29_dynamic_hydrological_landscapes.pdf",
+    "source": "logs/reports/dynamic-hydrological-landscapes/dynamic_hydrological_landscapes.pdf",
+    "tags": [
+      "Hydrology",
+      "Hydrological Landscapes",
+      "World Generation",
+      "Terrain",
+      "Erosion",
+      "Sediment Transport",
+      "Rivers",
+      "Floodplains",
+      "Lakes",
+      "Wetlands",
+      "Deltas",
+      "Open World",
+      "SDF",
+      "Vulkan",
+      "Current"
+    ]
+  },
+  {
+    "id": "2026-12-29-handbook-dynamic-hydrological-landscapes",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Technical Handbook",
+    "subtitle": "Definitive illustrated handbook updated with the Phase 13 dynamic hydrological landscapes section, TikZ architecture figure, ADR-58, specification, tests/benchmark/map/runtime evidence and regenerated charts",
+    "summary": "Current definitive LaTeX handbook compiled after the Phase 13 dynamic hydrological landscape implementation: covers architecture, runtime, geometry, materials, world and quality chapters; Chapter 18 adds the Phase 13 dynamic hydrological landscapes subsection and TikZ architecture/data-flow figure covering config/presets/existing hydrology-erosion-geology inputs, persistent river migration/cutoffs/oxbows, flood/levee/soil, conserved grain-sorted sediment/provenance, incision/waterfalls, lakes/groundwater/wetlands, deltas/coastal redistribution, conservative HydrologyEvolvedTerrainSurface, provider integration, World Genesis Stage E/legacy Open World/widget controls and 12-channel CPU debug maps; Chapter 20 cross-references existing water renderer reuse; Chapter 24 adds the 178-check suite row and validation/runtime/regression paragraph; Chapter 25 adds Phase 13 benchmark tables and hydrological-evolution chart; decision register adds ADR-58; module map, figure provenance and deterministic charts updated (580 pages).",
+    "date": "2026-12-29T07:10:00Z",
+    "category": "Handbook",
+    "status": "Current",
+    "pages": 580,
+    "bytes": 5411388,
+    "file": "reports/2026-12-29_handbook_dynamic_hydrological_landscapes.pdf",
+    "source": "logs/handbook/main.pdf",
+    "tags": [
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Hydrology",
+      "Hydrological Landscapes",
+      "World Generation",
+      "Terrain",
+      "Erosion",
+      "Sediment Transport",
+      "Open World",
+      "Vulkan",
+      "Current"
+    ]
   }
 ]

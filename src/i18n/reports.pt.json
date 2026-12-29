@@ -2136,5 +2136,46 @@
       "Vulkan",
       "Actual"
     ]
+  },
+  "2026-12-29-dynamic-hydrological-landscapes": {
+    "title": "Vulkan Engine — Paisagens Hidrológicas Dinâmicas e Evolução de Rios: Relatório de Implementação da Fase 13",
+    "subtitle": "Redes fluviais dinâmicas determinísticas, migração de meandros/cortes/braços mortos, planícies de inundação/diques/solo, transporte de sedimentos conservado e ordenado por granulometria com proveniência, incisão fluvial/recuo de cataratas, evolução de lagos/águas subterrâneas/pântanos, crescimento deltaico/costeiro e integração SDF/World Genesis/Open World",
+    "summary": "Relatório da Fase 13 de paisagens hidrológicas dinâmicas: auditoria aos sistemas existentes de renderização de água/hidrologia/erosão/geologia/worldgen/SDF e documentação da ausência da Fase 7 de formação de materiais geológicos; novo módulo Vulkan-free src/world/hydrology/ com HydrologyEvolutionConfig/presets (6), registos de sedimentos/lagos/cataratas/deltas/histórico/amostras/orçamento, HydrologyEvolutionSimulator (passos temporais efectivos limitados, step/simulate/simulateToStep/pausa/retoma/reset/replay/checkpoints/cancelamento/progresso, canais persistentes com migração de meandros determinística por curvatura/resistência/seed, cortes/braços mortos, barras de meandro/erosão de margens, BFS de inundação/diques/solo, sedimentos conservados ordenados por granulometria com proveniência e contabilidade separada do ErosionField delegado, incisão limitada pelo nível de base e recuo a montante de cataratas, lagos com balanço hídrico/assoreamento/linha de costa/estado, águas subterrâneas/pântanos por proximidade chamfer e lóbulos deltaicos/distributários/redistribuição costeira), HydrologyEvolutionField implementando HydrologicalLandscapeProvider e ErosionSampleProvider, superfície SDF conservadora HydrologyEvolvedTerrainSurface TerrainColumnGrid com reconstrução regional, mapas CPU de depuração de 12 canais/pré-visualização/leitura/histórico no widget; integração via HydrologyChannelClass::Distributary/campos dinâmicos de rio, provider opcional em EnvironmentalField/SurfaceFormationField, GeologicalState::applySurfaceDeltaField, codec terrainConfiguration.hydrologicalEvolution, World Genesis Fase E (após geotempo opcional ou responsável apenas hidrologia, stream de seed 3, resolução 8-128 m escalada por qualidade, cache/invalidação/cancelamento), carregador Open World legado, encaminhamento scene-document/MyApp/widget; suite CPU de 178 verificações e regressões frescas (ambiente 121, clima 157, hidrologia 135+15, erosão 84, tempo geológico 227, geração de mundos 229, ecossistemas 312, lineares 136, vegetação 76, documentos de cena 426, modelos 142, Fibonacci 322, formação geológica 66, atmosfera 92); benchmark seis presets/varredura 128-64-32 m/RSS 13,288 KiB/integração World Genesis Classic-Fibonacci; mapas 12 canais × 4 presets em 384x384 (todos 147,456 píxeis não nulos)/manifestos/histórico; evidência runtime Maximum 1280x720 sem erros de validação Classic+geotempo, Fibonacci só hidrologia, Classic Coastal+geotempo e legado geotempo+hidrologia separando CPU Stage E/simulação de médias GPU; limitações (aproximações procedimentais, Fase 7 ausente, topologia inicial persistente da rede, sem fluido 3D completo/circulação oceânica/marés/EDP de águas subterrâneas, nível do mar final do geotempo como nível de base sem curva externa intra-passo, proxies de volume de sedimentos, checkpoints limitados à sessão, tempos CPU/smoke debug dependentes do anfitrião).",
+    "tags": [
+      "Hidrologia",
+      "Paisagens Hidrológicas",
+      "Geração de Mundos",
+      "Terreno",
+      "Erosão",
+      "Transporte de Sedimentos",
+      "Rios",
+      "Planícies de Inundação",
+      "Lagos",
+      "Pântanos",
+      "Deltas",
+      "Open World",
+      "SDF",
+      "Vulkan",
+      "Actual"
+    ]
+  },
+  "2026-12-29-handbook-dynamic-hydrological-landscapes": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Manual ilustrado definitivo actualizado com a secção, figura TikZ, ADR-58, especificação, testes/benchmark/mapas/evidência runtime e gráficos regenerados das paisagens hidrológicas dinâmicas da Fase 13",
+    "summary": "Manual LaTeX definitivo actual compilado após a implementação das paisagens hidrológicas dinâmicas da Fase 13: cobre arquitectura, runtime, geometria, materiais, mundo e qualidade; o Capítulo 18 acrescenta a subsecção e figura TikZ de arquitectura/fluxo de dados da Fase 13 cobrindo config/presets/entradas existentes de hidrologia-erosão-geologia, migração persistente de rios/cortes/braços mortos, inundação/diques/solo, sedimentos conservados ordenados por granulometria/proveniência, incisão/cataratas, lagos/águas subterrâneas/pântanos, deltas/redistribuição costeira, HydrologyEvolvedTerrainSurface conservadora, integração de providers, World Genesis Fase E/Open World legado/controlos do widget e mapas CPU de 12 canais; o Capítulo 20 referencia a reutilização do renderer de água existente; o Capítulo 24 acrescenta a linha da suite de 178 verificações e parágrafo de validação/runtime/regressões; o Capítulo 25 acrescenta tabelas de benchmark da Fase 13 e gráfico hydrological-evolution; o registo de decisões acrescenta ADR-58; mapa de módulos, proveniência de figuras e gráficos determinísticos actualizados (580 páginas).",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Hidrologia",
+      "Paisagens Hidrológicas",
+      "Geração de Mundos",
+      "Terreno",
+      "Erosão",
+      "Transporte de Sedimentos",
+      "Open World",
+      "Vulkan",
+      "Actual"
+    ]
   }
 }
