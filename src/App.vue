@@ -18,13 +18,20 @@ const reports = computed(() => rawReports.map(localizeReport))
 
 const WEEKDAYS = {
   en: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
-  pt: ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb']
+  pt: ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'],
+  fr: ['Dim', 'Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam']
 }
 const MONTHS = {
   en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
-  pt: ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez']
+  pt: ['Jan', 'Fev', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Out', 'Nov', 'Dez'],
+  fr: ['Janv', 'Févr', 'Mars', 'Avr', 'Mai', 'Juin', 'Juil', 'Août', 'Sept', 'Oct', 'Nov', 'Déc']
 }
-const languageKey = computed(() => (locale.value === 'pt' ? 'pt' : 'en'))
+const languageKey = computed(() => (['pt', 'fr'].includes(locale.value) ? locale.value : 'en'))
+const numberLocale = computed(() => {
+  if (locale.value === 'pt') return 'pt-PT'
+  if (locale.value === 'fr') return 'fr-FR'
+  return 'en-US'
+})
 
 const categories = computed(() => {
   const counts = new Map()
@@ -257,7 +264,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKeydown))
         </div>
         <div class="stat">
           <dt>{{ t('stats.totalPages') }}</dt>
-          <dd>{{ totalPages.toLocaleString(locale === 'pt' ? 'pt-PT' : 'en-US') }}</dd>
+          <dd>{{ totalPages.toLocaleString(numberLocale) }}</dd>
         </div>
         <div class="stat">
           <dt>{{ t('stats.latestReport') }}</dt>

@@ -1,0 +1,2336 @@
+{
+  "2026-07-07-octree-sdf-adaptativas-pt": {
+    "title": "Octrees SDF adaptatifs pour la CSG de terrain en temps réel et la génération de maillages Surface Nets",
+    "subtitle": "Structure, opérations et extraction de triangles · Rapport technique du moteur Vulkan",
+    "summary": "Rapport technique historique portugais sur l’octree SDF adaptatif du moteur Vulkan pour la CSG de terrain en temps réel et la génération de maillages Surface Nets : définitions SDF et opérations CSG, échantillonnage des coins par interpolation trilinéaire et placement des sommets par QEF, disposition adaptative des nœuds de l’octree et hiérarchie chunks/threads, parcours apply/expand/shape, extraction de surface tenant compte du LOD, tessellation et mapping UV, limites et conclusions.",
+    "tags": [
+      "Octree",
+      "SDF",
+      "CSG",
+      "Surface Nets",
+      "Terrain",
+      "Portugais",
+      "Historique"
+    ],
+    "pages": 15,
+    "bytes": 637499
+  },
+  "2026-09-20-perf-report-18": {
+    "title": "Rapport de performances 18 : moteur Vulkan",
+    "subtitle": "Analyse des performances de ray tracing II — traversées gaspillées, passes d’énumération et surcoûts résiduels",
+    "summary": "Audit de ray tracing complémentaire après la migration du chemin inline vers la géométrie réelle de la scène : douze problèmes couvrant les rayons de réfraction principaux écartés, la réfraction non opaque avec énumération complète, les chaînes de réflexion à trois rayons, le déploiement en éventail des rebonds miroir, la sortie de réflexion inutilisée, les constructions de BLAS proxy sur plus de 202 752 triangles, la SSR après échec, les instantanés CPU par image et le câblage SSR/UBO mort, chacun accompagné d’une technique et d’une consigne d’implémentation.",
+    "tags": [
+      "Ray Tracing",
+      "Performances",
+      "Réflexion",
+      "Réfraction",
+      "SSR",
+      "BLAS"
+    ],
+    "pages": 19,
+    "bytes": 313115
+  },
+  "2026-11-21-qef-gpu": {
+    "title": "Mise en cache de la QEF — Recalcul par image contre position et normale stockées dans le ray marcher SDF à octree",
+    "subtitle": "Analyse d’impact d’une charge utile QEF stockée par rapport au recalcul dual contouring par image",
+    "summary": "Analyse d’impact comparant la résolution QEF par image du ray marcher à une charge utile de position et normale de 32 o/nœud (ou 24 o compactés) écrite une fois par OctreeDerive.comp, avec le coût du tampon de nœuds, le nombre de résolutions par pixel en 720p et 4K, et la recommandation d’invalidation exacte.",
+    "tags": [
+      "QEF",
+      "Octree",
+      "Ray Marching",
+      "GPU",
+      "Mise en cache",
+      "Performances"
+    ],
+    "pages": 22,
+    "bytes": 549648
+  },
+  "2026-11-21-parallel-setup": {
+    "title": "Rapport sur le parallélisme de configuration",
+    "subtitle": "Ce que le moteur construit en parallèle, ce qu’il sérialise, et un chemin de démarrage par étapes",
+    "summary": "Cartographie le chemin d’initialisation depuis le lancement du processus jusqu’aux premières images interactives, en séparant le décodage de textures en parallèle, l’initialisation du renderer et la répartition des chunks de la configuration séquentielle, des applications de pinceau, des allers-retours GPU verrouillés et des copies de publication ; identifie 11 constats et propose un ordonnanceur de démarrage par étapes, un constructeur de contenu en arrière-plan et un plan de validation.",
+    "tags": [
+      "Configuration",
+      "Parallélisme",
+      "Chargement",
+      "Threading",
+      "Démarrage",
+      "Vulkan"
+    ],
+    "pages": 23,
+    "bytes": 378713
+  },
+  "2026-11-24-soccer-3d-specification": {
+    "title": "Anime Football Studio — Spécification du projet (FR)",
+    "subtitle": "26 personnages, simulation 3D et rendu 2D anime · Studio de football animé",
+    "summary": "Spécification de référence française complète pour Anime Football Studio : vision créative, direction 2D anime par-dessus une simulation 3D WebGL2, pile technologique, effectif de 26 joueurs, anatomie des personnages et modélisation SDF, identité d’Eusébio « Pantera Negra », catégories d’animation, tacle glissé infini, IK, physique, effets de balle, poussière, flou de mouvement, stade, herbe, éclairage, arbitre, VAR et systèmes de caméra.",
+    "tags": [
+      "Spécification",
+      "WebGL2",
+      "SDF",
+      "Animation",
+      "Français",
+      "Studio"
+    ],
+    "pages": 39,
+    "bytes": 272081
+  },
+  "2026-12-02-renderdoc-analysis": {
+    "title": "Pourquoi le ray marcher SDF à octree est lent",
+    "subtitle": "Une capture RenderDoc et une enquête sur les performances GPU du renderer raymarching du moteur Vulkan",
+    "summary": "Capture RenderDoc et analyse des horodatages de la scène Main montrant la passe raymarch à octree à 244,5 ms (environ 99 % de l’image), le shader RADV à 334 269 instructions avec 256 VGPR et des débordements de registres, et cinq améliorations priorisées menées par la séparation du parcours et du shading.",
+    "tags": [
+      "RenderDoc",
+      "Ray Marching",
+      "GPU",
+      "Performances",
+      "RADV",
+      "Octree"
+    ],
+    "pages": 28,
+    "bytes": 3843594
+  },
+  "2026-12-06-scene-forest-performance": {
+    "title": "Performances de la forêt de la scène et audit RenderDoc",
+    "subtitle": "Main, Lisbonne, Madère et Test en 1280×720",
+    "summary": "Mesure le régime de rendu de la forêt locale aux scènes sur Main, Lisbonne, Madère et Test : budgets GPU et de chargement par image, part de la forêt et bases A/B sans arbres, cache partagé des modèles d’arbres et gains de culling des racines/cartes de feuillage, plus un inventaire de capture RenderDoc de 1,51 Go et les risques restants.",
+    "tags": [
+      "Forêt",
+      "Végétation",
+      "Performances",
+      "RenderDoc",
+      "Lisbonne",
+      "Madère"
+    ],
+    "pages": 12,
+    "bytes": 4892343
+  },
+  "2026-12-11-raymarch-pipeline": {
+    "title": "Ray marching : solide et eau",
+    "subtitle": "Parcours d’octree, budgets de rayons, LOD et algorithmes derrière le point d’impact ombré",
+    "summary": "Rapport technique dérivant les nombres de rayons primaires et secondaires, parcourant le pipeline CPU-vers-GLSL et documentant la table de ray march d’octree partagée 96 b/48 b, le parcours explicite par pile, les portes LOD en espace écran, le raffinement des impacts, le shading des matériaux, le couplage météo, la construction incrémentale de la table et les vues de débogage.",
+    "tags": [
+      "Ray Marching",
+      "Octree",
+      "LOD",
+      "GLSL",
+      "Vulkan",
+      "Eau"
+    ],
+    "pages": 10,
+    "bytes": 338049
+  },
+  "2026-12-11-forest-density-limits": {
+    "title": "Limites de densité de la forêt",
+    "subtitle": "Passage des bois OSM de 7 200 à 39 300 instances d’arbres, et là où l’implémentation actuelle s’arrête",
+    "summary": "Analyse la mise à l’échelle de la forêt de biome locale aux scènes de Madère et Lisbonne, de 7 200 à 39 300 instances sur la grille de bois cartographiés de 32 m, en combinant la base de référence du 9 décembre avec une réexécution du 11 décembre de l’implémentation à union unique, sans QEF et à cartes de feuillage partagées, et classe les leviers restants.",
+    "tags": [
+      "Forêt",
+      "Mise à l’échelle",
+      "OSM",
+      "Instances d’arbres",
+      "Performances",
+      "Octree"
+    ],
+    "pages": 13,
+    "bytes": 429061
+  },
+  "2026-12-11-sdf-analytic-normals": {
+    "title": "Normales SDF analytiques",
+    "subtitle": "Faisabilité de remplacer les gradients dérivés des deltas par virtual glm::vec3 normal(const glm::vec3&) const = 0;",
+    "summary": "Évalue les normales SDF analytiques face aux gradients trilinéaires, aux différences centrales et aux différences finies actuels : des dérivées en forme fermée existent pour toutes les primitives de pinceau, les combinaisons CSG, les polyèdres de maillage et les warps, neuf implémentations nécessitent un support de dépendances, et le rapport recommande une valeur par défaut en différences finies non pure avec des surcharges en forme fermée par étapes et une requête d’échantillonnage fusionnée.",
+    "tags": [
+      "SDF",
+      "Normales",
+      "Dérivées analytiques",
+      "Faisabilité",
+      "Ray Marching",
+      "Architecture"
+    ],
+    "pages": 34,
+    "bytes": 748415
+  },
+  "2026-12-13-video-performance-analysis": {
+    "title": "Pipeline de textures vidéo — Analyse de performances indépendante",
+    "subtitle": "Décodage FFmpeg/VAAPI, ordonnancement des workers, téléversements d’images, passes de forme SDF déplacée et composite",
+    "summary": "Analyse de performances indépendante au niveau des lignes du pipeline de textures vidéo : décodage, ordonnancement des workers, empaquetage des images, téléversement par staging, conversion YUV vers RGBA, cartes dérivées, génération de mips, shaders de forme SDF déplacée et composite post-traitement, avec les centres de coût mesurés et des plans de mesure priorisés.",
+    "tags": [
+      "Vidéo",
+      "Pipeline de textures",
+      "FFmpeg",
+      "VAAPI",
+      "Performances",
+      "SDF"
+    ],
+    "pages": 20,
+    "bytes": 493327
+  },
+  "2026-12-15-microdose-vr-rendering-report": {
+    "title": "Microdose VR : architecture de rendu, systèmes de particules, effets visuels et techniques de shading",
+    "subtitle": "Rapport de recherche technique fondé sur les preuves (MDVR-RT-2026-01) · compagnon de Vibe Sessions #01",
+    "summary": "Rapport de recherche technique indépendant de 218 pages sur l’architecture de rendu, les systèmes de particules, les effets visuels et les techniques de shading de Microdose VR, construit à partir de documentation primaire publique, d’entretiens avec les créateurs, de démonstrations et de la documentation Unreal Engine, chaque affirmation étant étiquetée par niveau de preuve, avec 18 figures schématiques et planches procédurales.",
+    "tags": [
+      "Microdose VR",
+      "Rendu",
+      "Systèmes de particules",
+      "VFX",
+      "Shaders",
+      "Vibe Sessions",
+      "Recherche"
+    ],
+    "pages": 218,
+    "bytes": 33219888
+  },
+  "2026-12-16-road-copilot-android-auto": {
+    "title": "Intégration Android Auto",
+    "subtitle": "Surface de navigation et pont de l’application projetée via Car App Library",
+    "summary": "Décrit l’intégration Android Auto de l’application projetée de Road Copilot sur le NavigationTemplate de Car App Library 1.7.0, le rendu SurfaceCallback avec NavSurfaceRenderer et l’instantané CarNavigationBridge adapté à la conduite publié par le coordinateur du téléphone.",
+    "tags": [
+      "Android Auto",
+      "Car App Library",
+      "Navigation",
+      "Surface"
+    ],
+    "pages": 2,
+    "bytes": 166905
+  },
+  "2026-12-16-road-copilot-architecture": {
+    "title": "Road Copilot — Architecture",
+    "subtitle": "26 modules Gradle, règles de dépendances et threading",
+    "summary": "Vue d’ensemble de l’architecture des 26 modules Gradle de Road Copilot : moteurs de domaine Kotlin/JVM purs contre modules d’infrastructure Android, câblage Hilt confiné au module app, et NavigationSessionManager orchestrant la planification, le suivi, la parole du copilote, les conseils de rapport, l’enregistrement des trajets et le pont Android Auto.",
+    "tags": [
+      "Architecture",
+      "Gradle",
+      "Kotlin",
+      "Hilt",
+      "Navigation"
+    ],
+    "pages": 2,
+    "bytes": 167262
+  },
+  "2026-12-16-road-copilot-curve-classification": {
+    "title": "Classification des courbes",
+    "subtitle": "Catégories fondées sur le rayon, modificateurs et escalade de gravité",
+    "summary": "Définit les cinq catégories de courbes fondées sur le rayon, de VERY_SLIGHT à VERY_SHARP, en utilisant le rayon minimal de courbe plutôt que l’angle de braquage, ainsi que les modificateurs de grand changement de cap, de faible largeur et de gradient d’approche qui font monter la gravité.",
+    "tags": [
+      "Analyse de courbes",
+      "Classification",
+      "Géométrie routière",
+      "Sécurité"
+    ],
+    "pages": 2,
+    "bytes": 203189
+  },
+  "2026-12-16-road-copilot-driving-profiles": {
+    "title": "Profils de conduite et moteur de profils",
+    "subtitle": "Configuration immuable, bornes du nettoyeur et préréglages intégrés",
+    "summary": "Documente le modèle DrivingProfile, les groupes ProfileConfiguration immuables, les préréglages intégrés Smooth, Defensive et Dynamic, les planchers de sécurité appliqués par ProfileSanitizer, les profils personnalisés et le changement de profil en direct à travers la politique du copilote, les conseils de rapport, l’analytique et les segments de trajet.",
+    "tags": [
+      "Profils de conduite",
+      "Politique",
+      "Voix",
+      "Conseiller de vitesses",
+      "Analytique"
+    ],
+    "pages": 2,
+    "bytes": 199255
+  },
+  "2026-12-16-road-copilot-engine-operating-model": {
+    "title": "Modèle de fonctionnement du moteur",
+    "subtitle": "Configuration du véhicule, plage de fonctionnement et modèle de couple",
+    "summary": "Spécifie la configuration et les règles de validation du véhicule, les plages de RPM de fonctionnement constructeur ou par défaut selon le type de groupe motopropulseur, et la gestion de la courbe de couple et des rapports de boîte pour la bande de fonctionnement du conseiller de vitesses.",
+    "tags": [
+      "Moteur",
+      "Groupe motopropulseur",
+      "RPM",
+      "Couple",
+      "Conseiller de vitesses"
+    ],
+    "pages": 2,
+    "bytes": 211001
+  },
+  "2026-12-16-road-copilot-gear-shift-advisor": {
+    "title": "Conseiller intelligent de changement de rapport",
+    "subtitle": "Seuils de changement adaptés au profil et recommandations stabilisées",
+    "summary": "Documente le module pur de conseil en rapports : seuils de montée et de descente de rapport décalés selon le profil, limites de sous-régime, bandes cibles de RPM et recommandations stabilisées alimentées par la télémétrie OBD et le contexte routier, avec une restitution vocale informative.",
+    "tags": [
+      "Conseiller de vitesses",
+      "OBD-II",
+      "RPM",
+      "Profils",
+      "Coaching"
+    ],
+    "pages": 2,
+    "bytes": 192323
+  },
+  "2026-12-16-road-copilot-hazard-detection": {
+    "title": "Détection des dangers",
+    "subtitle": "Extraction OSM, dangers inférés et notation de gravité",
+    "summary": "Couvre le modèle de dangers, l’extraction des tags OpenStreetMap pour les dangers explicitement cartographiés (surface de chaussée, ponts étroits, voies uniques, passages, travaux, pentes raides) et les risques environnementaux inférés, avec une formulation qui distingue les faits cartographiés des estimations.",
+    "tags": [
+      "Dangers",
+      "OpenStreetMap",
+      "Sécurité",
+      "Analyse routière"
+    ],
+    "pages": 2,
+    "bytes": 177556
+  },
+  "2026-12-16-road-copilot-obdii-integration": {
+    "title": "Intégration OBD-II",
+    "subtitle": "Logique du protocole, transports ELM327 et abstraction de passerelle",
+    "summary": "Décrit la logique du protocole core:vehicle (registre PID, analyseur ASCII ELM327, codec DTC, ordonnanceur de rafraîchissement, conversions d’unités) et les transports Android Bluetooth Classic SPP et BLE GATT derrière l’abstraction ObdGateway.",
+    "tags": [
+      "OBD-II",
+      "ELM327",
+      "Bluetooth",
+      "Télémétrie",
+      "Diagnostics"
+    ],
+    "pages": 2,
+    "bytes": 173822
+  },
+  "2026-12-16-road-copilot-road-geometry-analysis": {
+    "title": "Analyse de la géométrie routière",
+    "subtitle": "Rééchantillonnage, lissage Savitzky–Golay et estimation de courbure",
+    "summary": "Résumé de l’algorithme d’analyse de la géométrie routière dérivée d’une carte : rééchantillonnage uniforme à 5 m dans un plan tangent local, lissage cubique Savitzky–Golay, estimation de courbure par cap déroulé et segmentation des courbes à partir de la géométrie de l’itinéraire plutôt que des traces GPS.",
+    "tags": [
+      "Géométrie routière",
+      "Courbure",
+      "Savitzky–Golay",
+      "Algorithmes"
+    ],
+    "pages": 2,
+    "bytes": 203932
+  },
+  "2026-12-16-road-copilot-vehicle-health": {
+    "title": "Santé du véhicule et diagnostics",
+    "subtitle": "Sessions de diagnostic, explications des DTC et alertes dédupliquées",
+    "summary": "Documente les sessions de diagnostic et l’état de préparation des moniteurs, les explications bilingues de 24 codes de panne motopropulseur courants avec formulation explicite de l’incertitude, les alertes dédupliquées par niveau de gravité et l’effacement des codes soumis à confirmation.",
+    "tags": [
+      "Diagnostics",
+      "DTC",
+      "Santé du véhicule",
+      "Alertes"
+    ],
+    "pages": 2,
+    "bytes": 176907
+  },
+  "2026-12-16-road-copilot-vehicle-telemetry": {
+    "title": "Télémétrie du véhicule",
+    "subtitle": "Échantillons de télémétrie, persistance par lots et repli de source de vitesse",
+    "summary": "Couvre le modèle de télémétrie avec statuts de disponibilité et indicateurs de provenance, la persistance par lots du référentiel avec rétention et limitation de débit, et la gestion séparée des sources de vitesse GPS/OBD avec motifs de repli explicites.",
+    "tags": [
+      "Télémétrie",
+      "OBD-II",
+      "GPS",
+      "Persistance"
+    ],
+    "pages": 2,
+    "bytes": 195116
+  },
+  "2026-12-17-road-copilot-advanced-intelligence": {
+    "title": "Systèmes d’intelligence avancés",
+    "subtitle": "Onze moteurs consultatifs pour une conduite assistée prédictive",
+    "summary": "Décrit les onze systèmes d’intelligence avancés ajoutés à Road Copilot — Intelligence routière prédictive, Apprentissage personnalisé du comportement de conduite, Prédiction des dangers météorologiques/environnementaux, Diagnostics prédictifs du véhicule, Planification intelligente d’itinéraire, Mémoire d’intelligence routière, Enregistrement et relecture de trajets 3D, Apprentissage et calibration du véhicule, Moteur de confiance, Moteur de contexte prédictif et Simulateur de copilote.",
+    "tags": [
+      "Intelligence",
+      "Prédictif",
+      "Moteur de confiance",
+      "Simulateur",
+      "Conseil"
+    ],
+    "pages": 6,
+    "bytes": 225650
+  },
+  "2026-12-17-road-copilot-offline-map-management": {
+    "title": "Gestion des cartes hors ligne",
+    "subtitle": "Régions, politique des sources de tuiles et planification des téléchargements",
+    "summary": "Documente le stockage hors ligne des régions, les tâches par région de données routières/construction de graphe/pack de carte, la politique de licence des sources de tuiles (OpenFreeMap par défaut ; les serveurs de tuiles de la OSM Foundation ne sont jamais utilisés) et la validation du plan tenant compte du stockage, en portugais.",
+    "tags": [
+      "Cartes hors ligne",
+      "Tuiles",
+      "Stockage",
+      "Politique"
+    ],
+    "pages": 4,
+    "bytes": 225008
+  },
+  "2026-12-17-road-copilot-predictive-tts": {
+    "title": "Copilote vocal prédictif (TTS)",
+    "subtitle": "Pipeline d’annonces, étapes de courbe et file de priorité",
+    "summary": "Couvre le pipeline du copilote vocal, de la géométrie de l’itinéraire au CopilotEngine en passant par l’AnnouncementQueue prioritaire jusqu’à AndroidTtsSpeaker, y compris les formules de distance d’anticipation des étapes de courbe selon le profil, l’arrondi des distances annoncées et la politique de verbosité.",
+    "tags": [
+      "TTS",
+      "Voix",
+      "Annonces",
+      "File",
+      "Sécurité"
+    ],
+    "pages": 3,
+    "bytes": 190744
+  },
+  "2026-12-17-road-copilot-offline-navigation": {
+    "title": "Navigation hors ligne",
+    "subtitle": "Instantanés d’itinéraires enregistrés, routage par graphe local et TTS hors ligne",
+    "summary": "Explique ce qui fonctionne sans connectivité : instantanés d’itinéraires enregistrés avec fichiers annexes de corridor OSM gzip, routage par graphe hors ligne et analyse locale des dangers, gestion de la disponibilité du TTS hors ligne et analyses locales uniquement de télémétrie OBD, de santé et de trajets.",
+    "tags": [
+      "Hors ligne",
+      "Navigation",
+      "Instantanés d’itinéraires",
+      "OSM"
+    ],
+    "pages": 2,
+    "bytes": 188135
+  },
+  "2026-12-18-road-copilot-specification": {
+    "title": "Road Copilot — Spécification technique",
+    "subtitle": "Navigation intelligente, assistant de conduite prédictif et télémétrie du véhicule · Version 1.0",
+    "summary": "Spécification d’ingénierie complète rédigée à partir de la référence d’avant implémentation : navigation OSM, analyse mathématique de la géométrie routière, annonces TTS prédictives de courbes et de dangers, télémétrie OBD-II, santé du véhicule, fonctionnement hors ligne et Android Auto, avec modèles de données, interfaces, contraintes de sécurité et de confidentialité, phases et stratégie de test.",
+    "tags": [
+      "Spécification",
+      "Navigation",
+      "OBD-II",
+      "Android Auto",
+      "Sécurité",
+      "Hors ligne"
+    ],
+    "pages": 23,
+    "bytes": 444799
+  },
+  "2026-12-18-road-copilot-testing-strategy": {
+    "title": "Stratégie et résultats des tests",
+    "subtitle": "196 tests unitaires uniques sur 27 classes après la phase 13",
+    "summary": "Résume la suite de tests automatisés après la phase 13 — 196 tests unitaires uniques dans 27 classes de tests avec zéro échec — avec des détails de couverture par module, de core:geo et de l’analyse de courbes/dangers jusqu’aux profils et Android Auto.",
+    "tags": [
+      "Tests",
+      "Tests unitaires",
+      "Gradle",
+      "Vérification"
+    ],
+    "pages": 3,
+    "bytes": 182754
+  },
+  "2026-12-18-road-copilot-performance-analysis": {
+    "title": "Analyse des performances",
+    "subtitle": "Mise en cache, indexation spatiale, traitement par lots et sérialisation TTS",
+    "summary": "Revue d’une page des mesures de performance mises en œuvre : analyse géométrique en O(n) avec analyses d’itinéraire mises en cache LRU, appariement de corridors sur grille uniforme, requêtes d’élévation plafonnées, écritures de télémétrie par lots, limitations de débit du sondage OBD et consommateur TTS unique sérialisé.",
+    "tags": [
+      "Performances",
+      "Mise en cache",
+      "Index spatial",
+      "Télémétrie",
+      "TTS"
+    ],
+    "pages": 1,
+    "bytes": 168449
+  },
+  "2026-12-18-infinity-edge-modern-renderer-audit": {
+    "title": "Infinity Edge — Audit du moteur de rendu moderne",
+    "subtitle": "WebGL2 et Android Vulkan · Programme de modernisation du rendu, étape A",
+    "summary": "Audit de l’étape A des moteurs de rendu Infinity Edge WebGL2 et Android Vulkan : flux actuels de trame et de ressources, mesures de référence sur Chrome sans interface et émulateur SwiftShader, goulots d’étranglement observés avec preuves dans le code, énoncé du problème multiplateforme, architecture moderne proposée, solutions de repli et plan de validation.",
+    "tags": [
+      "WebGL2",
+      "Vulkan",
+      "Rendu",
+      "Audit",
+      "Android"
+    ],
+    "pages": 7,
+    "bytes": 274818
+  },
+  "2026-12-18-infinity-edge-modern-renderer-results": {
+    "title": "Infinity Edge — Résultats du moteur de rendu moderne",
+    "subtitle": "Modifications WebGL2 et Android Vulkan mises en œuvre, validation et mesures · Étapes B–E",
+    "summary": "Rapport de mise en œuvre et de mesure des étapes B–E du programme de moteur de rendu moderne : contrat partagé de shaders et de billboards, modifications des moteurs de rendu WebGL2 et Android Vulkan, résultats avant/après des sondes déterministes, mesures d’exécution sur émulateur, résultats structurels et validation.",
+    "tags": [
+      "WebGL2",
+      "Vulkan",
+      "Shaders",
+      "Performances",
+      "Validation"
+    ],
+    "pages": 8,
+    "bytes": 254755
+  },
+  "2026-12-18-infinity-edge-android-migration": {
+    "title": "Infinity Edge — Migration vers Android natif, moteur partagé et architecture de rendu haute performance",
+    "subtitle": "Audit du dépôt et plan technique de la phase 0",
+    "summary": "Plan technique de la phase 0 pour migrer Infinity Edge vers Android natif : inventaires du dépôt, du moteur de rendu, du sous-système de jeu, des shaders et des ressources, analyse des dépendances au navigateur, réutilisation du C++ existant, architecture proposée de moteur partagé avec abstraction du backend graphique et stratégie de migration.",
+    "tags": [
+      "Android",
+      "Migration",
+      "Moteur partagé",
+      "C++",
+      "Vulkan"
+    ],
+    "pages": 19,
+    "bytes": 396212
+  },
+  "2026-12-18-vibe-sessions-01-the-effects-issue-pt": {
+    "title": "Vibe Sessions #01 — Le Numéro des Effets",
+    "subtitle": "Édition en portugais européen (pré-AO90) · Magazine technique A4 de 56 pages sur les effets et les techniques de rendu · Vibe Sessions Studio, 2026",
+    "summary": "Édition en portugais européen (pré-AO90) du numéro fondateur de Vibe Sessions : un magazine technique A4 de 56 pages sur l’apparence de la lumière en temps réel, couvrant dix effets originaux (Hálito Cromático, Floração de Turing, Corola Cimática, Raízes de Luz, Coro Micelial, Flor de Splats Prismática, Corola de Einstein, Zome de Paralaxe, Tecelagem de Sonho et Aurora Micelial), la grammaire de pipeline, la couleur, l’anatomie des shaders et douze recettes GLSL annotées, les budgets par trame et le confort, les motifs d’implémentation et une matrice passe par passe, plus un index des techniques, des sources, des notes de studio, un colophon et un registre en un coup d’œil — le tout construit à partir d’illustrations procédurales originales générées par graine avec des libellés localisés.",
+    "tags": [
+      "Vibe Sessions",
+      "Magazine",
+      "Numéro 01",
+      "Effets",
+      "Shaders",
+      "Rendu",
+      "Art procédural",
+      "Portugais européen",
+      "Pré-AO90"
+    ],
+    "pages": 56,
+    "bytes": 48996244
+  },
+  "2026-12-18-vibe-sessions-01-the-effects-issue-en": {
+    "title": "Vibe Sessions #01 — Le Numéro des Effets",
+    "subtitle": "Édition en anglais · Magazine technique A4 de 56 pages sur les effets et les techniques de rendu · Vibe Sessions Studio, 2026",
+    "summary": "Numéro fondateur de Vibe Sessions : un magazine technique A4 de 56 pages sur l’apparence de la lumière en temps réel, couvrant dix effets originaux (Chromatic Breath, Turing Bloom, Cymatic Corolla, Lumen Roots, Mycelial Choir, Prism Splat Blossom, Einstein Corolla, Parallax Zome, Dreamweave et Aurora Mycelium), la grammaire de pipeline, la couleur, l’anatomie des shaders et douze recettes GLSL annotées, les budgets par trame et le confort, les motifs d’implémentation et une matrice passe par passe, plus un index des techniques, des sources, des notes de studio, un colophon et un registre en un coup d’œil — le tout construit à partir d’illustrations procédurales originales générées par graine.",
+    "tags": [
+      "Vibe Sessions",
+      "Magazine",
+      "Numéro 01",
+      "Effets",
+      "Shaders",
+      "Rendu",
+      "Art procédural",
+      "Anglais"
+    ],
+    "pages": 56,
+    "bytes": 48229489
+  },
+  "2026-12-18-pdf-reader-performance": {
+    "title": "Lecteur PDF Android natif — Rapport de performances",
+    "subtitle": "Résultats mesurés sur l’émulateur Android 15",
+    "summary": "Rapport de performances instrumenté pour l’application Lecteur PDF : méthodologie de benchmark, trois exécutions complètes dont une compilation finale avec le pilote SQLite intégré fournissant FTS5, latence de bout en bout du TTS, analyse des coûts dominants et limites de l’extrapolation des résultats d’émulateur.",
+    "tags": [
+      "Performances",
+      "Android",
+      "Benchmarks",
+      "FTS5",
+      "TTS"
+    ],
+    "pages": 6,
+    "bytes": 217267
+  },
+  "2026-12-19-terrain-sdf-learning-architecture": {
+    "title": "Terrain SDF Learning — Architecture système",
+    "subtitle": "Édition précoce du projet terrain-sdf-learning · pipeline de données, modèles et exécution",
+    "summary": "Architecture système de la version précoce du projet d’apprentissage de SDF de terrain : organisation du dépôt, registre et normalisation des jeux de données, formulation de SDF neuronale, moteur différentiable, grammaire SDF, moteur évolutionnaire, octree neuronal, architecture de LoD, exécution Vulkan, Studio et interfaces des sous-systèmes.",
+    "tags": [
+      "Architecture",
+      "Grammaire SDF",
+      "Octree neuronal",
+      "LoD",
+      "Vulkan",
+      "Studio"
+    ],
+    "pages": 9,
+    "bytes": 345852
+  },
+  "2026-12-19-terrain-sdf-learning-dataset-strategy": {
+    "title": "Terrain SDF Learning — Stratégie de jeux de données : catalogue, formats, licences, coordonnées, qualité et découpages",
+    "subtitle": "Édition précoce du projet terrain-sdf-learning · gouvernance des données et catalogue",
+    "summary": "Stratégie de jeux de données précoce couvrant les sources disponibles localement et cataloguées, les formats, les systèmes de coordonnées et les unités, la gestion des nodata et de l’incertitude, les règles de qualité des données et les découpages géographiques conçus pour prévenir les fuites.",
+    "tags": [
+      "Jeux de données",
+      "Catalogue",
+      "Licences",
+      "Coordonnées",
+      "Découpages"
+    ],
+    "pages": 7,
+    "bytes": 274691
+  },
+  "2026-12-19-terrain-sdf-learning-engine-analysis": {
+    "title": "Analyse du moteur source et stratégie de réutilisation — Vulkan Engine → Terrain SDF Learning",
+    "subtitle": "Édition initiale du projet terrain-sdf-learning · évaluation de la réutilisation de Vulkan Engine",
+    "summary": "Analyse initiale du projet portant sur les sous-systèmes SDF, octree, terrain et raymarch de Vulkan Engine, avec une stratégie de réutilisation explicite — données copiées en lecture seule, formules et layouts réutilisés versus composants implémentés indépendamment — sans modifier l’arborescence du moteur.",
+    "tags": [
+      "Vulkan Engine",
+      "Stratégie de réutilisation",
+      "SDF",
+      "Octree",
+      "Analyse"
+    ],
+    "pages": 6,
+    "bytes": 307692
+  },
+  "2026-12-19-terrain-sdf-learning-final-report": {
+    "title": "Terrain SDF Learning — Rapport technique final : implémentation, expériences, résultats et limites",
+    "subtitle": "Édition initiale du projet terrain-sdf-learning · implémentation et résultats mesurés",
+    "summary": "Rapport final initial du projet : composants du moteur inspectés et décisions de réutilisation, nouvelle architecture, instructions de compilation et d’exécution, jeux de données traités, baseline neuronale et résultats hybrides/évolutionnaires, et limites explicites.",
+    "tags": [
+      "Rapport final",
+      "Terrain",
+      "Baseline",
+      "Modèles hybrides",
+      "Limites"
+    ],
+    "pages": 10,
+    "bytes": 304687
+  },
+  "2026-12-19-terrain-sdf-learning-implementation-plan": {
+    "title": "Terrain SDF Learning — Plan d’implémentation, jalons, tests et critères de validation",
+    "subtitle": "Édition initiale du projet terrain-sdf-learning · lots de travail et portails de validation",
+    "summary": "Plan d’implémentation initial du projet présentant les jalons, les dépendances et les lots de travail, des fondations au gestionnaire de jeux de données et à la vérité terrain, puis à la baseline neuronale, aux modèles grammaire/hybrides, à l’évolution, à l’apprentissage actif, à l’octree neuronal et au LoD.",
+    "tags": [
+      "Plan",
+      "Jalons",
+      "Validation",
+      "Feuille de route"
+    ],
+    "pages": 6,
+    "bytes": 237511
+  },
+  "2026-12-19-terrain-sdf-learning-research": {
+    "title": "Terrain SDF Learning — Objectifs de recherche, méthodes, données, représentations, évolution et évaluation",
+    "subtitle": "Édition initiale du projet terrain-sdf-learning · charte de recherche",
+    "summary": "Rapport de recherche initial du projet définissant le problème d’apprentissage SDF de terrain, les représentations en champ de distance signée et neuronales/hybrides, les approches d’apprentissage automatique pertinentes, les jeux de données réels disponibles, l’apprentissage évolutionnaire, l’évaluation géométrique/topologique, les contraintes d’exécution, les risques et les critères de succès.",
+    "tags": [
+      "Terrain",
+      "Recherche",
+      "SDF",
+      "Évolution",
+      "Évaluation"
+    ],
+    "pages": 10,
+    "bytes": 335388
+  },
+  "2026-12-19-animation-studio": {
+    "title": "Animation Studio & rendu hors ligne déterministe à 30 FPS",
+    "subtitle": "Rapport d’architecture et d’implémentation",
+    "summary": "Architecture et implémentation de l’Animation Studio : horloge déterministe à 30 FPS, timeline de keyframes, trajectoires de caméra cinématiques, registre de propriétés et pipeline Vulkan hors ligne de rendu/lecture en retour.",
+    "tags": [
+      "Animation Studio",
+      "Rendu hors ligne",
+      "Horloge déterministe",
+      "Caméra",
+      "FFmpeg"
+    ],
+    "pages": 25,
+    "bytes": 437747
+  },
+  "2026-12-19-terrain-sdf-learning-all-reports": {
+    "title": "Terrain SDF Learning — Recueil complet des rapports",
+    "subtitle": "Édition combinée de 48 pages des six rapports du projet terrain-sdf-learning",
+    "summary": "Compendium unique regroupant la charte de recherche, l’architecture système, la stratégie de jeux de données, l’analyse de réutilisation du moteur, le plan d’implémentation et le rapport technique final du projet initial terrain-sdf-learning.",
+    "tags": [
+      "Compendium",
+      "Terrain",
+      "Recherche",
+      "Architecture",
+      "Rapport final"
+    ],
+    "pages": 48,
+    "bytes": 1626892
+  },
+  "2026-12-19-handbook-worktree": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Architecture, algorithmes et décisions · instantané du 19 déc. (394 p.)",
+    "summary": "Instantané initial du worktree du manuel technique visuel de référence couvrant l’architecture, les algorithmes de rendu et les décisions d’ingénierie de Vulkan Engine.",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Vulkan"
+    ],
+    "pages": 394,
+    "bytes": 5012883
+  },
+  "2026-12-19-road-copilot-navigation-audit": {
+    "title": "Road Copilot — Audit de la navigation et du copilote",
+    "subtitle": "Audit au niveau du code source du chemin d’exécution navigation → synthèse vocale",
+    "summary": "Audit du chemin de navigation de production, de l’acquisition de la position à la lecture vocale par CopilotEngine en passant par le map matching, le cycle de vie des manœuvres, l’état d’instantané et le pontage Android Auto, classant les défauts confirmés, les faiblesses architecturales et les validations manquantes.",
+    "tags": [
+      "Audit",
+      "Navigation",
+      "Copilot Engine",
+      "Synthèse vocale",
+      "Android Auto"
+    ],
+    "pages": 8,
+    "bytes": 236788
+  },
+  "2026-12-19-road-copilot-navigation-architecture": {
+    "title": "Road Copilot — Architecture de la navigation et du copilote",
+    "subtitle": "Pipeline de navigation unique faisant autorité et flux d’instantanés",
+    "summary": "Documente le pipeline de navigation unifié — GpsPositionFilter, RouteTracker, MapMatcher, ManeuverLifecycleTracker, ManeuverSelector, NavigationStateMachine et NavigationSnapshot immuable — ainsi que ses consommateurs dans l’interface utilisateur, Android Auto et la file d’annonces du copilote.",
+    "tags": [
+      "Pipeline de navigation",
+      "Map matching",
+      "Machine à états",
+      "Annonces",
+      "Android Auto"
+    ],
+    "pages": 5,
+    "bytes": 207066
+  },
+  "2026-12-19-road-copilot-navigation-validation": {
+    "title": "Road Copilot — Validation de la navigation et du copilote",
+    "subtitle": "Tests unitaires, d’intégration et simulations déterministes de trajets",
+    "summary": "Rapport de validation couvrant les tests unitaires, les tests d’intégration via la chaîne de production réelle (filtre GPS, tracker/map matcher, pipeline, moteur de copilote, ordonnanceur et TTS simulé) et les simulations déterministes de trajets avec bruit GPS seedé et vérifications automatisées des violations.",
+    "tags": [
+      "Validation",
+      "Simulation",
+      "Navigation",
+      "Copilot Engine",
+      "Tests"
+    ],
+    "pages": 5,
+    "bytes": 209159
+  },
+  "2026-12-19-rendering-optimization": {
+    "title": "Rapport d’optimisation des performances de rendu",
+    "subtitle": "Ray marcher SDF par octree, passes de frame, météo et pipeline de ressources",
+    "summary": "Audit vérifié dans le code source du raymarcher par octree et des passes de frame, avec optimisations de parcours exact et d’ombrage activables à l’exécution, modifications des sondes cloud/sky, risques de correction et résultats mesurés avant/après.",
+    "tags": [
+      "Rendu",
+      "Performances",
+      "Raymarching",
+      "Octree",
+      "Météo"
+    ],
+    "pages": 14,
+    "bytes": 325262
+  },
+  "2026-12-19-pdf-reader-architecture": {
+    "title": "Lecteur PDF natif Android — Rapport d’architecture",
+    "subtitle": "Lecture PDF offline-first, reconnaissance de structure, OCR, TTS incrémental et recherche",
+    "summary": "Base architecturale pré-implémentation du lecteur PDF offline-first multi-modules Kotlin/Compose : rastérisation PDF, extraction de texte, OCR, reconnaissance de structure documentaire, TTS incrémental, lecture audio, recherche, annotations et bibliothèque en tant que sous-systèmes coordonnés.",
+    "tags": [
+      "Architecture",
+      "Kotlin",
+      "Jetpack Compose",
+      "OCR",
+      "TTS",
+      "Hors ligne"
+    ],
+    "pages": 25,
+    "bytes": 411642
+  },
+  "2026-12-19-neural-sdf-audit-implementation": {
+    "title": "Neural SDF — Audit approfondi et rapport d’implémentation",
+    "subtitle": "Travaux terminés, partiels et différés avec mesures avant/après",
+    "summary": "Complément d’implémentation de l’audit approfondi : modes Eikonal et métadonnées de validité de distance, espace vide d’octree certifié et échelles de topologie multi-résolution, génomes évolutionnaires étendus, déduplication par instances partagées regroupées en buckets et transitions spatiales LoD avec mesures avant/après.",
+    "tags": [
+      "Audit",
+      "Implémentation",
+      "Eikonal",
+      "Topologie",
+      "LoD",
+      "Déduplication"
+    ],
+    "pages": 11,
+    "bytes": 305520
+  },
+  "2026-12-19-neural-sdf-deep-audit": {
+    "title": "Neural SDF — Audit technique approfondi, améliorations mathématiques et architecture évolutionnaire",
+    "subtitle": "Rapport d’audit de phase 1 (documentation uniquement)",
+    "summary": "Audit pré-implémentation du dépôt neural-sdf au commit 21b4bd2 : baseline vérifiée de 386 tests C++ et 49 tests Python, matrice d’état exigence par exigence, revue des mathématiques SDF et de l’octree/topologie, registre des problèmes et plan d’implémentation avec critères d’acceptation.",
+    "tags": [
+      "Audit",
+      "Mathématiques SDF",
+      "Octree",
+      "Topologie",
+      "Évolution",
+      "Feuille de route"
+    ],
+    "pages": 20,
+    "bytes": 438246
+  },
+  "2026-12-19-neural-sdf-terrain-dataset": {
+    "title": "Neural SDF — Jeu de données de terrain haute résolution, géomorphologie et rapport de vérité terrain",
+    "subtitle": "Catalogue LiDAR DGT, flux d’acquisition, maillages adaptatifs et SDF exact",
+    "summary": "Documente le pipeline de données de terrain haute résolution : requête du catalogue STAC DGT et flux d’import explicite, streaming LAS/LAZ et exactitude des coordonnées, triangulation adaptative avec vérité terrain exacte BVH, géomorphologie et hydrologie, conversion de datum vertical et alignement non rigide.",
+    "tags": [
+      "Jeux de données",
+      "LiDAR",
+      "DGT",
+      "Géomorphologie",
+      "Vérité terrain",
+      "Alignement"
+    ],
+    "pages": 6,
+    "bytes": 269161
+  },
+  "2026-12-19-neural-sdf-terrain-final": {
+    "title": "Neural SDF — Reconstruction réaliste de terrain, données haute résolution et GPU Ray Marching",
+    "subtitle": "Rapport technique final",
+    "summary": "Rapport technique final sur la reconstruction réaliste de terrain : ingestion réelle de fichiers LAZ, runtime TSLM hiérarchique, têtes d’incertitude hétéroscédastiques, conversion de géoïde, alignement RBF non rigide, bornes de Lipschitz par intervalles certifiées, LoD par octree spatial et expériences mesurées A–G.",
+    "tags": [
+      "Reconstruction de terrain",
+      "TSLM hiérarchique",
+      "Vulkan",
+      "GPU Ray Marching",
+      "Final"
+    ],
+    "pages": 7,
+    "bytes": 385460
+  },
+  "2026-12-19-neural-sdf-terrain-raymarch": {
+    "title": "Neural SDF — Ray Marching conservateur, moteur de rendu Vulkan GPU complet, parité et performances",
+    "subtitle": "Bornes par intervalles certifiées, normales adaptatives et parité CPU/GPU",
+    "summary": "Couvre le raymarcher CPU conservateur et le moteur de rendu Vulkan GPU complet en dispatch unique, les bornes de Lipschitz locales par intervalles certifiées automatiquement, les normales géométriques adaptatives, les tests de parité CPU/GPU, les performances mesurées du ray marching et les sorties visuelles.",
+    "tags": [
+      "Ray Marching",
+      "Vulkan",
+      "GPU",
+      "Performances",
+      "Parité",
+      "Bornes par intervalles"
+    ],
+    "pages": 5,
+    "bytes": 293123
+  },
+  "2026-12-19-neural-sdf-terrain-realism-plan": {
+    "title": "Neural SDF — Reconstruction réaliste de terrain, données d’entraînement haute résolution et GPU Ray Marching",
+    "subtitle": "Plan d’implémentation",
+    "summary": "Plan pré-implémentation identifiant les bugs et limites vérifiés du code source — inversion de l’axe d’élévation dans le maillage du nuage de points, bande d’échantillonnage fixe près de la surface, approximation de la vérité terrain mise à l’échelle par la pente, absence de géomorphologie et rendu limité au CPU — et proposant l’architecture améliorée de jeu de données, d’entraînement hiérarchique et de GPU ray marching.",
+    "tags": [
+      "Reconstruction de terrain",
+      "Plan",
+      "Données d’entraînement",
+      "GPU Ray Marching"
+    ],
+    "pages": 5,
+    "bytes": 256027
+  },
+  "2026-12-19-neural-sdf-terrain-training": {
+    "title": "Neural SDF — Entraînement, architecture hiérarchique, pertes et expériences contrôlées",
+    "subtitle": "Entraînement multi-échelle progressif et résultats mesurés",
+    "summary": "Documente l’architecture neuronale SDF hiérarchique globale/moyenne/fine, l’entraînement progressif par étapes, les pertes Eikonal et multi-échelles, la parité du runtime C++, le protocole d’expériences contrôlées A–G et les résultats mesurés, y compris la validation LoD du modèle final.",
+    "tags": [
+      "Entraînement",
+      "Modèles hiérarchiques",
+      "Pertes",
+      "Expériences",
+      "LoD"
+    ],
+    "pages": 5,
+    "bytes": 348499
+  },
+  "2026-12-19-neural-sdf-terrain-learning-architecture": {
+    "title": "Terrain SDF Learning — Architecture du système",
+    "subtitle": "Pipeline de données, modèles neuronaux, grammaire SDF, LoD et runtime Vulkan",
+    "summary": "Architecture du système de la pile neural-sdf : organisation du dépôt, registre et normalisation des jeux de données, formulation du SDF neuronal et moteur différentiable, grammaire SDF typée, moteur évolutionnaire, octree neuronal, architecture LoD, runtime Vulkan, Studio et interfaces des sous-systèmes.",
+    "tags": [
+      "Architecture",
+      "Grammaire SDF",
+      "Octree neuronal",
+      "LoD",
+      "Vulkan",
+      "Studio"
+    ],
+    "pages": 9,
+    "bytes": 345852
+  },
+  "2026-12-19-neural-sdf-terrain-learning-dataset-strategy": {
+    "title": "Terrain SDF Learning — Stratégie de jeux de données : catalogue, formats, licences, coordonnées, qualité et découpages",
+    "subtitle": "Gouvernance des données, catalogue et prévention des fuites",
+    "summary": "Stratégie de jeux de données couvrant les sources disponibles localement et cataloguées, les formats, les systèmes de coordonnées et unités, la gestion des nodata/incertitudes, les règles de qualité des données et les découpages géographiques conçus pour prévenir les fuites.",
+    "tags": [
+      "Jeux de données",
+      "Catalogue",
+      "Licences",
+      "Coordonnées",
+      "Découpages"
+    ],
+    "pages": 7,
+    "bytes": 274691
+  },
+  "2026-12-19-neural-sdf-engine-analysis": {
+    "title": "Analyse du moteur source et stratégie de réutilisation — Vulkan Engine → Terrain SDF Learning",
+    "subtitle": "Ce qu’il faut réutiliser des sous-systèmes SDF et octree du Vulkan Engine",
+    "summary": "Analyse des sous-systèmes SDF, octree, terrain et raymarch du Vulkan Engine avec une stratégie de réutilisation explicite — données copiées en lecture seule, formules et dispositions réutilisées par rapport à des composants implémentés indépendamment — sans modifier l’arborescence du moteur.",
+    "tags": [
+      "Vulkan Engine",
+      "Stratégie de réutilisation",
+      "SDF",
+      "Octree",
+      "Analyse"
+    ],
+    "pages": 6,
+    "bytes": 307692
+  },
+  "2026-12-19-neural-sdf-terrain-learning-final": {
+    "title": "Terrain SDF Learning — Rapport technique final : implémentation, expériences, résultats et limites",
+    "subtitle": "Réutilisation du moteur, implémentation et résultats mesurés",
+    "summary": "Rapport final de la phase initiale de Terrain SDF Learning : composants du moteur inspectés et décisions de réutilisation, nouvelle architecture, instructions de compilation et d’exécution, jeux de données traités, référence de base neuronale et résultats hybrides/évolutionnaires, et limites explicites.",
+    "tags": [
+      "Rapport final",
+      "Terrain",
+      "Référence de base",
+      "Modèles hybrides",
+      "Limites"
+    ],
+    "pages": 10,
+    "bytes": 304687
+  },
+  "2026-12-19-neural-sdf-terrain-learning-implementation-plan": {
+    "title": "Terrain SDF Learning — Plan d’implémentation, jalons, tests et critères de validation",
+    "subtitle": "Lots de travail M1–M9 et portes de validation",
+    "summary": "Plan d’implémentation présentant les jalons, dépendances et lots de travail depuis les fondations, le gestionnaire de jeux de données et la vérité terrain jusqu’à la référence neuronale, les modèles grammaire/hybrides, l’évolution, l’apprentissage actif, l’octree neuronal et le LoD.",
+    "tags": [
+      "Plan",
+      "Jalons",
+      "Validation",
+      "Feuille de route"
+    ],
+    "pages": 6,
+    "bytes": 237511
+  },
+  "2026-12-19-neural-sdf-terrain-learning-research": {
+    "title": "Terrain SDF Learning — Objectifs de recherche, méthodes, données, représentations, évolution et évaluation",
+    "subtitle": "Charte de recherche pour l’apprentissage de SDF de terrain compacts",
+    "summary": "Rapport de recherche définissant le problème d’apprentissage de SDF de terrain, les représentations en distance signée et neuronales/hybrides, les approches ML pertinentes, les jeux de données réels disponibles, l’apprentissage évolutionnaire, l’évaluation géométrique/topologique, les contraintes d’exécution, les risques et les critères de réussite.",
+    "tags": [
+      "Terrain",
+      "Recherche",
+      "SDF",
+      "Évolution",
+      "Évaluation"
+    ],
+    "pages": 10,
+    "bytes": 335388
+  },
+  "2026-12-19-pdf-reader-implementation": {
+    "title": "Lecteur PDF Android natif — Rapport d’implémentation",
+    "subtitle": "Phases 1–8 : ce qui a été construit, comment cela a été vérifié et ce qui reste ouvert",
+    "summary": "Rapport d’implémentation du lecteur PDF à 18 modules : 84 fichiers source Kotlin, 74 tests unitaires JVM, 34 tests instrumentés sur un émulateur Android 15 avec carte SD virtuelle, recherche FTS5 réelle, gestion des titres en lettres espacées, backends TTS de bout en bout, tests du visualiseur Compose et éléments ouverts restants.",
+    "tags": [
+      "Implémentation",
+      "Kotlin",
+      "Android",
+      "Tests",
+      "TTS",
+      "FTS5"
+    ],
+    "pages": 15,
+    "bytes": 320287
+  },
+  "2026-12-19-neural-sdf-earth-intelligence": {
+    "title": "Neural SDF — Earth Intelligence, implémentation et benchmarks",
+    "subtitle": "Rapport consolidé : reconstruction de terrain, apprentissage des processus naturels et galerie de résultats",
+    "summary": "Rapport technique consolidé de 125 pages combinant les résultats mesurés et la galerie de captures d’écran, l’architecture actuelle et l’audit d’implémentation, l’architecture Earth Intelligence, l’apprentissage des processus naturels et des paysages temporels, les données multimodales, la modélisation spectrale/anisotrope du terrain, la modélisation causale géologique, la découverte de caractéristiques naturelles et les benchmarks.",
+    "tags": [
+      "Earth Intelligence",
+      "Terrain",
+      "Recherche",
+      "Benchmarks",
+      "Vulkan",
+      "Multimodal"
+    ],
+    "pages": 125,
+    "bytes": 3362830
+  },
+  "2026-12-22-sdf-compression-technical-report": {
+    "title": "Compression de champs de distance signée multi-algorithmes avec niveau de détail accéléré par GPU et comparaison en temps réel",
+    "subtitle": "Un article scientifique unifié sur vingt-quatre codecs SDF analytiques, la distillation neuronale, le rendu et les outils interactifs",
+    "summary": "Article technique complet de 188 pages présentant un système C++20/Vulkan qui compresse des maillages triangulaires en actifs SDF hiérarchiques exécutables et compare vingt-quatre codecs — grilles denses et creuses, ondelettes, CSG analytique, hiérarchies multi-codecs adaptatives, modèles auto-optimisants et SDF neuronaux-évolutionnaires, dont un codec ancré sur le squelette de lapin — avec des charges utiles mesurées, l’erreur de surface, l’évaluation LoD et des benchmarks de rendu.",
+    "tags": [
+      "Compression SDF",
+      "Vulkan",
+      "Codecs",
+      "Distillation neuronale",
+      "LoD",
+      "Benchmarks",
+      "Article"
+    ],
+    "pages": 188,
+    "bytes": 6202917
+  },
+  "2026-12-27-sdf-compression-technical-report": {
+    "title": "Compression de champs de distance signée multi-algorithmes avec niveau de détail accéléré par GPU et comparaison en temps réel",
+    "subtitle": "Article scientifique unifié mis à jour : 24 codecs de production, 13 prototypes de recherche mesurés, interpolation LoD continue, mouvement temporel et résultats mesurés",
+    "summary": "Article scientifique unifié mis à jour de 213 pages présentant un système C++20/Vulkan qui compresse des maillages triangulaires en actifs SDF hiérarchiques exécutables et mesure 24 codecs de production plus 13 algorithmes prototypes de recherche implémentés (CASL, MESP, GLDCL, CPSR, HRRC, SAIT, PRDL, SDF-IR, OER, SRHP, TACP, MVT, XDF). Couvre les charges utiles mesurées, l’erreur de surface, la validation par LOD, la distillation neuronale, l’interpolation continue de champ L0→Ln avec 48 boucles MP4 Basic/Glass ping-pong, le Photosphere & Material Lab, 63 figures de prototypes et 212 métriques de prototypes, ainsi que le mouvement rigide/similarité à temps continu sur GPU.",
+    "tags": [
+      "Compression SDF",
+      "Vulkan",
+      "Codecs",
+      "Prototypes de recherche",
+      "Distillation neuronale",
+      "LoD",
+      "Mouvement temporel",
+      "Benchmarks",
+      "Article"
+    ],
+    "pages": 213,
+    "bytes": 7439381
+  },
+  "2026-12-22-handbook": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Architecture, algorithmes et décisions · édition docs (449 p.)",
+    "summary": "Édition définitive du manuel technique visuel couvrant l’architecture C++23/Vulkan 1.3–1.4, le SDF procédural, le ray marching sur octree et les décisions de rendu en temps réel.",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Vulkan"
+    ],
+    "pages": 449,
+    "bytes": 5272968
+  },
+  "2026-12-23-handbook-descriptor-cleanup": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Build de vérification du nettoyage des descripteurs (461 p.)",
+    "summary": "Reconstruction du manuel produite lors de la vérification du nettoyage des ensembles de descripteurs, capturant l’architecture étendue, les interfaces de shaders et les chapitres de validation à ce moment.",
+    "tags": [
+      "Manuel",
+      "Descripteurs",
+      "Vérification",
+      "Vulkan"
+    ],
+    "pages": 461,
+    "bytes": 5345594
+  },
+  "2026-12-23-tree-lab-early": {
+    "title": "Évolution botanique de Tree Lab (première ébauche)",
+    "subtitle": "Bibliothèque d’espèces botaniques, modélisation SDF avancée et export VK Model",
+    "summary": "Rapport d’ingénierie pré-implémentation pour Tree Lab : registre d’espèces préservant la compatibilité, cinq stades d’âge, modélisation tronc/écorce/racines, branches hiérarchiques, feuillage et fleurs, bornes SDF, stratégie LOD et extensions d’export VK Model.",
+    "tags": [
+      "Tree Lab",
+      "SDF",
+      "Botanique",
+      "Espèces",
+      "VK Model",
+      "LOD"
+    ],
+    "pages": 15,
+    "bytes": 298338
+  },
+  "2026-12-23-water-overhaul": {
+    "title": "Refonte du rendu de l’eau",
+    "subtitle": "Profils d’environnement, vagues spectrales, physique du rivage, optique et mousse",
+    "summary": "Contrat d’architecture pré-implémentation et résultat d’implémentation pour la refonte de l’eau : profils d’environnement, système de vagues spectrales, physique du rivage, normales, optique/caustiques, mousse, écoulement et intégration météo rendus via le raymarcher octree existant.",
+    "tags": [
+      "Eau",
+      "Rivage",
+      "Vagues spectrales",
+      "Optique",
+      "Météo",
+      "Vulkan"
+    ],
+    "pages": 12,
+    "bytes": 332501
+  },
+  "2026-12-23-tree-lab": {
+    "title": "Évolution botanique de Tree Lab",
+    "subtitle": "Bibliothèque d’espèces botaniques, modélisation SDF avancée et export VK Model",
+    "summary": "Rapport d’ingénierie pour l’évolution botanique de Tree Lab, documentant le pipeline d’arbres existant, le modèle proposé espèce/âge/écorce/racines/feuillage, les extensions de format d’export, les règles de migration et le plan de validation.",
+    "tags": [
+      "Tree Lab",
+      "SDF",
+      "Botanique",
+      "Espèces",
+      "VK Model",
+      "LOD"
+    ],
+    "pages": 15,
+    "bytes": 283208
+  },
+  "2026-12-23-brick-destruction": {
+    "title": "Destruction cinématique de briques : éclairage et maçonnerie par briques individuelles",
+    "subtitle": "Deux films Animation Studio et infrastructure partagée de rendu/physique",
+    "summary": "Rapport d’implémentation pour deux films Animation Studio : destruction de mur de briques Voronoi améliorée avec éclairage cinématique, HDR filmique et poussière volumétrique, plus un mur de maçonnerie en appareil à panneresse de 310 briques avec physique à pas fixe et effondrement structurel.",
+    "tags": [
+      "Animation Studio",
+      "Destruction",
+      "Physique",
+      "Éclairage",
+      "Voronoi",
+      "ACES"
+    ],
+    "pages": 9,
+    "bytes": 301071
+  },
+  "2026-12-23-human-anatomy-multilayer-v1": {
+    "title": "Anatomie humaine réaliste avancée — SDF multicouche (v1)",
+    "subtitle": "Architecture, déformation et spécification de l’éditeur",
+    "summary": "Spécifie la représentation SDF humaine multicouche structurée anatomiquement : couches de tissus, régions granulaires, catalogues de squelette et d’anatomie, déformation préservant le volume, visage/mains/pieds, expressions et modes d’éditeur/visualisation.",
+    "tags": [
+      "Anatomie humaine",
+      "SDF multicouche",
+      "Déformation",
+      "Éditeur",
+      "Vulkan"
+    ],
+    "pages": 11,
+    "bytes": 333282
+  },
+  "2026-12-23-dynamic-materials": {
+    "title": "Refonte des matériaux dynamiques et du déplacement SDF réel",
+    "subtitle": "Évaluation technique, rapport d’implémentation et de validation",
+    "summary": "Audit et refonte du déplacement SDF réel des matériaux procéduraux : détail 3D multi-échelle continu, gains positifs/négatifs indépendants, gradients de champ par différences centrales, bibliothèque de recettes étendue et préréglages de rendu GPU.",
+    "tags": [
+      "Matériaux procéduraux",
+      "Déplacement",
+      "SDF",
+      "Shaders",
+      "Validation"
+    ],
+    "pages": 15,
+    "bytes": 279997
+  },
+  "2026-12-23-football-stadium": {
+    "title": "Stade de football SDF procédural et survol printanier",
+    "subtitle": "Scène SDF octree pilotée par les données et animation déterministe de 4 secondes",
+    "summary": "Implémentation d’un stade de football procédural rendu entièrement via le raymarcher octree/SDF, avec des graphes de brosses appartenant au document, des champs SDF réutilisables, un atlas d’imposteurs de sièges partagé, des matériaux procéduraux et un survol printanier déterministe de 120 images.",
+    "tags": [
+      "Stade",
+      "Scène procédurale",
+      "Imposteurs",
+      "Animation Studio",
+      "SDF"
+    ],
+    "pages": 13,
+    "bytes": 304477
+  },
+  "2026-12-23-human-anatomy-multilayer-v2": {
+    "title": "Anatomie humaine réaliste avancée — SDF multicouche (révision)",
+    "subtitle": "Architecture, déformation et spécification de l’éditeur · compilation du rapport complet",
+    "summary": "Compilation complémentaire révisée du dossier complet sur l’anatomie, spécifiant la représentation multicouche des tissus, la composition SDF groupée, les catalogues de squelette et de points de repère, la biomécanique, le visage, les mains, les pieds et l’intégration de l’éditeur Studio.",
+    "tags": [
+      "Anatomie humaine",
+      "SDF multicouche",
+      "Déformation",
+      "Éditeur",
+      "Vulkan"
+    ],
+    "pages": 10,
+    "bytes": 314786
+  },
+  "2026-12-23-human-anatomy-complete-sdf": {
+    "title": "Système SDF complet d’anatomie humaine",
+    "subtitle": "Analyse d’architecture préliminaire et plan d’amélioration du corps entier",
+    "summary": "Analyse d’architecture et plan d’amélioration du corps entier pour le système SDF complet d’anatomie humaine : modèle de données et pont GPU actuels, limites géométriques, primitives à profil variable balayé, boîte à outils de construction anatomique et conception anatomique du corps entier.",
+    "tags": [
+      "Anatomie humaine",
+      "SDF",
+      "Primitives balayées",
+      "Architecture",
+      "Plan"
+    ],
+    "pages": 13,
+    "bytes": 339117
+  },
+  "2026-12-24-human-anatomy-realism": {
+    "title": "Vulkan Engine — Refonte du réalisme SDF de l’anatomie humaine",
+    "subtitle": "Rapport technique : analyse, spécification et implémentation",
+    "summary": "Refonte du réalisme de l’anatomie humaine procédurale : tubes elliptiques courbes balayés, superellipsoïdes et gravures locales avec bornes CPU/GPU conservatrices, muscles, tendons, fascia, squelette, peau et visage/mains/pieds retravaillés, anatomie de 1 223 primitives, images de validation, tests CPU et limites restantes des pilotes GPU.",
+    "tags": [
+      "Anatomie humaine",
+      "SDF",
+      "Réalisme",
+      "Tubes balayés",
+      "Superellipsoïdes",
+      "GPU",
+      "Validation"
+    ],
+    "pages": 11,
+    "bytes": 344031
+  },
+  "2026-12-25-dj-mixing-studio": {
+    "title": "Vulkan Engine — Studio de mixage DJ natif en C++",
+    "subtitle": "Architecture, conception DSP et rapport d’implémentation",
+    "summary": "Rapport de conception et d’implémentation du Studio de mixage DJ natif en C++ : moteur audio et routage des périphériques, platines/mixeur/DSP/time-stretch/effets, analyse BPM/beatgrid/tonalité/phrases, Neural Mix à quatre pistes, bibliothèque/échantillonneur/looper/automix/enregistrement, rendu des formes d’onde Vulkan et espace de travail ImGui, threading, tests (226 réussis) et vérification en mode Maximum.",
+    "tags": [
+      "DJ Mixing Studio",
+      "Audio",
+      "DSP",
+      "Vulkan",
+      "ImGui",
+      "Neural Mix",
+      "Tests"
+    ],
+    "pages": 18,
+    "bytes": 392096
+  },
+  "2026-12-26-rendering-performance-audit": {
+    "title": "Audit des performances de rendu : coût d’image en qualité maximale",
+    "subtitle": "Déplacement, eau, mise à jour CPU et plan d’invites pour l’arborescence du 26 décembre 2026",
+    "summary": "Audit du rendu en mode Maximum sur l’arborescence du 26 décembre : Test 2 208,9 ms GPU dont 1 855,1 ms (84,0 %) dans le déplacement/tessellation hérité, Main 1 186,4 ms, Madère 2 970,1 ms dont 823,4 ms en ombrage de l’eau, littoral Realism 4 391,6 ms, cpu_update jusqu’à 1 574,9 ms, preuves de perte de périphérique au chargement de Lisbonne et 13 nouveaux problèmes avec invites de correction.",
+    "tags": [
+      "Performances",
+      "Rendu",
+      "Déplacement",
+      "Eau",
+      "Mise à jour CPU",
+      "Qualité maximale",
+      "Audit"
+    ],
+    "pages": 20,
+    "bytes": 407901
+  },
+  "2026-12-26-handbook": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Architecture, algorithmes et décisions · compilation du 26 déc. (493 p.)",
+    "summary": "Compilation locale du manuel de 493 pages couvrant l’architecture C++23/Vulkan 1.3/1.4, le SDF procédural, le ray marching sur octree, les matériaux, les systèmes de monde, les modes de qualité de rendu et les fiches de décisions d’ingénierie antérieures à l’instantané du 27 décembre.",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Vulkan",
+      "Instantané"
+    ],
+    "pages": 493,
+    "bytes": 5474580
+  },
+  "2026-12-27-handbook": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Architecture, algorithmes et décisions · édition la plus récente (492 p.)",
+    "summary": "Dernière édition définitive du manuel couvrant l’architecture du moteur, les algorithmes, les matériaux, les systèmes de monde, les modes de qualité de rendu et les fiches de décisions d’ingénierie.",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 492,
+    "bytes": 5489545
+  },
+  "2026-12-27-human-anatomy-visual-quality": {
+    "title": "Mise à niveau de la qualité de rendu de l’anatomie humaine et du SDF",
+    "subtitle": "Audit, architecture de composition, géométrie anatomique et résultats de validation",
+    "summary": "Audit et mise à niveau de qualité implémentée pour le Human Character Studio : parité de composition SDF CPU/GPU, domaines de surface groupés, volumes anatomiques guidés par profil, rendu GPU et accélération spatiale modifiés, avec les résultats de validation en mode Maximum et les limites restantes.",
+    "tags": [
+      "Anatomie humaine",
+      "Qualité de rendu",
+      "Parité CPU/GPU",
+      "Validation",
+      "Vulkan"
+    ],
+    "pages": 22,
+    "bytes": 442845
+  },
+  "2026-12-27-human-anatomy-quality-upgrade": {
+    "title": "Mise à niveau de la qualité de l’anatomie humaine",
+    "subtitle": "Audit technique, plan de construction de surface et refonte anatomique",
+    "summary": "Audit pré-implémentation et spécification de conception destinés à remplacer la construction de surface et les proportions anatomiques sous-jacentes : calibration anthropométrique, lofts anatomiques en superellipse, conception cohérente tronc/membres/main/pied/visage et stratégie de validation.",
+    "tags": [
+      "Anatomie humaine",
+      "Construction de surface",
+      "Lofts",
+      "Audit",
+      "Plan"
+    ],
+    "pages": 11,
+    "bytes": 325701
+  },
+  "2026-12-27-sdf-compression-certified-sdf-compression": {
+    "title": "Compression SDF mathématiquement certifiée",
+    "subtitle": "De la géométrie approchée aux garanties prouvables, aux assets porteurs de certificats et au parcours certifié",
+    "summary": "Rapport de recherche et de conception avec le prototype CASL mesuré pour la compression SDF porteuse de certificats : bornes par intervalles, Lipschitz corrigé et Bernstein sur des cellules résiduelles locales, audit du rayon de couverture des constructeurs existants, surcoût des enregistrements de certificat, et parcours et classification conservateurs sous bornes certifiées.",
+    "tags": [
+      "Compression SDF",
+      "Bornes certifiées",
+      "Intervalles",
+      "Bernstein",
+      "Lipschitz",
+      "Parcours",
+      "Prototype"
+    ],
+    "pages": 37,
+    "bytes": 362817
+  },
+  "2026-12-27-sdf-compression-evolutionary-minimal-sdf": {
+    "title": "Découverte évolutive de représentations SDF exécutables minimales",
+    "subtitle": "Synthèse hiérarchique de programmes mathématiques, bibliothèques de fonctions réutilisables, symétrie, guidage neuronal et compilation GPU",
+    "summary": "Rapport de recherche et de conception avec le prototype MESP mesuré pour l’évolution de programmes SDF exécutables compacts : DAG typés à hachage consing, recherche bornée de programmes, bibliothèques de fonctions réutilisables, symétrie et guidage neuronal, sérialisation, ajustement analytique et sur le lapin, et compilation GPU.",
+    "tags": [
+      "Compression SDF",
+      "Synthèse de programmes",
+      "Évolution",
+      "Programmes minimaux",
+      "Compilation GPU",
+      "Prototype"
+    ],
+    "pages": 28,
+    "bytes": 271032
+  },
+  "2026-12-27-sdf-compression-geometric-language-discovery": {
+    "title": "Découverte automatique d’un langage géométrique pour la compression SDF",
+    "subtitle": "Opérateurs réutilisables, évolution du vocabulaire, dictionnaires canoniques et programmes SDF exécutables sur GPU",
+    "summary": "Rapport de recherche et de conception avec le prototype GLDCL mesuré pour découvrir des opérateurs géométriques réutilisables et un vocabulaire canonique destinés à la compression SDF, incluant la découverte de candidats, des définitions d’opérateurs compilées, la réutilisation entre formes et une validation sur union lisse tenue à l’écart.",
+    "tags": [
+      "Compression SDF",
+      "Découverte de langage",
+      "Opérateurs",
+      "Dictionnaires canoniques",
+      "Compilation GPU",
+      "Prototype"
+    ],
+    "pages": 33,
+    "bytes": 287363
+  },
+  "2026-12-27-sdf-compression-gpu-native-sdf-architecture": {
+    "title": "Architecture de compression et d’exécution SDF native GPU",
+    "subtitle": "Programmes compilés hors ligne, dispositions paginées, gestion des téléversements et évaluation d’exécution portable sous Vulkan",
+    "summary": "Rapport de recherche et de conception avec le prototype CPSR mesuré pour compiler hors ligne les assets .sdfc existants en bundles GPU locaux à une page : métadonnées canoniques, dispositions paginées compactes, réduction des octets d’exécution et de téléversement, planification des téléversements en un lot et validation de l’équivalence de champ sur onze assets.",
+    "tags": [
+      "Compression SDF",
+      "Architecture GPU",
+      "Pages compilées",
+      "Téléversements",
+      "Vulkan",
+      "Prototype"
+    ],
+    "pages": 41,
+    "bytes": 347820
+  },
+  "2026-12-27-sdf-compression-heterogeneous-sdf-representation": {
+    "title": "Représentation SDF hétérogène et optimisation régionale automatique",
+    "subtitle": "Classification des régions, portefeuilles de représentations, sélection de Pareto, sécurité aux frontières et compilation GPU",
+    "summary": "Rapport de recherche et de conception avec le prototype HRRC mesuré pour des portefeuilles régionaux de codecs guidés par les fonctionnalités, la sélection débit–distorsion de Pareto sous des budgets en octets fixes, la planification d’un dictionnaire partagé et la reconstruction régionale sensible aux frontières.",
+    "tags": [
+      "Compression SDF",
+      "Régions hétérogènes",
+      "Sélection de Pareto",
+      "Optimisation régionale",
+      "Frontières",
+      "Prototype"
+    ],
+    "pages": 38,
+    "bytes": 335305
+  },
+  "2026-12-27-sdf-compression-intelligent-sdf-traversal": {
+    "title": "Parcours intelligent du SDF et saut conservateur de l’espace vide",
+    "subtitle": "Parcours de rayons hiérarchique d’abord, classification spatiale sensible à la surface, niveaux d’évaluation adaptatifs et politiques GPU",
+    "summary": "Rapport de conception avec le prototype SAIT mesuré pour la classification conservatrice d’intervalles sur octree et le parcours de rayons hiérarchique d’abord, réduisant les évaluations de champ tout en préservant les masques de collision et le PSNR sur les rendus du lapin, avec audit des violations de la propriété conservative.",
+    "tags": [
+      "Compression SDF",
+      "Parcours",
+      "Classification par intervalles",
+      "Saut d’espace vide",
+      "Rendu",
+      "Prototype"
+    ],
+    "pages": 28,
+    "bytes": 289930
+  },
+  "2026-12-27-sdf-compression-multi-codec-sdf-compression-design": {
+    "title": "Six codecs de compression SDF et une architecture multicodec adaptative",
+    "subtitle": "Prédiction vectorielle, transformées par blocs, BC4 matériel, ondelettes lifting, dictionnaires de symboles, trains de tenseurs et sélection débit–distorsion au niveau des régions",
+    "summary": "Rapport de conception pour l’extension de codecs v1.5 : prédiction vectorielle causale, transformées 3D par blocs éparses, blocs de texture BC4 matériels, ondelettes lifting, trains de tenseurs et octree multicodec adaptatif par région sélectionné par programmation dynamique globale bornée.",
+    "tags": [
+      "Compression SDF",
+      "Multicodec",
+      "Transformées par blocs",
+      "BC4",
+      "Ondelettes lifting",
+      "Tensor Train",
+      "Hiérarchie adaptative"
+    ],
+    "pages": 14,
+    "bytes": 439040
+  },
+  "2026-12-27-sdf-compression-perceptual-sdf-compression": {
+    "title": "Compression SDF perceptuellement optimale",
+    "subtitle": "Compresser ce que l’œil peut réellement voir : importance perceptuelle, évaluation multi-vues, robustesse à l’éclairage et optimisation débit–distorsion",
+    "summary": "Rapport de recherche et de conception avec le prototype PRDL mesuré pour l’importance perceptuelle et la notation de qualité multi-vues/multi-matériaux entre codecs, comparant l’allocation perceptuelle à la sélection géométrique par RMS de surface et rapportant le comportement de l’allocation contrainte.",
+    "tags": [
+      "Compression SDF",
+      "Qualité perceptuelle",
+      "Multi-vues",
+      "Débit-distorsion",
+      "Allocation",
+      "Prototype"
+    ],
+    "pages": 30,
+    "bytes": 322925
+  },
+  "2026-12-27-sdf-compression-photosphere-material-lab-design": {
+    "title": "Photosphere et Material Lab",
+    "subtitle": "Rapport de conception et d’implémentation : environnement interstellaire procédural, matériaux procéduraux physiquement réalistes, réfraction multi-étapes bornée, réflexion multi-rebonds et mélange de matériaux en direct",
+    "summary": "Rapport de conception et d’implémentation pour les outils de rendu uniquement Photosphere et Material Lab : ciel stellaire procédural, treize matériaux PBR procéduraux, réfraction multi-étapes bornée, réflexion multi-rebonds, mélange de matériaux à deux couches et préréglages de rendu GPU.",
+    "tags": [
+      "Photosphere",
+      "Material Lab",
+      "PBR",
+      "Matériaux procéduraux",
+      "Réfraction",
+      "Réflexion",
+      "Vulkan"
+    ],
+    "pages": 9,
+    "bytes": 322767
+  },
+  "2026-12-27-sdf-compression-recursive-design-report": {
+    "title": "Compression SDF récursive prédite par le parent",
+    "subtitle": "Conception de l’algorithme, certification d’erreur, représentation GPU et plan d’évaluation",
+    "summary": "Rapport de conception pour la compression SDF récursive prédite par le parent : les régions d’octree ajoutent des modèles locaux quantifiés compacts aux champs hérités du parent, avec mélange lisse des octants, bornes d’erreur certifiées et empiriques, et évaluation FLDD sur GPU.",
+    "tags": [
+      "Compression SDF",
+      "Modèles récursifs",
+      "Prédiction parente",
+      "Certificats d’erreur",
+      "Octree",
+      "FLDD"
+    ],
+    "pages": 8,
+    "bytes": 164289
+  },
+  "2026-12-27-sdf-compression-sdf-compiler-architecture": {
+    "title": "Le compilateur SDF : de la géométrie arbitraire aux programmes GPU optimaux",
+    "subtitle": "Analyse géométrique, représentation intermédiaire SDF, passes d’optimisation, sélection de représentation, compilation des dérivées et backend GPU multi-cible",
+    "summary": "Rapport de recherche et de conception avec le prototype SDF-IR mesuré : représentation intermédiaire typée, passes de canonicalisation/CSE/DCE/pliage de constantes, compilation des dérivées, validation d’équivalence exacte et comparaison de taille et de temps d’exécution des programmes de référence et optimisés.",
+    "tags": [
+      "Compression SDF",
+      "Compilateur",
+      "Représentation intermédiaire",
+      "Passes d’optimisation",
+      "Dérivées",
+      "Backend GPU"
+    ],
+    "pages": 36,
+    "bytes": 328149
+  },
+  "2026-12-27-sdf-compression-sdf-symbol-dictionary-design": {
+    "title": "Compression par dictionnaire de symboles SDF inspirée de JPEG",
+    "subtitle": "Symboles géométriques réutilisables appris, encodage dans le domaine des transformations, raffinement résiduel et évaluation GPU",
+    "summary": "Rapport de conception pour le codec de dictionnaire de symboles SDF appris : symboles de blocs et cosinus partagés, transformations quaternioniques alignées sur le gradient, couches résiduelles DCT progressives 4³, replis locaux et évaluation GPU FLDD.",
+    "tags": [
+      "Compression SDF",
+      "Dictionnaire de symboles",
+      "DCT",
+      "Couches résiduelles",
+      "Vocabulaire appris",
+      "Évaluation GPU"
+    ],
+    "pages": 10,
+    "bytes": 174383
+  },
+  "2026-12-27-sdf-compression-self-optimizing-sdf": {
+    "title": "Compression SDF hiérarchique auto-optimisante",
+    "subtitle": "Découverte automatique de représentations mathématiques, optimisation globale de la hiérarchie, certification des erreurs et évaluation GPU",
+    "summary": "Rapport de conception pour la compression SDF hiérarchique auto-optimisante : découverte de modèles par région parmi les familles analytiques, polynomiales, spectrales, d’ondelettes et composées, sélection de Pareto et optimisation globale bornée de la hiérarchie.",
+    "tags": [
+      "Compression SDF",
+      "Auto-optimisation",
+      "Découverte de modèles",
+      "Pareto",
+      "Optimisation de hiérarchie",
+      "FLDD"
+    ],
+    "pages": 7,
+    "bytes": 124677
+  },
+  "2026-12-27-sdf-compression-self-optimizing-sdf-runtime": {
+    "title": "SDF auto-optimisants : apprentissage à l’exécution, compilation adaptative et exécution GPU autonome",
+    "subtitle": "Actifs canoniques, représentations d’exécution GPU dérivées, profilage, activation sécurisée et politiques d’optimisation à l’exécution",
+    "summary": "Rapport de recherche et de conception avec le prototype OER mesuré comparant les représentations d’exécution GPU directes et mises en cache sur des tensor trains, incluant surcoût mémoire GPU, latence, images au seuil de rentabilité, équivalence sur requêtes aléatoires et politique hôte déterministe.",
+    "tags": [
+      "Compression SDF",
+      "Politique d’exécution",
+      "Compilation adaptative",
+      "Train de tenseurs",
+      "Mémoire GPU",
+      "Seuil de rentabilité",
+      "Prototype"
+    ],
+    "pages": 38,
+    "bytes": 348812
+  },
+  "2026-12-27-sdf-compression-self-refining-sdf-architecture": {
+    "title": "SDF auto-raffinants et reconstruction géométrique à la demande",
+    "subtitle": "Programmes mathématiques hiérarchiques, graphes de dépendances de raffinement, ordonnancement GPU et sûreté du ray marching",
+    "summary": "Rapport de recherche et de conception avec le prototype SRHP mesuré : fondation compacte plus pages de détails éparses par étapes, raffinement déterministe par étapes, matérialisation de blocs à la demande et comparaisons des erreurs de champ et de surface selon les budgets de raffinement.",
+    "tags": [
+      "Compression SDF",
+      "Auto-raffinement",
+      "Raffinement par étapes",
+      "À la demande",
+      "Pages éparses",
+      "Prototype"
+    ],
+    "pages": 31,
+    "bytes": 279478
+  },
+  "2026-12-27-sdf-compression-temporal-sdf-compression": {
+    "title": "Compression SDF temporelle : mouvement mathématique, déformation et géométrie en temps continu",
+    "subtitle": "Compresser les règles de changement de forme pour une géométrie implicite ray marchée sur GPU",
+    "summary": "Rapport de recherche et de conception avec le prototype GPU MVT mesuré : fichiers annexes de mouvement rigide et de similarité en temps continu, paramètres d’exécution étendus, requêtes de champ adressées dans le temps, validation par rapport à des références transformées, égalité en accès aléatoire et comparaison stockage/temps de rendu.",
+    "tags": [
+      "Compression SDF",
+      "Mouvement temporel",
+      "Temps continu",
+      "Mouvement rigide",
+      "Similarité",
+      "Validation GPU",
+      "Prototype"
+    ],
+    "pages": 44,
+    "bytes": 457049
+  },
+  "2026-12-27-sdf-compression-topology-aware-sdf-compression": {
+    "title": "Compression SDF sensible à la topologie",
+    "subtitle": "Préserver les composantes connexes, cavités, tunnels, structures fines et l’identité LOD progressive dans les champs de distance exécutables",
+    "summary": "Rapport de conception avec le prototype TACP mesuré pour les métriques topologiques, l’échantillonnage sensible à la topologie et l’analyse des caractéristiques protégées entre codecs, comparant les correspondances exactes de nombres de Betti, les scores sémantiques et la sensibilité à la résolution.",
+    "tags": [
+      "Compression SDF",
+      "Topologie",
+      "Nombres de Betti",
+      "Cavités",
+      "Tunnels",
+      "Structures fines",
+      "Prototype"
+    ],
+    "pages": 30,
+    "bytes": 277515
+  },
+  "2026-12-27-sdf-compression-ehsc-benchmark": {
+    "title": "Rapport de benchmark EHSC : compression SDF hiérarchique évoluée sur rabbit.obj",
+    "subtitle": "Comparaison mesurée de la précision, de la compression et des profils de la stratégie d’entraînement EHSC indépendante",
+    "summary": "Rapport de benchmark pour EHSC sur rabbit.obj selon les profils maximum_accuracy, balanced, high_compression et extreme_compression, présentant la charge utile principale, l’erreur RMS et maximale de surface, l’erreur de normale, l’IoU et les compromis par rapport aux codecs existants.",
+    "tags": [
+      "Compression SDF",
+      "EHSC",
+      "Benchmark",
+      "Hiérarchie évoluée",
+      "Profils de précision",
+      "Lapin"
+    ],
+    "pages": 5,
+    "bytes": 100378
+  },
+  "2026-12-27-sdf-compression-evolved-hierarchical-sdf-compression": {
+    "title": "EHSC : compression SDF hiérarchique évoluée",
+    "subtitle": "Plan de conception et d’implémentation pour l’évolution d’expressions structurelles, l’apprentissage de dictionnaires composites, la compression résiduelle hiérarchique, l’optimisation débit-distorsion et les LOD progressifs compatibles GPU",
+    "summary": "Plan de conception et d’implémentation pour la stratégie d’entraînement EHSC indépendante : évolution d’expressions structurelles, dictionnaires composites, gabarits résiduels hiérarchiques, ajustement sensible à la quantification, sélection de Pareto et export de LOD progressifs compatibles GPU.",
+    "tags": [
+      "Compression SDF",
+      "EHSC",
+      "Évolution structurelle",
+      "Dictionnaires composites",
+      "Gabarits résiduels",
+      "LOD progressif"
+    ],
+    "pages": 14,
+    "bytes": 175932
+  },
+  "2026-12-27-sdf-compression-neural-evolution-advanced-optimization": {
+    "title": "Évolution neuronale avancée, apprentissage hybride et optimisation évolutionnaire",
+    "subtitle": "Rapport de conception technique pour l’apprentissage hybride, la recherche multi-objectifs, la qualité-diversité et l’optimisation continue de la compression SDF analytique",
+    "summary": "Rapport de conception technique pour l’entraîneur hybride neuronal/évolutionnaire : recherche NSGA-II/III et MOEA/D, raffinement CMA-ES/DE/L-BFGS/Adam, bandits de mutation adaptative, archives de qualité-diversité, propositions neuronales, apprentissage actif et évaluation multi-fidélité.",
+    "tags": [
+      "Compression SDF",
+      "Évolution neuronale",
+      "NSGA-III",
+      "Qualité-diversité",
+      "Optimisation hybride",
+      "Apprentissage actif"
+    ],
+    "pages": 16,
+    "bytes": 287197
+  },
+  "2026-12-27-sdf-compression-neural-evolutionary-sdf": {
+    "title": "Compression SDF évolutionnaire neuronale",
+    "subtitle": "Évolution SDF analytique hiérarchique guidée par réseau neuronal, dictionnaires de formes réutilisables, raffinement adaptatif, LOD progressif et exécution GPU autonome",
+    "summary": "Rapport technique sur le codec neural_evolutionary : proposition neuronale à l’entraînement et recherche évolutionnaire, hiérarchie analytique FLDD de type 14, raffinement adaptatif par octree, LOD progressif, résultats mesurés sur rabbit et runtime GPU sans inférence neuronale à l’exécution.",
+    "tags": [
+      "Compression SDF",
+      "Évolution neuronale",
+      "SDF analytique",
+      "Dictionnaire de formes",
+      "LOD progressif",
+      "Runtime GPU"
+    ],
+    "pages": 10,
+    "bytes": 235649
+  },
+  "2026-12-27-human-facial-anatomy-upgrade": {
+    "title": "Vulkan Engine — Mise à niveau du système d’anatomie faciale humaine procédurale et d’expressions",
+    "subtitle": "47 repères faciaux, 46 actions continues, narines/cavité buccale/conduits auditifs en CSG, lèvres LipVermilion, 28 dents et preuves en mode Maximum sur 87 vues/143 images",
+    "summary": "Rapport sur le système procédural d’anatomie faciale humaine et d’expressions : 47 repères faciaux cohérents, 46 actions faciales continues gauche/droite et 18 préréglages composés d’actions, sourcils/nez/bouche/oreilles directionnels ancrés sur les repères, véritables cavités CSG de narine/vestibule nasal, de cavité buccale et de conque/conduit auditif, lèvres LipVermilion avec arc de Cupidon et muqueuse interne, 28 dents/gencives/langue, six types de muscles faciaux ajoutés / 11 entrées (230 au total), parité CSG soustractive CPU/GPU, évaluateur de découpe GPU compact avec rejet conservateur, workflow facial Studio groupé, 19 nouvelles vues de validation faciale (87 au total) et 36 images de balayage facial (143 au total) avec preuves avant/après en mode Maximum sous logs/human-facial-anatomy-upgrade/.",
+    "tags": [
+      "Anatomie humaine",
+      "Anatomie faciale",
+      "CSG",
+      "Expressions",
+      "Validation",
+      "Vulkan"
+    ],
+    "pages": 7,
+    "bytes": 283467
+  },
+  "2026-12-27-human-full-body-biomechanics-upgrade": {
+    "title": "Vulkan Engine — Intégration anatomique du corps entier, déformation biomécanique et mouvement réaliste des personnages",
+    "subtitle": "Articulation cohérente, activation dérivée des poses avec co-contraction antagoniste, plis des tissus mous/articulations, 36 préréglages de pose, approximation de la démarche de course, diagnostics d’auto-intersection, reconstructions partielles et preuves en mode Maximum",
+    "summary": "Rapport d’intégration anatomique du corps entier : transformations de coordonnées, articulation squelettique couplée (rythme scapulothoracique, suivi de la colonne/du cou, torsion de l’avant-bras radius/ulna, suivi sous-talien/rotule), activation déterministe avec co-contraction antagoniste et priorité de substitution explicite, compliance des tissus mous et plis articulaires, intégration main/pied/visage, 36 préréglages de pose, approximation de la démarche de course, diagnostics d’auto-intersection par paires de régions avec décalages correctifs, reconstructions partielles du déformeur pilotées par les dépendances avec chemin rapide de mouvement racine, contrôles Studio Biomechanics & Movement, 42 images de balayage biomécanique ajoutées (185 au total), tests, preuves avant/après en mode Maximum et mesures CPU/GPU sous logs/human-full-body-biomechanics-upgrade/.",
+    "tags": [
+      "Anatomie humaine",
+      "Biomécanique",
+      "Déformation",
+      "Mouvement",
+      "Validation",
+      "Vulkan"
+    ],
+    "pages": 12,
+    "bytes": 312903
+  },
+  "2026-12-27-handbook-biomechanics": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Manuel illustré définitif incluant les chapitres et graphiques complets d’intégration anatomique du corps entier et de biomécanique",
+    "summary": "Manuel LaTeX de référence actuel compilé après l’intégration de l’anatomie faciale et de la biomécanique du corps entier : architecture, rendu, géométrie, matériaux, systèmes du monde, chapitres qualité/tests, registre de décisions (ADR-43) et contrôles d’exécution avec graphiques déterministes régénérés.",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 509,
+    "bytes": 5029539
+  },
+  "2026-12-27-human-locomotion-animation-upgrade": {
+    "title": "Vulkan Engine — Mise à niveau de la locomotion humaine procédurale, de l’équilibre, de la démarche et de l’animation du corps entier",
+    "subtitle": "Contrôleur central déterministe du mouvement, démarche en huit phases, course capable de vol, roulement/freinage sans glissement au contact, IK à charnière partagée, équilibre COM/support, transitions de posture, virages, gestes/atteinte d’objets, activation, runtime à pas fixe et validation en mode Maximum sur 18 séquences",
+    "summary": "Rapport de locomotion humaine procédurale et d’animation du corps entier : contrats analytiques SDF/démarche héritée/anatomie préservés ; CharacterMovementProfile persistant ; contrôleur central séparant intention/état/démarche/contact/équilibre/IK/activation ; huit phases de démarche et sept états de contact avec pivots talon-médio-pied-orteil et préréglages analytiques de terrain ; mélange marche/course dépendant de la vitesse avec vol ; transfert de poids, appui unipodal et récupération déterministe par impulsion d’équilibre ; transitions asseoir/accroupi/genou à genoux normalisées en douceur, arrêt et virage ; six gestes avec articulation des doigts et atteinte indépendante d’objets ; variation bornée et initialisée par graine ; 24 activations musculaires groupées câblées dans le déformeur existant ; runtime à pas fixe de 120 Hz avec interpolation par anticipation, pause, rejeu déterministe advanceTo/seekTo et stepOnce ; section Studio Locomotion avec contrôles profil/intention/sol/recherche/impulsion et diagnostics ; 16 canaux Animation Studio ; HumanLocomotionValidationProject à 18 séquences et scène de validation à quatre voies ; 205 contrôles CPU de locomotion plus 1 738 contrôles de personnage ; captures en mode Maximum et mesures CPU sous logs/human-locomotion-animation-upgrade/.",
+    "tags": [
+      "Anatomie humaine",
+      "Locomotion",
+      "Démarche",
+      "IK",
+      "Équilibre",
+      "Animation",
+      "Validation",
+      "Vulkan"
+    ],
+    "pages": 11,
+    "bytes": 292597
+  },
+  "2026-12-27-handbook-locomotion": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Manuel illustré définitif incluant les chapitres de locomotion humaine procédurale, d’équilibre, de démarche et d’animation du corps entier, l’ADR-44, les contrôles d’exécution et les graphiques régénérés",
+    "summary": "Manuel LaTeX de référence actuel compilé après la mise à niveau de la locomotion humaine procédurale, de l’équilibre, de la démarche, de l’IK, des gestes et de l’animation à pas fixe : architecture, rendu, géométrie, matériaux, systèmes du monde, chapitres qualité/tests, registre de décisions (ADR-44), contrôles d’exécution, effectifs mis à jour de la bibliothèque de scènes intégrée (34 scènes, 408 contrôles de scène) et graphiques déterministes régénérés.",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 512,
+    "bytes": 5046112
+  },
+  "2026-12-28-human-environment-interaction-upgrade": {
+    "title": "Vulkan Engine — Mise à niveau de l’interaction humain-environnement, du contact physique, de la préhension, de la manipulation d’objets et de la coordination du corps entier",
+    "subtitle": "Contacts unifiés, affordances génériques, assistance procédurale d’atteinte/ceinture thoracique et IK à pôle de coude, fermeture des doigts sensible au contact pour huit familles, manipulation saisir/lever/porter/transférer/placer/inspecter/pousser/tirer/glisser/articulée, équilibre et réponse musculaire sensibles à la masse, contacts environnementaux, runtime à pas fixe, contrôles Studio et corps d’accessoires dynamiques, projet de validation à 12 démos et quatre vues et preuves en mode Maximum",
+    "summary": "Rapport d’interaction humain-environnement et de contact : contrats et dispositions analytiques SDF/démarche héritée/anatomie/locomotion préservés ; CharacterInteractionProfile persistant ; régions/phases/propriété de contact unifiées et filtrage des collisions ; formes analytiques cylindre/capsule/boîte arrondie et analyse de scène/raycast/requêtes de support CharacterInteractionEnvironment ; CharacterInteractionController central avec assistance d’atteinte au torse/bassin/ceinture scapulaire, IK de rotation à pôle de coude sur 12 échantillons, fermeture par doigt sensible au contact sur huit familles de préhension avec opposition du pouce, saisir/lever/porter/transférer/placer/inspecter/pousser/tirer/glisser avec dynamique de friction/force/blocage/arrêt/support, charnières articulées, compensation du tronc/calage/COM/support tenant compte de la masse et 24 activations musculaires groupées, inclinaison/position assise/debout/à genoux/repos de la main/accroupissement/port en terrain irrégulier, coordination outil-pièce, repli en cas de conflit de cible/cible inatteignable et correction de collision ; CharacterInteractionRuntime combiné à 120 Hz avec anticipation/interpolation/pause/recherche/rejeu ; 21e section Studio Human Interaction, corps DynamicSdfBodyGpu d’accessoires dynamiques, pistes de transformation par objet et 26 canaux en direct ; HumanEnvironmentInteractionValidationProject (12 démos × quatre vues = 48 séquences) avec scène de validation à tuiles fines ; 251 contrôles d’interaction plus 26 contrôles Studio, médianes CPU sur 9 exécutions et 48 images fixes en mode Maximum plus une séquence complète de 69 images sous logs/human-environment-interaction-upgrade/.",
+    "tags": [
+      "Anatomie humaine",
+      "Interaction",
+      "Contact",
+      "Préhension",
+      "Manipulation",
+      "Équilibre",
+      "Animation",
+      "Validation",
+      "Vulkan"
+    ],
+    "pages": 9,
+    "bytes": 3713507
+  },
+  "2026-12-28-handbook-interaction": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Manuel illustré définitif incluant les chapitres d’interaction humain-environnement, de contact, de préhension et de manipulation, l’ADR-45, les contrôles d’exécution et les graphiques régénérés",
+    "summary": "Manuel LaTeX de référence actuel compilé après la mise à niveau d’interaction humain-environnement/contact/préhension/manipulation : architecture, rendu, géométrie, matériaux, systèmes du monde, chapitres qualité/tests, registre de décisions (ADR-45), contrôles d’exécution, effectifs mis à jour de la bibliothèque de scènes intégrée (35 scènes, 417 contrôles de scène), formes d’interaction dynamiques et graphiques déterministes régénérés.",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 518,
+    "bytes": 5063287
+  },
+  "2026-12-28-human-social-interaction-upgrade": {
+    "title": "Vulkan Engine — Mise à niveau de l’interaction sociale entre humains et de la communication non verbale",
+    "subtitle": "Modèle social unifié, runtime multi-personnages déterministe, regard/contact visuel coordonné, posture conversationnelle et espace personnel, gestes procéduraux, salutations physiques avec correction de contact, expressions faciales continues, prise de parole, interaction de groupe, priorités d’événements, variation comportementale, création/débogage dans Studio, validation à 12 démos et quatre vues et preuves en mode Maximum",
+    "summary": "Rapport d’interaction sociale entre humains et de communication non verbale : contrats et dispositions analytiques SDF/démarche héritée/anatomie/locomotion/interaction préservés ; CharacterSocialProfile et style de salutation persistants ; modèle social unifié (participants, rôles, relations, intention, attention, état de conversation, expression, espace personnel, gestes, historique, priorités et 12 phases) ; CharacterSocialRuntime déterministe avec attention à 20 Hz, listes de voisins mises en cache, pas de locomotion adaptatif (60 Hz en mouvement/30 Hz à l’arrêt) et surcouche sociale complète à 120 Hz ; regard/contact visuel coordonné avec limites anatomiques, pauses du regard et clignements asymétriques ; posture conversationnelle, espace personnel et arrangements de groupe ; IK de gestes procéduraux/articulation des doigts avec fondu enchaîné et interruption ; poignée de main/check de poing/high five/main sur l’épaule/toucher de soutien coordonnés avec correction de pénétration post-pose ; 12 états faciaux composés d’actions ; tours de parole et réactions des auditeurs ; rejoindre/quitter un groupe ; priorités d’événements et réacteurs limités ; variation comportementale explicite ; HumanSocialInteractionValidationProject à 12 démos et quatre vues (48 séquences) avec réduction de keyframes constantes/par paliers ; 22e section Studio Social Interaction avec corps SDF compactés multi-personnages, canaux de participants et visualisation de débogage en vue de dessus ; 320 contrôles sociaux plus 73 contrôles Studio, médianes CPU sur 9 exécutions et 48 images fixes en mode Maximum plus une séquence complète de 120 images sous logs/human-social-interaction-upgrade/.",
+    "tags": [
+      "Anatomie humaine",
+      "Interaction sociale",
+      "Communication non verbale",
+      "Regard",
+      "Geste",
+      "Animation",
+      "Validation",
+      "Vulkan"
+    ],
+    "pages": 9,
+    "bytes": 5532023
+  },
+  "2026-12-28-handbook-social": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Manuel illustré définitif incluant les chapitres sur l’interaction sociale entre humains et la communication non verbale, l’ADR-46, les contrôles d’exécution et les graphiques régénérés",
+    "summary": "Manuel LaTeX définitif actuel compilé après la mise à niveau de l’interaction sociale humaine et de la communication non verbale : architecture, rendu, géométrie, matériaux, systèmes du monde, chapitres qualité/tests, registre des décisions (ADR-46), contrôles d’exécution, comptes mis à jour de la bibliothèque de scènes intégrée (36 scènes, 426 vérifications de scènes), contrôles sociaux à l’exécution/Studio et graphiques déterministes régénérés.",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 523,
+    "bytes": 5075159
+  },
+  "2026-12-28-human-voice-and-speech-upgrade": {
+    "title": "Vulkan Engine — Mise à niveau de la voix humaine procédurale, de la parole, de la synchronisation labiale et de l’expression vocale",
+    "subtitle": "Profils vocaux indépendants du fournisseur, synthèse vocale hors ligne à formants et factice/externe avec mise en cache asynchrone, lecture audio 3D, coarticulation phonèmes/visèmes, articulation anatomique des lèvres/mâchoire/langue, 13 expressions vocales, respiration et vocalisations non verbales, intégration conversation/sociale, reconnaissance vocale/capture microphone sur option, dialogue, création dans Animation Studio et Studio, validation en quatre vues sur 12 démos et preuves en mode Maximum",
+    "summary": "Rapport sur la voix humaine procédurale et la parole : contrats et dispositions analytiques SDF/hérités préservés ; CharacterVoiceProfile explicite et persistant dans CharacterDefinition ; normalisation anglais/portugais européen, dictionnaire de prononciation, mappage phonèmes lexique/règles ; 43 phonèmes vers 13 visèmes sensibles à la langue avec chronologie de coarticulation ; fournisseur de formants hors ligne à 48 kHz, fournisseur factice déterministe et adaptateur TTS optionnel à modèle de commande ; service de synthèse asynchrone avec cache WAV/temporisation ; lecture 3D miniaudio 16 voies et capture microphone sur option ; sept contrôles de parole FacialParameters à zéro par défaut consommés par la géométrie existante de bouche/langue sans nouvelles primitives SDF ; exécution multi-personnages déterministe à 120 Hz avec expression vocale, respiration, vocalisations, prise de parole en conversation, signaux d’écoute (backchannels), événements de dialogue et synchronisation avec l’exécution sociale ; reconnaissance vocale simulée/fichier/externe et dialogue scénarisé/externe ; repli explicite EstimatedAudio et alignement manuel ; 23e section Voice & Speech de Studio et clips persistants/prévisualisation/cuisson de pistes faciales Speech & Dialogue d’Animation Studio ; projet/scène de validation 12 démos × quatre vues rapprochée/moyenne (48 séquences) ; 246 vérifications vocales plus 79 vérifications CPU Studio, médianes de benchmark sur 9 exécutions et 48 images fixes en mode Maximum plus audio anglais/portugais généré sous logs/human-voice-and-speech-upgrade/.",
+    "tags": [
+      "Anatomie humaine",
+      "Voix",
+      "Parole",
+      "Synchronisation labiale",
+      "Audio",
+      "Animation",
+      "Validation",
+      "Vulkan"
+    ],
+    "pages": 9,
+    "bytes": 4912075
+  },
+  "2026-12-28-handbook-voice": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Manuel illustré définitif incluant les chapitres sur la voix, la parole, la synchronisation labiale et l’expression vocale, l’ADR-47, les contrôles d’exécution et les graphiques régénérés",
+    "summary": "Manuel LaTeX définitif actuel compilé après la mise à niveau de la voix humaine/parole, de la synchronisation labiale et de l’expression vocale : architecture, rendu, géométrie, matériaux, systèmes du monde, chapitres qualité/tests, registre des décisions (ADR-47), contrôles d’exécution, comptes mis à jour de la bibliothèque de scènes intégrée (37 scènes, 426 vérifications de scènes) et graphiques déterministes régénérés.",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 528,
+    "bytes": 5085436
+  },
+  "2026-12-28-geological-environmental-fields-implementation": {
+    "title": "Vulkan Engine — Noyau de champs géologiques et environnementaux : rapport d’implémentation de la phase 1",
+    "subtitle": "Champ environnemental CPU local à la scène, masques de propriétés sélectifs, géométrie dérivée du terrain, strates/lithologie analytiques, heuristiques déterministes de géologie/sol/exposition/humidité statique, cache exact par point optionnel et invalidation par région, intégration Open World, diagnostics, tests et benchmark CPU mesuré",
+    "summary": "Rapport sur le noyau de champs géologiques et environnementaux de phase 1 : EnvironmentalField CPU immuable et local à la scène enveloppant le HeightFunction Classic fBM ou Fibonacci Curves sélectionné et le niveau d’eau sans modifier le terrain, le SDF ni le rendu ; requêtes de bitmask EnvironmentProperty avec unités explicites et pochoirs de dépendance (0/1/5/9 appels de hauteur) ; pente/normale/aspect/courbure/crête-vallée par différences centrales ; strates de stratification analytiques et lithologie/dureté SplitMix64 ; classes géologiques et pédologiques déterministes, heuristiques d’exposition rocheuse et d’humidité statique avec clés de matériau sémantiques ; cache exact par point optionnel à adressage ouvert (désactivé par défaut) avec effacement/invalidation par région, concurrence et comptabilité mémoire ; intégration des paramètres/codec/builder/widget Open World ; cartes de diagnostic CPU, tests à 121 vérifications, 15 suites de régression et benchmark mesuré (65 536 points Classic toutes propriétés 21,12 ms / 322,20 ns/échantillon, Fibonacci 20,65 ms / 315,08 ns/échantillon, succès de cache 30,98–31,13 ns/requête avec accélération 14,65–15,67×, 216 B direct contre 688 344 B champ mis en cache) ; frontière CPU/GPU, limites et feuille de route des phases 2+.",
+    "tags": [
+      "Géologie",
+      "Environnement",
+      "Terrain",
+      "CPU",
+      "Monde ouvert",
+      "Classification",
+      "Cache",
+      "Validation",
+      "Vulkan"
+    ],
+    "pages": 16,
+    "bytes": 402450
+  },
+  "2026-12-28-handbook-environmental-fields": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Manuel illustré définitif incluant la section et la figure sur les champs géologiques et environnementaux CPU de phase 1, les spécifications mises à jour du terrain/des scènes et les graphiques régénérés",
+    "summary": "Manuel LaTeX définitif actuel compilé après l’implémentation du noyau de champs géologiques/environnementaux de phase 1 : architecture, rendu, géométrie, matériaux, systèmes du monde, chapitres qualité/tests, section étendue Open World terrain/champs environnementaux avec une nouvelle figure TikZ, index de spécifications/README mis à jour, graphiques déterministes source/dépendances régénérés et documentation actuelle de l’éditeur/aide (530 pages).",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Géologie",
+      "Environnement",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 530,
+    "bytes": 5099864
+  },
+  "2026-12-28-geological-terrain-formation": {
+    "title": "Vulkan Engine — Formation géologique du terrain et raffinement multi-échelle : rapport d’implémentation de la phase 2",
+    "subtitle": "Formation géologique déterministe à quatre bandes sur Classic fBM et Fibonacci Curves, distorsion horizontale 2D bornée à la cuisson, terrasses/escarpements de strates, métadonnées partagées des champs environnementaux de phase 1, SDF conservatif final TerrainColumnGrid, contrôles Open World et cartes de débogage CPU",
+    "summary": "Rapport sur la formation géologique du terrain et le raffinement multi-échelle de phase 2 : prérequis de phase 1 vérifiés ; GeologicalFormation optionnel désactivé par défaut avec quatre bandes de longueur d’onde ordonnées (soulèvement régional/bassin/systèmes montagneux, crêtes/vallées/escarpements majeurs, détail moyen + terrasses de strates/dureté analytiques, fractures/chenaux rocheux fins bornés) ; distorsion horizontale 2D bi-Lipschitz bornée à la cuisson (Jacobien mesuré < 0,35) ; GeologicalTerrainSurface enveloppant l’un ou l’autre générateur inchangé, cuisant un seul TerrainColumnGrid final avec pente/SDF conservatifs recalculés ; transmission bit-exacte lorsqu’elle est désactivée et zéro allocation wrapper/grille ; métadonnées partagées EnvironmentalField de phase 1 via cinq nouveaux bits de propriété sélectifs (classe de formation, influences structurelles, id de couche, orientation géologique, bande de raffinement) ; contrôles de formation Open World plus prévisualisation en cache de cartes de débogage CPU et cartes hors ligne PPM/PNG pour les deux générateurs et les niveaux de raffinement 1 à 4 ; suite à 66 vérifications, les 16 suites de régression affectées au vert (dont 121 vérifications Phase 1 et 322 Fibonacci), validation d’exécution en mode Maximum Classic/Fibonacci/désactivé propre. CPU mesuré (Ryzen 9 6900HX, g++ -O2) : construction de base 572,26 ms Classic / 149,41 ms Fibonacci ; construction du wrapper avec raffinement 4 34,84/35,21 ms ; hauteur cuite 14,38/14,24 ns contre 13,19/13,21 ns pour l’original ; SDF 34,93/34,86 ns ; construction du raffinement 1 à 4 20,79/27,26/32,30/34,84 ms Classic et 20,37/27,76/33,10/35,21 ms Fibonacci ; grille finale 2 105 432 B, wrapper+formation 2 105 896 B, objet formation 200 B, échantillon 108 B, RSS 12,83 MiB. Exclut explicitement l’érosion complète/simulation de drainage/rivières, la distorsion 3D à l’exécution, les nouveaux mélangeurs de matériaux et l’envoi des champs au GPU ; phase suivante : intégration matériaux/champs GPU.",
+    "tags": [
+      "Géologie",
+      "Formation du terrain",
+      "Raffinement multi-échelle",
+      "Strates",
+      "Monde ouvert",
+      "CPU",
+      "SDF",
+      "Validation",
+      "Vulkan"
+    ],
+    "pages": 14,
+    "bytes": 409214
+  },
+  "2026-12-28-handbook-geological-formation": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Manuel illustré définitif incluant la section, la figure et l’ADR-48 sur la formation géologique du terrain et le raffinement multi-échelle de phase 2, les spécifications mises à jour et les graphiques régénérés",
+    "summary": "Manuel LaTeX définitif actuel compilé après l’implémentation de la formation géologique du terrain de phase 2 : architecture, rendu, géométrie, matériaux, systèmes du monde, chapitres qualité/tests, section Open World étendue couvrant la formation géologique à quatre bandes, le wrapper final conservatif TerrainColumnGrid/SDF, la sécurité de la distorsion horizontale, les terrasses de strates, l’intégration des métadonnées de phase 1, les contrôles/cartes de débogage Open World et les résultats CPU mesurés, une nouvelle figure TikZ, l’ADR-48, les index de spécifications/README mis à jour et les graphiques déterministes source/dépendances régénérés (532 pages).",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Géologie",
+      "Formation du terrain",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 532,
+    "bytes": 5111318
+  },
+  "2026-12-28-vegetation-density-fields": {
+    "title": "Vulkan Engine — Champs de densité de végétation géologiques et environnementaux : rapport d’implémentation de la phase 3",
+    "subtitle": "Aptitude et densité de végétation environnementale déterministes sur Classic fBM et Fibonacci Curves, profils pilotés par les données et groupement cohérent, propriété de placement par cellule du monde, intégration arbres/herbe/SDF, contrôles Open World et sept modes de débogage CPU",
+    "summary": "Rapport sur les champs de densité de végétation environnementaux de phase 3 : prérequis de phases 1/2 vérifiés ; audit de l’architecture existante VegetationRenderer/VegetationSampler/VegetationPlacement.comp/SdfVegetationSceneBuilder/TreeImpostor/BiomeForestBuilder ; VegetationDensityField local à la scène désactivé par défaut et piloté par l’EnvironmentalField partagé sans second échantillonneur de terrain ; huit profils pilotés par les données sur les couches arbres/arbustes/herbe/couvre-sol/roche ; aptitude continue à l’élévation, la pente, l’humidité, la proximité de l’eau, l’exposition rocheuse, la profondeur/classe de sol, la crête/vallée, la classe géologique, la formation et la dureté ; potentiel cohérent de taches/clairières multi-échelles à distorsion de domaine ; VegetationSpatialSampler déterministe par cellule du monde avec propriété par étage, occupation de densité, exclusion mutuelle par espacement minimal et parité exacte de partition de tuiles indépendantes ; paramètres/codec Open World, intégration du placement arbres et herbe/SDF, passation LOD locale à la scène, carte de débogage CPU à sept modes et cartes hors ligne pour les deux générateurs ; suite à 76 vérifications, régressions au vert (Phase 1 121, Phase 2 66, Fibonacci 322, documents 426, eau 14), build de débogage sans avertissement, exécutions de validation propres en mode Maximum Classic activé/désactivé et Fibonacci activé. CPU mesuré (Ryzen 9 6900HX, g++ -O2) : échantillon env 1,23 µs, échantillon de profil 1,60 µs, couche d’herbe max 1,93 µs, variation spatiale 0,27 µs ; échantillonneur de pins 512 m 373 points/11,04 ms ; échelles de densité 0,25/0,50/1,00 = 49/87/165 points ; placement LOD 512/2048 m identique ; profil 264 B, échantillon de densité 92 B, point 40 B, champ 2 528 B + champ env partagé 1 016 080 B, RSS 5 240 KiB, zéro octet GPU nouveau. À l’exécution, Classic éclaircit 69 221→33 640 échantillons d’herbe, les taches SDF passent de 60 000(plafond)→28 164 et les arbres de 750→353 ; Fibonacci activé 34 106 échantillons d’herbe/26 865 taches SDF ; placement de forêt 2,23 s contre 1,18 s désactivé après sondage de cache borné à 64 emplacements. Exclut la simulation écologique complète, la croissance/vieillissement, l’érosion/rivières, les nouveaux renderers/géométrie, le nouveau parent de champ/matériau GPU ; phase suivante : érosion hydraulique/drainage ou intégration alternative de matériaux GPU empaquetés.",
+    "tags": [
+      "Géologie",
+      "Densité de végétation",
+      "Profils",
+      "Monde ouvert",
+      "Arbres",
+      "Herbe",
+      "SDF",
+      "CPU",
+      "Validation",
+      "Vulkan"
+    ],
+    "pages": 12,
+    "bytes": 386225
+  },
+  "2026-12-28-handbook-vegetation-density": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Manuel illustré définitif incluant la section sur les champs de densité de végétation environnementaux de phase 3, les spécifications mises à jour et les graphiques régénérés",
+    "summary": "Manuel LaTeX définitif actuel compilé après l’implémentation des champs de densité de végétation environnementaux de phase 3 : chapitres architecture, rendu, géométrie, matériaux, systèmes du monde et qualité/tests, chapitre végétation étendu couvrant les profils pilotés par les données, l’aptitude environnementale/géologique continue, la densité multi-échelle cohérente, la propriété déterministe par cellule du monde, l’intégration arbres/herbe/SDF, les contrôles/modes de débogage Open World locaux à la scène et les résultats mesurés, spécifications terrain/environnement/scène mises à jour et graphiques déterministes source/dépendances régénérés (533 pages).",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Géologie",
+      "Densité de végétation",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 533,
+    "bytes": 5118407
+  },
+  "2026-12-28-terrain-aware-linear-features": {
+    "title": "Vulkan Engine — Routes, chemins et éléments linéaires réutilisables du paysage adaptés au terrain : rapport d’implémentation de la phase 4",
+    "subtitle": "Courbes/repères Hermite déterministes à largeur variable, profils verticaux de pente/déblai-remblai, aptitude/génération d’itinéraire A* bornée sur le champ environnemental, grille de terrain/SDF modifiée conservative, peinture de routes avec les matériaux existants et dégagement de végétation courbe sur Classic fBM et Fibonacci Curves",
+    "summary": "Rapport sur les routes, chemins et éléments linéaires du paysage adaptés au terrain de phase 4 : vérification des prérequis et audit de l’existant RoadSpline/RoadDistanceFunction/PaintSignedDistanceOperation/LandBrush/TerrainColumnGrid/EnvironmentalField/VegetationDensityField ; module un type public par en-tête sous src/world/linear avec types et styles de routes/chemins pilotés par les données, modèle stable d’éléments/points de contrôle et codec JSON terrainConfiguration.linearFeatures local à la scène ; courbes Catmull-Rom/Hermite à largeur variable avec échantillonnage par longueur d’arc, repères robustes en cas de doublons/virage serré/repère up explicite et requêtes de point le plus proche/courbure ; profil vertical borné par la pente/déblai-remblai avec couches terrain/souhaité/adapté/déblai-remblai, ancres d’élévation, dévers et dévers signé ; aptitude d’itinéraire A* déterministe et bornée utilisant les propriétés existantes du champ avec contraintes dures d’eau/pente/dévers et coûts souples de pente/courbure/crête/vallée/géologie/roche/humidité/élévation/corridor plus éléments d’itinéraire générés modifiables ; RoadModifiedTerrainSurface conservatif final TerrainColumnGrid/SDF avec mises à jour spatialement limitées des nœuds d’éléments sales et de l’enveloppe de pente ; peinture de matériau existante PaintSignedDistanceOperation + RoadPaintBrush (Asphalt 13, Stone 75-77, indices de saleté/gravier/galets/roche sensibles à la géologie/au sol) préservant les valeurs SDF stockées ; dégagement de végétation à bordure naturelle courbe via les portes de densité/arbres/herbe existantes ; ordre de chargement/contrôles/génération d’itinéraires Open World désactivés par défaut, prévisualisation de débogage à sept canaux et neuf cartes de référence hors ligne pour les deux générateurs ; suite à 136 vérifications, régressions au vert (Phase 1 121, Phase 2 66, Phase 3 76, Fibonacci 322, documents de scène 426, eau 14, botanique des arbres 895, documents d’arbres 2071, peinture octree 18), build de débogage sans avertissement, exécutions Maximum Classic/Fibonacci activé/désactivé code de sortie 0 avec zéro erreur de validation et 3 éléments peints en 14,1/20,6 ms. CPU mesuré (Ryzen 9 6900HX, g++ -O2) : construction courbe/profil/réseau 0,007/0,924/1,035 ms, requêtes repère/impact/delta/dégagement 101/114/124/103 ns, plan d’itinéraire 0,415 ms, cuisson du wrapper à 263 k nœuds 30,88 ms avec mise à jour incrémentale 0,70 ms (0,58 % des nœuds, 44×), cuisson complète du wrapper 8,192 km Classic/Fibonacci 93/90 ms, grille 12,61 MB, requêtes de hauteur 20-21 ns et SDF conservatif 36-37 ns, mises à jour de 8 931/1 050 625 nœuds (0,85 %) en 4,2/2,2 ms, réseau 50 513 B, RSS maximal 35 484 KiB, zéro nouvelle ressource GPU. Exclut trafic/véhicules, navigation IA, réseaux complets, ponts/tunnels/voies ferrées, hydrologie/érosion/glissements de terrain/planification planétaire et renderers/mélangeurs de remplacement ; les profils escarpés traversant l’île signalent honnêtement l’infaisabilité ; le bouton Appliquer du widget utilise encore une reconstruction complète différée.",
+    "tags": [
+      "Géologie",
+      "Éléments linéaires",
+      "Routes",
+      "Chemins",
+      "Adaptation au terrain",
+      "Planification d’itinéraire",
+      "SDF",
+      "Monde ouvert",
+      "Matériaux",
+      "Dégagement de la végétation",
+      "CPU",
+      "Validation",
+      "Vulkan"
+    ],
+    "pages": 11,
+    "bytes": 346316
+  },
+  "2026-12-28-handbook-terrain-aware-linear-features": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Manuel illustré définitif incluant la section sur les routes/chemins et éléments linéaires du paysage adaptés au terrain de phase 4, la figure TikZ et l’ADR-49, les spécifications mises à jour et les graphiques régénérés",
+    "summary": "Manuel LaTeX définitif actuel compilé après l’implémentation des éléments linéaires adaptés au terrain de phase 4 : chapitres architecture, rendu, géométrie, matériaux, systèmes du monde et qualité/tests, section Open World étendue couvrant le modèle de données des éléments linéaires, les courbes/repères à largeur variable, les profils verticaux de pente/déblai-remblai, l’aptitude/génération d’itinéraires déterministes bornées, la grille/SDF finale RoadModifiedTerrainSurface conservative et les mises à jour incrémentales, le pinceau/résolveur de peinture à matériaux existants, le dégagement de végétation courbe, les contrôles/prévisualisation de débogage Open World et les cartes hors ligne, une ligne de test de validation ajoutée et l’ADR-49, les spécifications terrain/environnement/scène/végétation mises à jour et les graphiques déterministes source/dépendances régénérés (536 pages).",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Géologie",
+      "Éléments linéaires",
+      "Routes",
+      "Adaptation au terrain",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 536,
+    "bytes": 5138153
+  },
+  "2026-12-28-webxr-6dof-locomotion": {
+    "title": "Suivi 6DoF et locomotion physique WebXR natifs dans Web Gource",
+    "subtitle": "Intégration native VR et AR immersives, espaces de référence WebXR, conversion de coordonnées Y-up vers Z-up, locomotion physique à l’échelle de la pièce, calibration, limites de zone de jeu, cycle de vie du suivi et validation automatisée",
+    "summary": "Rapport technique sur la prise en charge native de WebXR intégrée à la visualisation Three.js existante de Web Gource : détection des capacités d’exécution pour immersive-vr et immersive-ar, préférence/repli d’espace de référence (local-floor, bounded-floor, local, unbounded), fonctionnalités optionnelles/requises, échantillonnage de la pose du spectateur par XRFrame, couche de conversion de coordonnées par quaternion correcte de WebXR Y-up vers Gource Z-up avec tests de chiralité et de direction du regard, locomotion physique séparée du rig joueur avec origine de suivi calibrée, sensibilité de déplacement physique et échelle du monde virtuel configurables avec rebasage en cours de session sans saut, recalibration et recentrage, lecture du polygone bounded-floor et limites visuelles/d’avertissement plus repli sur une limite virtuelle explicitement définie par l’utilisateur, machine d’états de suivi (indisponible, prêt, démarrage, suivi, limité, perdu, récupération, terminé), contrôles d’interface XR sur bureau/mobile et dans le casque, suspension/reprise/réinitialisation/gestion des erreurs, démontage complet de session et restauration des contrôles non-XR, considérations de performances, 567 tests automatisés réussis, résultats de build, procédure de vérification matérielle manuelle et limites honnêtes (aucun matériel XR physique n’était disponible pour la validation).",
+    "tags": [
+      "WebXR",
+      "VR",
+      "AR",
+      "6DoF",
+      "Locomotion",
+      "Espaces de référence",
+      "Conversion de coordonnées",
+      "Sol délimité",
+      "Three.js",
+      "Gource",
+      "Implémentation",
+      "Actuel"
+    ],
+    "pages": 11,
+    "bytes": 287581
+  },
+  "2026-12-28-pdf-reader-spatial-architecture": {
+    "title": "Lecteur PDF Android natif — Rapport d’architecture spatiale",
+    "subtitle": "ARCore, lecture immersive sans caméra, navigation 6-DoF et navigation rotationnelle 360°",
+    "summary": "Évaluation pré-implémentation de l’architecture spatiale pour le lecteur PDF Android prioritairement hors ligne existant : audit du dépôt, module feature:spatial proposé, suivi de session/monde ARCore et cycle de vie, modèle honnête de capacités 3-DoF contre ARCore 6-DoF contre locomotion logicielle, fusion de capteurs, rendu de pages GLES2 avec cache borné paresseux, mathématiques de liberté six degrés et de mise en page spatiale, navigation circulaire 360° à lacet relatif avec règles de bouclage/discontinuité/dérive, persistance, phases, stratégie de test et limites de vérification.",
+    "tags": [
+      "Architecture",
+      "Spatial",
+      "ARCore",
+      "AR",
+      "VR",
+      "6DoF",
+      "Kotlin",
+      "Android"
+    ],
+    "pages": 13,
+    "bytes": 321796
+  },
+  "2026-12-28-pdf-reader-spatial-implementation": {
+    "title": "Lecteur PDF Android natif — Rapport d’implémentation spatiale",
+    "subtitle": "AR, lecture immersive sans caméra, navigation 6-DoF, navigation rotationnelle 360° et limite de vérification",
+    "summary": "Rapport d’implémentation spatiale pour le lecteur PDF à 19 modules : lecteur standard préservé, module feature:spatial, intégration optionnelle ARCore et pipeline session/ancre/plan, suivi d’orientation 3-DoF sans caméra avec fusion de capteurs et locomotion logicielle étiquetée, renderer GLES2 et cache de pages borné en octets, mises en page spatiales et pages verrouillées au monde/orientées vers le lecteur, navigateur rotationnel 360°, intégration complète de recherche/OCR/annotations/signets/TTS, menu spatial et persistance ; 106 tests unitaires JVM (dont 32 nouveaux tests spatiaux) réussis, version de publication signée v1.1.0 construite et vérifiée, tandis que le comportement à l’exécution ARCore/6-DoF/casque/interface est explicitement non vérifié matériellement car aucun émulateur, appareil ou casque n’était disponible.",
+    "tags": [
+      "Implémentation",
+      "Spatial",
+      "ARCore",
+      "AR",
+      "VR",
+      "6DoF",
+      "360°",
+      "Android",
+      "Tests"
+    ],
+    "pages": 10,
+    "bytes": 282620
+  },
+  "2026-12-28-terrain-aware-hydrology": {
+    "title": "Vulkan Engine — Hydrologie adaptée au terrain : bassins-versants, drainage, rivières, lacs et zones humides : rapport d’implémentation de la phase 5",
+    "subtitle": "Écoulement et accumulation déterministes dérivés du terrain par priority-flood/D8-MFD, identifiants stables de bassin-versant/drainage, réseaux et largeurs de rivières continus, lacs/dépression explicites/rivages/surfaces statiques, champs de zones humides/humidité/inondation/érosion, intégration des routes et de la végétation et réutilisation de la peinture/prisme d’eau existants sur Classic fBM et Fibonacci Curves",
+    "summary": "Rapport sur l’hydrologie adaptée au terrain de phase 5 : vérification des prérequis et audit de l’architecture existante terrain/SDF/EnvironmentalField/GeologicalFormation/LinearFeatureNetwork/VegetationDensityField/eau ; module CPU un type public par en-tête sous src/world/hydrology avec config/codec, routage priority-flood PreserveBasins/FillOnly/RawSinks, accumulation D8/MFD, identifiants stables SplitMix64 de bassin-versant/lac/segment, initiation de chenal/Strahler/largeurs variables/élargissement aux confluences, lignes centrales de rivière monotones Catmull-Rom avec liens réciproques, lacs explicites avec rivage/surface d’eau/volume de lit et détection de fermeture, distance/proximité à l’eau par Dijkstra et champs continus d’influence humidité/zone humide/inondation/drainage/érosion ; bits 17-24 d’EnvironmentalField et HydrologySample/available avec attache/invalidation de cache et zéro requête de hauteur supplémentaire ; poids souples de zone humide/inondation/proximité/chenal pour les itinéraires routiers, diagnostics de franchissement/inondation/zone humide et bonus riparien/atténuation de chenal/eau libre de la végétation ; réutilisation de l’eau existante via PaintSignedDistanceOperation + RiverPaintBrush pour les rivières et SimpleBrush(1) + AddSignedDistanceOperation pour les prismes de lac transparents (aucun nouveau renderer/shader/matériau/ressource GPU) ; ordre de chargement, contrôles, prévisualisation/lecture/trace de débogage CPU à 13 canaux d’Open World désactivé par défaut, 13 cartes de référence hors ligne pour les deux générateurs, vérifications 135+15, régressions au vert, build de débogage sans avertissement et exécutions Maximum Classic/Fibonacci activé/désactivé code de sortie 0 sans erreur de validation avec 99/91 rubans de rivière peints et 2/17 prismes de lac ; correction du filtrage de déplacement du matériau actif (pas la compression SDF) supprimant les trous de ray marching laissant apparaître du terrain manquant dans les captures Maximum. CPU mesuré (Ryzen 9 6900HX, g++ -O2) : balayage de résolution synthétique 16/32/64 m 5,50/1,43/0,37 ms et 1,61/0,42/0,11 MB, bassins-versants 512/256/128, chenaux 100/46/25, segments 8/7/4, lacs 3 chacun ; bol preserve/MFD/fill/raw 1,32/1,49/1,27/1,27 ms ; reconstruction locale 1,45 ms ; échantillon/itinéraire/trace 49/1 010/66 ns ; Open World 8,192 km à 32 m 66 049 cellules 160,8 ms Classic / 100,0 ms Fibonacci (60,0/22,9 ms à 64 m), 6,52/6,53 MB, 1 780/1 495 chenaux, 250/227 segments, 2/17 lacs, 59,6/50,3 km de rivière, déterministe ; hydrologie intégrée à l’exécution 6,44/0,59 s, peinture de rivière 1,71/1,91 s, estampage de lac 0,16/1,83 s ; RSS maximal du benchmark 29 420 KiB, zéro nouvelle ressource GPU. Exclut fluide/Navier-Stokes, eaux souterraines, simulation climatique/saisonnière, érosion hydraulique/transport sédimentaire, inondation dynamique, marées/modèles planétaires, ponts/ponceaux d’ingénierie et renderers de remplacement du terrain/octree/eau/végétation ; pas encore de reconstruction partielle de l’hydrologie.",
+    "tags": [
+      "Hydrologie",
+      "Bassins-versants",
+      "Drainage",
+      "Routage des écoulements",
+      "Rivières",
+      "Lacs",
+      "Zones humides",
+      "Géologie",
+      "Monde ouvert",
+      "Rendu de l’eau",
+      "Végétation",
+      "Routes",
+      "CPU",
+      "Validation",
+      "Vulkan"
+    ],
+    "pages": 12,
+    "bytes": 311271
+  },
+  "2026-12-28-handbook-terrain-aware-hydrology": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Manuel illustré définitif incluant la section sur l’hydrologie adaptée au terrain de phase 5, la figure TikZ et l’ADR-50/ADR-51, les spécifications mises à jour et les graphiques régénérés",
+    "summary": "Manuel LaTeX définitif actuel compilé après l’implémentation de l’hydrologie adaptée au terrain de phase 5 : chapitres architecture, rendu, géométrie, matériaux, monde et qualité/tests ; section Open World étendue couvrant l’hydrologie déterministe priority-flood/D8-MFD, les identifiants de bassin-versant/drainage, le réseau/les largeurs de rivières, les lacs/zones humides/champs d’humidité, l’intégration EnvironmentalField/route/végétation, la réutilisation existante eau PaintSignedDistanceOperation/RiverPaintBrush et prisme transparent, les contrôles/13 modes de débogage et cartes hors ligne d’Open World, la correction du filtrage de déplacement du matériau actif pour les captures Maximum des terres (pas la compression SDF), des lignes de test de validation ajoutées et l’ADR-50/ADR-51, les spécifications terrain/environnement/eau/végétation mises à jour et les graphiques déterministes régénérés (544 pages).",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Hydrologie",
+      "Terrain",
+      "Eau",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 544,
+    "bytes": 5166436
+  },
+  "2026-12-28-climate-weather-seasonal-systems": {
+    "title": "Vulkan Engine — Systèmes climatiques, météorologiques et saisonniers du paysage : rapport d’implémentation de la phase 8",
+    "subtitle": "Climat spatial déterministe, précipitations orographiques/ombres de pluie, état saisonnier, accumulation/fonte de neige, mappage des états météo, intégration hydrologie/végétation/matériaux et contrôles Open World sur Classic fBM et Fibonacci Curves",
+    "summary": "Rapport d’implémentation du paysage climatique/météorologique/saisonnier de phase 8 : audit du dépôt des systèmes terrain/environnemental/géologique/hydrologie/végétation/linéaire/météo/matériaux avec dépendances manquantes Phases 6/7 documentées au moment de l’implémentation ; module CPU un type public par en-tête sous src/world/climate/ avec codec JSON ClimateConfig local à la scène, six préréglages procéduraux, cuisson déterministe de ClimateField dans l’espace-monde (hauteurs/pente/normales du terrain, 5 transects au vent pour le versant au vent/l’ombre de pluie, exposition au vent, proximité de l’eau hauteur/hydrologie) et état de requête O(1) sans recuisson (température/latitude/saison/lapse/solaire, précipitations, ombre de pluie, humidité de l’air/humidité du sol/mouillé, vent/rafale, probabilité de neige/ligne de neige/accumulation/fonte, ruissellement, végétation saisonnière) ; neuf états météo mappés sur les préréglages/surcharges de précipitations/nuages/vent/neige existants de WeatherSystem ; transition continue entre quatre saisons ; bits 25-31 d’EnvironmentalField + invalidation de cache ClimateSample/attachClimateField avec zéro appel de hauteur de terrain supplémentaire ; grille optionnelle HydrologyRunoffInput de pluie/fonte/humidité du sol modulant le ruissellement existant de HydrologyField (pas d’hydrologie en double/rétroaction) ; préférences climatiques, aptitude, suppression de neige et diagnostics de densité saisonnière de VegetationProfile/VegetationDensityField (placement/LOD/imposteur existants inchangés) ; mélangeur de matériaux/LandBrush/SDF procédural/mappage/Surface Effects existants intacts, queue compacte de 4 vec4 climat dans SkyUniform (1168 B, liaison 6 inchangée) pilotant la modulation de neige spatiale bornée de Snow.glsl + bornes de Lipschitz/profondeur conservatives élargies et réponse de matériau mouillé de SolidSurface ; terrainConfiguration.climate/ordre de chargement/journaux/contrôles d’Open World/prévisualisation de débogage CPU à 10 modes mise en cache ; pont climatique MyApp vers WeatherSystem/ciel ; suite CPU à 157 vérifications ; nouveau benchmark synthétique (16/32/64/128 m 2,12/0,63/0,15/0,05 ms, 599 508/152 532/39 636/10 836 B ; requête échantillon/saisonnière ~201/215 ns ; renderSettings 16,55 µs ; grille de ruissellement 0,22 ms ; surcoût hydrologie/végétation mesuré ; Open World 8,192 km à 64 m construction climat 5,31/3,53 ms, 599 508 B, déterministe ; RSS maximal 9 504 KiB) ; journaux climat à l’exécution Maximum Classic/Fibonacci activé 96,8/39,3 ms, 16 641 cellules, entrée de ruissellement climatique pour l’hydrologie 129x129, code de sortie 0 sans erreur de validation ; jeux de 10 cartes de référence pour les deux générateurs ; limites de l’approximation procédurale et recommandation de phase suivante. Exclut la météorologie complète/atmosphère Navier-Stokes, les API météo externes, planétaire/océan/marée, croissance/mortalité, érosion dynamique/eaux souterraines, renderers de remplacement matériaux/hydrologie/terrain et textures météo haute résolution.",
+    "tags": [
+      "Climat",
+      "Météo",
+      "Saisons",
+      "Neige",
+      "Orographie",
+      "Monde ouvert",
+      "Hydrologie",
+      "Végétation",
+      "Matériaux",
+      "Vulkan",
+      "Validation"
+    ],
+    "pages": 11,
+    "bytes": 321187
+  },
+  "2026-12-28-landscape-evolution-erosion": {
+    "title": "Vulkan Engine — Érosion géologique, transport sédimentaire et évolution du paysage : rapport d’implémentation de la phase 6",
+    "subtitle": "Incision hydraulique déterministe dans l’espace-monde, relaxation thermique talus/multi-échelle, altération/résistance géologique, transport/dépôt sédimentaire D8, terrain original préservé et SDF conservatif ErodedTerrainSurface",
+    "summary": "Rapport sur l’évolution du paysage/érosion de phase 6 : audit des prérequis des phases 1 à 5 et des champs actifs ; confirmation de l’absence de solveur d’érosion hydrique CPU préexistant (uniquement des proxys d’érosion statiques/masques de matériaux) et documentation des wrappers terrain/SDF réutilisables ; nouveau module CPU désactivé par défaut à un type public par en-tête sous src/world/erosion/ (ErosionConfig JSON/codec, ErosionSample POD, ErosionField, ErodedTerrainSurface) ; hauteurs originales et évoluées préservées séparément ; échantillonnage déterministe sur grille du terrain/géologie environnementale/sol/roche et du flux/accumulation/chenaux/ruissellement/potentiel d’érosion-sédiment/lacs/zones humides existants d’HydrologyField ; détachement hydraulique avec contrainte de profil en aval du chenal et protection des lacs/océans ; transfert thermique de talus à 8 voisins plus passe multi-échelle optionnelle à pas 2 avec deltas de travail déterministes ; altération et résistance géologiques à partir de la dureté/formation/exposition/sol existants ; routage de l’approvisionnement/la capacité de sédiments dans un ordre stable amont→aval, dépôt dans les zones plates/lacs/zones humides et résidus explicites de bilan exportation/hauteur-sédiment ; cas de test synthétiques de plan incliné/montagne isolée/chaîne de montagnes/vallée en V/chenal de rivière/bassin fermé/cône alluvial/falaise escarpée/résistance ; limites régionales avec préservation exacte à l’extérieur ; coordonnées négatives/grandes ; recalcul évolué de environnement/végétation/éléments linéaires/hydrologie et invalidation de cache ; tests de signe/amplitude/sonde/confinement du SDF conservatif TerrainColumnGrid ErodedTerrainSurface ; ordre de chargement/journaux/contrôles/limites régionales terrainConfiguration.erosion d’Open World/prévisualisation de débogage CPU à 14 modes mise en cache et politique explicite de préservation recalculateHydrology/routes ; synchronisation MyApp/widget ; suite CPU à 84 vérifications ; nouveau benchmark (érosion synthétique 16/32/64/128 m 14,73/3,61/0,94/0,25 ms, mémoire 1,81/0,46/0,12/0,03 MB ; balayage d’itérations 0,660/0,734/0,889/1,232 ms ; requête d’échantillon 50 ns ; wrapper 0,235 ms/34 144 B ; Open World 8,192 km à 64 m érosion Classic 61,0 ms + enveloppe 19,9 ms, 12 357 modifiés, 3,27M/2,39M m³, comptabilité 0 ; Fibonacci 25,2 ms + 16,8 ms, 13 858 modifiés, 6,22M/5,65M m³, erreur 0 ; RSS maximal 18 388 KiB ; CPU uniquement, aucune ressource GPU) ; jeux de 14 cartes de référence pour les deux générateurs ; journaux d’exécution Maximum Classic/Fibonacci activé code de sortie 0 sans erreur de validation (Classic 12 356 modifiés / 4,06M/3,03M m³ / comptabilité 2,7e-9 / 1030 ms simulation + reconstruction hydrologie ; Fibonacci 13 859 modifiés / 7,73M/7,08M m³ / 4,7e-10 / 196 ms) et parité Classic désactivé. Distingue clairement les approximations heuristiques de la simulation physique ; documente les limites de grille unique/strates statiques/absence de fluide/particules/EDP implicite/rétroaction/incrémental.",
+    "tags": [
+      "Érosion",
+      "Évolution du paysage",
+      "Transport sédimentaire",
+      "Hydrologie",
+      "Géologie",
+      "Terrain",
+      "Monde ouvert",
+      "SDF",
+      "Vulkan",
+      "Validation"
+    ],
+    "pages": 7,
+    "bytes": 255791
+  },
+  "2026-12-28-handbook-climate-and-erosion": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Manuel illustré définitif mis à jour avec les sections évolution du paysage/érosion de phase 6 et climat/météo/saisons de phase 8, les figures TikZ, l’ADR-52/53, les spécifications et les graphiques régénérés",
+    "summary": "Manuel LaTeX définitif actuel compilé après les implémentations de phase 6 et de phase 8 : couvre l’architecture, l’exécution, la géométrie, les matériaux, le monde et les chapitres qualité ; le chapitre 18 inclut désormais l’évolution du paysage hydraulique/thermique/altération/sédimentaire déterministe de phase 6 avec hauteurs originales préservées et SDF conservatif ErodedTerrainSurface, ainsi que les champs spatiaux climat/météo/saisons de phase 8 avec ombres de pluie orographiques, mappage neige/états météo, entrée de ruissellement hydrologique, couplage de la végétation et réutilisation matériau neige/mouillé de SkyUniform ; les chapitres Météo/Eau/Végétation font référence aux deux ; le chapitre 24 ajoute les lignes de validation érosion à 84 vérifications et climat à 157 vérifications ; le chapitre 25 ajoute de nouvelles sections benchmark/mémoire ; le registre des décisions ajoute l’ADR-52/53 ; la carte des modules/la provenance des figures sont mises à jour ; graphiques déterministes régénérés (554 pages).",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Érosion",
+      "Climat",
+      "Météo",
+      "Terrain",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 554,
+    "bytes": 5211122
+  },
+  "2026-12-28-physical-atmosphere-sky-volumetrics": {
+    "title": "Vulkan Engine — Atmosphère physiquement réaliste, ciel et météo volumétrique : rapport d’implémentation de la phase 9",
+    "subtitle": "LUT de diffusion Rayleigh/Mie/ozone précalculées, ciel physique et disque solaire, carte de brouillard du terrain dérivée du climat, qualité à quatre niveaux, ombres unifiées nuages/éclairage/eau/végétation/SDF et pluie/neige en couches de profondeur avec correction de perspective",
+    "summary": "Rapport d’implémentation de l’atmosphère physiquement réaliste, du ciel et de la météo volumétrique de la phase 9 : audit du dépôt des systèmes existants ciel/nuages/brouillard/post-effets/solide/octree/eau/végétation/SDF dynamique/herbe/SDF/météo et des systèmes climatiques de la phase 8 ; formulation de diffusion simple sphérique Rayleigh/Mie/ozone avec fonctions de phase normalisées et approximation bornée de diffusion multiple isotrope ; LUT CPU précalculées à capacité fixe 64x32 de transmittance et 32x24x24 de ciel en RGBA32F (liaisons de scène 49/50, 320 KiB) et carte 64x64 d’élévation du terrain/potentiel de brouillard/humidité/humidité du sol dérivée du climat (liaison post 44, 64 KiB) ; queue SkyUniform de 1280 B aux offsets 1168-1279 ; profil de qualité à quatre niveaux Low/Medium/High/Ultra contrôlant les LUT effectives, les pas d’intégration, les prélèvements d’ombres de nuages/brouillard, les pas de ray marching/éclairage des nuages et la densité/couches de précipitations avec accumulation temporelle désactivée ; radiance physique du ciel et disque solaire éteint par LUT dans les passes écran/équirectangulaire tout en préservant la nuit/les étoiles/la Lune/les aurores/les nuages ; unification ombres de nuages/éclairage et atténuation solaire par LUT/analytique, teinte ambiante du ciel et transmittance lunaire des nuages sur solide, octree, eau, feuillage, imposteurs d’arbres, SDF dynamique, SDF générique, SDF atmosphérique et herbe, avec ajout de l’ombre primaire de l’eau liée aux nuages/à la Lune et suppression de l’ancienne multiplication d’ombre sur toute la couleur ; brouillard local/de vallée limité et conscient du terrain à partir de la carte climatique ; pluie/neige en couches de profondeur avec correction de perspective et occlusion par profondeur, inclinaison par le vent, taille des gouttes/flocons et fondu de visibilité/brouillard ; contrôles en direct de la phase 9 dans Open World, couplage météo/visibilité, surcharges d’environnement headless et modes de débogage 168-171 ; jumeau atmosphérique analytique aux coefficients identiques compatible RADV pour le shader séparé réservé à l’eau ; suite CPU de 92 vérifications ; nouveau benchmark CPU LUT/brouillard (précalcul Low/Medium/High/Ultra 0,949/2,280/7,016/21,956 ms, requête ciel 127,2 ns, requête transmittance 21,7 ns, carte de brouillard 0,905 ms, stockage fixe 327 680+65 536 B) ; matrice GPU 1280x720 en qualité maximale sur Radeon 680M (moyennes GPU Clear Low/Medium/High/Ultra 928,425/970,876/1041,541/1014,859 ms et post 1,966/3,213/4,665/6,147 ms ; Open World clear/brouillard 1909,296/1931,044 ms ; dépendant de l’hôte ; valeurs de frame complète dominées par le travail existant terrain/solide) ; validation visuelle/débogage sur 15 cas sans erreur avec 13/13 assertions A/B par pixel ; régressions CPU Lune 419 vérifications, mathématique atmosphérique 297 vérifications, météo/eau 260 vérifications, documents de scène 426, documents météo 895, champ climatique 157 et érosion 84 ; les documents précisent la frontière d’approximation, la mémoire GPU fixe de 384 KiB, le jumeau analytique RADV pour l’eau et les limites, dont les matériaux géologiques de la phase 7 manquants. Exclut le transfert radiatif complet/la météorologie fluide/la simulation planétaire, le remplacement des moteurs d’éclairage/ombres/eau, le ray tracing obligatoire, les API météo externes, l’historique temporel des nuages et le brouillard froxel 3D.",
+    "tags": [
+      "Atmosphère",
+      "Ciel",
+      "Nuages volumétriques",
+      "Brouillard",
+      "Précipitations",
+      "Éclairage",
+      "Eau",
+      "Open World",
+      "Vulkan",
+      "Validation"
+    ],
+    "pages": 11,
+    "bytes": 385238
+  },
+  "2026-12-28-handbook-physical-atmosphere": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Manuel illustré de référence mis à jour avec la section atmosphère physiquement réaliste, ciel et météo volumétrique de la phase 9, figure TikZ, ADR-54, spécifications et graphiques régénérés",
+    "summary": "Manuel LaTeX définitif actuel compilé après l’implémentation de la phase 9 : couvre les chapitres architecture, runtime, géométrie, matériaux, monde et qualité ; le chapitre 19 ajoute la sous-section atmosphère physiquement réaliste/ciel/météo volumétrique de la phase 9 et une figure TikZ de flux de données couvrant les LUT Rayleigh/Mie/ozone précalculées sur CPU (liaisons de scène 49/50), la carte 64x64 de brouillard du terrain climatique (liaison post 44), la queue SkyUniform de 1280 B, le profil de qualité Low/Medium/High/Ultra, le ciel physique/disque solaire, l’unification ombres de nuages/éclairage/eau/végétation/SDF, le brouillard local/de vallée borné et la pluie/neige en couches de profondeur ; les chapitres 18/20/21 renvoient à l’intégration scène/eau/végétation de la phase 9 ; le chapitre 24 ajoute la ligne de la suite atmosphérique de 92 vérifications ; le chapitre 25 ajoute le nouveau tableau de mesures CPU/GPU et les preuves de la campagne visuelle ; le registre des décisions ajoute l’ADR-54 ; la carte des modules, la provenance des figures, les spécifications et les graphiques déterministes sont mis à jour (558 pages).",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Atmosphère",
+      "Ciel",
+      "Météo",
+      "Brouillard",
+      "Nuages",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 558,
+    "bytes": 5226962
+  },
+  "2026-12-29-advanced-ecosystems-emergent-biomes": {
+    "title": "Vulkan Engine — Écosystèmes avancés, niches écologiques et biomes émergents : rapport d’implémentation de la phase 10",
+    "subtitle": "Niches d’espèces déterministes sur CPU, compétition, succession, perturbation/récupération, structure/litière forestière, rétroaction racines/sol bornée à sens unique, biomes continus, requêtes saisonnières sans recalcul et intégration au placement existant arbres/herbe/SDF sur Open World",
+    "summary": "Rapport d’implémentation des écosystèmes avancés, des niches écologiques et des biomes émergents de la phase 10 : audit du dépôt des systèmes existants environnement/terrain/végétation/linéaire/hydrologie/climat/érosion/atmosphère des phases 1-6/8-9 et du placement existant arbres/herbe/SDF, avec la formation des matériaux géologiques de la phase 7 confirmée absente et non fabriquée ; les 32 bits EnvironmentProperty sont tous occupés, donc aucun nouveau masque ni champ de remplacement. Nouveau module CPU sans Vulkan désactivé par défaut sous src/world/ecosystem/ avec un type public par en-tête : neuf préréglages écologiques, catalogue immuable de 12 profils d’espèces (traits écologiques/structurels/visuels/reproduction/racines-sol et affinités géologiques/sol/formation/biome), EcosystemConfig JSON/codec, POD d’échantillonnage et EcosystemField déterministe. Niches continues par moyenne géométrique sur les facteurs température/précipitations/humidité/altitude/pente/lumière solaire/lumière de sous-bois/vent/eau/fertilité/roche/classe/inondation/neige ; 1 à 64 pas de simulation amortie déterministes avec compétition locale portant sur au plus 3 cellules, progression/stades de succession, mortalité légère spatialement cohérente/chablis/sécheresse/perturbation optionnelle par mortalité due au feu et récupération ; strates canopée/sous-bois/structurelles/litière forestière/bois mort/mousse/fougères/sol/roche/clairières ; sorties bornées étagées à sens unique d’humidité du sol/fertilité/rétention/matière organique/ruissellement/résistance à l’érosion des racines sans modifier les champs source ; poids continus normalisés de neuf biomes ; requête saisonnière analytique sans recalcul ni régénération de structure ; cohérence de rebuildRegion incrémental ; requêtes O(1) bilinéaires d’échantillon/espèce/famille d’arbres/couverture du sol. L’intégration au placement existant multiplie la densité d’arbres des phases 3/8 par les indications de placement/espacement/génération/échelle des familles de l’écosystème et associe les préréglages à TreeSpeciesId existant via useSpeciesProfiles/familySpecies en préservant les assets/imposteurs/LOD à neuf couches ; l’échantillonnage herbe/SDF multiplie la densité/les portes de couverture du sol avec un semis en espace monde ; aucun moteur de rendu ni ressource/passe/liaison/texture GPU de remplacement. Codec terrainConfiguration.ecosystem d’Open World, ordre de chargement/journalisation, transfert SceneContentBuilder/SceneDocumentScene, contrôles de widget/préréglages/bascules d’espèces et prévisualisation/lecture CPU de débogage en 12 canaux mis en cache, synchronisation MyApp. Suite CPU dédiée de 312 vérifications plus régressions environnement/végétation/scène/climat/érosion/hydrologie/arbre-botanique/atmosphère de la phase 9 ; nouveau benchmark CPU par balayage 16/32/64/128 m (270,034/67,300/15,889/3,999 ms ; 6 258 640/1 590 224/411 088/110 288 B), coûts de requête/saisonnier/incrémental/désactivé, balayage des neuf préréglages, les deux générateurs Open World Classic/Fibonacci (4 225 cellules, 1 590 224 B, 80,2/61,1 ms écosystème, déterministe), cartes 384x384 en 12 canaux pour les deux générateurs, runtime 1280x720 en qualité maximale validé sans erreur pour les scènes désactivée/Temperate/Grassland/Alpine/Fibonacci ; documente les limites (écologie heuristique agrégée par grille, 12 profils représentatifs, pas de croissance/mortalité individuelle, pas de propagation du feu/combustible, réponse saisonnière analytique, cartes CPU uniquement, phase 7 manquante).",
+    "tags": [
+      "Écosystèmes",
+      "Écologie",
+      "Biomes",
+      "Végétation",
+      "Forêts",
+      "Herbe",
+      "Open World",
+      "Procédural",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 12,
+    "bytes": 380534
+  },
+  "2026-12-29-handbook-advanced-ecosystems": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Manuel illustré de référence mis à jour avec la section écosystèmes avancés, niches écologiques et biomes émergents de la phase 10, figure TikZ, ADR-55, spécification, preuves de tests/benchmark et graphiques régénérés",
+    "summary": "Manuel LaTeX définitif actuel compilé après l’implémentation des écosystèmes de la phase 10 : couvre les chapitres architecture, runtime, géométrie, matériaux, monde et qualité ; le chapitre 18 ajoute la sous-section écosystèmes avancés/niches écologiques/biomes émergents de la phase 10 et une figure TikZ de flux de données couvrant l’EcosystemConfig optionnel désactivé par défaut, le catalogue de 12 profils d’espèces, l’EcosystemField déterministe avec niches continues/compétition amortie/succession/perturbation-récupération cohérente/structure-litière forestière/rétroaction bornée à sens unique racines-sol/poids continus de neuf biomes, les requêtes saisonnières analytiques sans recalcul, rebuildRegion incrémental et les requêtes O(1) de placement/débogage ; intégration au placement existant densité/espacement/génération/profil d’espèce des arbres et herbe/SDF ; le chapitre 21 ajoute le couplage écosystème ; le chapitre 24 ajoute la ligne de la suite CPU de 312 vérifications et les preuves de validation en qualité maximale ; le chapitre 25 ajoute les nouveaux tableaux de benchmark résolution/préréglage/requête/incrémental/désactivé/Open World (Classic/Fibonacci) ; le registre des décisions ajoute l’ADR-55 ; la carte des modules, la provenance des figures et les graphiques déterministes sont mis à jour (564 pages).",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Écosystèmes",
+      "Écologie",
+      "Biomes",
+      "Végétation",
+      "Open World",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 564,
+    "bytes": 5255025
+  },
+  "2026-12-29-integrated-world-generation": {
+    "title": "Vulkan Engine — Formation procédurale intégrée du monde : rapport d’implémentation de la phase 11",
+    "subtitle": "Architecture unifiée déterministe de génération de monde avec DAG de dépendances, identité de monde/manifeste compact, flux d’étapes indépendants, formation de surface Stage F, intégration existante terrain/géologie/climat/hydrologie/érosion/écosystème/linéaire, régénération sélective/régionale, échantillonnage par chunk et contrôles/débogage Open World",
+    "summary": "Rapport sur la formation procédurale intégrée du monde de la phase 11 : audit du dépôt des réglages/chargeur/widget Open World, des encapsulations SDF de terrain/ray marching octree, des systèmes des phases 1--6/8--10 et des coutures existantes cache/annulation/document, documentant l’absence de la formation des matériaux géologiques de la phase 7 sans la fabriquer ; nouveau module src/world/worldgen/ sans Vulkan avec snapshot WorldGenesisConfig/WorldGenerationConfig et codec terrainConfiguration.worldGenesis/surfaceFormation, graphe de dépendances WorldGenerationDependencyGraph en chaîne canonique A--I avec clôture des prérequis/éléments manquants/validation des cycles/invalidation transitive, WorldIdentity déterministe/hash de configuration/graines d’étapes (flux indépendants SplitMix64), manifeste compact reproductible (format v1, sans octree/timings), bundle WorldGenerationData, WorldGenerationCache thread-safe/progression/annulation coopérative, WorldGenerationChunkGrid/WorldChunkSampler, WorldGenerationDebugChannel et WorldGenerationCoordinator pour la génération/réutilisation complète/sélective/forcée/régionale ; nouveau Stage F SurfaceFormationField sous src/world/environment/ consommant environnement/hydrologie/érosion/climat pour produire des champs bornés de roche exposée/profondeur du sol/fertilité/humidité/mouillure/matière organique/alluvions/sable/gravier/argile/limon/potentiel de sol forestier et des poids normalisés de substrat/matériau avec reconstruction régionale ; entrée optionnelle bornée de sol/humidité de l’écosystème Stage F->G ; l’intégration Open World construit les sorties du coordinateur avant la mutation des couches, affecte les champs/surfaces existants de stamping/eau/forêt, expose surfaceFormationField/manifeste/progression via SceneContentBuilder/SceneDocumentScene, cache partagé/annulation/écriture de persistance MyApp et contrôles de widget (activation/graine/qualité/résolution/chunk/bascules d’étapes, Generate World, Regenerate Selected Stages, Rebuild Invalidated Stages, Reset to Original Generated Terrain, Restore Saved Configuration, Cancel Generation, progression/manifeste, prévisualisation CPU en 13 canaux) ; les moteurs de rendu existants terrain/SDF/hydrologie/érosion/écosystème/linéaire/matériau/météo/atmosphère sont réutilisés avec parité héritée désactivée par défaut ; suite CPU de 229 vérifications plus nouvelles régressions (écosystème 312, environnement 121, végétation 76, documents de scène 426, climat 157, érosion 84, hydrologie 135+15, botanique des arbres 895, atmosphère 92, Fibonacci 322, documents de modèle 142, linéaire 136) ; nouveau JSON de benchmark qualité/sélectif/régional/pour les deux générateurs (qualité Draft/Standard/High 7,081/8,057/12,865 ms ; réutilisation inchangée 0,251 ms ; graine climatique 3,851 ms C--I ; végétation 1,102 ms I ; apparence des matériaux 0,232 ms/aucune étape ; Open World Classic/Fibonacci 813,294/321,458 ms, 11,2 Mo, déterministe true) et cartes/manifestes 384x384 en 13 canaux pour les deux générateurs ; scènes d’exécution Classic/Fibonacci 1280x720 en qualité maximale validées sans erreur avec toutes les étapes activées ; limites (phase 7 manquante, substrat/sol heuristiques du Stage F et non moteur de rendu de matériaux/géochimie, reconstruction régionale limitée aux champs dérivés F/G, le Stage I prépare les consommateurs d’exécution existants, timings CPU dépendants de l’hôte).",
+    "tags": [
+      "Génération de monde",
+      "Procédural",
+      "Graphe de dépendances",
+      "Terrain",
+      "Géologie",
+      "Hydrologie",
+      "Érosion",
+      "Écosystèmes",
+      "Open World",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 11,
+    "bytes": 416689
+  },
+  "2026-12-29-handbook-integrated-world-generation": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Manuel illustré de référence mis à jour avec la section génération intégrée du monde de la phase 11, figure d’architecture TikZ, ADR-56, spécification, preuves de tests/benchmark et graphiques régénérés",
+    "summary": "Manuel LaTeX définitif actuel compilé après l’implémentation de la génération intégrée du monde de la phase 11 : couvre les chapitres architecture, runtime, géométrie, matériaux, monde et qualité ; le chapitre 18 ajoute la sous-section formation procédurale intégrée du monde de la phase 11 et une figure TikZ d’architecture/flux de données couvrant le snapshot WorldGenesisConfig/WorldGenerationConfig, le DAG de dépendances A--I, WorldIdentity déterministe/flux d’étapes indépendants, le manifeste compact, WorldGenerationData/cache/annulation/progression, Stage F SurfaceFormationField et l’entrée optionnelle de sol de l’écosystème, l’intégration existante terrain/environnement/climat/hydrologie/érosion/écosystème/linéaire/végétation, l’échantillonnage par chunk/régional, la réutilisation sélective, les contrôles du widget Open World et la prévisualisation CPU de débogage en 13 canaux, les timings benchmark/qualité/sélectif/Open World et les preuves d’exécution en qualité maximale ; les chapitres 19--21 renvoient à l’intégration environnement/météo/eau/végétation ; le chapitre 24 ajoute la ligne de la suite de génération de monde de 229 vérifications et le paragraphe de validation ; le chapitre 25 ajoute les mesures de la phase 11 ; le registre des décisions ajoute l’ADR-56 ; la carte des modules, la provenance des figures et les graphiques déterministes sont mis à jour (569 pages).",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Génération de monde",
+      "Procédural",
+      "Terrain",
+      "Écosystèmes",
+      "Open World",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 569,
+    "bytes": 5281407
+  },
+  "2026-12-29-geological-time-machine": {
+    "title": "Vulkan Engine — Machine à remonter le temps géologique : rapport d’implémentation de la phase 12",
+    "subtitle": "Évolution du paysage en temps profond avec chronologie/événements géologiques explicites, ordonnancement déterministe, tectonique/plissement/failles/strates/sédimentation/compaction, résistance et intégration existantes d’ErosionField et de l’érosion, approximations glaciaires/niveau marin/côtières/volcaniques, encapsulateur SDF évolué conservatif, coupes transversales/cartes de débogage et contrôles Open World/World Genesis",
+    "summary": "Rapport sur la machine à remonter le temps géologique de la phase 12 : audit du dépôt confirmant World Genesis, les systèmes terrain/environnement/géologie/climat/hydrologie/érosion/écosystème et documentant l’absence de la formation des matériaux géologiques de la phase 7 sans la fabriquer ; nouveau module src/world/geotime/ sans Vulkan avec GeologicalTime/Unit, GeologicalTimelineConfig, GeologicalEvent/Type, formes d’influence spatiales, GeologicalDepositType/GeologicalFold/Fault, huit préréglages de séquences d’événements réels, enregistrements GeologicalLayer/colonne/échantillon, GeologicalState (relevés/champs de processus/strates/plis/failles/historique des événements et du niveau marin, échantillonnage O(1) de surface/colonne/altitude), GeologicalStateComparison, GeologicalTimeMachine (ordonnancement topologique Kahn déterministe/planning, avant/âge sélectionné/pause/reprise/pas/réinitialisation/relecture, points de contrôle bornés, restauration, annulation coopérative/progression, édition d’événements), encapsulateur SDF TerrainColumnGrid conservateur GeologicalEvolvedTerrainSurface avec reconstruction régionale, GeologicalCrossSection et GeologicalDebugMap à 18 canaux ; intégration étroite avec les systèmes existants via des fournisseurs optionnels ErosionResistanceProvider/ErosionSampleProvider sur ErosionField, GeologicalExposureProvider sur EnvironmentalField, fournisseur d’érosion optionnel sur SurfaceFormationField ; codec terrainConfiguration.geologicalTime ; le Stage E de World Genesis exécute la chronologie lorsqu’il est activé en remplaçant l’érosion directe de la phase 6, fait évoluer la surface/le niveau marin effectif/les fournisseurs d’exposition/d’érosion vers F-I, enregistre la géologie dans WorldGenerationData ; le chargeur Open World hérité exécute la chronologie avant l’environnement final/hydrologie/eau/forêt ; le widget ajoute l’éditeur de préréglages/événements, la navigation chronologie/points de contrôle, l’historique de localisation, la coupe transversale et la prévisualisation CPU de débogage en 18 canaux ; suite CPU de 227 vérifications et nouvelles régressions (génération de monde 229, documents de scène 426, écosystème 312, environnement 121, climat 157, érosion 84, hydrologie 135+15, végétation 76, botanique des arbres 895, atmosphère 92, Fibonacci 322, documents de modèle 142, linéaire 136) ; JSON de benchmark tous préréglages/balayage de résolution/reprise de point de contrôle/RSS (pic 36 948 KiB) et intégration World Genesis ; 18 canaux × 4 préréglages à 384x384 (les 147 456 pixels tous non nuls) plus coupe transversale avec données réelles de colonne/figure TikZ ; preuves d’exécution 1280x720 en qualité maximale validées sans erreur Classic/Fibonacci Glacial Alpine, Classic Coastal et Open World Coastal hérité ; limites (approximations motivées physiquement, phase 7 manquante, grilles sémantiques d’épaisseur de strates et non minéralogie voxel 3D, érosion liée à la grille temporelle, points de contrôle aux frontières d’événements, timings CPU/débogage dépendants de l’hôte).",
+    "tags": [
+      "Temps géologique",
+      "Génération de monde",
+      "Terrain",
+      "Géologie",
+      "Hydrologie",
+      "Érosion",
+      "Glaciation",
+      "Volcanisme",
+      "Open World",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 15,
+    "bytes": 463638
+  },
+  "2026-12-29-handbook-geological-time-machine": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Manuel illustré de référence mis à jour avec la section machine à remonter le temps géologique de la phase 12, figure d’architecture TikZ, ADR-57, spécification, preuves tests/benchmark/cartes/exécution et graphiques régénérés",
+    "summary": "Manuel LaTeX définitif actuel compilé après l’implémentation de la machine à remonter le temps géologique de la phase 12 : couvre les chapitres architecture, runtime, géométrie, matériaux, monde et qualité ; le chapitre 18 ajoute la sous-section machine à remonter le temps géologique de la phase 12 et une figure TikZ d’architecture/flux de données couvrant chronologie/événements/préréglages, ordonnancement déterministe, GeologicalState strates/plis/failles/champs de processus, délégation existante d’ErosionField et coutures de fournisseurs, GeologicalEvolvedTerrainSurface conservateur, intégration Stage E de World Genesis/Open World hérité, contrôles widget chronologie/événements/coupe transversale/localisation/débogage et diagnostics en 18 canaux ; les chapitres 19-21 renvoient à l’intégration climat/eau/végétation/exposition géologique ; le chapitre 24 ajoute la ligne de la suite de 227 vérifications et le paragraphe validation/exécution ; le chapitre 25 ajoute les mesures de la phase 12 préréglage/résolution/coupe transversale/World Genesis ; le registre des décisions ajoute l’ADR-57 ; la carte des modules, la provenance des figures et les graphiques déterministes sont mis à jour (574 pages).",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Temps géologique",
+      "Génération de monde",
+      "Terrain",
+      "Érosion",
+      "Glaciation",
+      "Open World",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 574,
+    "bytes": 5306098
+  },
+  "2026-12-29-dynamic-hydrological-landscapes": {
+    "title": "Vulkan Engine — Paysages hydrologiques dynamiques et évolution des rivières : rapport d’implémentation de la phase 13",
+    "subtitle": "Réseaux fluviaux dynamiques déterministes, migration des méandres/recoupements/bras morts, plaines d’inondation/levées/sol, transport sédimentaire conservé trié par granulométrie et provenance, incision fluviale/retrait des chutes d’eau, évolution lacs/eaux souterraines/zones humides, croissance deltaïque/côtière et intégration conservative SDF/World Genesis/Open World",
+    "summary": "Rapport sur les paysages hydrologiques dynamiques de la phase 13 : audit du dépôt des systèmes existants moteur de rendu de l’eau/hydrologie/érosion/géologie/worldgen/SDF et documentation de l’absence de la formation des matériaux géologiques de la phase 7 ; nouveau module src/world/hydrology/ sans Vulkan avec HydrologyEvolutionConfig/préréglages (6), enregistrements sédiment/lac/chute d’eau/delta/historique/échantillon/budget, HydrologyEvolutionSimulator (pas de temps effectifs bornés, step/simulate/simulateToStep/pause/resume/reset/replay/points de contrôle/annulation/progression, chenaux persistants avec migration des méandres guidée par courbure/résistance et graines, lacs de recoupement/bras morts, barres de méandre/érosion des berges, BFS d’inondation/levées naturelles/sol, sédiments triés par granulométrie conservés avec provenance et comptabilité séparée déléguée à ErosionField, incision plafonnée par le niveau de base et retrait amont des chutes d’eau, lacs avec bilan hydrique/remplissage/trait de côte/statut, eaux souterraines par chanfrein/zones humides et lobes de delta/distributaires/redistribution côtière), HydrologyEvolutionField implémentant HydrologicalLandscapeProvider et ErosionSampleProvider, encapsulateur SDF TerrainColumnGrid conservateur HydrologyEvolvedTerrainSurface avec reconstruction régionale, cartes CPU de débogage en 12 canaux/prévisualisation widget/lecture/historique ; intégration via HydrologyChannelClass::Distributary/champs de rivières dynamiques, fournisseur optionnel sur EnvironmentalField/SurfaceFormationField, GeologicalState::applySurfaceDeltaField, codec terrainConfiguration.hydrologicalEvolution, Stage E de World Genesis (après geotime optionnel ou propriétaire hydro uniquement, flux de graine d’étape 3, 8-128 m mis à l’échelle par la qualité, cache/invalidation/annulation), chargeur Open World hérité, transfert scene-document/MyApp/widget ; suite CPU de 178 vérifications et nouvelles régressions (environnement 121, climat 157, hydrologie 135+15, érosion 84, temps géologique 227, génération de monde 229, écosystème 312, linéaire 136, végétation 76, documents de scène 426, documents de modèle 142, Fibonacci 322, formation géologique 66, atmosphère 92) ; benchmark six préréglages/balayage 128-64-32 m/RSS 13 288 KiB/intégration World Genesis Classic-Fibonacci ; cartes/manifestes/historique 12 canaux × 4 préréglages à 384x384 (les 147 456 pixels tous non nuls) ; preuves d’exécution 1280x720 en qualité maximale validées sans erreur Classic+geotime, Fibonacci hydro uniquement, Classic Coastal+geotime et geotime+hydro hérité séparant le CPU Stage E/la simulation des moyennes GPU ; limites (approximations procédurales, phase 7 manquante, topologie persistante du réseau initial, pas de fluide 3D complet/circulation océanique/marées/EDP des eaux souterraines, niveau de base final du geotime comme niveau de base sans courbe de niveau marin intra-pas, proxys de sédiments en volume global, points de contrôle de session bornés, timings CPU/débogage dépendants de l’hôte).",
+    "tags": [
+      "Hydrologie",
+      "Paysages hydrologiques",
+      "Génération de monde",
+      "Terrain",
+      "Érosion",
+      "Transport sédimentaire",
+      "Rivières",
+      "Plaines d’inondation",
+      "Lacs",
+      "Zones humides",
+      "Deltas",
+      "Open World",
+      "SDF",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 12,
+    "bytes": 400021
+  },
+  "2026-12-29-handbook-dynamic-hydrological-landscapes": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Manuel illustré de référence mis à jour avec la section paysages hydrologiques dynamiques de la phase 13, figure d’architecture TikZ, ADR-58, spécification, preuves tests/benchmark/cartes/exécution et graphiques régénérés",
+    "summary": "Manuel LaTeX définitif actuel compilé après l’implémentation des paysages hydrologiques dynamiques de la phase 13 : couvre les chapitres architecture, runtime, géométrie, matériaux, monde et qualité ; le chapitre 18 ajoute la sous-section paysages hydrologiques dynamiques de la phase 13 et une figure TikZ d’architecture/flux de données couvrant configuration/préréglages/entrées existantes hydrologie-érosion-géologie, migration persistante des rivières/recoupements/bras morts, inondation/levée/sol, sédiments conservés triés par granulométrie/provenance, incision/chutes d’eau, lacs/eaux souterraines/zones humides, deltas/redistribution côtière, HydrologyEvolvedTerrainSurface conservateur, intégration de fournisseurs, Stage E de World Genesis/Open World hérité/contrôles du widget et cartes CPU de débogage en 12 canaux ; le chapitre 20 renvoie à la réutilisation du moteur de rendu de l’eau existant ; le chapitre 24 ajoute la ligne de la suite de 178 vérifications et le paragraphe validation/exécution/régression ; le chapitre 25 ajoute les tableaux de benchmark de la phase 13 et le graphique d’évolution hydrologique ; le registre des décisions ajoute l’ADR-58 ; la carte des modules, la provenance des figures et les graphiques déterministes sont mis à jour (580 pages).",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Hydrologie",
+      "Paysages hydrologiques",
+      "Génération de monde",
+      "Terrain",
+      "Érosion",
+      "Transport sédimentaire",
+      "Open World",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 580,
+    "bytes": 5411388
+  },
+  "2026-12-29-persistent-living-worlds": {
+    "title": "Vulkan Engine — Mondes vivants persistants et évolution écologique à long terme : rapport d’implémentation de la phase 14",
+    "subtitle": "État écologique individuel/par cohorte persistant déterministe, croissance/compétition/stress, dispersion et régénération des graines selon le mode, mortalité/bois mort/litière/décomposition/recyclage des nutriments, succession émergente, réponse climat/perturbation, transitions de représentation hiérarchique et instantané de moteur de rendu immuable sur les systèmes existants Open World/World Genesis/arbres/herbe/SDF",
+    "summary": "Rapport sur les mondes vivants persistants et l’évolution écologique à long terme de la phase 14 : audit du dépôt des systèmes existants environnement/climat/hydrologie/surface/écosystème/catalogue d’espèces, placement arbres/herbe/SDF et World Genesis/Open World, documentant l’absence de la formation des matériaux géologiques de la phase 7 sans la fabriquer ; nouveau module src/world/ecology/ sans Vulkan désactivé par défaut avec EcologicalEvolutionConfig/codec (préréglages, six conditions initiales, pas effectifs bornés/échelles jours-saisons-années-longues durées, budgets croissance/régénération/stress/population/perturbation/décomposition/climat/hiérarchie/masque d’espèces), EcologicalWorld persistant possédant des arbres/arbustes individuels plus des cohortes agrégées au sol/à distance, banque de graines, litière/bois mort, nutriments du sol, historique de perturbation/représentation/points de contrôle et identifiants stables de monde/région ; croissance non linéaire à rendements décroissants, stress borné eau/nutriments/température/compétition 3x3/inondation/vent/neige, dispersion/germination/recrutement déterministes des graines par vent/animaux/gravité/eau, mortalité par âge/stress avec végétation morte persistante/décomposition du bois mort/de la litière et recyclage borné des nutriments, succession structurelle émergente (sans basculement de biome), forçage/dérive climatiques et interface/historique communs d’événements de perturbation, métriques mises en cache à l’échelle spatiale et échantillons O(1), transitions de représentation détaillée/cohorte/statistique avec cadence macro statistique déterministe en deux étapes et préservation des propriétés, rafraîchissement régional incrémental correspondant à la reconstruction complète, sérialisation versionnée avec validation d’identité/catalogue, points de contrôle/réinitialisation/relecture/pause/annulation/progression, EcologicalRenderSnapshot immuable et cartes CPU de débogage en 12 canaux ; traits d’histoire de vie existants EcosystemSpeciesProfile avec valeurs par défaut de la phase 10 ; placement d’instantané TreeImpostor/BiomeForestBuilder et échantillonnage herbe/SDF d’instantané VegetationSampler/PendingRaymarchSamples/MyApp sans nouvelle ressource moteur de rendu/GPU ; codec terrainConfiguration.ecologicalEvolution d’Open World, intégration Stage G de World Genesis et Open World hérité (flux de graine 1, hash/cache/réutilisation/invalidation/annulation/mémoire), transfert SceneContentBuilder/SceneDocumentScene/MyApp/widget et contrôles/inspection/cartes de débogage ; suite CPU dédiée de 149 vérifications et nouvelles régressions (écosystème 312, paysages hydrologiques 178, World Genesis 229) ; benchmark CPU (mise à l’échelle 512/1024/2048 m, balayages résolution/densité/hiérarchie/condition initiale, latence requête/instantané/région/point de contrôle, World Genesis Classic/Fibonacci, pic RSS 78 308 KiB, répétitions déterministes), cartes de débogage 384x384 en 12 canaux et preuves d’exécution 1280x720 en qualité maximale validées sans erreur Classic/Fibonacci/hérité avec parité désactivée pour le placement Classic ; limites (approximations écologiques bornées et non écophysiologie calibrée, 12 profils, compétition locale 3x3, proxys de dispersion avec graines, perturbations instantanées bornées, cadence macro statistique, représentants de cohortes de rendu plafonnés, pool unique de nutriments, phase 7 manquante).",
+    "tags": [
+      "Écologie",
+      "Mondes persistants",
+      "Végétation",
+      "Arbres",
+      "Herbe",
+      "Succession",
+      "Dispersion des graines",
+      "Décomposition",
+      "Open World",
+      "Génération de monde",
+      "SDF",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 10,
+    "bytes": 359885
+  },
+  "2026-12-29-handbook-persistent-living-worlds": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Manuel illustré de référence mis à jour avec la section mondes vivants persistants de la phase 14, figure d’architecture TikZ, ADR-59, spécification, preuves tests/benchmark/cartes/exécution et graphiques régénérés",
+    "summary": "Manuel LaTeX définitif actuel compilé après l’implémentation des mondes vivants persistants de la phase 14 : couvre les chapitres architecture, runtime, géométrie, matériaux, monde et qualité ; le chapitre 18 ajoute la sous-section mondes vivants persistants/évolution écologique à long terme de la phase 14 et une figure TikZ d’architecture/flux de données couvrant configuration/préréglages/conditions, entrées existantes environnement/climat/hydrologie/surface/écosystème/catalogue d’espèces, arbres/arbustes individuels persistants et cohortes agrégées au sol/à distance, croissance/stress/compétition 3x3, dispersion et régénération déterministes par vent/animaux/gravité/eau, mortalité/bois mort/litière/décomposition/recyclage des nutriments, succession émergente, réponse climat/perturbation, transitions de représentation hiérarchique et instantané de rendu immuable consommé par le placement existant arbres/herbe/SDF, Stage G de World Genesis/Open World hérité/contrôles du widget, persistance/identité/déterminisme et cartes CPU de débogage en 12 canaux ; le chapitre 21 renvoie au couplage par instantané arbres/herbe/SDF ; le chapitre 24 ajoute la ligne de la suite de 149 vérifications et les preuves validation/régression/benchmark/cartes/exécution ; le chapitre 25 ajoute les mesures de la phase 14 et le graphique des mondes vivants persistants ; le registre des décisions ajoute l’ADR-59 ; la carte des modules, la provenance des figures et les graphiques déterministes sont mis à jour (589 pages).",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Écologie",
+      "Mondes persistants",
+      "Végétation",
+      "Open World",
+      "Génération de monde",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 589,
+    "bytes": 5524618
+  },
+  "2026-12-29-wildlife-ecosystem-simulation": {
+    "title": "Vulkan Engine — Simulation persistante de la faune et des écosystèmes animaux : rapport d’implémentation de la phase 15",
+    "subtitle": "Espèces/animaux/cohortes/groupes/carcasses/routes de faune persistants déterministes, IA utilitaire à 22 comportements guidée par les besoins, navigation consciente du terrain, prédateur-proie/défense/charognage, rétroaction écologique bornée alimentation/graines/pollinisation/nutriments/racinage, régulation de la reproduction/capacité de charge, migration/transferts de région, persistance hiérarchique, rendu SDF dynamique par LOD procédural/lots, intégration Open World/World Genesis/widget/MyApp et preuves en qualité maximale",
+    "summary": "Rapport sur la simulation persistante de la faune et des écosystèmes animaux de la phase 15 : audit du dépôt des champs existants environnement/climat/hydrologie/surface/écosystème/écologie, de la surcharge de corps SDF dynamique et de la plomberie World Genesis/Open World, documentant l’absence de la formation des matériaux géologiques de la phase 7 sans la fabriquer ; nouveau module src/world/wildlife/ sans Vulkan désactivé par défaut avec WildlifeSpeciesProfile assaini piloté par les données + catalogue de 13 profils couvrant les catégories herbivore/carnivore/omnivore/insectivore/oiseau/petit mammifère/grand mammifère/reptile-amphibien, WildlifeConfig/codec (graine/résolution/régions/pas de temps/préchauffage/échelle runtime/vitesse/densité/plafonds/hiérarchie/déplacement/reproduction/prédateur-proie/migration/perception/qualité de rendu/LOD/plafond de corps/forçage climatique/sécheresse/masque d’espèces/échelles par espèce), WildlifeWorld persistant possédant des individus à ID stable, des cohortes agrégées, des groupes sociaux, des carcasses, des routes de migration, un historique de perturbation et une représentation/des points de contrôle par région ; besoins/santé/énergie/hydratation/faim/stress/peur/reproduction/âge/masse avec mortalité par famine/déshydratation/maladie/blessure/âge et carcasses persistantes ; comportements utilitaires hiérarchiques déterministes avec hystérésis couvrant 22 comportements (tous exercés), déplacement local/traversabilité conscients du terrain sur altitude/pente/normale/eau avec support d’escalade/nage/vol et sans téléportation ; groupes persistants avec cohésion/séparation/alignement/chef/alerte/fuite collective/défense/soin parental ; détection/prédation/poursuite/fuite/défense/attaque/abandon/mise à mort/carcasse/charognage déterministes prédateur-proie ; impacts écologiques bornés par cellule via EcologicalWorld::applyAnimalImpact() avec EcologicalSample par couche de biomasse/perturbation du sol plus correction de réinitialisation de reconstruction régionale ; maturité/gestation/naissance/identité de la progéniture/croissance/régulation de capacité de charge/récupération ; routes de migration et transferts aux frontières de région préservant identité/état ; conversions de hiérarchie détaillée/cohorte/statistique préservant les comptages/biomasse/masse des classes d’âge et persistance des régions déchargées ; réponse climat/saison/perturbation ; WildlifeRenderSnapshot immuable et WildlifeRenderer CPU avec élimination par frustum/LOD de qualité par distance/poses procédurales capsule-ellipsoïde/marqueurs agrégés/cache de poses à ID stable/plafond de corps partagé dans la surcharge existante DynamicSdfBodyGpu sans nouvelle passe/ressource GPU ; codec terrainConfiguration.wildlife d’Open World, Stage G de World Genesis (flux de graine 2, hash/cache/invalidation/annulation/mémoire), Open World hérité, SceneContentBuilder/SceneDocumentScene/contrôles d’inspection du widget/cartes de débogage en 12 canaux et pas d’exécution borné/instantané/surcharge MyApp ; sérialisation/désérialisation versionnée/points de contrôle/réinitialisation/relecture/pause/annulation/progression et égalité concurrente déterministe ; suite dédiée de 197 vérifications/22 comportements et nouvelles régressions (écosystème 312, génération de monde 229, paysages hydrologiques 178, mondes vivants persistants 149, documents de scène 426) ; benchmark CPU (hiérarchique vs plat 2048 m, dense 4096 m, couplé à l’écologie 512 m ; pic RSS 30 608 KiB), cartes de débogage 128x128 en 12 canaux et preuves d’exécution 1280x720 en qualité maximale validées sans erreur Classic/Fibonacci/hérité avec parité désactivée pour Classic ; limites (approximations biologiques bornées, 13 profils, échantillonnage local du terrain et non navmesh, compression du mouvement/passage à l’échelle du fourrage par pas grossiers, impacts écologiques agrégés, individus de cohorte reconstruits, primitives procédurales/sans maillages skinés, écologie couplée non rembobinée par les points de contrôle de la faune, phase 7 manquante).",
+    "tags": [
+      "Faune",
+      "Animaux",
+      "Écosystème",
+      "Simulation",
+      "Prédateur-proie",
+      "Comportement",
+      "Navigation",
+      "Groupes sociaux",
+      "Écologie",
+      "Open World",
+      "Génération de monde",
+      "SDF",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 9,
+    "bytes": 1309854
+  },
+  "2026-12-29-handbook-wildlife-ecosystem-simulation": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Manuel illustré de référence mis à jour avec la section faune persistante et écosystème animal de la phase 15, figure d’architecture TikZ, ADR-60, spécification, preuves tests/benchmark/cartes/exécution et graphiques régénérés",
+    "summary": "Manuel LaTeX définitif actuel compilé après l’implémentation de la faune persistante et de l’écosystème animal de la phase 15 : couvre les chapitres architecture, runtime, géométrie, matériaux, monde et qualité ; le chapitre 18 ajoute la sous-section faune persistante/écosystème animal de la phase 15 et une figure TikZ d’architecture/flux de données couvrant le catalogue/config d’espèces à 13 profils piloté par les données, entrées existantes environnement/climat/hydrologie/écologie et impacts animaux bornés d’EcologicalWorld, individus/cohortes/groupes/carcasses/routes de migration persistants, besoins/22 comportements déterministes, déplacement/traversabilité conscients du terrain, interactions sociales/prédateur-proie/défense/charognage, rétroaction alimentation/graines/pollinisation/nutriments/racinage, régulation reproduction/capacité de charge, migration/transferts de région, réponse hiérarchie/climat/perturbation, métriques/sérialisation/points de contrôle, WildlifeRenderSnapshot immuable et WildlifeRenderer CPU avec lotissement/LOD/frustum/cache de poses dans des corps SDF dynamiques partagés, Open World/Stage G de World Genesis/hérité/contrôles du widget/cartes de débogage en 12 canaux et pas d’exécution MyApp ; le chapitre 21 renvoie au couplage de biomasse écologique et au rendu indépendant de la faune ; le chapitre 23 documente la nouvelle section du widget ; le chapitre 24 ajoute la ligne de la suite de 197 vérifications et les preuves validation/régression/benchmark/cartes/exécution ; le chapitre 25 ajoute les mesures de la phase 15 et le graphique faune-écosystème ; le registre des décisions ajoute l’ADR-60 ; la carte des modules, les contrôles d’exécution, le catalogue de débogage, la provenance des figures et les graphiques déterministes sont mis à jour (598 pages).",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Faune",
+      "Animaux",
+      "Écosystème",
+      "Simulation",
+      "Open World",
+      "Génération de monde",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 598,
+    "bytes": 5629580
+  },
+  "2026-12-29-insect-ecology-pollination-soil-networks": {
+    "title": "Vulkan Engine — Écologie des insectes, pollinisation, organismes du sol et réseaux mycorhiziens : rapport d’implémentation de la phase 16",
+    "subtitle": "Écologie déterministe persistante des invertébrés/pollinisateurs/décomposeurs/organismes du sol et réseaux mycorhiziens avec rétroaction floraison/pollinisation, décomposition/minéralisation/carbone organique, transfert dans le réseau trophique, réponse climat/perturbation, hiérarchie/persistance, rendu SDF dynamique par LOD procédural/lots, intégration Open World/World Genesis et preuves en qualité maximale",
+    "summary": "Rapport sur l’écologie des insectes, la pollinisation, les organismes du sol et les réseaux mycorhiziens de la phase 16 : audit du dépôt des systèmes existants environnement/climat/hydrologie/surface/écosystème/écologie/faune/catalogue d’espèces et de la surcharge de corps SDF dynamique, documentant l’absence de la formation des matériaux géologiques de la phase 7 sans la fabriquer ; nouveau module src/world/insects/ sans Vulkan désactivé par défaut avec InvertebrateSpeciesProfile assaini piloté par les données et catalogue de 18 profils/12 catégories couvrant insectes pollinisateurs/abeilles/papillons/papillons de nuit/coléoptères/fourmis/mouches/herbivores/prédateurs/décomposeurs/lombrics/micro-organismes du sol/champignons saprotrophes et mycorhiziens ; codec InsectEcologyConfig (graine/résolution/régions/pas de temps/préchauffage/échelle runtime/vitesse/échelles de processus/bascules/plafonds/intervalles de mise à jour/hiérarchie/focus/qualité de rendu/LOD/plafond de corps/forçage climatique/masque d’espèces/échelles par espèce) ; InsectEcologyWorld persistant possédant des individus à ID stable, des colonies sociales, des populations spatiales, des cellules de sol/biomasse agrégées, des nœuds/arêtes du réseau mycorhizien, des ressources florales, des perturbations, une représentation par région et des points de contrôle ; traits de floraison/pollinisation dans EcosystemSpeciesProfile (stratégies auto/anémophile/entomophile/mixtes, fenêtres saisonnières, nectar/pollen/attractivité/taille/fruit/dépendance/couleur) et portail pollinationRequired désactivé par défaut dans EcologicalWorld, API de service de pollinisation/carbone organique du sol/impact des invertébrés ; ressources florales/visites/transport de pollen/service de pollinisation ; fourragement/retour/alimentation/chasse/charognage/abri individuels déterministes, couvain/recrutement/essaimage des colonies, populations logistiques spatiales, décomposition/minéralisation/carbone organique/perturbation périodiques du sol, proxys de croissance/décomposition/connectivité/échange du graphe mycorhizien local (aucune prétention de signalisation), transfert de réseau trophique prédateur-proie et WildlifeInsectFoodProvider ; réponse climat/saison/sécheresse/perturbation ; conversions hiérarchiques préservant comptage/biomasse ; sérialisation versionnée/points de contrôle/réinitialisation/relecture/pause/annulation/progression et égalité concurrente déterministe ; InsectRenderSnapshot immuable et InsectRenderer CPU avec élimination par frustum/LOD proche-moyen-lointain/corps procéduraux capsule/ellipsoïde/monticules de colonies/marqueurs d’essaims mis à l’échelle par le comptage/cache de poses à ID stable/plafond de corps partagé dans la surcharge existante DynamicSdfBodyGpu sans nouvelle passe/ressource GPU ; codec terrainConfiguration.insectEcology d’Open World, Stage G de World Genesis (flux de graine 3, hash/cache/invalidation/annulation/mémoire, câblage du fournisseur faune), Open World hérité, SceneContentBuilder/SceneDocumentScene/contrôles d’inspection du widget/cartes de débogage en 14 canaux et pas d’exécution borné/surcharge animale combinée MyApp ; correction du débordement out-of-bounds de deadMask des nouveau-nés de la phase 15 latente ; suite de 126 vérifications/scénario de retrait des pollinisateurs et régressions (écosystème 312, mondes vivants persistants 149, faune 197) ; nouveau benchmark CPU (pic RSS 44 300 KiB), cartes 128x128 en 14 canaux et exécution 1280x720 en qualité maximale validée sans erreur Classic/Fibonacci/hérité avec parité désactivée pour Classic ; preuves d’exécution 1280x720 en qualité maximale validées sans erreur : Classic 459 individus/60 colonies/500 populations/233 573 total/3 087 272 B, Fibonacci 467/60/500/207 800/3 087 272 B, hérité 457/60/500/262 476/3 079 704 B et parité désactivée sans passe insecte/faune ; 0 erreur de validation. Limites (approximations biologiques bornées, 18 profils, saison/cycle de vie/hivernage simplifiés, petits organismes/organismes du sol agrégés, intervalles grossiers, proxys d’échange mycorhiziens/sans signalisation, impacts bornés par cellule, visuels en primitives procédurales, phase 7 manquante).",
+    "tags": [
+      "Écologie",
+      "Insectes",
+      "Pollinisation",
+      "Sol",
+      "Mycorhizes",
+      "Décomposition",
+      "Open World",
+      "Génération de monde",
+      "SDF",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 8,
+    "bytes": 274072
+  },
+  "2026-12-29-handbook-insect-ecology": {
+    "title": "Vulkan Engine — Manuel technique",
+    "subtitle": "Manuel illustré de référence mis à jour avec la section écologie des insectes, pollinisation, organismes du sol et réseaux mycorhiziens de la phase 16, figure d’architecture TikZ, ADR-61, spécification, preuves tests/benchmark/cartes/exécution et graphiques régénérés",
+    "summary": "Manuel LaTeX définitif actuel compilé après l’implémentation de l’écologie des insectes, de la pollinisation, des organismes du sol et des réseaux mycorhiziens de la phase 16 : couvre les chapitres architecture, runtime, géométrie, matériaux, monde et qualité ; le chapitre 18 ajoute la sous-section de la phase 16 et une figure TikZ d’architecture/flux de données couvrant le catalogue/config à 18 profils/12 catégories piloté par les données, entrées existantes environnement/climat/hydrologie/écologie et impacts bornés des invertébrés d’EcologicalWorld, individus/colonies/populations/cellules de sol/réseau mycorhizien persistants, processus déterministes de pollinisation/herbivorie/décomposition/minéralisation/carbone organique/réseau trophique, réponse climat/perturbation, hiérarchie/persistance/sérialisation/points de contrôle, instantané immuable et InsectRenderer CPU avec lotissement/LOD/frustum/cache de poses dans des corps SDF dynamiques partagés, Open World/Stage G de World Genesis/hérité/contrôles du widget/14 canaux de débogage et pas d’exécution MyApp ; le chapitre 21 renvoie au couplage floraison/pollinisation et sol/champignons ; le chapitre 23 documente la section du widget ; le chapitre 24 ajoute la ligne de la suite de 126 vérifications et les preuves validation/régression/benchmark/cartes/exécution ; le chapitre 25 ajoute les mesures de la phase 16 et le graphique écologie des insectes ; le registre des décisions ajoute l’ADR-61 ; la carte des modules, les contrôles d’exécution, le catalogue de débogage, la provenance des figures et les graphiques déterministes sont mis à jour (606 pages).",
+    "tags": [
+      "Manuel",
+      "Architecture",
+      "Algorithmes",
+      "Écologie",
+      "Insectes",
+      "Pollinisation",
+      "Sol",
+      "Mycorhizes",
+      "Open World",
+      "Génération de monde",
+      "Vulkan",
+      "Actuel"
+    ],
+    "pages": 606,
+    "bytes": 5741000
+  }
+}

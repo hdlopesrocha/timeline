@@ -1,15 +1,17 @@
 import { computed, ref, watchEffect } from 'vue'
 import en from './en.js'
 import pt from './pt.js'
+import fr from './fr.js'
 import reportsPt from './reports.pt.json'
+import reportsFr from './reports.fr.json'
 
 // Tiny dependency-free i18n layer mirroring hdlopesrocha.github.io: UI labels
 // live in message dictionaries, report metadata is localized by id, and the
-// URL hash (#en / #pt) can force a locale and stays in sync with the switch.
+// URL hash (#en / #pt / #fr) can force a locale and stays in sync with the switch.
 const STORAGE_KEY = 'hdlopesrocha.timeline.locale'
-const SUPPORTED = ['en', 'pt']
-const DICTS = { en, pt }
-const REPORTS_PT = reportsPt
+const SUPPORTED = ['en', 'pt', 'fr']
+const DICTS = { en, pt, fr }
+const REPORT_TRANSLATIONS = { pt: reportsPt, fr: reportsFr }
 
 export const LOCALES = [
   {
@@ -23,6 +25,12 @@ export const LOCALES = [
     label: 'Português (Portugal)',
     flag: `${import.meta.env.BASE_URL}flags/pt.svg`,
     htmlLang: 'pt-PT'
+  },
+  {
+    id: 'fr',
+    label: 'Français',
+    flag: `${import.meta.env.BASE_URL}flags/fr.svg`,
+    htmlLang: 'fr'
   }
 ]
 
@@ -49,14 +57,18 @@ function detectLocale() {
   }
   try {
     const languages = navigator.languages?.length ? navigator.languages : [navigator.language]
-    if (languages.some((lang) => typeof lang === 'string' && /^pt(-|$)/i.test(lang))) return 'pt'
+    for (const lang of languages) {
+      if (typeof lang !== 'string') continue
+      if (/^pt(-|$)/i.test(lang)) return 'pt'
+      if (/^fr(-|$)/i.test(lang)) return 'fr'
+    }
   } catch {
     /* no navigator (e.g. tests) */
   }
   return 'en'
 }
 
-// A language hash (`/#pt` or `/#en`) wins over storage and browser language.
+// A language hash (`/#pt`, `/#fr` or `/#en`) wins over storage and browser language.
 const initialHashLocale = localeFromHash()
 
 export const locale = ref(initialHashLocale ?? detectLocale())
@@ -65,7 +77,8 @@ if (initialHashLocale) rememberLocale(initialHashLocale)
 export const localeInfo = computed(
   () => LOCALES.find((item) => item.id === locale.value) ?? LOCALES[0]
 )
-export const dateLocale = computed(() => (locale.value === 'pt' ? 'pt-PT' : 'en-GB'))
+const DATE_LOCALES = { en: 'en-GB', pt: 'pt-PT', fr: 'fr-FR' }
+export const dateLocale = computed(() => DATE_LOCALES[locale.value] ?? 'en-GB')
 
 function updateLocaleHash(id) {
   if (typeof window === 'undefined') return
@@ -133,10 +146,8 @@ export function localizeCategory(category) {
 }
 
 export function localizeReport(report) {
-  if (locale.value !== 'pt') {
-    return { ...report, statusLabel: localizeStatus(report.status), categoryLabel: localizeCategory(report.category) }
-  }
-  const translation = REPORTS_PT[report.id]
+  const translations = REPORT_TRANSLATIONS[locale.value]
+  const translation = translations?.[report.id]
   return {
     ...report,
     title: translation?.title ?? report.title,
