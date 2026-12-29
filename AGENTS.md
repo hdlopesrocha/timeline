@@ -10,6 +10,7 @@ Whenever a project adds or updates a report PDF:
 2. **Archive every PDF**, including every individual/sub-report PDF and the unified paper, under `reports/` with a dated descriptive filename; never overwrite an old dated edition silently.
 3. **Add/update both locales**: English entry in `src/data/reports.json` and European Portuguese entry in `src/i18n/reports.pt.json` with title, subtitle, summary, date, category, status, page count, byte size, file path, source path and tags.
 4. **Update `README.md`** project report counts and sources.
-5. **Build and verify** (`npm run build`), confirm `dist/feed.xml` includes the new report, check the new cards and PDF links locally, then push `main` and confirm the `gh-pages` deployment and live PDFs and RSS feed (`feed.xml`) at <https://hdlopesrocha.github.io/timeline/>.
+5. **Always update the RSS feed**: the feed is generated from `src/data/reports.json` into `dist/feed.xml` at build time by `scripts/rss.mjs`; never hand-edit it or leave a stale feed. Rebuild with `npm run build`, confirm every new/updated report appears in `dist/feed.xml` (newest first, absolute PDF link, valid RSS 2.0), and after deploy confirm the live feed at <https://hdlopesrocha.github.io/timeline/feed.xml> contains it.
+6. **Build and verify** (`npm run build`), check the new cards and PDF links locally, then push `main` and confirm the `gh-pages` deployment and live PDFs and RSS feed (`feed.xml`) at <https://hdlopesrocha.github.io/timeline/>.
 
 The timeline is the canonical published archive for investigations and full reports; the web comparison dashboards in sibling projects should only show compact comparison data and link to reports.
