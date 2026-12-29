@@ -2938,5 +2938,57 @@
       "Vulkan",
       "Current"
     ]
+  },
+  {
+    "id": "2026-12-28-physical-atmosphere-sky-volumetrics",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Physically Based Atmosphere, Sky and Volumetric Weather: Phase 9 Implementation Report",
+    "subtitle": "Precomputed Rayleigh/Mie/ozone scattering LUTs, physical sky and sun disc, climate-derived terrain fog map, four-tier quality, unified cloud/lighting/water/vegetation/SDF shadows and perspective-correct depth-layered rain/snow",
+    "summary": "Phase 9 physically based atmosphere, sky and volumetric weather implementation report: repository audit of existing sky/cloud/fog/post/solid/octree/water/vegetation/dynamic-SDF/grass/SDF/weather and Phase 8 climate systems; spherical Rayleigh/Mie/ozone single-scattering formulation with normalized phase functions and bounded isotropic multiple-scattering approximation; CPU-baked fixed-capacity 64x32 transmittance and 32x24x24 sky-view RGBA32F LUTs (scene bindings 49/50, 320 KiB) and 64x64 climate-derived terrain-elevation/fog-potential/humidity/moisture map (post binding 44, 64 KiB); 1280 B SkyUniform tail at offsets 1168-1279; four-tier Low/Medium/High/Ultra profile controlling effective LUTs, integration steps, cloud-shadow/fog taps, cloud raymarch/light steps and precipitation density/layers with temporal accumulation disabled; physical sky radiance and LUT-extinguished sun disc in on-screen/equirect passes while preserving night/stars/Moon/aurora/clouds; cloud-shadow/lighting unification and LUT/analytic sun attenuation, ambient sky tint and Moon cloud transmittance across solid, octree, water, foliage, tree impostors, dynamic SDF, generic SDF, atmospheric SDF and grass, with primary water cloud/Moon shadow added and the previous whole-colour shadow multiply removed; bounded terrain-aware local/valley fog from the climate map; bounded perspective-correct depth-layered rain/snow with depth occlusion, wind tilt, drop/flake size and visibility/fog fade; Open World live Phase 9 controls, weather/visibility coupling, headless env overrides and debug modes 168-171; RADV-safe coefficient-identical analytic atmosphere twin for the water-only split shader; 92-check CPU suite; fresh CPU LUT/fog benchmark (Low/Medium/High/Ultra bake 0.949/2.280/7.016/21.956 ms, sky query 127.2 ns, transmittance query 21.7 ns, fog map 0.905 ms, 327,680+65,536 B fixed storage); Maximum-quality 1280x720 Radeon 680M GPU matrix (Clear Low/Medium/High/Ultra GPU means 928.425/970.876/1041.541/1014.859 ms and post 1.966/3.213/4.665/6.147 ms; Open World clear/fog 1909.296/1931.044 ms; host-dependent; whole-frame values dominated by existing terrain/solid work); 15-case visual/debug sweep validation-clean with 13/13 pixel A/B assertions; 419-check Moon, 297-check atmosphere math, 260-check weather/water, 426 scene-document, 895 weather-document, 157 climate-field and 84 erosion CPU regressions; documents approximation boundary, fixed 384 KiB GPU memory, RADV analytic water twin, and limitations including missing Phase 7 geological materials. Excludes full radiative transfer/fluid meteorology/planetary simulation, replacement lighting/shadow/water renderers, mandatory ray tracing, external weather APIs, temporal cloud history and 3D froxel fog.",
+    "date": "2026-12-28T23:59:00Z",
+    "category": "Implementation",
+    "status": "Implemented & verified",
+    "pages": 11,
+    "bytes": 385238,
+    "file": "reports/2026-12-28_physical_atmosphere_sky_volumetrics.pdf",
+    "source": "logs/reports/physical_atmosphere_sky_volumetrics/physical_atmosphere_sky_volumetrics.pdf",
+    "tags": [
+      "Atmosphere",
+      "Sky",
+      "Volumetric Clouds",
+      "Fog",
+      "Precipitation",
+      "Lighting",
+      "Water",
+      "Open World",
+      "Vulkan",
+      "Validation"
+    ]
+  },
+  {
+    "id": "2026-12-28-handbook-physical-atmosphere",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Technical Handbook",
+    "subtitle": "Definitive illustrated handbook updated with the Phase 9 physically based atmosphere, sky and volumetric weather section, TikZ figure, ADR-54, specs and regenerated charts",
+    "summary": "Current definitive LaTeX handbook compiled after the Phase 9 implementation: covers architecture, runtime, geometry, materials, world and quality chapters; Chapter 19 adds the Phase 9 physically based atmosphere/sky/volumetric weather subsection and TikZ data-flow figure covering CPU-baked Rayleigh/Mie/ozone LUTs (scene bindings 49/50), 64x64 climate terrain-fog map (post binding 44), 1280 B SkyUniform tail, Low/Medium/High/Ultra quality profile, physical sky/sun disc, cloud-shadow/lighting/water/vegetation/SDF unification, bounded local/valley fog and depth-layered rain/snow; Chapters 18/20/21 cross-reference the Phase 9 scene/water/vegetation integration; Chapter 24 adds the 92-check atmosphere suite row; Chapter 25 adds the fresh CPU/GPU measurements table and visual sweep evidence; decision register adds ADR-54; module map, figure provenance, specifications and deterministic charts updated (558 pages).",
+    "date": "2026-12-28T23:59:00Z",
+    "category": "Handbook",
+    "status": "Current",
+    "pages": 558,
+    "bytes": 5226962,
+    "file": "reports/2026-12-28_handbook_physical_atmosphere.pdf",
+    "source": "logs/handbook/main.pdf",
+    "tags": [
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Atmosphere",
+      "Sky",
+      "Weather",
+      "Fog",
+      "Clouds",
+      "Vulkan",
+      "Current"
+    ]
   }
 ]

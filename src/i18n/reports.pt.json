@@ -1997,5 +1997,39 @@
       "Vulkan",
       "Actual"
     ]
+  },
+  "2026-12-28-physical-atmosphere-sky-volumetrics": {
+    "title": "Vulkan Engine — Atmosfera Física, Céu e Meteorologia Volumétrica: Relatório de Implementação da Fase 9",
+    "subtitle": "LUTs pré-calculadas de dispersão Rayleigh/Mie/ozono, céu físico e disco solar, mapa climático de névoa sobre terreno, qualidade em quatro níveis, sombras/iluminação unificadas de nuvens em terreno/água/vegetação/SDF e chuva/neve em camadas de profundidade com perspetiva correta",
+    "summary": "Relatório de implementação da Fase 9 de atmosfera física, céu e meteorologia volumétrica: auditoria ao renderer existente de céu/nuvens/névoa/composição/sólidos/octree/água/vegetação/SDF dinâmico/relva/SDF/weather e ao sistema climático da Fase 8; formulação esférica de dispersão simples Rayleigh/Mie/ozono com funções de fase normalizadas e aproximação limitada de dispersão múltipla isotrópica; LUTs RGBA32F de transmitância 64x32 e sky-view 32x24x24 pré-calculadas em CPU com capacidade fixa (bindings de cena 49/50, 320 KiB) e mapa climático 64x64 de elevação do terreno/potencial de névoa/humidade/moistura (binding de post 44, 64 KiB); cauda SkyUniform de 1280 B nos offsets 1168-1279; perfil de quatro níveis Low/Medium/High/Ultra que controla LUTs efetivas, passos de integração, amostras de sombra de nuvens/névoa, passos de raymarch/iluminação de nuvens e densidade/camadas de precipitação, sem acumulação temporal; radiação de céu físico e disco solar com extinção por LUT em ecrã e equirretangular preservando noite/estrelas/Lua/aurora/nuvens; sombras de nuvens e iluminação LUT/analítica unificadas em sólidos, octree, água, folhagem, impostores de árvores, SDF dinâmico, SDF genérico, SDF atmosférico e relva, com sombra de nuvem/Lua na água primária e remoção da multiplicação de sombra de cor inteira; névoa local/vales limitada e consciente do terreno a partir do mapa climático; chuva/neve em camadas de profundidade com perspetiva correta, oclusão de profundidade, inclinação do vento, tamanho de gota/floco e atenuação por visibilidade/névoa; controlos Open World da Fase 9 em tempo real, acoplamento meteorologia/visibilidade, overrides de ambiente headless e modos de depuração 168-171; gémeo analítico de atmosfera com coeficientes idênticos para o shader separado só de água compatível com RADV; suite CPU de 92 verificações; benchmark fresco CPU de LUT/névoa (cocção Low/Medium/High/Ultra 0,949/2,280/7,016/21,956 ms, consulta de céu 127,2 ns, transmitância 21,7 ns, mapa de névoa 0,905 ms, 327 680+65 536 B fixos); matriz GPU Maximum a 1280x720 na Radeon 680M (médias GPU Clear Low/Medium/High/Ultra 928,425/970,876/1041,541/1014,859 ms e post 1,966/3,213/4,665/6,147 ms; Open World clear/fog 1909,296/1931,044 ms; dependente do host e dominada pelo terreno/sólidos existentes); varrimento visual/depuração de 15 casos sem erros de validação e 13/13 asserções A/B de píxeis; regressões CPU Lua 419, matemática atmosférica 297, weather/água 260, documentos de cena 426, documentos meteorológicos 895, campo climático 157 e erosão 84 verificações; documenta a fronteira de aproximação, 384 KiB fixos de memória GPU, gémeo analítico RADV para água e limitações incluindo a ausência da Fase 7 de materiais geológicos. Exclui transferência radiativa completa/meteorologia de fluidos/simulação planetária, substitutos de renderers de iluminação/sombras/água, ray tracing obrigatório, APIs meteorológicas externas, histórico temporal de nuvens e névoa volumétrica 3D tipo froxel.",
+    "tags": [
+      "Atmosfera",
+      "Céu",
+      "Nuvens Volumétricas",
+      "Névoa",
+      "Precipitação",
+      "Iluminação",
+      "Água",
+      "Open World",
+      "Vulkan",
+      "Validação"
+    ]
+  },
+  "2026-12-28-handbook-physical-atmosphere": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Manual ilustrado definitivo actualizado com a secção, figura TikZ e ADR-54 de atmosfera física, céu e meteorologia volumétrica da Fase 9, especificações e gráficos regenerados",
+    "summary": "Manual LaTeX definitivo actual compilado após a implementação da Fase 9: cobre arquitectura, runtime, geometria, materiais, mundo e qualidade; o Capítulo 19 acrescenta a subsecção e figura TikZ de fluxo de dados da atmosfera/céu/meteorologia volumétrica da Fase 9, abrangendo LUTs Rayleigh/Mie/ozono pré-calculadas em CPU (bindings de cena 49/50), mapa climático 64x64 de névoa sobre terreno (binding de post 44), cauda SkyUniform 1280 B, perfil Low/Medium/High/Ultra, céu físico/disco solar, unificação de sombras/iluminação de nuvens em terreno/água/vegetação/SDF, névoa local/vales limitada e chuva/neve em camadas de profundidade; os Capítulos 18/20/21 referenciam a integração de cena/água/vegetação da Fase 9; o Capítulo 24 acrescenta a linha da suite de 92 verificações; o Capítulo 25 acrescenta a tabela fresca de medições CPU/GPU e evidência do varrimento visual; o registo de decisões acrescenta ADR-54; mapa de módulos, proveniência de figuras, especificações e gráficos determinísticos actualizados (558 páginas).",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Atmosfera",
+      "Céu",
+      "Meteorologia",
+      "Névoa",
+      "Nuvens",
+      "Vulkan",
+      "Actual"
+    ]
   }
 }
