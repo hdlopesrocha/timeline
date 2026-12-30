@@ -2664,5 +2664,45 @@
     ],
     "pages": 242,
     "bytes": 8439754
+  },
+  "2026-12-30-sdf-compression-neural-structural-evolution": {
+    "title": "Évolution structurelle neuronale : recherche évolutionnaire, guidage neuronal hors ligne, synthèse de programmes informée par les échecs et compression SDF exécutable auto-améliorante",
+    "subtitle": "Candidats SDF typés canoniques, mutations structurelles/numériques, croisement sûr, archives Pareto/MAP-Elites, guidage neuronal hors ligne, promotion multi-fidélité, transfert, opérateurs multi-résolution, sélection calibrée GPU et méthodes A-K",
+    "summary": "Rapport autonome de 21 pages du prototype de recherche Prompt 08 (aucun codec de production, shader, format .sdfc ou benchmark à 25 codecs modifié ; les programmes exportés ne contiennent aucune inférence neuronale). Implémente des AST SDF typés canoniques compilés en DAG bornés avec gradients analytiques, sérialisation/hash déterministe CRC32 EVO1, dix sources d’initialisation diverses, 20 opérateurs structurels plus 5 multi-résolution plus 9 numériques, croisement sûr d’AST, sélection scalaire/NSGA-II/MAP-Elites/hybride, archives persistantes Pareto/novelité/modèles, un MLP NumPy hors ligne plus prior empirique de mutation entraîné sur 134 enregistrements mesurés parent-enfant, classification des échecs/ciblage par contre-exemple, promotion multi-fidélité F1-F3, transfert uniquement depuis les formes d’entraînement avec remappage affine/réajustement des résidus, opérateurs LOD multi-résolution et un substitut de coût GPU linéaire calibré Vulkan (45 lignes de calibration, R2 validation 0,931, MAE 0,074 ns/point ; aucun temps GPU de candidat revendiqué). Toutes les méthodes A-K et ablations partagent une expérience de 15 formes (formes analytiques, avion bas/moyen/haut, assemblage mécanique original avec alésage traversant et lapin Stanford ; 9 entraînement/6 retenues ; divisions disjointes ; budget de 32 évaluations). Les 165 finalistes valident et 156/165 (94,5%) sont compatibles avec l’abaissement FLDD type 14 ; graines fixes et reprise de checkpoint reproduisent des hachages identiques. L’hybride complet K atteint un RMSE médian test champ/surface 0,0334/0,0295, combiné 0,0473, 83 B, IoU 0,722, faisabilité 0,87, succès de mutation 0,32, front Pareto 14 et 45,7% d’économies de requêtes, mais n’est pas uniformément meilleur (I median champ/combiné 0,0328/0,0453 ; F retenu 0,0323/0,0453 ; K retenu se dégrade à 0,0487/0,0637). Le guidage neuronal est mitigé : précision de validation pilote 0,883 vs majorité 0,844 (Brier 0,083), mais précision en déploiement 0,401 pour E et 0,560 pour K ; compromis de transfert et multi-fidélité, sélection consciente du GPU, limites topologiques/classification et absence de temps GPU sont rapportés honnêtement. Comprend 9 figures mesurées, JSON brut, 82 tests dédiés (456 contrôles au total) et bibliographie vérifiée.",
+    "tags": [
+      "Compression SDF",
+      "Évolution structurelle neuronale",
+      "Recherche évolutionnaire",
+      "Programmation génétique",
+      "Guidage neuronal",
+      "Optimisation multi-objectif",
+      "MAP-Elites",
+      "Pareto",
+      "Multi-fidélité",
+      "Apprentissage par transfert",
+      "Multi-résolution",
+      "Vulkan",
+      "Recherche"
+    ],
+    "pages": 21,
+    "bytes": 464968
+  },
+  "2026-12-30-sdf-compression-technical-report-neural-structural-evolution": {
+    "title": "Compression de champs de distance signée multi-algorithmes avec niveau de détail accéléré par GPU et comparaison en temps réel",
+    "subtitle": "Article scientifique unifié intégrant l’Évolution structurelle neuronale, 19 entrées de prototypes de recherche, 25 codecs de production, 50 animations LOD, galerie de 394 images et vérification de 456 contrôles",
+    "summary": "Article scientifique unifié mis à jour de 245 pages intégrant le Prompt 08 Évolution structurelle neuronale aux côtés de 25 codecs de production et de 19 entrées de prototypes de recherche (106 figures de prototypes générées, 297 métriques rapportées). Ajoute la section autonome Prompt 08 : candidats SDF typés canoniques, mutations structurelles/numériques/multi-résolution, croisement sûr, archives Pareto/NSGA-II/MAP-Elites, guidage neuronal hors ligne, recherche par contre-exemples informée par les échecs, promotion multi-fidélité, transfert uniquement depuis l’entraînement, sélection calibrée GPU et méthodes A-K/ablations sur une expérience de 15 formes (9 entraînement/6 retenues). L’hybride complet K atteint un RMSE médian champ/surface 0,0334/0,0295, combiné 0,0473, IoU 0,722 et 45,7% d’économies de requêtes, avec guidage neuronal et comportement retenu mitigés rapportés honnêtement ; les 165 finalistes valident, 94,5% sont compatibles avec l’abaissement FLDD type 14 et les actifs exportés ne contiennent aucune inférence neuronale. Actualise le benchmark lapin à 25 codecs dans la même expérience, Adaptive Compression 2.0, Préservation certifiée de la géométrie et de la topologie, Intelligence hiérarchique des formes, Intelligence SDF multi-résolution, Révolution du runtime GPU XDF, Laboratoire de matériaux et Photosphere, Frontière des bases mathématiques SDF locales, 50 boucles MP4 LOD ping-pong Basic/Glass et 394 images de galerie. La vérification couvre désormais 456 contrôles automatisés (245 principaux + 20 XDF + 19 Adaptive 2.0 + 22 certification + 34 structure + 34 multi-résolution + 82 évolution structurelle neuronale, 0 échec) plus 54 tests du trainer autonome.",
+    "tags": [
+      "Compression SDF",
+      "Vulkan",
+      "Codecs",
+      "Évolution structurelle neuronale",
+      "Recherche évolutionnaire",
+      "Guidage neuronal",
+      "Multi-résolution",
+      "Benchmarks",
+      "Article"
+    ],
+    "pages": 245,
+    "bytes": 8533122
   }
 }

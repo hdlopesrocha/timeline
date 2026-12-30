@@ -5360,5 +5360,59 @@
       "Algorithms",
       "Current"
     ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-neural-structural-evolution",
+    "project": "SDF Compression",
+    "title": "Neural Structural Evolution: Evolutionary Search, Offline Neural Guiding, Failure-Aware Program Synthesis and Self-Improving Executable SDF Compression",
+    "subtitle": "Canonical typed SDF candidates, structural/numerical mutations, safe crossover, Pareto/MAP-Elites archives, offline neural guidance, multi-fidelity promotion, transfer, multi-resolution operators, GPU-calibrated selection and methods A-K",
+    "summary": "Standalone 21-page Prompt 08 research-prototype report (no production codec, shader, .sdfc format or 25-codec benchmark modified; exported programs contain no neural inference). Implements canonical typed SDF ASTs compiled to bounded DAGs with analytic gradients, deterministic CRC32 EVO1 serialization/hashing, ten diverse initialization sources, 20 structural plus 5 multi-resolution plus 9 numerical mutation operators, safe AST crossover, scalar/NSGA-II/MAP-Elites/hybrid selection, persistent Pareto/novelty/template archives, an offline NumPy MLP plus empirical mutation prior trained from 134 measured pilot parent-child records, failure classification/counterexample targeting, staged F1-F3 multi-fidelity promotion, training-only template transfer with affine remapping/residual refitting, multi-resolution LOD operators, and a nonnegative linear Vulkan-calibrated GPU cost surrogate (45 calibration rows, held-out R2 0.931, MAE 0.074 ns/point; no candidate GPU timings claimed). All methods A-K and ablations share a 15-shape experiment (analytic shapes, aircraft low/medium/high, original mechanical assembly with through-bore and Stanford bunny; 9 train / 6 held-out; disjoint splits; 32-evaluation budget). All 165 finalists validate and 156/165 (94.5%) are FLDD type-14 lowering compatible; fixed-seed and checkpoint-resume runs reproduce identical hashes. Complete hybrid K reaches median test field/surface RMSE 0.0334/0.0295, combined 0.0473, 83 B, IoU 0.722, feasibility 0.87, mutation success 0.32, Pareto front 14 and 45.7% query savings, but is not uniformly best (I all-shape median field/combined 0.0328/0.0453; F held-out 0.0323/0.0453; K held-out degrades to 0.0487/0.0637). Neural guidance is mixed: pilot validation accuracy 0.883 vs majority 0.844 (Brier 0.083) but deployment accuracy 0.401 for E and 0.560 for K; transfer and multi-fidelity trade-offs, GPU-aware selection, topology/classification limits and no-GPU-timing caveats are reported honestly. Includes 9 measured figures, raw JSON, 82 dedicated tests (456 total checks) and verified bibliography.",
+    "date": "2026-12-30T11:30:36Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 21,
+    "bytes": 464968,
+    "file": "reports/2026-12-30_sdf_compression_neural_structural_evolution.pdf",
+    "source": "sdf-compression/docs/report/neural_structural_evolution.pdf",
+    "tags": [
+      "SDF Compression",
+      "Neural Structural Evolution",
+      "Evolutionary Search",
+      "Genetic Programming",
+      "Neural Guidance",
+      "Multi-Objective Optimization",
+      "MAP-Elites",
+      "Pareto",
+      "Multi-Fidelity",
+      "Transfer Learning",
+      "Multi-Resolution",
+      "Vulkan",
+      "Research"
+    ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-technical-report-neural-structural-evolution",
+    "project": "SDF Compression",
+    "title": "Multi-Algorithm Signed Distance Field Compression with GPU-Accelerated Level of Detail and Real-Time Comparison",
+    "subtitle": "Unified scientific paper with integrated Neural Structural Evolution, 19 research-prototype entries, 25 production codecs, 50 LOD animations, 394-image gallery and 456-check verification",
+    "summary": "Updated 245-page unified scientific paper integrating Prompt 08 Neural Structural Evolution alongside 25 production codecs and 19 research-prototype entries (106 generated prototype figures, 297 reported metrics). Adds the standalone Prompt 08 prototype section: canonical typed SDF candidates, structural/numerical/multi-resolution mutations, safe crossover, Pareto/NSGA-II/MAP-Elites archives, offline neural mutation guidance, failure-informed counterexample search, multi-fidelity promotion, training-only transfer, GPU-calibrated selection and methods A-K/ablations across a 15-shape dataset with 9 training and 6 held-out shapes. Complete hybrid K reaches median field/surface RMSE 0.0334/0.0295, combined 0.0473, IoU 0.722 and 45.7% query savings, with mixed neural guidance and held-out behavior reported honestly; all 165 finalists validate, 94.5% are FLDD type-14 lowering compatible and exported assets contain no neural inference. Refreshes the 25-codec same-experiment rabbit benchmark, Adaptive Compression 2.0, Certified Geometry & Topology Preservation, Hierarchical Shape Intelligence, Multi-Resolution SDF Intelligence, XDF GPU Runtime Revolution, Photosphere & Material Lab, Local SDF Mathematical Basis Frontier, 50 Basic/Glass ping-pong LOD MP4 loops and 394 gallery images. Verification now covers 456 automated checks (245 main + 20 XDF + 19 Adaptive 2.0 + 22 certification + 34 structure + 34 multiresolution + 82 neural structural evolution, 0 failures) plus 54 standalone trainer tests.",
+    "date": "2026-12-30T11:30:41Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 245,
+    "bytes": 8533122,
+    "file": "reports/2026-12-30_sdf_compression_technical_report_neural_structural_evolution.pdf",
+    "source": "sdf-compression/docs/report/technical_report.pdf",
+    "tags": [
+      "SDF Compression",
+      "Vulkan",
+      "Codecs",
+      "Neural Structural Evolution",
+      "Evolutionary Search",
+      "Neural Guidance",
+      "Multi-Resolution",
+      "Benchmarks",
+      "Paper"
+    ]
   }
 ]
