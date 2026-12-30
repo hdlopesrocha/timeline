@@ -2625,5 +2625,44 @@
     ],
     "pages": 238,
     "bytes": 8278908
+  },
+  "2026-12-30-sdf-compression-multiresolution-sdf-intelligence": {
+    "title": "Inteligência SDF Multi-Resolução: Decomposição Geométrica Multi-Escala, Fusão Hierárquica de Campos e Compressão Progressiva",
+    "subtitle": "Estrutura global e de média escala, resíduos de alta frequência, análise escala-espaço, previsão entre escalas, células anisotrópicas, selecção adaptativa de representação e benchmark aeronáutico processual",
+    "summary": "Relatório autónomo de 20 páginas do protótipo de investigação Prompt 07 (nenhum codec de produção, shader, formato .sdfc ou benchmark de 25 codecs foi alterado). Audita XDF/CPSR/Adaptive 2.0/CASL/TACP/MESP/GLDCL/Symbol/recursivo/wavelet/transformada de blocos/tensor train/LOD neural/IR/Vulkan, e implementa um benchmark aeronáutico processual original determinístico e estanque em três níveis (baixo 8 partes/4 128 triângulos, médio 13 partes/8 484 triângulos, alto 34 partes/15 748 triângulos com pods de ponta, winglets, entradas/lábios, escapes, folgas de controlo, antena, sonda e pod sensor desligado intencionalmente) mais um conjunto comum de 14 formas com divisões disjuntas. Implementa sondas Gaussianas de escala-espaço (relatando separadamente alterações de sinal/componentes; suavização nunca assumida preservadora de topologia), bases globais analíticas/quadráticas e elipsoidais estruturais descobertas, benchmark de dez bases de alta frequência (Hermite/Chebyshev/Bernstein/Wendland/Haar/TT/dicionário/células adaptativas), transporte exacto de polinómios entre escalas (valor/gradiente/curvatura), octree isotrópica vs kd-tree anisotrópica com referenciais PCA orientados, suporte foliar sobreposto C1, quantização adaptativa esparsa int8/int16/FP16, alocação de precisão consciente de certificação, dicionário de resíduos, contabilidade de páginas Morton, serialização CRC e LOD progressivo empacotado/interpolação. Sob divisões idênticas e orçamento de 2 048 B em 14 entradas, M adaptativa completa atinge RMSE mediano de campo/superfície 0,0092/0,0141, normal 9,9 graus, IoU 0,929 e recall de traços finos 0,953 (melhor em 10/14); avião baixo/médio/alto 0,0132/0,0139/0,0156; G estilo XDF 0,0140 vs C recursivo 0,0191; L anisotrópica 0,0155 vs I isotrópica 0,0186; base+componentes médios 0,0302 a 114 B vs global 0,0471; 14/14 séries de interpolação LOD finitas, 13/14 monótonas; cobertura certificada de quantização mediana 98,4% (erro de ajuste à referência continua não certificado/por resolver); salto de fronteira 3,3e-4. Inclui 7 figuras, JSON em bruto, 34 testes e limites honestos de protótipo CPU/sem tempos GPU/fronteira de produção.",
+    "tags": [
+      "Compressão SDF",
+      "Multi-Resolução",
+      "Previsão Entre Escalas",
+      "Base Estrutural",
+      "Células Anisotrópicas",
+      "Escala-Espaço",
+      "LOD Progressivo",
+      "Benchmark Aeronáutico",
+      "Selecção Adaptativa",
+      "Certificação",
+      "Investigação"
+    ],
+    "pages": 20,
+    "bytes": 590759
+  },
+  "2026-12-30-sdf-compression-technical-report-multiresolution": {
+    "title": "Compressão de Campos de Distância com Sinal Multi-Algoritmo com Nível de Detalhe Acelerado por GPU e Comparação em Tempo Real",
+    "subtitle": "Artigo científico unificado com Inteligência SDF Multi-Resolução integrada, 18 entradas de protótipos de investigação, 25 codecs de produção, 50 animações LOD, galeria de 394 imagens e verificação de 374 verificações",
+    "summary": "Artigo científico unificado actualizado de 242 páginas integrando o estudo Prompt 07 Inteligência SDF Multi-Resolução e Compressão Adaptativa Entre Escalas ao lado de 25 codecs de produção e 18 entradas de protótipos de investigação (97 figuras de protótipo geradas, 280 métricas reportadas). Adiciona o benchmark aeronáutico processual (malhas estanques baixo/médio/alto), sondas de escala-espaço, bases globais/estruturais, benchmark de dez bases de resíduos de alta frequência, transporte polinomial entre escalas, células kd anisotrópicas com referenciais orientados, mistura C1 sobreposta, selecção adaptativa A-M, alocação de quantização consciente de certificação, serialização com páginas Morton e LOD progressivo empacotado/interpolação. Resultados medidos incluem M completa mediana campo/superfície 0,0092/0,0141, IoU 0,929, recall fino 0,953 a 2 012 B medianos em 14 entradas; avião alto M 0,0156 a 2 046 B; G 0,0140 vs C 0,0191; L 0,0155 vs I 0,0186; ablações 1-10 e contexto de produção reportados separadamente. Mantém/actualiza o benchmark do coelho com 25 codecs no mesmo experimento, Adaptive Compression 2.0, Preservação Certificada de Geometria e Topologia, Inteligência Hierárquica de Formas, Revolução do Runtime GPU XDF, Laboratório de Materiais e Fotosphera, Fronteira do Bases Matemáticas SDF Locais, 50 ciclos MP4 LOD ping-pong Basic/Glass e 394 imagens da galeria. A verificação cobre agora 374 verificações automatizadas (245 principais + 20 XDF + 19 Adaptive 2.0 + 22 certificação + 34 estrutura + 34 multi-resolução, 0 falhas) mais 54 testes do treinador autónomo.",
+    "tags": [
+      "Compressão SDF",
+      "Vulkan",
+      "Codecs",
+      "Multi-Resolução",
+      "Previsão Entre Escalas",
+      "Células Anisotrópicas",
+      "Benchmark Aeronáutico",
+      "LOD Progressivo",
+      "Benchmarks",
+      "Artigo"
+    ],
+    "pages": 242,
+    "bytes": 8439754
   }
 }

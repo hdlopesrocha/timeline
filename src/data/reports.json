@@ -3811,5 +3811,58 @@
       "Benchmarks",
       "Paper"
     ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-multiresolution-sdf-intelligence",
+    "project": "SDF Compression",
+    "title": "Multi-Resolution SDF Intelligence: Cross-Scale Geometry Decomposition, Hierarchical Field Fusion and Progressive Compression",
+    "subtitle": "Global and medium-scale structure, high-frequency residuals, scale-space analysis, cross-scale prediction, anisotropic cells, adaptive representation selection and a procedural aircraft benchmark",
+    "summary": "Standalone 20-page research-prototype report for Prompt 07 (no production codec, shader, .sdfc format or 25-codec benchmark changed). Audits XDF/CPSR/Adaptive 2.0/CASL/TACP/MESP/GLDCL/Symbol/recursive/wavelet/block-transform/tensor-train/neural-LOD/IR/Vulkan systems, then implements an original deterministic procedural watertight aircraft benchmark at low (8 parts, 4,128 triangles), medium (13 parts, 8,484 triangles) and high (34 parts, 15,748 triangles including wingtip pods, winglets, inlet recesses/lips, exhausts, control gaps, antenna, probe and an intentionally disconnected sensor pod) plus a 14-shape common dataset with disjoint splits. Implements Gaussian scale-space probes (separately reporting sign/component changes; smoothing never assumed topology-preserving), global analytical/quadratic and discovered structural ellipsoid bases, a ten-way high-frequency basis benchmark (Hermite/Chebyshev/Bernstein/Wendland/Haar/TT/dictionary/adaptive cells), exact value/gradient/curvature cross-scale polynomial transport, isotropic octree vs anisotropic kd-tree cells with oriented PCA frames, overlapping C1 smooth leaf-support activation, sparse int8/int16/FP16 adaptive quantization, certification-aware precision allocation, leaf residual dictionary, Morton-page byte accounting, CRC serialization and progressive packed LOD/interpolation. Under identical splits and 2,048 B budget over 14 inputs, complete adaptive M reaches median field/surface RMSE 0.0092/0.0141, normal 9.9 degrees, IoU 0.929 and thin-feature recall 0.953 (best on 10/14 inputs); M aircraft low/medium/high field RMSE 0.0132/0.0139/0.0156 at ~2 KB; XDF-style G 0.0140 vs recursive C 0.0191; anisotropic L 0.0155 vs isotropic I 0.0186; ablations show structural base+medium 0.0302 at 114 B vs global 0.0471; 14/14 LOD interpolation series finite, 13/14 monotone; stored-field quantization-certified coverage median 98.4% (reference-fit error remains uncertified/unresolved); boundary probe jump 3.3e-4. Includes 7 figures, raw JSON, 34 tests and honest CPU-prototype/no-GPU-timing/production-gate limits.",
+    "date": "2026-12-30T08:15:00Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 20,
+    "bytes": 590759,
+    "file": "reports/2026-12-30_sdf_compression_multiresolution_sdf_intelligence.pdf",
+    "source": "sdf-compression/docs/report/multiresolution_sdf_intelligence.pdf",
+    "tags": [
+      "SDF Compression",
+      "Multi-Resolution",
+      "Cross-Scale Prediction",
+      "Structural Base",
+      "Anisotropic Cells",
+      "Scale-Space",
+      "Progressive LOD",
+      "Aircraft Benchmark",
+      "Adaptive Selection",
+      "Certification",
+      "Research"
+    ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-technical-report-multiresolution",
+    "project": "SDF Compression",
+    "title": "Multi-Algorithm Signed Distance Field Compression with GPU-Accelerated Level of Detail and Real-Time Comparison",
+    "subtitle": "Unified scientific paper with integrated Multi-Resolution SDF Intelligence, 18 research-prototype entries, 25 production codecs, 50 LOD animations, 394-image gallery and 374-check verification",
+    "summary": "Updated 242-page unified scientific paper integrating Prompt 07 Multi-Resolution SDF Intelligence & Adaptive Cross-Scale Compression alongside 25 production codecs and 18 research-prototype entries (97 generated prototype figures, 280 reported metrics). Adds the procedural aircraft benchmark (low/medium/high watertight meshes), scale-space probes, global/structural bases, ten-way high-frequency residual basis benchmark, cross-scale polynomial transport, anisotropic kd cells with oriented frames, overlapping C1 leaf blending, adaptive representation selection A-M, certification-aware quantization allocation, Morton-page serialization and progressive packed LOD/interpolation. Measured prototype results include complete M median field/surface RMSE 0.0092/0.0141, IoU 0.929, thin recall 0.953 at 2,012 B median over 14 inputs; aircraft high M 0.0156 at 2,046 B; G 0.0140 vs C 0.0191; L 0.0155 vs I 0.0186; ablations 1-10 and production context reported separately. Retains/refreshes the 25-codec same-experiment rabbit benchmark, Adaptive Compression 2.0, Certified Geometry & Topology Preservation, Hierarchical Shape Intelligence, XDF GPU Runtime Revolution, Photosphere & Material Lab, Local SDF Mathematical Basis Frontier, 50 Basic/Glass ping-pong LOD MP4 loops and 394 gallery images. Verification now covers 374 automated checks (245 main + 20 XDF + 19 Adaptive 2.0 + 22 certification + 34 structure + 34 multiresolution, 0 failures) plus 54 standalone trainer tests.",
+    "date": "2026-12-30T08:15:20Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 242,
+    "bytes": 8439754,
+    "file": "reports/2026-12-30_sdf_compression_technical_report_multiresolution.pdf",
+    "source": "sdf-compression/docs/report/technical_report.pdf",
+    "tags": [
+      "SDF Compression",
+      "Vulkan",
+      "Codecs",
+      "Multi-Resolution",
+      "Cross-Scale Prediction",
+      "Anisotropic Cells",
+      "Aircraft Benchmark",
+      "Progressive LOD",
+      "Benchmarks",
+      "Paper"
+    ]
   }
 ]
