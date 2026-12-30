@@ -2332,5 +2332,53 @@
     ],
     "pages": 606,
     "bytes": 5741000
+  },
+  "2026-12-30-sdf-compression-technical-report": {
+    "title": "Compression de champs de distance signée multi-algorithmes avec niveau de détail accéléré par GPU et comparaison en temps réel",
+    "subtitle": "Article scientifique unifié mis à jour : 24 codecs de production, 13 prototypes de recherche mesurés, Frontière des bases mathématiques locales pour SDF (Hermite, Chebyshev/Legendre, RBF, Bernstein, tenseurs de faible rang), interpolation LoD continue, mouvement temporel et résultats mesurés",
+    "summary": "Article scientifique unifié mis à jour de 219 pages présentant un système C++20/Vulkan qui compresse des maillages triangulaires en actifs SDF hiérarchiques exécutables et mesure 24 codecs de production plus 13 algorithmes prototypes de recherche implémentés (CASL, MESP, GLDCL, CPSR, HRRC, SAIT, PRDL, SDF-IR, OER, SRHP, TACP, MVT, XDF). Ajoute une section intégrée sur la Frontière des bases mathématiques locales pour SDF qui audite la hiérarchie quadratique actuelle prédite par le parent et compare Hermite adaptatif, Chebyshev/Legendre, RBF compact de Wendland, Bernstein et résidus tensoriels locaux de faible rang, avec tableaux de conditionnement, comparaisons de stockage des coefficients, analyse des dérivées/certification, validation proposée dans la même expérience et recommandations classées ; aucun codec, format ou benchmark de production n’a été modifié. Couvre les charges utiles mesurées, l’erreur de surface, la validation par LOD, la distillation neuronale, l’interpolation continue de champ L0→Ln avec 48 boucles MP4 Basic/Glass ping-pong, le Photosphere & Material Lab, 63 figures de prototypes, 212 métriques de prototypes, ainsi que le mouvement rigide/similarité à temps continu sur GPU.",
+    "tags": [
+      "Compression SDF",
+      "Vulkan",
+      "Codecs",
+      "Prototypes de recherche",
+      "Recherche sur les bases locales",
+      "Hermite",
+      "Chebyshev",
+      "Legendre",
+      "RBF",
+      "Bernstein",
+      "Tenseurs de faible rang",
+      "Distillation neuronale",
+      "LoD",
+      "Mouvement temporel",
+      "Benchmarks",
+      "Article"
+    ],
+    "pages": 219,
+    "bytes": 7505928
+  },
+  "2026-12-30-sdf-compression-local-sdf-basis-research": {
+    "title": "Frontière des bases mathématiques locales pour SDF",
+    "subtitle": "Représentations adaptatives de Hermite, Chebyshev/Legendre, RBF compact, Bernstein et tenseurs de faible rang pour la compression hiérarchique des résidus · Recherche approfondie, analyse mathématique et feuille de route d’implémentation",
+    "summary": "Rapport de recherche et de conception technique auditant le HEAD a274442 de sdf-compression et étudiant cinq familles d’approximation locale de SDF pour la compression hiérarchique additive des résidus prédite par le parent : Hermite adaptatif (valeurs/gradients partagés et tricubique), Chebyshev et Legendre multivariés (tenseur, degré total et masques épars, Clenshaw), dictionnaires locaux de RBF compact de Wendland, réseaux de contrôle Bernstein produit tensoriel avec bornes convexes d’intervalle/dérivée/quantification, et résidus tensoriels locaux de faible rang (TT, HT, CP) comparés au codec tensor-train existant. Dérive les représentations en coordonnées locales normalisées, le stockage des coefficients/métadonnées, la complexité en valeur et gradient analytique, la sensibilité à la quantification, le conditionnement (avec tableaux calculés en float64), l’analyse conservatrice des dérivées/certification, les mises en garde sur la continuité du gradient de mélange, les options d’intégration hiérarchique et les compromis entre noyau uniforme et codec hétérogène. Sépare clairement les faits vérifiés, la mathématique établie, les hypothèses et les expériences proposées dans la même expérience ; classe d’abord les modèles locaux XDF Chebyshev/Legendre épars prédits par le parent (première cible d’implémentation), deuxièmement les certificats Bernstein et troisièmement les résidus tensoriels hiérarchiques locaux de faible rang. Aucun codec, shader, format de sérialisation ni benchmark de production n’a été modifié.",
+    "tags": [
+      "Compression SDF",
+      "Base locale",
+      "Hermite",
+      "Chebyshev",
+      "Legendre",
+      "RBF",
+      "Wendland",
+      "Bernstein",
+      "Tensor Train",
+      "Tenseurs de faible rang",
+      "XDF",
+      "Conditionnement",
+      "Certification",
+      "Recherche"
+    ],
+    "pages": 35,
+    "bytes": 422338
   }
 }

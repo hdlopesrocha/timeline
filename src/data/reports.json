@@ -3427,5 +3427,67 @@
       "Vulkan",
       "Current"
     ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-technical-report",
+    "project": "SDF Compression",
+    "title": "Multi-Algorithm Signed Distance Field Compression with GPU-Accelerated Level of Detail and Real-Time Comparison",
+    "subtitle": "Updated unified scientific paper: 24 production codecs, 13 measured research prototypes, Local SDF Mathematical Basis Frontier (Hermite, Chebyshev/Legendre, RBF, Bernstein, low-rank tensors), continuous LOD interpolation, temporal motion and measured results",
+    "summary": "Updated 219-page unified scientific paper presenting a C++20/Vulkan system that compresses triangle meshes into executable hierarchical SDF assets and measures 24 production codecs plus 13 implemented research-prototype algorithms (CASL, MESP, GLDCL, CPSR, HRRC, SAIT, PRDL, SDF-IR, OER, SRHP, TACP, MVT, XDF). Adds an integrated Local SDF Mathematical Basis Frontier section auditing the current quadratic parent-predicted hierarchy and comparing adaptive Hermite, Chebyshev/Legendre, compact Wendland RBF, Bernstein and local low-rank tensor residuals, with conditioning tables, coefficient-storage comparisons, derivative/certification analysis, proposed same-experiment validation and ranked recommendations; no production codec, format or benchmark changed. Covers measured payloads, surface error, per-LOD validation, neural distillation, continuous L0→Ln field interpolation with 48 Basic/Glass ping-pong MP4 loops, the Photosphere & Material Lab, 63 prototype figures, 212 prototype metrics, and GPU continuous-time rigid/similarity motion.",
+    "date": "2026-12-30T00:21:00Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 219,
+    "bytes": 7505928,
+    "file": "reports/2026-12-30_sdf_compression_technical_report.pdf",
+    "source": "sdf-compression/docs/report/technical_report.pdf",
+    "tags": [
+      "SDF Compression",
+      "Vulkan",
+      "Codecs",
+      "Research Prototypes",
+      "Local Basis Research",
+      "Hermite",
+      "Chebyshev",
+      "Legendre",
+      "RBF",
+      "Bernstein",
+      "Low-Rank Tensors",
+      "Neural Distillation",
+      "LoD",
+      "Temporal Motion",
+      "Benchmarks",
+      "Paper"
+    ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-local-sdf-basis-research",
+    "project": "SDF Compression",
+    "title": "Local SDF Mathematical Basis Frontier",
+    "subtitle": "Adaptive Hermite, Chebyshev/Legendre, Compact RBF, Bernstein and Low-Rank Tensor Representations for Hierarchical Residual Compression · Deep Research, Mathematical Analysis and Implementation Roadmap",
+    "summary": "Research and technical design report auditing HEAD a274442 of sdf-compression and investigating five local SDF approximation families for additive parent-predicted hierarchical residual compression: adaptive Hermite (shared value/gradient and tricubic), multivariate Chebyshev and Legendre (tensor, total-degree and sparse masks, Clenshaw), compact Wendland RBF local dictionaries, tensor-product Bernstein control nets with convex-hull range/derivative/quantization bounds, and local low-rank tensor residuals (TT, HT, CP) compared with the existing tensor-train codec. Derives normalized local coordinate representations, coefficient/metadata storage, value and analytic-gradient complexity, quantization sensitivity, conditioning (with computed float64 tables), conservative derivative/certification analysis, blending-gradient continuity caveats, hierarchical integration options and uniform-kernel versus heterogeneous-codec trade-offs. Clearly separates verified implementation facts, established mathematics, hypotheses and proposed same-experiment experiments; ranks sparse parent-predicted Chebyshev/Legendre XDF local models first (first implementation target), Bernstein certificates second and local hierarchical low-rank tensor residuals third. No codec, shader, serialization format or production benchmark was modified.",
+    "date": "2026-12-30T00:20:00Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 35,
+    "bytes": 422338,
+    "file": "reports/2026-12-30_sdf_compression_local_sdf_basis_research.pdf",
+    "source": "sdf-compression/docs/report/local_sdf_basis_research.pdf",
+    "tags": [
+      "SDF Compression",
+      "Local Basis",
+      "Hermite",
+      "Chebyshev",
+      "Legendre",
+      "RBF",
+      "Wendland",
+      "Bernstein",
+      "Tensor Train",
+      "Low-Rank Tensors",
+      "XDF",
+      "Conditioning",
+      "Certification",
+      "Research"
+    ]
   }
 ]

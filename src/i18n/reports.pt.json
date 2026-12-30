@@ -2332,5 +2332,53 @@
     ],
     "pages": 612,
     "bytes": 5756522
+  },
+  "2026-12-30-sdf-compression-technical-report": {
+    "title": "Compressão de Campos de Distância com Sinal Multi-Algoritmo com Nível de Detalhe Acelerado por GPU e Comparação em Tempo Real",
+    "subtitle": "Artigo científico unificado actualizado: 24 codecs de produção, 13 protótipos de investigação medidos, Fronteira de Bases Matemáticas Locais para SDF (Hermite, Chebyshev/Legendre, RBF, Bernstein, tensores de baixo posto), interpolação contínua de LoD, movimento temporal e resultados medidos",
+    "summary": "Artigo científico unificado actualizado de 219 páginas que apresenta um sistema C++20/Vulkan que comprime malhas triangulares em recursos SDF hierárquicos executáveis e mede 24 codecs de produção mais 13 algoritmos protótipo de investigação implementados (CASL, MESP, GLDCL, CPSR, HRRC, SAIT, PRDL, SDF-IR, OER, SRHP, TACP, MVT, XDF). Adiciona uma secção integrada sobre a Fronteira de Bases Matemáticas Locais para SDF que audita a actual hierarquia quadrática predita pelo pai e compara Hermite adaptativo, Chebyshev/Legendre, RBF compacto de Wendland, Bernstein e resíduos tensoriais locais de baixo posto, com tabelas de condicionamento, comparações de armazenamento de coeficientes, análise de derivadas/certificação, validação proposta no mesmo experimento e recomendações ordenadas; nenhum codec, formato ou benchmark de produção foi alterado. Abrange payloads medidos, erro de superfície, validação por LoD, destilação neural, interpolação contínua de campo L0→Ln com 48 ciclos MP4 ping-pong Basic/Glass, o Photosphere & Material Lab, 63 figuras e 212 métricas de protótipos, e movimento contínuo rígido/similaridade em GPU.",
+    "tags": [
+      "Compressão SDF",
+      "Vulkan",
+      "Codecs",
+      "Protótipos de Investigação",
+      "Investigação de Bases Locais",
+      "Hermite",
+      "Chebyshev",
+      "Legendre",
+      "RBF",
+      "Bernstein",
+      "Tensores de Baixo Posto",
+      "Destilação Neural",
+      "LoD",
+      "Movimento Temporal",
+      "Benchmarks",
+      "Artigo"
+    ],
+    "pages": 219,
+    "bytes": 7505928
+  },
+  "2026-12-30-sdf-compression-local-sdf-basis-research": {
+    "title": "Fronteira de Bases Matemáticas Locais para SDF",
+    "subtitle": "Representações Adaptativas de Hermite, Chebyshev/Legendre, RBF Compacto, Bernstein e Tensores de Baixo Posto para Compressão Hierárquica de Resíduos · Investigação Aprofundada, Análise Matemática e Roteiro de Implementação",
+    "summary": "Relatório de investigação e desenho técnico que audita o HEAD a274442 do sdf-compression e investiga cinco famílias de aproximação local de SDF para compressão hierárquica aditiva de resíduos predita pelo pai: Hermite adaptativo (valores/gradientes partilhados e tricúbico), Chebyshev e Legendre multivariados (tensor, grau total e máscaras esparsas, Clenshaw), dicionários locais de RBF compacto de Wendland, redes de controlo Bernstein tensor-produto com limites convexos de intervalo/derivada/quantização, e resíduos tensoriais locais de baixo posto (TT, HT, CP) comparados com o codec tensor-train existente. Deriva representações em coordenadas locais normalizadas, armazenamento de coeficientes/metadados, complexidade de valor e gradiente analítico, sensibilidade à quantização, condicionamento (com tabelas calculadas em float64), análise conservadora de derivadas/certificação, advertências de continuidade do gradiente de mistura, opções de integração hierárquica e compromissos entre kernel uniforme e codec heterogéneo. Separa claramente factos verificados, matemática estabelecida, hipóteses e experimentos propostos no mesmo experimento; ordena modelos locais XDF Chebyshev/Legendre esparsos preditos pelo pai em primeiro lugar (primeiro alvo de implementação), certificados Bernstein em segundo e resíduos tensoriais hierárquicos locais de baixo posto em terceiro. Nenhum codec, shader, formato de serialização ou benchmark de produção foi modificado.",
+    "tags": [
+      "Compressão SDF",
+      "Base Local",
+      "Hermite",
+      "Chebyshev",
+      "Legendre",
+      "RBF",
+      "Wendland",
+      "Bernstein",
+      "Tensor Train",
+      "Tensores de Baixo Posto",
+      "XDF",
+      "Condicionamento",
+      "Certificação",
+      "Investigação"
+    ],
+    "pages": 35,
+    "bytes": 422338
   }
 }
