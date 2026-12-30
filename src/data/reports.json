@@ -5711,5 +5711,63 @@
       "Benchmarks",
       "Paper"
     ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-geometry-compression-information-theoretic-limits",
+    "project": "SDF Compression",
+    "title": "Geometry Compression at the Information-Theoretic Limit: Conditional Lower Bounds, MDL, Entropy-Aware Coding, Adaptive Quantization and Joint Storage--GPU Execution",
+    "subtitle": "Controlled 14-shape study distinguishing conditional mathematical lower bounds, statistical entropy estimates and empirical codecs across ten experiments with actual serialized bytes, CPU decode cost and Vulkan/SPIR-V execution",
+    "summary": "Standalone 17-page Prompt 14 research-prototype report (no production codec, shader, runtime, .sdfc asset or prior Prompt 09/12/13 artifact modified). Implements information-theoretic foundations (Shannon/conditional entropy, mutual information, source coding, rate-distortion, MDL, Kolmogorov limitations, minimum sufficient descriptions), a multi-coordinate geometric rate-distortion model (surface RMS/max/sign/topology/thin/normal/curvature/execution), conditional parameter and C0/C2 bump packing lower-bound constructions with explicit assumptions/constants (not universal tight limits; mean conditional bound 9.40 B), complete-container MDL representation selection with optional residual corrections (E2: 1,577 B mean vs 5,097 B error-only, saving 3,519 B; 14/14 validation feasible, 9/14 test pass; parameter-count selection 340 B but only 4/14 test pass), entropy-aware structural payload/repeated-block dictionary coding (E3: dictionary saves 1,650 B mean vs independent Huffman, reuse mean 8.3% max 37%), conditional spatial coding with plug-in/Miller-Madow/Chao-Shen/order-1/conditional entropy estimates and actual Huffman/arithmetic/context/zlib streams (E4: spatial prediction saves 31.1% zlib; context Huffman mixed after table overhead), adaptive bit-packed quantization (E5: mean-4 feature RMS 0.0088 vs uniform 0.0334; mean-5 sensitivity 0.0090 RMS at 3,841 B vs uniform5 0.0130 at 4,185 B) and sensitivity-driven allocation/parameter sensitivity (E6), predictive residual/sparse coding (E7), hierarchical multiresolution entropy coding (E8: conditional predictability 12.7% but actual streams larger by 1,820 B mean after per-level metadata), joint rate-distortion optimization (E9: 1,196 B target-feasible vs 3,136 B existing baseline, saving 1,940 B), and actual Vulkan/SPIR-V storage/GPU execution trade-offs for fp32/fp16/int8/int4 packed grid formats (E10: fp32 fastest at 0.0853 ms with 21,436 B serialized; int4 4,596 B but slower 0.4477 ms, min hit-mask IoU 0.949). Practical estimator separates conditional bounds (9.40 B), statistical entropy estimates (5,879 B), USIR baseline (6,684 B), best practical codec (1,033 B), context predictability 24.2% and structural reuse 8.3%; not claiming optimality. 15 figures, 128 dedicated tests (1,221 checks total), production inventory unchanged.",
+    "date": "2026-12-30T18:50:00Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 17,
+    "bytes": 819480,
+    "file": "reports/2026-12-30_sdf_compression_geometry_compression_information_theoretic_limits.pdf",
+    "source": "sdf-compression/docs/report/geometry_compression_information_theoretic_limits.tex",
+    "tags": [
+      "SDF Compression",
+      "Information Theory",
+      "Rate-Distortion",
+      "Lower Bounds",
+      "MDL",
+      "Entropy Coding",
+      "Conditional Coding",
+      "Adaptive Quantization",
+      "Residual Coding",
+      "Hierarchical Coding",
+      "GPU Execution",
+      "Vulkan",
+      "Benchmarks",
+      "Research"
+    ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-technical-report-information-theory",
+    "project": "SDF Compression",
+    "title": "Multi-Algorithm Signed Distance Field Compression with GPU-Accelerated Level of Detail and Real-Time Comparison",
+    "subtitle": "Unified scientific paper with integrated Prompt 14 Geometry Compression at the Information-Theoretic Limit, 25 research-prototype entries, 25 production codecs, 50 LOD animations, 394-image gallery and 1,221-check verification",
+    "summary": "Updated 275-page unified scientific paper integrating the Prompt 14 Geometry Compression at the Information-Theoretic Limit section alongside 25 production codecs and 25 research-prototype entries (183 generated prototype figures, 399 reported metrics). Adds the integrated Prompt 14 section: information-theoretic foundations, conditional geometric lower-bound constructions, multi-coordinate rate-distortion model, MDL selection, entropy-aware structural/spatial/predictive/hierarchical coding, adaptive quantization/sensitivity allocation, joint rate-distortion optimization and actual Vulkan/SPIR-V storage/GPU execution trade-offs with explicit separation of conditional bounds, statistical estimates and measured codecs. Refreshes all preceding production/prototype content, 50 Basic/Glass ping-pong LOD MP4 loops and 394 gallery images. Verification now covers 1,221 automated checks (245 main + 20 XDF + 19 Adaptive 2.0 + 22 certification + 34 structure + 34 multi-resolution + 82 neural structural evolution + 90 universal compiler + 78 runtime scheduler + 85 autonomous research + 212 universal geometry + 172 universal geometry compiler + 128 information theory, 0 failures) plus 54 standalone trainer tests.",
+    "date": "2026-12-30T18:50:01Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 275,
+    "bytes": 10025320,
+    "file": "reports/2026-12-30_sdf_compression_technical_report_information_theory.pdf",
+    "source": "sdf-compression/docs/report/technical_report.pdf",
+    "tags": [
+      "SDF Compression",
+      "Vulkan",
+      "Codecs",
+      "Information Theory",
+      "Conditional Bounds",
+      "MDL",
+      "Entropy Coding",
+      "Adaptive Quantization",
+      "Rate-Distortion",
+      "GPU Execution",
+      "Benchmarks",
+      "Paper"
+    ]
   }
 ]
