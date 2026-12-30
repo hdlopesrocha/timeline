@@ -5570,5 +5570,32 @@
       "Benchmarks",
       "Paper"
     ]
+  },
+  {
+    "id": "2026-12-30-nostr-pub-bitcoin-testnet-marketplace-proof",
+    "project": "Nostr Pub",
+    "title": "Nostr Pub Marketplace on Bitcoin Testnet — Proof Report",
+    "subtitle": "Buying and selling with and without conflict resolution: live 2-of-3 P2WSH escrow, faucet BTC request/return, relay privacy and automated verification",
+    "summary": "Live Bitcoin testnet4 proof of the Nostr Pub marketplace with three independent Nostr identities (buyer, seller and arbitrator) and three real orders settled through co-signed P2WSH 2-of-3 escrow contracts. No-conflict flow: buyer funds, seller marks delivered, buyer signs release PSBT, seller co-signs/finalizes and the seller receives 2,500 sats on-chain. Conflict flow 1: buyer opens a dispute, encrypted evidence is exchanged, arbitrator accepts and decides refund, buyer creates refund PSBT, arbitrator co-signs/finalizes and the buyer receives 2,500 sats on-chain. Conflict flow 2: buyer disputes a materially different item, arbitrator decides release, arbitrator creates release PSBT, buyer co-signs/finalizes and the seller receives 2,500 sats on-chain. All three settlements and the single 3-output funding transaction (3 x 7,000 sats escrow + 2,852 sats change, 4,000 sats fee) were confirmed in block 169097/169091, with payment tracker support for testnet reorgs and final states PAYMENT_RELEASED / REFUNDED. The faucet sent 111,000 sats (tx 9a48f525..., block 169082); 69,500 sats were returned to the faucet return address across 3 final sweeps and 2 preliminary 2-of-3 recovery transactions, 41,500 sats were paid in miner fees, and all derived wallets ended with 0 UTXOs. Relay audit: 43 stored events (11 DMs, 20 actions, 9 contracts, store and arbitrator profile), no shipping address or dispute evidence in public events, and encrypted DMs contained no plaintext order/evidence data. Also documents a real Esplora /tx vout-index parser bug fixed with regression test, a duplicate funded-action race, an arbitrator dispute-inbox gap, 309 passing unit tests, 4 passing Playwright E2E tests and a rebuilt signed Android APK (v1.3.3).",
+    "date": "2026-12-30T16:20:00Z",
+    "category": "Audit",
+    "status": "Published",
+    "pages": 9,
+    "bytes": 335649,
+    "file": "reports/2026-12-30_nostr_pub_bitcoin_testnet_marketplace_proof.pdf",
+    "source": "nostr-pub/docs/testnet-proof/report.md",
+    "tags": [
+      "Nostr Pub",
+      "Bitcoin Testnet4",
+      "Marketplace",
+      "2-of-3 Escrow",
+      "P2WSH Multisig",
+      "Conflict Resolution",
+      "Arbitration",
+      "Faucet",
+      "Relay Privacy",
+      "Proof Report",
+      "Audit"
+    ]
   }
 ]

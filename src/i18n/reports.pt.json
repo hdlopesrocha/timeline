@@ -3779,5 +3779,25 @@
     "title": "Compressão de Campos de Distância com Sinal Multi-Algoritmo com Nível de Detalhe Acelerado por GPU e Comparação em Tempo Real",
     "subtitle": "Artigo científico unificado com Investigação Autónoma e Inteligência de Compressão para SDF Prompt 11 integrada, 22 entradas de protótipos de investigação, 25 codecs de produção, 50 animações LOD, galeria de 394 imagens e verificação de 709 verificações",
     "summary": "Artigo científico unificado actualizado de 262 páginas integrando a secção Prompt 11 de Investigação Autónoma e Inteligência de Compressão para SDF ao lado de 25 codecs de produção e 22 entradas de protótipos de investigação (138 figuras de protótipo geradas, 352 métricas reportadas). Adiciona a secção integrada Prompt 11: catálogo de algoritmos do repositório (46 entradas), conjunto de dados controlado determinístico de 12 formas, composição declarativa de candidatos USIR e rejeição de incompatibilidades, motor de experiências isolado e reparável com orçamentos de recursos e arquivo apenas de acréscimo, hipóteses híbridas falsificáveis, comparação de dez estratégias de descoberta com orçamento igualado, análise de falhas, transferência entre geometrias, frentes Pareto multi-objectivo, validação real Vulkan/SPIR-V de finalistas (10/10 consistentes CPU/GPU, diferença máxima 1,15e-7) e portão de promoção estrito com revisão humana explícita e inventário de produção inalterado. Actualiza o agendador de runtime Prompt 10 e todo o conteúdo de produção/protótipos precedente, 50 ciclos MP4 LOD Basic/Glass e 394 imagens de galeria. A verificação cobre agora 709 verificações automáticas (245 principais + 20 XDF + 19 Adaptive 2.0 + 22 certificação + 34 estrutura + 34 multi-resolução + 82 evolução estrutural neural + 90 compilador universal + 78 agendador de runtime + 85 investigação autónoma, 0 falhas) mais 54 testes autónomos de treino."
+  },
+  "2026-12-30-nostr-pub-bitcoin-testnet-marketplace-proof": {
+    "title": "Marketplace do Nostr Pub em Bitcoin Testnet — Relatório de Provas",
+    "subtitle": "Compra e venda com e sem resolução de conflitos: escrow 2-of-3 P2WSH real, pedido e devolução de BTC ao faucet, privacidade do relay e verificação automatizada",
+    "summary": "Prova real em Bitcoin testnet4 do marketplace do Nostr Pub com três identidades Nostr independentes (comprador, vendedor e árbitro) e três encomendas liquidadas por contratos de escrow P2WSH 2-of-3 co-assinados. Fluxo sem conflito: o comprador financia, o vendedor marca entrega, o comprador assina o PSBT de libertação, o vendedor co-assina/finaliza e recebe 2.500 sats on-chain. Conflito 1: o comprador abre disputa, troca provas cifradas, o árbitro aceita e decide reembolso, o comprador cria o PSBT de reembolso, o árbitro co-assina/finaliza e o comprador recebe 2.500 sats on-chain. Conflito 2: o comprador disputa um produto materialmente diferente, o árbitro decide libertação, o árbitro cria o PSBT de libertação, o comprador co-assina/finaliza e o vendedor recebe 2.500 sats on-chain. As três liquidações e a transação única de financiamento com 3 saídas de escrow (3 x 7.000 sats + 2.852 sats de troco, taxa 4.000 sats) foram confirmadas nos blocos 169097/169091, com o payment tracker a lidar com reorgs da testnet e estados finais PAYMENT_RELEASED / REFUNDED. O faucet enviou 111.000 sats (tx 9a48f525..., bloco 169082); 69.500 sats foram devolvidos ao endereço de retorno em 3 sweeps finais e 2 recuperações preliminares 2-of-3, 41.500 sats pagaram taxas de mineração e todas as carteiras derivadas ficaram com 0 UTXOs. Auditoria do relay: 43 eventos guardados (11 DMs, 20 ações, 9 contratos, loja e perfil de árbitro), sem endereço de envio nem prova de disputa em eventos públicos, e DMs cifradas sem texto simples de encomenda/evidência. Documenta ainda um bug real do parser de vout do Esplora /tx corrigido com teste de regressão, uma corrida de ações funded duplicadas, uma lacuna no inbox de disputas do árbitro, 309 testes unitários e 4 testes Playwright E2E a passar, e um APK Android assinado reconstruído (v1.3.3).",
+    "tags": [
+      "Nostr Pub",
+      "Bitcoin Testnet4",
+      "Marketplace",
+      "Escrow 2-of-3",
+      "Multisig P2WSH",
+      "Resolução de Conflitos",
+      "Arbitragem",
+      "Faucet",
+      "Privacidade do Relay",
+      "Relatório de Provas",
+      "Auditoria"
+    ],
+    "pages": 9,
+    "bytes": 335649
   }
 }
