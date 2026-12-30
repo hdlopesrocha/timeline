@@ -5769,5 +5769,64 @@
       "Benchmarks",
       "Paper"
     ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-universal-procedural-geometry-discovery",
+    "project": "SDF Compression",
+    "title": "Universal Procedural Geometry Discovery and Synthesis: Typed Executable Programs, Rule/Symbolic/Recursive Discovery, Symmetry and Repetition Folding, Hybrid Residuals, E-Graph Optimization, Cross-Object Libraries, Offline Neural Guidance, Vulkan Execution and Automatic Representation Selection",
+    "subtitle": "Controlled 25-shape study of a typed 53-operator procedural grammar, automatic rule/symbolic/recursive/symmetry/repetition/hybrid discovery, DAG/e-graph optimization, cross-object PDL1 skeleton library, offline synthetic-MLP guidance with zero runtime neural inference, actual Vulkan/SPIR-V execution and validation-based procedural-versus-existing-codec selection",
+    "summary": "Standalone 19-page Prompt 15 research-prototype report (no production codec, shader, runtime, .sdfc asset or prior Prompt 09/14 artifact modified). Implements a typed hash-consed procedural DAG with 53 operators across primitives (3D/2D/gyroid), hard/smooth CSG, exact/approximate transforms, finite translation/radial repetition, symmetry folding, sparse polynomial/rational/Fourier/compact-RBF/radial-spline/piecewise math fields and structural definitions/instances/recursive grids/local polynomial residuals, with explicit exact/conservative/approximate/generic-implicit/residual semantics, deterministic PDG1/PDA1 serialization and malformed-stream rejection (59-program suite covers 53/53 ops; 9/9 malformed streams rejected). On one deterministic 25-shape dataset (hash 2ad05b339430b657...; organic and mechanical groups), multi-view clustering plus analytic primitive fitting and greedy CSG assembly reaches mean test surface RMS 0.0191 with 16/25 test target passes (mean 519.6 B complete zlib final programs after folding); symbolic regression passes 9/25 at mean 0.0335 RMS; recursive kd-tree decomposition passes 10/25 at 0.0312 RMS; hybrid local/grid residual codes are evaluated under the same protocol. Symmetry folding is accepted on 2 shapes and repetition folding on 4 shapes, saving 86 and 462 raw bytes on accepted folds; symmetry matches 10/10 checked ground truths and repetition 4/7 (honest misses on radial/recursive/semantic-bilateral expectations). Linear plus bounded e-graph optimization removes 11,282 raw bytes on redundant equivalent programs with verified equivalence. A cross-object PDL1 skeleton library saves 6,302 complete zlib bytes over independent assets with 16% cross-object shared-skeleton reuse and exact verified reconstruction; primitive-template quantization measures reuse/error trade-offs. Offline shallow NumPy MLP guidance reaches 52.5% top-1 / 89.4% top-3 on synthetic held-out clouds and serializes zero neural parameters into programs; top-4 guided discovery did not improve mean time or RMS in this run and is reported honestly. All 25 discovered programs compile to GLSL/SPIR-V eval and ray-march shaders and execute on Vulkan (25/25 each, maximum CPU/GPU field difference 4.4e-7, mean ray hit-mask IoU 1.0, mean VGPRs 27.8, zero spills). Validation-based selection compares procedural candidates against seven existing codecs: procedural selected on 19/25 shapes at mean 1,226.6 B versus 4,275.8 B for the best existing codec (saving 3,049.2 B), but 19/25 versus 25/25 test passes with six validation/test gaps and zero oracle regret on selected test-passing shapes explicitly reported. Includes multi-seed variance (10 shapes, 30 runs, within-shape test-RMS std 0.0036), component/selection ablations, bootstrap test-RMS intervals, heuristic calibration (Brier 0.081, ECE 0.064), genuine failure cases on organic/high-curvature/adversarial geometry, 15 figures, 162 dedicated tests (1,383 total checks), no production code/shader/.sdfc change; production inventory b9a7c03822460a01... unchanged.",
+    "date": "2026-12-30T20:05:00Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 19,
+    "bytes": 1735075,
+    "file": "reports/2026-12-30_sdf_compression_universal_procedural_geometry_discovery.pdf",
+    "source": "sdf-compression/docs/report/universal_procedural_geometry_discovery.tex",
+    "tags": [
+      "SDF Compression",
+      "Procedural Geometry",
+      "Program Synthesis",
+      "Symbolic Regression",
+      "Symmetry",
+      "Repetition",
+      "E-Graphs",
+      "DAG Optimization",
+      "Cross-Object Library",
+      "Neural Guidance",
+      "Vulkan",
+      "GPU Execution",
+      "Representation Selection",
+      "Benchmarks",
+      "Research"
+    ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-technical-report-procedural-discovery",
+    "project": "SDF Compression",
+    "title": "Multi-Algorithm Signed Distance Field Compression with GPU-Accelerated Level of Detail and Real-Time Comparison",
+    "subtitle": "Unified scientific paper with integrated Prompt 15 Universal Procedural Geometry Discovery and Synthesis, 26 research-prototype entries, 25 production codecs, 50 LOD animations, 394-image gallery and 1,383-check verification",
+    "summary": "Updated 277-page unified scientific paper integrating the Prompt 15 Universal Procedural Geometry Discovery and Synthesis section alongside 25 production codecs and 26 research-prototype entries (198 generated prototype figures, 412 reported metrics). Adds the integrated Prompt 15 section: typed 53-operator exact/approximate procedural program DAG, automatic primitive/rule discovery on a 25-shape shared protocol, symbolic regression, recursive kd-tree decomposition, symmetry/repetition detection and verified folding, hybrid local/grid residuals, DAG/e-graph optimization, cross-object PDL1 skeleton library with verified reconstruction and held-out analysis, offline synthetic-MLP guidance with zero runtime neural parameters, 25/25 actual Vulkan/SPIR-V eval and ray-march compilation/execution (max CPU/GPU field difference 4.4e-7, mean hit-mask IoU 1.0), and validation-based automatic selection between procedural programs and seven existing codecs (procedural selected on 19/25 shapes at 1,226.6 B mean versus 4,275.8 B best existing, with 19/25 versus 25/25 test passes and all six validation/test gaps reported). Includes multi-seed variance, ablations, confidence/calibration, genuine failure cases on organic/high-curvature/adversarial shapes and honest negative neural-guidance findings. Refreshes all preceding production/prototype content, 50 Basic/Glass ping-pong LOD MP4 loops and 394 gallery images. Verification now covers 1,383 automated checks (245 main + 20 XDF + 19 Adaptive 2.0 + 22 certification + 34 structure + 34 multi-resolution + 82 neural structural evolution + 90 universal compiler + 78 runtime scheduler + 85 autonomous research + 212 universal geometry + 172 universal geometry compiler + 128 information theory + 162 procedural discovery, 0 failures) plus 54 standalone trainer tests.",
+    "date": "2026-12-30T20:05:01Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 277,
+    "bytes": 10207654,
+    "file": "reports/2026-12-30_sdf_compression_technical_report_procedural_discovery.pdf",
+    "source": "sdf-compression/docs/report/technical_report.pdf",
+    "tags": [
+      "SDF Compression",
+      "Vulkan",
+      "Codecs",
+      "Procedural Geometry",
+      "Program Synthesis",
+      "E-Graphs",
+      "Cross-Object Library",
+      "Neural Guidance",
+      "Representation Selection",
+      "GPU Execution",
+      "Benchmarks",
+      "Paper"
+    ]
   }
 ]
