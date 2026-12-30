@@ -3649,5 +3649,19 @@
     ],
     "pages": 616,
     "bytes": 5772295
+  },
+  "2026-12-30-handbook-final-integration": {
+    "title": "Vulkan Engine — Manual Técnico (Edição Final Integrada)",
+    "subtitle": "Manual ilustrado definitivo de 616 páginas após integração completa",
+    "summary": "Manual LaTeX definitivo final integrado do Vulkan Engine (616 páginas) após todos os principais fluxos de trabalho: Brush Showcase, reconstrução anatómica, Clothes Lab, Vehicle Lab, complexo do Estádio de Futebol, Motor Botânico, Fases 1–7 de Nuvens/Tempo, Gestão de Memória, Linha Temporal Geológica, roteiros Planetário/Solar/Galáctico e motor original de fala em tempo real. Inclui contagens atualizadas de cenas/testes (45 cenas), gráficos determinísticos e ADRs. Bloco de autor Henrique Lopes Rocha / https://hdlopesrocha.github.io/, sem email.",
+    "tags": [
+      "Vulkan Engine",
+      "Manual",
+      "Arquitetura",
+      "Algoritmos",
+      "Atual"
+    ],
+    "pages": 616,
+    "bytes": 5772403
   }
 }

@@ -5339,5 +5339,26 @@
       "Vulkan",
       "Current"
     ]
+  },
+  {
+    "id": "2026-12-30-handbook-final-integration",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Technical Handbook (Final Integrated Edition)",
+    "subtitle": "Definitive 616-page illustrated handbook after full workstream integration",
+    "summary": "Final integrated definitive Vulkan Engine LaTeX handbook (616 pages) after all major workstreams: Brush Showcase, anatomical reconstruction, Clothes Lab, Vehicle Lab, Football Stadium complex, Botanical Engine, Cloud/Weather Phases 1–7, Memory Management, Geological Timeline, Planetary/Solar/Galactic roadmaps, and the original real-time English speech engine. Includes updated built-in scene/test counts (45 scenes), deterministic charts and ADRs. Author block Henrique Lopes Rocha / https://hdlopesrocha.github.io/, no email.",
+    "date": "2026-12-30T11:13:07Z",
+    "category": "Handbook",
+    "status": "Current",
+    "pages": 616,
+    "bytes": 5772403,
+    "file": "reports/2026-12-30_handbook_final_integration.pdf",
+    "source": "vulkan-engine/logs/handbook/main.pdf",
+    "tags": [
+      "Vulkan Engine",
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Current"
+    ]
   }
 ]
