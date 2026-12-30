@@ -5516,5 +5516,59 @@
       "Benchmarks",
       "Paper"
     ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-autonomous-sdf-research-compression-intelligence",
+    "project": "SDF Compression",
+    "title": "Autonomous SDF Research and Compression Intelligence: Catalogue, Falsifiable Hypotheses, Isolated Experiment Engine, Discovery Strategies, Actual Vulkan Validation and Strict Promotion Gating",
+    "subtitle": "Controlled 12-shape x ten-strategy benchmark with algorithm catalogue, failure-informed search, cross-geometry transfer, actual Vulkan finalist validation, reproducibility/checkpointing and human-review promotion gate",
+    "summary": "Standalone 19-page Prompt 11 research-prototype report (no production codec, shader, runtime or .sdfc asset modified). Catalogues 46 actual repository algorithms (25 production codecs + 21 research prototypes), 19 shared components and explicit provenance/overlap analysis; builds a deterministic 12-shape dataset (8 development / 4 held-out geometry classes: analytical, CSG, mechanical, aircraft, architecture, terrain, thin, concave, hollow topology, disconnected, high-frequency ripple and Stanford bunny) with 14 geometric descriptors, train/validation/test splits and 14^3 reference topology. Declarative asri-candidate-v1 grammar over actual USIR encoders plus residual composition and bounded passes with malformed/incompatible-candidate rejection; isolated checkpointable experiment engine with explicit resource budgets, path-safe workspace, cancellation/resume and append-only integrity-verified archive; eight falsifiable hybrid hypotheses (two supported on a subset, six inconclusive, none rejected); 152-evaluation pilot with 1,302 classified failure events. Matched-budget comparison of manual selection, automated parameter optimization, evolutionary discovery, grammar program synthesis, neural-guided proposals, hybrid composition, failure-informed search with failure-agnostic ablation, multi-objective Pareto NSGA-II, combined autonomous pipeline and cross-geometry transfer: combined pipeline best development mean test field max 0.00732 with 2,479 zlib bytes and 0.875 feasibility; hybrid composition 0.00880/2,086 bytes/0.875; Pareto 0.01863/2,651 bytes/0.75; failure-informed beats failure-agnostic ablation on feasibility (0.75 vs 0.50), topology (0.875 vs 0.625) and error (0.02043 vs 0.02515). Held-out transfer 0.03811 test max with 1.0 feasibility and 6,457 bytes over four evaluations versus manual 0.03897, nearest 0.04055, portfolio oracle 0.02770 and cold search 0.02854 with 32 evaluations. Actual Vulkan/SPIR-V finalist validation passes 10/10 with maximum CPU/GPU difference 1.15e-7, mean 223.3 ns/point and 0.318 ms per 96x72 ray-march frame. Reproducibility repeat and checkpoint cancel/resume match in 8/8 checks, fresh-process fingerprints identical, archive 18 records verified. Promotion gate leaves three technically valid candidates pending human review and rejects an incompatible negative control; no self-approval and production inventory unchanged. 12 figures, 85 dedicated tests (709 checks total).",
+    "date": "2026-12-30T15:20:00Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 19,
+    "bytes": 933382,
+    "file": "reports/2026-12-30_sdf_compression_autonomous_sdf_research_compression_intelligence.pdf",
+    "source": "sdf-compression/docs/report/autonomous_sdf_research_compression_intelligence.tex",
+    "tags": [
+      "SDF Compression",
+      "Autonomous Research",
+      "Algorithm Catalogue",
+      "Hypothesis Generation",
+      "Experiment Engine",
+      "Failure Analysis",
+      "Cross-Geometry Transfer",
+      "Pareto",
+      "Vulkan",
+      "Promotion Gate",
+      "Research"
+    ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-technical-report-autonomous-research",
+    "project": "SDF Compression",
+    "title": "Multi-Algorithm Signed Distance Field Compression with GPU-Accelerated Level of Detail and Real-Time Comparison",
+    "subtitle": "Unified scientific paper with integrated Prompt 11 Autonomous SDF Research and Compression Intelligence, 22 research-prototype entries, 25 production codecs, 50 LOD animations, 394-image gallery and 709-check verification",
+    "summary": "Updated 262-page unified scientific paper integrating the Prompt 11 Autonomous SDF Research and Compression Intelligence section alongside 25 production codecs and 22 research-prototype entries (138 generated prototype figures, 352 reported metrics). Adds the integrated Prompt 11 section: repository algorithm catalogue (46 entries), deterministic 12-shape controlled dataset, declarative USIR candidate composition and compatibility rejection, isolated repairable experiment engine with resource budgets and append-only archive, falsifiable hybrid hypotheses, matched-budget ten-strategy discovery comparison, failure analysis, cross-geometry transfer, multi-objective Pareto fronts, actual Vulkan/SPIR-V finalist validation (10/10 CPU/GPU consistent, max diff 1.15e-7) and strict promotion gate with explicit human review and unchanged production inventory. Refreshes Prompt 10 runtime scheduler and all preceding production/prototype content, 50 Basic/Glass ping-pong LOD MP4 loops and 394 gallery images. Verification now covers 709 automated checks (245 main + 20 XDF + 19 Adaptive 2.0 + 22 certification + 34 structure + 34 multi-resolution + 82 neural structural evolution + 90 universal compiler + 78 runtime scheduler + 85 autonomous research, 0 failures) plus 54 standalone trainer tests.",
+    "date": "2026-12-30T15:20:01Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 262,
+    "bytes": 9446450,
+    "file": "reports/2026-12-30_sdf_compression_technical_report_autonomous_research.pdf",
+    "source": "sdf-compression/docs/report/technical_report.pdf",
+    "tags": [
+      "SDF Compression",
+      "Vulkan",
+      "Codecs",
+      "Autonomous Research",
+      "Algorithm Catalogue",
+      "Experiment Engine",
+      "Cross-Geometry Transfer",
+      "Vulkan Validation",
+      "Promotion Gate",
+      "Benchmarks",
+      "Paper"
+    ]
   }
 ]
