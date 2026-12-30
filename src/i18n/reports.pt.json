@@ -2664,5 +2664,971 @@
     ],
     "pages": 242,
     "bytes": 8439754
+  },
+  "2026-12-29-botanical-climate-hydrology": {
+    "title": "Botanical Climate, Hydrology and Environmental Fields: Integrated Environmental Foundation (Task 26)",
+    "subtitle": "Botânica — botanical climate hydrology",
+    "summary": "Relatório do Vulkan Engine (botânica): Botanical Climate, Hydrology and Environmental Fields: Integrated Environmental Foundation (Task 26). Vegetação procedural em camadas, materiais botânicos, crescimento, ecologia, LOD, laboratório e validação. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/botanical-climate-hydrology/botanical_climate_hydrology.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Botânica",
+      "Architecture",
+      "Atual"
+    ],
+    "pages": 7,
+    "bytes": 274654
+  },
+  "2026-12-29-botanical-engine-implementation": {
+    "title": "Botanical Engine Implementation Report: Core, Layered Morphology, Materials, Ecology, Wind, LOD and Environment",
+    "subtitle": "Botânica — botanical engine implementation",
+    "summary": "Relatório do Vulkan Engine (botânica): Botanical Engine Implementation Report: Core, Layered Morphology, Materials, Ecology, Wind, LOD and Environment. Vegetação procedural em camadas, materiais botânicos, crescimento, ecologia, LOD, laboratório e validação. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/botanical-engine/botanical_engine_implementation.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Botânica",
+      "Architecture",
+      "Atual"
+    ],
+    "pages": 8,
+    "bytes": 259027
+  },
+  "2026-12-29-unified-botanical-lab-editor": {
+    "title": "Vulkan Engine — Unified Botanical Lab and Vegetation Editor",
+    "subtitle": "Botânica — unified botanical lab editor",
+    "summary": "Relatório do Vulkan Engine (botânica): Vulkan Engine — Unified Botanical Lab and Vegetation Editor. Vegetação procedural em camadas, materiais botânicos, crescimento, ecologia, LOD, laboratório e validação. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/botanical-lab-editor/unified_botanical_lab_editor.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Botânica",
+      "Architecture",
+      "Atual"
+    ],
+    "pages": 83,
+    "bytes": 682834
+  },
+  "2026-12-29-layered-botanical-architecture": {
+    "title": "Layered Botanical Architecture Specification",
+    "subtitle": "Botânica — layered botanical architecture",
+    "summary": "Relatório do Vulkan Engine (botânica): Layered Botanical Architecture Specification. Vegetação procedural em camadas, materiais botânicos, crescimento, ecologia, LOD, laboratório e validação. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/botanical-layer-architecture/layered_botanical_architecture.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Botânica",
+      "Architecture",
+      "Atual"
+    ],
+    "pages": 50,
+    "bytes": 721242
+  },
+  "2026-12-29-botanical-lod-multiscale-representation": {
+    "title": "Botanical LOD and Multi-Scale Representation",
+    "subtitle": "Botânica — botanical lod multiscale representation",
+    "summary": "Relatório do Vulkan Engine (botânica): Botanical LOD and Multi-Scale Representation. Vegetação procedural em camadas, materiais botânicos, crescimento, ecologia, LOD, laboratório e validação. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/botanical-lod-multiscale/botanical_lod_multiscale_representation.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Botânica",
+      "Architecture",
+      "Atual"
+    ],
+    "pages": 43,
+    "bytes": 668888
+  },
+  "2026-12-29-botanical-engine-master-architecture-roadmap": {
+    "title": "Vulkan Engine - Unified Botanical Engine: Master Architecture and Incremental Implementation Roadmap",
+    "subtitle": "Botânica — botanical engine master architecture roadmap",
+    "summary": "Relatório do Vulkan Engine (botânica): Vulkan Engine - Unified Botanical Engine: Master Architecture and Incremental Implementation Roadmap. Vegetação procedural em camadas, materiais botânicos, crescimento, ecologia, LOD, laboratório e validação. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/botanical-master-roadmap/botanical_engine_master_architecture_roadmap.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Botânica",
+      "Architecture",
+      "Atual"
+    ],
+    "pages": 54,
+    "bytes": 548982
+  },
+  "2026-12-29-procedural-botanical-material-system": {
+    "title": "Procedural Botanical Material System",
+    "subtitle": "Botânica — procedural botanical material system",
+    "summary": "Relatório do Vulkan Engine (botânica): Procedural Botanical Material System. Vegetação procedural em camadas, materiais botânicos, crescimento, ecologia, LOD, laboratório e validação. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/botanical-material-system/procedural_botanical_material_system.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Botânica",
+      "Architecture",
+      "Atual"
+    ],
+    "pages": 42,
+    "bytes": 584461
+  },
+  "2026-12-29-botanical-validation-benchmark-suite": {
+    "title": "Vulkan Engine - Botanical Validation and Reference Benchmark Suite",
+    "subtitle": "Botânica — botanical validation benchmark suite",
+    "summary": "Relatório do Vulkan Engine (botânica): Vulkan Engine - Botanical Validation and Reference Benchmark Suite. Vegetação procedural em camadas, materiais botânicos, crescimento, ecologia, LOD, laboratório e validação. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/botanical-validation-benchmark/botanical_validation_benchmark_suite.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Botânica",
+      "Architecture",
+      "Atual"
+    ],
+    "pages": 60,
+    "bytes": 627851
+  },
+  "2026-12-29-botanical-vegetation-architecture-audit": {
+    "title": "Vulkan Engine — Botanical Vegetation Architecture Audit",
+    "subtitle": "Botânica — botanical vegetation architecture audit",
+    "summary": "Relatório do Vulkan Engine (botânica): Vulkan Engine — Botanical Vegetation Architecture Audit. Vegetação procedural em camadas, materiais botânicos, crescimento, ecologia, LOD, laboratório e validação. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/botanical-vegetation-audit/botanical_vegetation_architecture_audit.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Botânica",
+      "Architecture",
+      "Atual"
+    ],
+    "pages": 36,
+    "bytes": 529115
+  },
+  "2026-12-29-clothes-lab-advanced-garment-details": {
+    "title": "Clothes Lab Advanced Garment Details",
+    "subtitle": "Laboratório de Vestuário — clothes lab advanced garment details",
+    "summary": "Relatório do Vulkan Engine (laboratório de vestuário): Clothes Lab Advanced Garment Details. Geometria SDF de vestuário, ajuste, animação, catálogo, tecidos, conjuntos, interface e demonstração. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/clothes-lab-advanced-details/clothes_lab_advanced_garment_details.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Vestuário",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 5,
+    "bytes": 220506
+  },
+  "2026-12-29-clothes-lab-animation-integration": {
+    "title": "Clothes Lab Animation Integration",
+    "subtitle": "Laboratório de Vestuário — clothes lab animation integration",
+    "summary": "Relatório do Vulkan Engine (laboratório de vestuário): Clothes Lab Animation Integration. Geometria SDF de vestuário, ajuste, animação, catálogo, tecidos, conjuntos, interface e demonstração. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/clothes-lab-animation/clothes_lab_animation_integration.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Vestuário",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 3,
+    "bytes": 242183
+  },
+  "2026-12-29-clothes-lab-architecture": {
+    "title": "Clothes Lab Architecture",
+    "subtitle": "Laboratório de Vestuário — clothes lab architecture",
+    "summary": "Relatório do Vulkan Engine (laboratório de vestuário): Clothes Lab Architecture. Geometria SDF de vestuário, ajuste, animação, catálogo, tecidos, conjuntos, interface e demonstração. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/clothes-lab-architecture/clothes_lab_architecture.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Vestuário",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 20,
+    "bytes": 337019
+  },
+  "2026-12-29-clothes-lab-body-fitting": {
+    "title": "Clothes Lab Body Fitting",
+    "subtitle": "Laboratório de Vestuário — clothes lab body fitting",
+    "summary": "Relatório do Vulkan Engine (laboratório de vestuário): Clothes Lab Body Fitting. Geometria SDF de vestuário, ajuste, animação, catálogo, tecidos, conjuntos, interface e demonstração. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/clothes-lab-body-fitting/clothes_lab_body_fitting.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Vestuário",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 3,
+    "bytes": 234816
+  },
+  "2026-12-29-clothes-lab-catalogue": {
+    "title": "Clothes Lab Catalogue",
+    "subtitle": "Laboratório de Vestuário — clothes lab catalogue",
+    "summary": "Relatório do Vulkan Engine (laboratório de vestuário): Clothes Lab Catalogue. Geometria SDF de vestuário, ajuste, animação, catálogo, tecidos, conjuntos, interface e demonstração. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/clothes-lab-catalogue/clothes_lab_catalogue.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Vestuário",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 4,
+    "bytes": 230257
+  },
+  "2026-12-29-clothes-lab-fabric-materials": {
+    "title": "Clothes Lab Fabric Materials",
+    "subtitle": "Laboratório de Vestuário — clothes lab fabric materials",
+    "summary": "Relatório do Vulkan Engine (laboratório de vestuário): Clothes Lab Fabric Materials. Geometria SDF de vestuário, ajuste, animação, catálogo, tecidos, conjuntos, interface e demonstração. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/clothes-lab-fabric-materials/clothes_lab_fabric_materials.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Vestuário",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 4,
+    "bytes": 242114
+  },
+  "2026-12-29-clothes-lab-final-showcase": {
+    "title": "Clothes Lab Final Showcase",
+    "subtitle": "Laboratório de Vestuário — clothes lab final showcase",
+    "summary": "Relatório do Vulkan Engine (laboratório de vestuário): Clothes Lab Final Showcase. Geometria SDF de vestuário, ajuste, animação, catálogo, tecidos, conjuntos, interface e demonstração. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/clothes-lab-final-showcase/clothes_lab_final_showcase.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Vestuário",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 6,
+    "bytes": 234086
+  },
+  "2026-12-29-clothes-lab-geometry-engine": {
+    "title": "Clothes Lab Geometry Engine",
+    "subtitle": "Laboratório de Vestuário — clothes lab geometry engine",
+    "summary": "Relatório do Vulkan Engine (laboratório de vestuário): Clothes Lab Geometry Engine. Geometria SDF de vestuário, ajuste, animação, catálogo, tecidos, conjuntos, interface e demonstração. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/clothes-lab-geometry-engine/clothes_lab_geometry_engine.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Vestuário",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 4,
+    "bytes": 209592
+  },
+  "2026-12-29-clothes-lab-interface": {
+    "title": "Clothes Lab Interface",
+    "subtitle": "Laboratório de Vestuário — clothes lab interface",
+    "summary": "Relatório do Vulkan Engine (laboratório de vestuário): Clothes Lab Interface. Geometria SDF de vestuário, ajuste, animação, catálogo, tecidos, conjuntos, interface e demonstração. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/clothes-lab-interface/clothes_lab_interface.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Vestuário",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 5,
+    "bytes": 224982
+  },
+  "2026-12-29-clothes-lab-optimization-validation": {
+    "title": "Clothes Lab Optimization Validation",
+    "subtitle": "Laboratório de Vestuário — clothes lab optimization validation",
+    "summary": "Relatório do Vulkan Engine (laboratório de vestuário): Clothes Lab Optimization Validation. Geometria SDF de vestuário, ajuste, animação, catálogo, tecidos, conjuntos, interface e demonstração. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/clothes-lab-optimization-validation/clothes_lab_optimization_validation.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Vestuário",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 4,
+    "bytes": 224131
+  },
+  "2026-12-29-clothes-lab-outfit-system": {
+    "title": "Clothes Lab Outfit System",
+    "subtitle": "Laboratório de Vestuário — clothes lab outfit system",
+    "summary": "Relatório do Vulkan Engine (laboratório de vestuário): Clothes Lab Outfit System. Geometria SDF de vestuário, ajuste, animação, catálogo, tecidos, conjuntos, interface e demonstração. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/clothes-lab-outfit-system/clothes_lab_outfit_system.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Vestuário",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 5,
+    "bytes": 269348
+  },
+  "2026-12-29-cloud-lighting-upgrade": {
+    "title": "Vulkan Engine - Advanced Volumetric Cloud Lighting: Phase 2 Physically Inspired Lighting and Light Transport",
+    "subtitle": "Nuvens e Tempo — cloud lighting upgrade",
+    "summary": "Relatório do Vulkan Engine (nuvens e tempo): Vulkan Engine - Advanced Volumetric Cloud Lighting: Phase 2 Physically Inspired Lighting and Light Transport. Morfologia de nuvens, iluminação volumétrica, evolução dinâmica do tempo, atmosfera, LOD e interação ambiental. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/cloud-lighting-upgrade/cloud_lighting_upgrade.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Nuvens e Tempo",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 6,
+    "bytes": 285694
+  },
+  "2026-12-29-cloud-morphology-upgrade": {
+    "title": "Vulkan Engine - Cloud Morphology Upgrade: Phase 1 Realistic Volumetric Cloud Shapes",
+    "subtitle": "Nuvens e Tempo — cloud morphology upgrade",
+    "summary": "Relatório do Vulkan Engine (nuvens e tempo): Vulkan Engine - Cloud Morphology Upgrade: Phase 1 Realistic Volumetric Cloud Shapes. Morfologia de nuvens, iluminação volumétrica, evolução dinâmica do tempo, atmosfera, LOD e interação ambiental. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/cloud-morphology-upgrade/cloud_morphology_upgrade.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Nuvens e Tempo",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 7,
+    "bytes": 300815
+  },
+  "2026-12-29-cloud-multiscale-lod": {
+    "title": "Vulkan Engine - Multi-Scale Cloud Rendering and Seamless LOD: Phase 5 Cloud Scale, Distance, Continuity and Multi-Resolution Rendering",
+    "subtitle": "Nuvens e Tempo — cloud multiscale lod",
+    "summary": "Relatório do Vulkan Engine (nuvens e tempo): Vulkan Engine - Multi-Scale Cloud Rendering and Seamless LOD: Phase 5 Cloud Scale, Distance, Continuity and Multi-Resolution Rendering. Morfologia de nuvens, iluminação volumétrica, evolução dinâmica do tempo, atmosfera, LOD e interação ambiental. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/cloud-multiscale-lod/cloud_multiscale_lod.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Nuvens e Tempo",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 5,
+    "bytes": 273543
+  },
+  "2026-12-29-dynamic-weather-cloud-evolution": {
+    "title": "Vulkan Engine - Dynamic Weather and Cloud Evolution: Phase 3 Atmospheric Formation, Convection and Weather Simulation",
+    "subtitle": "Nuvens e Tempo — dynamic weather cloud evolution",
+    "summary": "Relatório do Vulkan Engine (nuvens e tempo): Vulkan Engine - Dynamic Weather and Cloud Evolution: Phase 3 Atmospheric Formation, Convection and Weather Simulation. Morfologia de nuvens, iluminação volumétrica, evolução dinâmica do tempo, atmosfera, LOD e interação ambiental. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/cloud-weather-evolution/dynamic_weather_cloud_evolution.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Nuvens e Tempo",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 6,
+    "bytes": 284315
+  },
+  "2026-12-29-cloud-world-environmental-interaction": {
+    "title": "Vulkan Engine - Cloud and World Environmental Interaction: Phase 6 Dynamic Cloud Shadows, Precipitation and Surface Weather Effects",
+    "subtitle": "Nuvens e Tempo — cloud world environmental interaction",
+    "summary": "Relatório do Vulkan Engine (nuvens e tempo): Vulkan Engine - Cloud and World Environmental Interaction: Phase 6 Dynamic Cloud Shadows, Precipitation and Surface Weather Effects. Morfologia de nuvens, iluminação volumétrica, evolução dinâmica do tempo, atmosfera, LOD e interação ambiental. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/cloud-world-interaction/cloud_world_environmental_interaction.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Nuvens e Tempo",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 5,
+    "bytes": 271149
+  },
+  "2026-12-29-english-phoneme-engine": {
+    "title": "Vulkan Engine – English Phoneme Engine",
+    "subtitle": "Motor de Fala — english phoneme engine",
+    "summary": "Relatório do Vulkan Engine (motor de fala): Vulkan Engine – English Phoneme Engine. Frontend texto-para-fonemas de inglês americano geral e inventário fonémico determinístico. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/english-phoneme-engine/english_phoneme_engine.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Motor de Fala",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 8,
+    "bytes": 270749
+  },
+  "2026-12-29-european-civilizations-procedural-architecture": {
+    "title": "European Civilizations Procedural Architecture",
+    "subtitle": "Civilizações Europeias — european civilizations procedural architecture",
+    "summary": "Relatório do Vulkan Engine (civilizações europeias): European Civilizations Procedural Architecture. Base de dados histórica, arquitetura europeia e portuguesa procedural, jardins e agricultura. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/european-civilizations-procedural-architecture/european_civilizations_procedural_architecture.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Civilizações Europeias",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 66,
+    "bytes": 513349
+  },
+  "2026-12-29-european-historical-database": {
+    "title": "European Historical Database",
+    "subtitle": "Civilizações Europeias — european historical database",
+    "summary": "Relatório do Vulkan Engine (civilizações europeias): European Historical Database. Base de dados histórica, arquitetura europeia e portuguesa procedural, jardins e agricultura. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/european-historical-database/european_historical_database.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Civilizações Europeias",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 3,
+    "bytes": 217106
+  },
+  "2026-12-30-football-stadium-complex": {
+    "title": "Football Stadium Complex",
+    "subtitle": "Complexo do Estádio de Futebol — football stadium complex",
+    "summary": "Relatório do Vulkan Engine (complexo do estádio de futebol): Football Stadium Complex. Conectividade física do estádio, sinalização, iluminação, validação dia/noite e desempenho. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/football-stadium-complex/football_stadium_complex.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Complexo do Estádio de Futebol",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 21,
+    "bytes": 5223862
+  },
+  "2026-12-29-forest-ecosystem-biome-generator": {
+    "title": "Vulkan Engine - Procedural Forest Ecosystem and Biome Generator: Task 06 Architecture and Technical Specification",
+    "subtitle": "Vulkan Engine — forest ecosystem biome generator",
+    "summary": "Relatório do Vulkan Engine (vulkan engine): Vulkan Engine - Procedural Forest Ecosystem and Biome Generator: Task 06 Architecture and Technical Specification. Relatório técnico de implementação e validação. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/forest-ecosystem-biome/forest_ecosystem_biome_generator.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Vulkan Engine",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 57,
+    "bytes": 646063
+  },
+  "2026-12-29-galactic-engine-architecture-roadmap": {
+    "title": "Vulkan Engine - Galactic Engine Architecture and Roadmap",
+    "subtitle": "Motor Galáctico — galactic engine architecture roadmap",
+    "summary": "Relatório do Vulkan Engine (motor galáctico): Vulkan Engine - Galactic Engine Architecture and Roadmap. Populações estelares hierárquicas, estrutura galáctica, navegação interestelar, renderização e streaming. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/galactic-engine-architecture/galactic_engine_architecture_roadmap.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Motor Galáctico",
+      "Architecture",
+      "Atual"
+    ],
+    "pages": 58,
+    "bytes": 672643
+  },
+  "2026-12-29-geological-structures-deep-time": {
+    "title": "Vulkan Engine - Procedural Geological Structure, Tectonic Uplift and Deep-Time Terrain Evolution",
+    "subtitle": "Geologia e Tempo Profundo — geological structures deep time",
+    "summary": "Relatório do Vulkan Engine (geologia e tempo profundo): Vulkan Engine - Procedural Geological Structure, Tectonic Uplift and Deep-Time Terrain Evolution. Estrutura geológica procedural, uplift, meteorização, balanço de sedimentos e linha temporal determinística. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/geological-deep-time/geological_structures_deep_time.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Geologia e Tempo Profundo",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 4,
+    "bytes": 227654
+  },
+  "2026-12-29-geological-timeline-deep-time": {
+    "title": "Vulkan Engine - Deterministic Geological Timeline and Deep-Time World History",
+    "subtitle": "Geologia e Tempo Profundo — geological timeline deep time",
+    "summary": "Relatório do Vulkan Engine (geologia e tempo profundo): Vulkan Engine - Deterministic Geological Timeline and Deep-Time World History. Estrutura geológica procedural, uplift, meteorização, balanço de sedimentos e linha temporal determinística. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/geology-timeline/geological_timeline_deep_time.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Geologia e Tempo Profundo",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 4,
+    "bytes": 259220
+  },
+  "2026-12-29-ground-cover-microvegetation-system": {
+    "title": "Vulkan Engine - Ground Cover and Microvegetation System: Task 07 Specification",
+    "subtitle": "Vulkan Engine — ground cover microvegetation system",
+    "summary": "Relatório do Vulkan Engine (vulkan engine): Vulkan Engine - Ground Cover and Microvegetation System: Task 07 Specification. Relatório técnico de implementação e validação. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/ground-cover-microvegetation/ground_cover_microvegetation_system.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Vulkan Engine",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 64,
+    "bytes": 652397
+  },
+  "2026-12-30-human-anatomy-integration-reconstruction": {
+    "title": "Vulkan Engine – Human Anatomy Integration Reconstruction",
+    "subtitle": "Anatomia Humana — human anatomy integration reconstruction",
+    "summary": "Relatório do Vulkan Engine (anatomia humana): Vulkan Engine – Human Anatomy Integration Reconstruction. Reconstrução integrada do esqueleto, crânio, musculatura e pele humana. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/human-anatomy-integration/human_anatomy_integration_reconstruction.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Anatomia Humana",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 10,
+    "bytes": 271679
+  },
+  "2026-12-29-human-skeleton-cranial-anatomy-upgrade": {
+    "title": "Vulkan Engine – Complete Human Skeletal Reconstruction, Dentition, Cranial and Brain Anatomy, and Male/Female Skeletal Morphology Upgrade",
+    "subtitle": "Vulkan Engine — human skeleton cranial anatomy upgrade",
+    "summary": "Relatório do Vulkan Engine (vulkan engine): Vulkan Engine – Complete Human Skeletal Reconstruction, Dentition, Cranial and Brain Anatomy, and Male/Female Skeletal Morphology Upgrade. Relatório técnico de implementação e validação. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/human_skeleton_cranial_anatomy_upgrade.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Vulkan Engine",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 11,
+    "bytes": 252640
+  },
+  "2026-12-29-memory-management-budget-control": {
+    "title": "Vulkan Engine - Safe Hierarchical Memory Management and Octree Budget Control",
+    "subtitle": "Gestão de Memória — memory management budget control",
+    "summary": "Relatório do Vulkan Engine (gestão de memória): Vulkan Engine - Safe Hierarchical Memory Management and Octree Budget Control. Contabilidade hierárquica de memória, admissão por orçamento, evicção e proteção da octree. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/memory-management-budget/memory_management_budget_control.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Gestão de Memória",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 8,
+    "bytes": 244636
+  },
+  "2026-12-29-planetary-atmosphere-sky-rendering": {
+    "title": "Vulkan Engine - Planetary Atmosphere and Sky Rendering: Phase 4 Planet-Scale Atmosphere, Sky Scattering and Horizon Integration",
+    "subtitle": "Atmosfera Planetária — planetary atmosphere sky rendering",
+    "summary": "Relatório do Vulkan Engine (atmosfera planetária): Vulkan Engine - Planetary Atmosphere and Sky Rendering: Phase 4 Planet-Scale Atmosphere, Sky Scattering and Horizon Integration. Projeto de atmosfera à escala planetária, dispersão do céu e integração do horizonte. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/planetary-atmosphere/planetary_atmosphere_sky_rendering.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Atmosfera Planetária",
+      "Architecture",
+      "Atual"
+    ],
+    "pages": 5,
+    "bytes": 305165
+  },
+  "2026-12-29-planetary-engine-architecture-roadmap": {
+    "title": "Vulkan Engine - Planetary Engine Architecture and Implementation Roadmap",
+    "subtitle": "Motor Planetário — planetary engine architecture roadmap",
+    "summary": "Relatório do Vulkan Engine (motor planetário): Vulkan Engine - Planetary Engine Architecture and Implementation Roadmap. Arquitetura de coordenadas planetárias, terreno, SDF local, precisão, streaming e roteiro. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/planetary-engine-architecture/planetary_engine_architecture_roadmap.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Motor Planetário",
+      "Architecture",
+      "Atual"
+    ],
+    "pages": 77,
+    "bytes": 937221
+  },
+  "2026-12-29-procedural-european-architecture": {
+    "title": "Procedural European Architecture",
+    "subtitle": "Civilizações Europeias — procedural european architecture",
+    "summary": "Relatório do Vulkan Engine (civilizações europeias): Procedural European Architecture. Base de dados histórica, arquitetura europeia e portuguesa procedural, jardins e agricultura. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/procedural-european-architecture/procedural_european_architecture.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Civilizações Europeias",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 3,
+    "bytes": 210870
+  },
+  "2026-12-29-procedural-historical-agriculture": {
+    "title": "Procedural Historical Agriculture",
+    "subtitle": "Vulkan Engine — procedural historical agriculture",
+    "summary": "Relatório do Vulkan Engine (vulkan engine): Procedural Historical Agriculture. Relatório técnico de implementação e validação. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/procedural-historical-agriculture/procedural_historical_agriculture.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Vulkan Engine",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 5,
+    "bytes": 215706
+  },
+  "2026-12-29-procedural-historical-gardens": {
+    "title": "Procedural Historical Gardens",
+    "subtitle": "Vulkan Engine — procedural historical gardens",
+    "summary": "Relatório do Vulkan Engine (vulkan engine): Procedural Historical Gardens. Relatório técnico de implementação e validação. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/procedural-historical-gardens/procedural_historical_gardens.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Vulkan Engine",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 4,
+    "bytes": 213681
+  },
+  "2026-12-29-procedural-religious-architecture": {
+    "title": "Procedural Religious Architecture",
+    "subtitle": "Vulkan Engine — procedural religious architecture",
+    "summary": "Relatório do Vulkan Engine (vulkan engine): Procedural Religious Architecture. Relatório técnico de implementação e validação. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/procedural-religious-architecture/procedural_religious_architecture.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Vulkan Engine",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 2,
+    "bytes": 196209
+  },
+  "2026-12-29-real-time-formant-synthesizer": {
+    "title": "Vulkan Engine – Real-Time Formant Speech Synthesizer",
+    "subtitle": "Motor de Fala — real time formant synthesizer",
+    "summary": "Relatório do Vulkan Engine (motor de fala): Vulkan Engine – Real-Time Formant Speech Synthesizer. Sintetizador de fala por formantes em tempo real e tabelas acústicas. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/real-time-formant-synthesizer/real_time_formant_synthesizer.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Motor de Fala",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 5,
+    "bytes": 255218
+  },
+  "2026-12-29-real-time-speech-coarticulation": {
+    "title": "Vulkan Engine – Coarticulation and Phonetic Transitions",
+    "subtitle": "Motor de Fala — real time speech coarticulation",
+    "summary": "Relatório do Vulkan Engine (motor de fala): Vulkan Engine – Coarticulation and Phonetic Transitions. Prosódia, identidade vocal, streaming, coarticulação, fonte glótica, trato vocal, inteligibilidade e expressão em fala local. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/real-time-speech-coarticulation/real_time_speech_coarticulation.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Motor de Fala",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 4,
+    "bytes": 170662
+  },
+  "2026-12-29-real-time-speech-engine-english": {
+    "title": "Vulkan Engine – Audit of the Existing Voice System and Design of an Original Real-Time Speech Engine (General American English)",
+    "subtitle": "Motor de Fala — real time speech engine english",
+    "summary": "Relatório do Vulkan Engine (motor de fala): Vulkan Engine – Audit of the Existing Voice System and Design of an Original Real-Time Speech Engine (General American English). Prosódia, identidade vocal, streaming, coarticulação, fonte glótica, trato vocal, inteligibilidade e expressão em fala local. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/real-time-speech-engine/real_time_speech_engine_english.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Motor de Fala",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 34,
+    "bytes": 485802
+  },
+  "2026-12-29-real-time-speech-expressive-delivery": {
+    "title": "Vulkan Engine – Expressive Speech and Emotional Delivery",
+    "subtitle": "Motor de Fala — real time speech expressive delivery",
+    "summary": "Relatório do Vulkan Engine (motor de fala): Vulkan Engine – Expressive Speech and Emotional Delivery. Prosódia, identidade vocal, streaming, coarticulação, fonte glótica, trato vocal, inteligibilidade e expressão em fala local. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/real-time-speech-expressive/real_time_speech_expressive_delivery.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Motor de Fala",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 7,
+    "bytes": 222757
+  },
+  "2026-12-29-real-time-speech-glottal-source": {
+    "title": "Vulkan Engine – Glottal Source and Vocal-Fold-Inspired Excitation Model",
+    "subtitle": "Motor de Fala — real time speech glottal source",
+    "summary": "Relatório do Vulkan Engine (motor de fala): Vulkan Engine – Glottal Source and Vocal-Fold-Inspired Excitation Model. Prosódia, identidade vocal, streaming, coarticulação, fonte glótica, trato vocal, inteligibilidade e expressão em fala local. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/real-time-speech-glottal-source/real_time_speech_glottal_source.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Motor de Fala",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 4,
+    "bytes": 215388
+  },
+  "2026-12-29-real-time-speech-intelligibility-refinement": {
+    "title": "Vulkan Engine – Speech Intelligibility and Acoustic Refinement",
+    "subtitle": "Motor de Fala — real time speech intelligibility refinement",
+    "summary": "Relatório do Vulkan Engine (motor de fala): Vulkan Engine – Speech Intelligibility and Acoustic Refinement. Prosódia, identidade vocal, streaming, coarticulação, fonte glótica, trato vocal, inteligibilidade e expressão em fala local. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/real-time-speech-intelligibility/real_time_speech_intelligibility_refinement.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Motor de Fala",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 5,
+    "bytes": 204381
+  },
+  "2026-12-29-real-time-speech-engine-prosody": {
+    "title": "Vulkan Engine – Real-Time Prosody Engine",
+    "subtitle": "Motor de Fala — real time speech engine prosody",
+    "summary": "Relatório do Vulkan Engine (motor de fala): Vulkan Engine – Real-Time Prosody Engine. Prosódia, identidade vocal, streaming, coarticulação, fonte glótica, trato vocal, inteligibilidade e expressão em fala local. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/real-time-speech-prosody/real_time_speech_engine_prosody.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Motor de Fala",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 5,
+    "bytes": 244047
+  },
+  "2026-12-29-real-time-speech-streaming-audio-engine": {
+    "title": "Vulkan Engine – Real-Time Streaming Speech Audio Engine",
+    "subtitle": "Motor de Fala — real time speech streaming audio engine",
+    "summary": "Relatório do Vulkan Engine (motor de fala): Vulkan Engine – Real-Time Streaming Speech Audio Engine. Prosódia, identidade vocal, streaming, coarticulação, fonte glótica, trato vocal, inteligibilidade e expressão em fala local. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/real-time-speech-streaming-audio/real_time_speech_streaming_audio_engine.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Motor de Fala",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 5,
+    "bytes": 216493
+  },
+  "2026-12-29-real-time-speech-vocal-tract-articulation": {
+    "title": "Vulkan Engine – Vocal-Tract and Articulatory Model",
+    "subtitle": "Motor de Fala — real time speech vocal tract articulation",
+    "summary": "Relatório do Vulkan Engine (motor de fala): Vulkan Engine – Vocal-Tract and Articulatory Model. Prosódia, identidade vocal, streaming, coarticulação, fonte glótica, trato vocal, inteligibilidade e expressão em fala local. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/real-time-speech-vocal-tract/real_time_speech_vocal_tract_articulation.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Motor de Fala",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 5,
+    "bytes": 199223
+  },
+  "2026-12-29-real-time-speech-voice-identity": {
+    "title": "Vulkan Engine – Voice Identity Engine",
+    "subtitle": "Motor de Fala — real time speech voice identity",
+    "summary": "Relatório do Vulkan Engine (motor de fala): Vulkan Engine – Voice Identity Engine. Prosódia, identidade vocal, streaming, coarticulação, fonte glótica, trato vocal, inteligibilidade e expressão em fala local. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/real-time-speech-voice-identity/real_time_speech_voice_identity.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Motor de Fala",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 4,
+    "bytes": 176866
+  },
+  "2026-12-29-solar-system-engine-architecture-roadmap": {
+    "title": "Vulkan Engine - Solar System Engine Architecture: Interplanetary Exploration Foundation, Precision Model and Incremental Roadmap",
+    "subtitle": "Motor do Sistema Solar — solar system engine architecture roadmap",
+    "summary": "Relatório do Vulkan Engine (motor do sistema solar): Vulkan Engine - Solar System Engine Architecture: Interplanetary Exploration Foundation, Precision Model and Incremental Roadmap. Hierarquia de corpos celestes, referenciais orbitais, precisão, navegação e modos científico/procedural. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/solar-system-architecture/solar_system_engine_architecture_roadmap.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Motor do Sistema Solar",
+      "Architecture",
+      "Atual"
+    ],
+    "pages": 75,
+    "bytes": 603736
+  },
+  "2026-12-29-species-morphology-growth-engine": {
+    "title": "Species Morphology and Biological Growth Engine",
+    "subtitle": "Vulkan Engine — species morphology growth engine",
+    "summary": "Relatório do Vulkan Engine (vulkan engine): Species Morphology and Biological Growth Engine. Relatório técnico de implementação e validação. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/species-growth-engine/species_morphology_growth_engine.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Vulkan Engine",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 46,
+    "bytes": 646095
+  },
+  "2026-12-29-vegetation-wind-weather-response": {
+    "title": "Wind, Weather and Environmental Response for Procedural Vegetation",
+    "subtitle": "Vulkan Engine — vegetation wind weather response",
+    "summary": "Relatório do Vulkan Engine (vulkan engine): Wind, Weather and Environmental Response for Procedural Vegetation. Relatório técnico de implementação e validação. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/vegetation-wind-weather/vegetation_wind_weather_response.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Vulkan Engine",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 33,
+    "bytes": 436228
+  },
+  "2026-12-29-vehicle-lab-phase1-architecture": {
+    "title": "Vehicle Lab Phase1 Architecture",
+    "subtitle": "Laboratório de Veículos — vehicle lab phase1 architecture",
+    "summary": "Relatório do Vulkan Engine (laboratório de veículos): Vehicle Lab Phase1 Architecture. Hierarquia procedural de componentes de veículos, exterior, sistemas mecânicos, interior e configurador. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/vehicle-lab-phase1/vehicle_lab_phase1_architecture.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Veículos",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 6,
+    "bytes": 252149
+  },
+  "2026-12-29-vehicle-lab-phase10-library": {
+    "title": "Vehicle Lab Phase10 Library",
+    "subtitle": "Laboratório de Veículos — vehicle lab phase10 library",
+    "summary": "Relatório do Vulkan Engine (laboratório de veículos): Vehicle Lab Phase10 Library. Hierarquia procedural de componentes de veículos, exterior, sistemas mecânicos, interior e configurador. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/vehicle-lab-phase10/vehicle_lab_phase10_library.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Veículos",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 3,
+    "bytes": 200852
+  },
+  "2026-12-29-vehicle-lab-phase11-creator": {
+    "title": "Vehicle Lab Phase11 Creator",
+    "subtitle": "Laboratório de Veículos — vehicle lab phase11 creator",
+    "summary": "Relatório do Vulkan Engine (laboratório de veículos): Vehicle Lab Phase11 Creator. Hierarquia procedural de componentes de veículos, exterior, sistemas mecânicos, interior e configurador. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/vehicle-lab-phase11/vehicle_lab_phase11_creator.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Veículos",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 3,
+    "bytes": 200947
+  },
+  "2026-12-29-vehicle-lab-phase12-component-library": {
+    "title": "Vehicle Lab Phase12 Component Library",
+    "subtitle": "Laboratório de Veículos — vehicle lab phase12 component library",
+    "summary": "Relatório do Vulkan Engine (laboratório de veículos): Vehicle Lab Phase12 Component Library. Hierarquia procedural de componentes de veículos, exterior, sistemas mecânicos, interior e configurador. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/vehicle-lab-phase12/vehicle_lab_phase12_component_library.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Veículos",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 3,
+    "bytes": 201312
+  },
+  "2026-12-29-vehicle-lab-phase2-foundation": {
+    "title": "Vehicle Lab Phase2 Foundation",
+    "subtitle": "Laboratório de Veículos — vehicle lab phase2 foundation",
+    "summary": "Relatório do Vulkan Engine (laboratório de veículos): Vehicle Lab Phase2 Foundation. Hierarquia procedural de componentes de veículos, exterior, sistemas mecânicos, interior e configurador. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/vehicle-lab-phase2/vehicle_lab_phase2_foundation.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Veículos",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 3,
+    "bytes": 241033
+  },
+  "2026-12-29-vehicle-lab-phase3-exterior": {
+    "title": "Vehicle Lab Phase3 Exterior",
+    "subtitle": "Laboratório de Veículos — vehicle lab phase3 exterior",
+    "summary": "Relatório do Vulkan Engine (laboratório de veículos): Vehicle Lab Phase3 Exterior. Hierarquia procedural de componentes de veículos, exterior, sistemas mecânicos, interior e configurador. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/vehicle-lab-phase3/vehicle_lab_phase3_exterior.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Veículos",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 3,
+    "bytes": 212839
+  },
+  "2026-12-29-vehicle-lab-phase4-wheels-brakes": {
+    "title": "Vehicle Lab Phase4 Wheels Brakes",
+    "subtitle": "Laboratório de Veículos — vehicle lab phase4 wheels brakes",
+    "summary": "Relatório do Vulkan Engine (laboratório de veículos): Vehicle Lab Phase4 Wheels Brakes. Hierarquia procedural de componentes de veículos, exterior, sistemas mecânicos, interior e configurador. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/vehicle-lab-phase4/vehicle_lab_phase4_wheels_brakes.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Veículos",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 2,
+    "bytes": 206201
+  },
+  "2026-12-29-vehicle-lab-phase5-suspension-steering-drivetrain": {
+    "title": "Vehicle Lab Phase5 Suspension Steering Drivetrain",
+    "subtitle": "Laboratório de Veículos — vehicle lab phase5 suspension steering drivetrain",
+    "summary": "Relatório do Vulkan Engine (laboratório de veículos): Vehicle Lab Phase5 Suspension Steering Drivetrain. Hierarquia procedural de componentes de veículos, exterior, sistemas mecânicos, interior e configurador. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/vehicle-lab-phase5/vehicle_lab_phase5_suspension_steering_drivetrain.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Veículos",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 2,
+    "bytes": 195082
+  },
+  "2026-12-29-vehicle-lab-phase6-engine-mechanical": {
+    "title": "Vehicle Lab Phase6 Engine Mechanical",
+    "subtitle": "Laboratório de Veículos — vehicle lab phase6 engine mechanical",
+    "summary": "Relatório do Vulkan Engine (laboratório de veículos): Vehicle Lab Phase6 Engine Mechanical. Hierarquia procedural de componentes de veículos, exterior, sistemas mecânicos, interior e configurador. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/vehicle-lab-phase6/vehicle_lab_phase6_engine_mechanical.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Veículos",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 2,
+    "bytes": 195437
+  },
+  "2026-12-29-vehicle-lab-phase7-interior": {
+    "title": "Vehicle Lab Phase7 Interior",
+    "subtitle": "Laboratório de Veículos — vehicle lab phase7 interior",
+    "summary": "Relatório do Vulkan Engine (laboratório de veículos): Vehicle Lab Phase7 Interior. Hierarquia procedural de componentes de veículos, exterior, sistemas mecânicos, interior e configurador. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/vehicle-lab-phase7/vehicle_lab_phase7_interior.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Veículos",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 2,
+    "bytes": 193423
+  },
+  "2026-12-29-vehicle-lab-phase8-integration": {
+    "title": "Vehicle Lab Phase8 Integration",
+    "subtitle": "Laboratório de Veículos — vehicle lab phase8 integration",
+    "summary": "Relatório do Vulkan Engine (laboratório de veículos): Vehicle Lab Phase8 Integration. Hierarquia procedural de componentes de veículos, exterior, sistemas mecânicos, interior e configurador. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/vehicle-lab-phase8/vehicle_lab_phase8_integration.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Veículos",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 3,
+    "bytes": 212966
+  },
+  "2026-12-29-vehicle-lab-phase9-interaction-final": {
+    "title": "Vehicle Lab Phase9 Interaction Final",
+    "subtitle": "Laboratório de Veículos — vehicle lab phase9 interaction final",
+    "summary": "Relatório do Vulkan Engine (laboratório de veículos): Vehicle Lab Phase9 Interaction Final. Hierarquia procedural de componentes de veículos, exterior, sistemas mecânicos, interior e configurador. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/vehicle-lab-phase9/vehicle_lab_phase9_interaction_final.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Veículos",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 3,
+    "bytes": 209152
+  },
+  "2026-12-30-weather-climate-laboratory": {
+    "title": "Vulkan Engine - Weather & Climate Laboratory: Phase 7 Interactive Meteorological Simulation and Weather Authoring",
+    "subtitle": "Laboratório de Tempo e Clima — weather climate laboratory",
+    "summary": "Relatório do Vulkan Engine (laboratório de tempo e clima): Vulkan Engine - Weather & Climate Laboratory: Phase 7 Interactive Meteorological Simulation and Weather Authoring. Laboratório interativo de simulação meteorológica e autoria de cenários climáticos. Bloco de título/autor e metadados PDF verificados (Henrique Lopes Rocha, sem email); arquivado a partir de vulkan-engine/logs/reports/weather-climate-lab/weather_climate_laboratory.pdf.",
+    "tags": [
+      "Vulkan",
+      "Vulkan Engine",
+      "Laboratório de Tempo e Clima",
+      "Implementation",
+      "Atual"
+    ],
+    "pages": 5,
+    "bytes": 224442
   }
 }
