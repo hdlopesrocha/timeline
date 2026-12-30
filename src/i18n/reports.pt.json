@@ -3839,5 +3839,221 @@
     "title": "Compressão de Campos de Distância com Sinal Multi-Algoritmo com Nível de Detalhe Acelerado por GPU e Comparação em Tempo Real",
     "subtitle": "Artigo científico unificado com Descoberta e Síntese Universal de Geometria Procedural Prompt 15 integrada, 26 entradas de protótipos de investigação, 25 codecs de produção, 50 animações LOD, galeria de 394 imagens e verificação de 1 383 controlos",
     "summary": "Artigo científico unificado actualizado de 277 páginas integrando a secção Prompt 15 Descoberta e Síntese Universal de Geometria Procedural com 25 codecs de produção e 26 entradas de protótipos de investigação (198 figuras de protótipos geradas, 412 métricas reportadas). Adiciona a secção integrada Prompt 15: DAG procedural tipado de 53 operadores exactos/approximados, descoberta automática de primitivas/regras num protocolo partilhado de 25 formas, regressão simbólica, decomposição recursiva kd-tree, detecção e dobragem verificada de simetria/repetição, resíduos híbridos locais/grelha, optimização DAG/e-graph, biblioteca PDL1 de esqueletos entre objectos com reconstrução verificada e análise retida, orientação por MLP sintética offline com zero parâmetros neuronais em runtime, 25/25 compilações/execuções reais Vulkan/SPIR-V de avaliação e ray-march (diferença máxima CPU/GPU de campo 4,4e-7, IoU médio de máscara de impacto 1,0) e selecção automática por validação entre programas procedurais e sete codecs existentes (procedural selecionado em 19/25 formas a 1 226,6 B médios versus 4 275,8 B do melhor existente, com 19/25 versus 25/25 aprovações em teste e todas as seis lacunas validação/teste reportadas). Inclui variância multi-semente, ablações, confiança/calibração, casos de falha genuína em formas orgânicas/alta curvatura/adversariais e resultados negativos honestos de orientação neuronal. Actualiza todo o conteúdo de produção/protótipos precedente, 50 animações LOD ping-pong Basic/Glass e 394 imagens da galeria. A verificação cobre agora 1 383 controlos automatizados (245 principais + 20 XDF + 19 Adaptive 2.0 + 22 certificação + 34 estrutura + 34 multi-resolução + 82 evolução estrutural neuronal + 90 compilador universal + 78 agendador runtime + 85 investigação autónoma + 212 geometria universal + 172 compilador de geometria universal + 128 teoria da informação + 162 descoberta procedural, 0 falhas) mais 54 testes autónomos de treino."
+  },
+  "2026-12-30-human-muscular-system-anatomical-reconstruction": {
+    "title": "Vulkan Engine — Reconstrução Anatómica Completa do Sistema Muscular Humano",
+    "subtitle": "Tarefa 11 · 358 músculos identificados individualmente, metadados de fixação, geometria SDF analítica consciente da pennation, deformação articulada, 46 modos de inspecção e evidência Vulkan de qualidade Maximum",
+    "summary": "Reconstrução anatómica do sistema muscular humano construída sobre o esqueleto analítico SDF calibrado real de 1,75 m com 237 identificadores estáveis de ossos (as Tarefas 02–10 do esqueleto não foram implementadas nem fabricadas). Expande o MuscleCatalogue de 230 para 358 músculos individualmente identificados (178 pares espelhados mais diafragma e procerus na linha média) em 41 compartimentos povoados, substituindo grupos genéricos de tenar, hipotenar, lumbricais, interósseos dorsais e gémeos por músculos nomeados individuais e músculos das mãos específicos por dígito, preservando os IDs estáveis existentes. Cada definição transporta lado, região, osso e ponto local de origem/inserção, trajecto em repouso explícito, perfil morfológico, direcção das fibras, camada, campos de contracção, tipo de fixação (muscular directa, tendão, aponevrose ou mista), músculos e ossos vizinhos validados, descrição articular, papel funcional e comportamento de deformação. A geometria mantém primitivas SDF analíticas SweptTube (trajectos Catmull-Rom de 7–11 estações, secções fusiformes/em fita/convergentes/pennadas/circulares, fracções de tendão, planura de aponevrose, rotação por pennation e warp de contracção) compactadas nos words GPU existentes do campo combinado com limites conservadores e paridade CPU/GPU; a mistura de referenciais ósseos produz poses articuladas. A visualização cresce para 46 modos com camadas intermédias/profundas, marcadores de fixação, direcção das fibras, comparação esquerda/direita e inspecção de contracção. A verificação cobre 36/36 controlos dedicados, 2 274 verificações de anatomia e 1 147 de validação; tempos CPU medidos, 22 550 vec4 words só de músculos, 60 423 words na anatomia completa em pose (966 768 B, 2 469 primitivas) e 22 execuções headless Vulkan em Maximum produzindo 87 fotogramas PNG sem mensagens de validação (mediana 5,94 ms). Limitações honestas: esqueleto analítico estilizado, folhetos contínuos dos intercostais, mecânica cinemática e não FEM, e reconstruções de tendões/fáscia/pele deixadas para as Tarefas 12–13.",
+    "tags": [
+      "Anatomia Humana",
+      "Sistema Muscular",
+      "SDF",
+      "Vulkan",
+      "Anatomia de Personagem",
+      "Deformação",
+      "Validação",
+      "Actual"
+    ],
+    "pages": 8,
+    "bytes": 5306186
+  },
+  "2026-12-30-human-connective-tissue-anatomical-reconstruction": {
+    "title": "Vulkan Engine — Reconstrução Anatómica Completa do Sistema de Tendões, Ligamentos e Fáscias Humanos",
+    "subtitle": "Tarefa 12 · 150 tendões e 282 estruturas de fáscia/ligamento em nove classes, metadados de fixação e passagem, geometria SDF analítica articulada, 54 modos de visualização e evidência Vulkan Maximum",
+    "summary": "Reconstrução anatómica do tecido conjuntivo humano a partir do estado verificado da Tarefa 11 (358 músculos e esqueleto analítico calibrado de 237 ossos; Tarefas 02–10 não fabricadas). Expande o TendonCatalogue de 46 para 150 tendões individualmente identificáveis (75 pares espelhados, incluindo 20 feixes de tendões dos dedos preservados) e o FasciaCatalogue de 64 para 282 estruturas (133 pares espelhados mais 16 na linha média) em nove classes: tendão, ligamento, aponevrose, fáscia superficial, fáscia profunda, septo intermuscular, retináculo, cápsula articular e bainha tendinosa. Acrescenta cobertura completa de ligamentos craniovertebrais/espinhais, ombro, cotovelo/pulso, pélvis/anca, joelho e tornozelo/pé, fáscias/aponevroses/septos e 11 passagens anatómicas catalogadas com testes de folga. Cada estrutura transporta lado, classificação, descrição de fixação, âncoras esqueléticas/pontos locais, ossos/músculos associados, orientação, representação geométrica, dimensões em repouso, etiqueta de passagem e comportamento de deformação determinístico. A geometria preserva o pipeline SDF analítico com tubos de secção variável para tendões, feixes elípticos achatados para ligamentos estreitos e placas/folhetos finos duplamente curvos para aponevroses, fáscias, septos, retináculos e cápsulas (não blocos espessos), com vários segmentos a partilhar um grupo de superfície suave; a capacidade do campo combinado foi expandida para 262 144 vec4 words (4 MiB) e o modelo completo em pose usa 72 008 words (1 152 128 B, 3 018 primitivas). A visualização cresce para 54 modos com oito modos de conjuntivo, marcadores de fixação em pose, comparação esquerda/direita e inspecção isolada. A verificação cobre 26 verificações dedicadas, 2 612 verificações de human_anatomy_test, seguimento de extremidades em articulações, folga de passagens, Lipschitz/paridade CPU-GPU, tempos CPU medidos e 69 fotogramas PNG Maximum em 16 execuções headless Vulkan sem mensagens de validação (mediana 3,82 ms). Limitações: aproximações procedurais derivadas de marcos anatómicos, esqueleto estilizado, arquitectura de fibras em metadados, mecânica cinemática e nervos/vasos não reconstruídos.",
+    "tags": [
+      "Anatomia Humana",
+      "Tendões",
+      "Ligamentos",
+      "Fáscia",
+      "SDF",
+      "Vulkan",
+      "Validação",
+      "Actual"
+    ],
+    "pages": 5,
+    "bytes": 2535006
+  },
+  "2026-12-30-human-integumentary-system-and-adipose-reconstruction": {
+    "title": "Vulkan Engine — Reconstrução Completa da Pele, Gordura Subcutânea e Sistema Tegumentar Humanos",
+    "subtitle": "Tarefa 13 · 31 camadas anatómicas, 33 compartimentos adiposos, 42 descritores regionais de apêndices cutâneos, estratos dérmicos/epidérmicos, presets de composição corporal e evidência Vulkan Maximum",
+    "summary": "Reconstrução da pele, gordura subcutânea e sistema tegumentar humano a partir do commit verificado da Tarefa 12 (358 músculos, 150 tendões, 282 estruturas de fáscia/ligamento e esqueleto analítico calibrado de 237 ossos; Tarefas 02–10 não fabricadas). Mantém as 21 camadas anatómicas existentes e acrescenta dez novas camadas sem mover índices existentes nem quebrar o sidecar GPU v2 de pele de 212 words: gordura subcutânea profunda, septo adiposo, derme papilar e reticular, epiderme basale/spinosum/granulosum/lucidum/corneum e apêndices cutâneos regionais (31 camadas no total). Acrescenta 33 compartimentos adiposos descritos independentemente com factores superficiais/profundos, densidade/orientação de septos, resposta à compressão e fronteiras fasciais (a construção padrão emite 31 primitivas de gordura profunda e 66 de septos), além de 42 descritores regionais de apêndices em seis classes com distribuição deliberadamente não uniforme (folículos densos no couro cabeludo, palmas/plantas sem cabelo com alta densidade écrina, glândulas apócrinas profundas, leitos/ pregas ungueais emparelhados) e 102 primitivas representativas de superfície. Divide a derme em camadas papilar/reticular e a epiderme em estratos regionais com lícido de pele espessa nas palmas/plantas, acrescenta presets determinísticos de composição corporal (VeryLean, Athletic, Muscular, Average, Overweight, Obese, NaturallyBroad, NaturallyNarrow), controlos regionais de gordura, cobertura JSON/hash/contentHash, override headless VULKAN_HUMAN_ANATOMY_BODY_TYPE e oito modos de inspecção novos (62 no total), incluindo corte por camada. A verificação cobre 33 controlos novos mais suites existentes actualizadas e 107 fotogramas PNG Maximum em 27 grupos de captura sem erros/mensagens de validação (mediana 5,19 ms). Limitações honestas: aproximações anatómicas determinísticas e não segmentações clínicas, primitivas representativas de apêndices sem instanciação por folículo ou grooming de cabelo, invólucros SDF estruturais aninhados e não histologia, conformidade cinemática/tecidos moles e orçamento de campo combinado de 4 MiB com o modelo a usar cerca de 1,17 MiB.",
+    "tags": [
+      "Anatomia Humana",
+      "Pele",
+      "Tecido Adiposo",
+      "Sistema Tegumentar",
+      "SDF",
+      "Vulkan",
+      "Validação",
+      "Actual"
+    ],
+    "pages": 9,
+    "bytes": 6280587
+  },
+  "2026-12-30-stadium-procedural-materials-reconstruction": {
+    "title": "Vulkan Engine — Reconstrução Completa dos Materiais Procedurais do Estádio de Futebol",
+    "subtitle": "Tarefa 01 · Auditoria de aliases de material partilhados e proposta de biblioteca de perfis Proc3 dedicada e apenas aditiva com hooks ópticos, de emissão, desgaste e microgeometria",
+    "summary": "Relatório de reconstrução dos materiais procedurais do Estádio de Futebol, documento .vkscene orientado por dados com nove programas (relvado 105×68 m, 6 000 lugares SDF, 6 000 impostores, oito brushes compósitos reutilizáveis e hash de colocação fixos). Audita o uso real de aliases de material por modelo e documenta bases partilhadas fisicamente incompatíveis: vidro sobre base 19 de armadura sci-fi metálica, acrílico sobre base 99 metálica dependente de override global de opacidade, lugares em bases 41/16 de terracota/cristal, aliases de LED e sinalização sobre base 94 de chão sci-fi não emissivo, colisões madeira/casca e flores/cristal, aliases herdados não usados, ausência de perfis por classe física, LEDs não emissivos e tabela fixa limitada a 112 entradas acoplada a 113 bases de origem. Propõe uma biblioteca determinística de perfis de estádio apenas aditiva em assets/materials/stadium.vkprocedural depois das 113 bases existentes, com perfis dedicados para betão/lajetas/asfalto, aço pintado/escuro/galvanizado/escovado/envelhecido, inox, vidro/vidro tingido/acrílico, lugares em polímero moldado, moldura/rede de baliza, madeira/casca/folhagem/relva/flores/solo/rocha, emissores LED/lâmpada, tintas e acabamentos interiores; variantes de cor partilham perfis via HSV enquanto materiais fisicamente diferentes não. Estende o avaliador Proc3 existente apenas com hooks de microestrutura, desgaste, emissão e óptica por família de material, preservando o registo de 288 bytes, seeds, transformações de coordenadas, DSL/PitchGrass e semântica geométrica, ligado através de ProceduralMaterialGenerator, propriedades de material e limites de shader. Define testes CPU de catálogo/slots/determinismo/atribuição/invariantes geométricos e capturas Maximum dia/noite em logs/stadium-procedural-materials/ pelo caminho de compatibilidade RADV, com riscos e mitigações (tamanho do shader, pressão da texture array, preservação de cenas partilhadas).",
+    "tags": [
+      "Estádio de Futebol",
+      "Materiais Procedurais",
+      "Proc3",
+      "Vulkan",
+      "Reconstrução de Materiais",
+      "PBR",
+      "Validação",
+      "Actual"
+    ],
+    "pages": 3,
+    "bytes": 206688
+  },
+  "2026-12-30-football-stadium-material-assignments": {
+    "title": "Auditoria de Atribuição de Materiais do Estádio de Futebol e Reconstrução Procedural de Materiais",
+    "subtitle": "Auditoria estática recursiva de atribuição de aliases nos nove programas de modelo do estádio e proposta de mapeamento fisicamente distinto de perfis",
+    "summary": "Auditoria de atribuição de materiais e proposta de reconstrução procedural para todos os aliases dos modelos do Estádio de Futebol. Uma travessia estática recursiva de funções, corpos aninhados, ciclos, condicionais, brushes compósitos e expressões mapeia cada alias referenciado por programa de modelo (estádio, entradas, lugares, balizas, publicidade, marcadores, instalações, holofotes e paisagismo) e regista os conflitos de partilha da linha de base: betão/lajetas/interiores/rocha a partilhar base 12; aço pintado, escuro e galvanizado todos metálicos 0,70 na base 19; vidro a herdar base 19 metálica enquanto o acrílico depende de opacidade 0,66 da tabela de material; lugares em bases 41/16 de terracota/cristal; aliases LED e de sinalização na base 94 de chão sci-fi não emissivo; madeira/tecido/flores a reutilizar casca/cristal/alvenaria; moldura e rede de baliza a partilhar origem e alias; e ampla reutilização herdada de aliases interiores. Propõe acrescentar perfis fisicamente adequados depois da base 112 em assets/materials/stadium.vkprocedural com slots únicos por classe física (variantes de cor podem partilhar perfil via HSV), remover aliases herdados não referenciados mantendo intactos geometria, dimensões, índices e funções dos programas de cena, e adicionar um teste CPU que resolva cada alias de operação e verifique aliases não resolvidos, perfis partilhados sem relação, intervalos de slots, classes físicas distintas, invariantes de lugares/relvado/cobertura e flags ópticas da tabela de material. Documenta a limitação de materiais mistos em brushes compósitos (todas as primitivas de um compósito partilham o material de stamp, por exemplo o suporte do painel LED com o painel) e o plano de validação por capturas Maximum dia/noite antes/depois em logs/stadium-procedural-materials/.",
+    "tags": [
+      "Estádio de Futebol",
+      "Atribuição de Materiais",
+      "Auditoria",
+      "Proc3",
+      "Vulkan",
+      "Validação",
+      "Actual"
+    ],
+    "pages": 2,
+    "bytes": 197623
+  },
+  "2026-12-30-football-stadium-texture-coordinate-continuity": {
+    "title": "Continuidade de Coordenadas de Textura Procedural e Eliminação de Distorção de Escala do Estádio de Futebol",
+    "subtitle": "Auditoria do pipeline de coordenadas e desenho correctivo para materiais procedurais do estádio em programas de modelo, escalas UV da octree, LOD e referenciais mundo/local",
+    "summary": "Auditoria do pipeline de coordenadas e desenho correctivo para os materiais procedurais do Estádio de Futebol. Percorre o caminho completo desde o programa de modelo através de ProgramExecutor stamp/repeat, escala UV hsv1.xy do nó da octree, tabela de ray-march/anel de impacto e proc3WorldScale(uvScale, contributionScale) até aos campos de aparência Proc3 e amostragem/sombreamento GLSL Proc3/Proc3Appearance/Proc3Composition. Identifica o limite fixo de 112 entradas na tabela que conduziria silenciosamente a má amostragem de perfis de estádio acrescentados, a média aritmética de componentes de escala UV não uniformes que distorce a densidade física de texel sob escalas de painter anisotrópicas (é necessária uma média geométrica que preserve a área), argumentos de tile que funcionam como selectores de detalhe e não escala de textura, ausência de orçamento LOD explícito por material para micro-detalhe e riscos de continuidade float32 em coordenadas negativas/grandes e fronteiras de células da octree. Propõe substituir todos os limites 112 pelo comprimento dinâmico da tabela, usar uma transformação escalar positiva que preserve a área, manter uma transformação 3D contínua por amostra, usar o domínio filtrado qPixel Nyquist para nova microgeometria, adicionar contadores/ganchos de diagnóstico para escala efectiva no mundo, frequência, orçamento LOD e distância à fronteira de célula, e testes numéricos CPU determinísticos para avaliação independente de bloco/octree, rotação/origem de referencial local, coordenadas negativas/grandes, escalas não uniformes, continuidade do filtro LOD e consistência de fase célula/rede. A validação de continuidade renderizada cobre paredes curvas, painéis de cobertura, escadas, lugares e paisagismo a várias distâncias, sem ajustes ingénuos de escala por material para mascarar o defeito.",
+    "tags": [
+      "Estádio de Futebol",
+      "Coordenadas de Textura",
+      "Materiais Procedurais",
+      "LOD",
+      "Proc3",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 2,
+    "bytes": 200175
+  },
+  "2026-12-30-football-stadium-material-visual-refinement": {
+    "title": "Refinamento Fotorrealista dos Materiais Procedurais do Estádio de Futebol",
+    "subtitle": "Plano de reconstrução à escala física para betão, metais, vidro/acrílico, lugares, vegetação, LED, asfalto, balizas e interiores",
+    "summary": "Auditoria e plano de refinamento fotorrealista dos materiais procedurais do Estádio de Futebol. Inventaria os problemas visuais actuais em betão/alvenaria, metais, vidro/acrílico, lugares em polímero, relvado/vegetação, LED/sinalização, asfalto/tinta, balizas/redes e interiores, e define reconstruções Proc3 à escala física sem alterações de geometria nem compensação global de iluminação: betão moldado/exposto com poros 2–20 mm, agregado, manchas subtis, fendas e juntas, mais lajetas de betão separadas, paredes/tectos interiores e pisos polidos; aço pintado com camada de revestimento e casca subtil, aço escuro, alumínio galvanizado/escovado com escovagem direccional 0,1–1 mm, corrimãos inox polido, metal exterior envelhecido e caixas de lâmpadas; perfis ópticos lisos não metálicos para vidro/vidro tingido/acrílico de cobertura com baixa rugosidade, micro-riscos subtis, opacidade/reflexão controlada e configuração/painéis de acrílico preservados; lugares em polímero moldado dedicados com textura fina de molde, rugosidade 0,35–0,55 e tonalidade HSV/arco-íris por lugar sem mudar a geometria; PitchGrass preservado com relva, folhagem de folha larga/resinosas/arbustos, casca, madeira, flores, solo e rocha distintos; perfis LED/sinalização emissivos com grelha fina de píxeis/subpíxeis, bordos de painel e caixa escura separados da resposta metálica; asfalto granular com agregado e reparações/desgaste, betão/calçada e camadas distintas de tinta de estrada/relvado/segurança; molduras de baliza em metal pintado e redes em fibra; e acabamentos interiores dedicados. Acrescenta testes de perfis para intervalos de canais, distinção, determinismo, flags ópticas e emissão, com validação por capturas Maximum dia/noite e primeiros planos em logs/stadium-material-refinement/ e limitações explícitas do caminho de compatibilidade RADV.",
+    "tags": [
+      "Estádio de Futebol",
+      "Materiais Fotorrealistas",
+      "Materiais Procedurais",
+      "Proc3",
+      "PBR",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 2,
+    "bytes": 197611
+  },
+  "2026-12-30-football-stadium-procedural-weathering": {
+    "title": "Desgaste Procedural e Envelhecimento Ambiental do Estádio de Futebol",
+    "subtitle": "Modelo de desgaste consciente da geometria, controlos de cena e plano de validação para materiais procedurais do estádio",
+    "summary": "Plano de desgaste procedural e envelhecimento ambiental consciente da geometria para materiais do Estádio de Futebol. Audita os papéis de perfil Proc3 existentes e define um hook reutilizável de desgaste de estádio conduzido por posição no mundo, normal de superfície e flags de perfil em vez de altura no mundo: pó/sujidade em faces voltadas para cima e escurecimento em reentrâncias; riscas verticais de chuva/humidade, depósitos minerais e escurecimento subtil com brilho de película de água em faces expostas verticais; desbotamento lento pelo sol em tinta, polímero e aço com reentrâncias protegidas mais saturadas; manchas localizadas de oxidação metálica com albedo de ferrugem, alta rugosidade e menor metallic, mais desgaste de revestimento a expor metal; manchas de betão, eflorescência mineral, escurecimento por humidade e erosão de micro-fendas/bordos; desgaste contido nas bordas/zonas de contacto dos lugares e variação subtil por lugar; e desgaste subtil de calçada/asfalto/bordas de relva sem tocar nos campos dedicados de PitchGrass. sceneConfiguration.proceduralWeathering activa omissões subtis e expõe intensidade, pó, sujidade, humidade, chuva, sol, oxidação, riscos, desgaste, variação e interruptor, compactados sem alterar o layout nos três words não usados do campo existente do UBO surfaceRuntime. A avaliação é limitada em banda pelo orçamento qPixel partilhado com transição LOD contínua, coordenadas contínuas determinísticas e sem buscas de textura extra. Acrescenta testes CPU de codificação/descodificação determinística de controlos, canais limitados, resposta monotónica à intensidade e compatibilidade de perfis, além de validação por capturas Maximum antes/depois de betão exposto/abrigado, metal estrutural/pintado, vidro/acrílico, lugares, escadas, publicidade, envolvente do relvado e paisagismo em logs/stadium-procedural-weathering/ com medições de tempo de fotograma dia/noite.",
+    "tags": [
+      "Estádio de Futebol",
+      "Desgaste",
+      "Materiais Procedurais",
+      "Proc3",
+      "LOD",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 2,
+    "bytes": 208930
+  },
+  "2026-12-30-football-stadium-microgeometry": {
+    "title": "Microgeometria Procedural e Detalhe de Superfície do Estádio de Futebol",
+    "subtitle": "Plano de micro-altura, rugosidade, AO e albedo limitados em banda específicos por material para materiais procedurais do estádio",
+    "summary": "Plano de microgeometria procedural e detalhe de superfície específico por material para o Estádio de Futebol. Audita as capacidades de microgeometria Proc3 existentes e acrescenta uma camada determinística de micro-detalhe limitada em banda à amostra de aparência existente, afectando micro-altura para o caminho de bump em espaço de ecrã, rugosidade, AO e albedo sem alterar o registo de 288 bytes. Define escalas físicas de características por família de material: poros de cimento 0,3–2 mm, agregado exposto 2–12 mm, micro-fendas 0,2–1 mm e erosão localizada contida para variantes de betão moldado/exposto/polido; escovagem metálica direccional anisotrópica 0,05–0,5 mm, marcas de fabrico, micro-riscos 0,1–1 mm e casca/desgaste de revestimento; micro-textura de muito baixa amplitude em lugares de polímero moldado com linhas ténues de fluxo de molde; micro-irregularidade óptica de baixa amplitude e riscos finos esparsos em vidro/acrílico; sulcos de casca, nervuras de folhas, grão de relva/solo e variação orgânica multi-escala; e agregado de asfalto compactado 2–10 mm, grão fino de estrada, covas, poros de laje e desgaste de tinta. A micro-altura é um escalar limitado a uma pequena fracção do relevo com o mesmo orçamento qPixel Nyquist do fBm para que as oitavas desapareçam continuamente; os gradientes de altura mantêm consistência com o caminho de bump/normal em espaço de ecrã existente, os limites geométricos conservadores não mudam e não é adicionado referencial de coordenadas nem busca de textura separada. Acrescenta saídas de depuração/diagnóstico para micro-altura, escala efectiva de característica no mundo e oitavas LOD/filtradas activas, testes CPU para determinismo, limites de escala física, consistência normal/altura, continuidade LOD, coordenadas negativas/grandes e segurança Lipschitz, mais capturas Maximum de perto/à distância e relatório de tempos de fotograma dia/noite.",
+    "tags": [
+      "Estádio de Futebol",
+      "Microgeometria",
+      "Materiais Procedurais",
+      "Proc3",
+      "LOD",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 2,
+    "bytes": 198379
+  },
+  "2026-12-30-football-stadium-realistic-lighting": {
+    "title": "Iluminação Realista e Resposta Material Fisicamente Baseada do Estádio de Futebol",
+    "subtitle": "Reconstrução de holofotes tipo spotlight, equilíbrio de exposição nocturna, resposta PBR, sombras/reflexões/emissão e plano de validação",
+    "summary": "Auditoria e plano de iluminação realista e resposta material fisicamente baseada para o Estádio de Futebol. Inventaria as 36 luzes autoradas (preenchimento do céu, oito lâmpadas de cobertura e lâmpadas de entrada/concursos/instalações/VIP/local/parque/percurso, mais o sol de primavera e três luzes direccionais Field Focus NW; apenas o sol e Field Focus NW projectam sombras, não existe tipo spotlight nativo nem passe de bloom, e há alvos intermédios HDR, iluminação linear e mapeamento de tons ACES com exposição 0,75). Propõe estender as luzes direccionais com metadados opcionais de spotlight (posição, meio-ângulo do feixe e suavidade) nos campos reservados Directionals.params.yzw e directionEnabled.w preservando o registo de 48 bytes, transformar as três luzes Field Focus em bancadas de holofotes branco-quente focadas nas fixtures reais dos mastros apontadas ao relvado com queda angular física, sobreposição controlada e participação selectiva em sombras, e usar o perfil LED/lâmpada nas fixtures emissivas visíveis. Ajusta feixe/intensidade dos holofotes e lâmpadas interiores existentes para relvado/bancadas/percurso legíveis à noite com contraste, sem regiões esmagadas ou sobre-expostas, preservando o sol diurno e verificando aspectos de sobrecastada/pôr-do-sol/noite com sombras suaves sem compensação global de iluminação. Emparelha os novos perfis de estádio com propriedades PBR na tabela de material (betão/polímero rugoso não metálico, metallic/rugosidade correctos para metal pintado/nu/galvanizado, vidro/acrílico óptico de baixa rugosidade com opacidade/reflexão controlada, perfis LED/lâmpada emissivos com caixas escuras e relvado/vegetação difusa natural) e melhora a conservação de energia de Fresnel nas reflexões dos caminhos de sombreamento partilhados sem adicionar sistema de iluminação. Usa o traçado de sombras SDF existente para os holofotes escolhidos e mantém reflexão/refracção da água e respostas do ambiente do céu. Acrescenta testes CPU para continuidade da atenuação angular de spotlight, transformações, conservação BRDF/Fresnel, limites de materiais, emissão e parâmetros HDR/tone-map, mais capturas Maximum dia/sobrecastado/pôr-do-sol/noite e medições de tempo de fotograma e custo de sombras dia/noite.",
+    "tags": [
+      "Estádio de Futebol",
+      "Iluminação",
+      "Holofotes",
+      "PBR",
+      "Proc3",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 2,
+    "bytes": 201454
+  },
+  "2026-12-30-football-stadium-advanced-reflections": {
+    "title": "Reflexões Avançadas, Refracção e Superfícies Reflectoras do Estádio de Futebol",
+    "subtitle": "Propriedades ópticas de material, reflexões de ambiente Fresnel com conservação de energia e auditoria/plano de validação da refracção",
+    "summary": "Auditoria e plano de reflexões avançadas, refracção e superfícies reflectoras para o Estádio de Futebol. Audita o pipeline real de materiais (nove programas .vkmodel, oito brushes compósitos, tabela de cena de 113 registos, registo ProceduralTextureParamsGpu de 288 bytes, Material SSBO de 320 bytes, ambiente procedural do céu e reflexão/refracção de água por ray-march com orçamentos de distância/passos; sem SSR, ray-query ou renderer de cubemap em runtime e sem passe de bloom). Identifica defeitos da linha de base: o vidro herda reflexões metálicas de armadura, o acrílico depende de override global da tabela de material, LEDs não têm emissão para reflectir, metais/aço pintado/polímero/betão não têm rugosidade e resposta metálica distintas, betão/calçada rugosos não metálicos não devem espelhar, lugares em polímero precisam de especular largo contido, metal nu precisa de reflexões fortes filtradas por rugosidade, aço pintado precisa de rugosidade de revestimento e desgaste localizado, e vidro/acrílico precisam de reflexão Fresnel mais transmissão visível do fundo sem ficarem opacos. Propõe propriedades ópticas/material dedicadas nos slots de perfil de estádio acrescentados (opacidade e reflexão controlada de vidro/acrílico, metallic/rugosidade/reflexão de metais, pisos polidos interiores e cromado/inox, reflexão baixa-a-moderada de lugares em polímero, zero espelho em betão/asfalto/tinta preservando a configuração do acrílico da cobertura e a semântica de opacidade), reflexão de ambiente sólido filtrada por rugosidade e consciente de energia/Fresnel em SolidSurface.glsl e RaymarchShadeBody.glsl com bias estável, preservação da única fonte de ambiente céu procedural+LUT físico e da reflexão/refracção de água por ray-march, documentação honesta da ausência de refracção geométrica sólida/reflexão de cena por ray-query, resposta de superfície molhada apenas onde fisicamente justificado, diagnósticos de reflexão e testes CPU para Fresnel/conservação de energia, filtragem direcção/rugosidade, configuração de material e estabilidade coordenada/LOD, mais capturas Maximum dia/noite de cobertura, aço, vidro/acrílico, LED, distantes e estabilidade de movimento em logs/stadium-advanced-reflections/ com orçamentos de tempo de fotograma e custo de reflexão sem buscas de textura extra, recursão ou alterações geométricas.",
+    "tags": [
+      "Estádio de Futebol",
+      "Reflexões",
+      "Refracção",
+      "Fresnel",
+      "PBR",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 2,
+    "bytes": 199374
+  },
+  "2026-12-30-botanical-tree-morphology-runtime-audit": {
+    "title": "Vulkan Engine — Morfologia de Árvores Botânica: Auditoria de Integração em Runtime",
+    "subtitle": "Definições de espécies → crescimento → geometria → folhagem → materiais → SDF → render · Auditoria apenas de leitura ao código e arquitectura em HEAD 4ba18019",
+    "summary": "Auditoria de integração em runtime, apenas de leitura, à morfologia de árvores botânica do Vulkan Engine em HEAD 4ba18019b74d006e4a4aaf2feccf827927efb238 (docs/botanical_tree_morphology_runtime_audit.tex). Mostra que as árvores realmente renderizadas em Main, Open World, Lisboa, Madeira, camadas florestais canónicas e cena de validação Tree Lab continuam a ser construídas pelo gerador legado TreeGenerator::generate a partir de presets escalares TreeParameters, enquanto as novas definições de espécies em src/world/botanical/ (30 perfis imutáveis), configuração de camadas, hierarquia de ramos, sistemas radiculares, morfologia/distribuição de folhas, modelos CPU de casca/madeira, sistemas reprodutivos, linha temporal de crescimento e LOD estão em grande parte desligados dos caminhos de construção de cena, geometria, folhagem, materiais e renderer, sendo consumidos apenas pelo painel ImGui Tree Lab e testes autónomos. Documenta a arquitectura e pontos de entrada reais em runtime, o caminho de árvore gerada, representações de folhagem/renderização (cenas SDF LeafCluster, cartões de folha instanciados e impostores de árvore em cache CPU), a desconexão de material/brush cru (o índice de brush cru omite o bit procedural, pelo que a casca Proc3 não é avaliada), colisões de códigos base de casca por espécie, evidência ao nível do código com referências de ficheiro/linha, inspecção de recursos serializados (todos os 150 ficheiros .vktree da biblioteca transportam trunkMaterial=30), matriz de consumo de campos, evidência de shader helpers, cobertura de validação/testes existente, avaliação espécie a espécie (sobreiro, azinheira, oliveira, pinheiro-bravo, pinheiro-manso, eucalipto, faia-europeia e outras), desconexões verificadas e trabalho de integração recomendado. As etiquetas de evidência distinguem implemented/partial/disconnected/proposed; nenhum código-fonte, shader, recurso, build, teste, manual ou relatório existente foi modificado e não foi executado make, binário, GPU ou novas capturas.",
+    "tags": [
+      "Motor Botânico",
+      "Árvores",
+      "Morfologia",
+      "Auditoria de Runtime",
+      "SDF",
+      "Vulkan",
+      "Arquitectura",
+      "Auditado"
+    ],
+    "pages": 37,
+    "bytes": 602711
+  },
+  "2026-12-30-disk-backed-octree-chunk-residency": {
+    "title": "Vulkan Engine — Residência de Blocos de Octree em Disco: Auditoria do Repositório e Relatório de Arquitectura Técnica",
+    "subtitle": "Residência persistente e assíncrona de blocos de octree em disco · Auditoria de código no commit master 46b54358 e proposta apenas de desenho",
+    "summary": "Auditoria apenas de leitura ao repositório e relatório de arquitectura técnica apenas de desenho para residência persistente e assíncrona de blocos de octree em disco no commit master 46b54358 (nenhum ficheiro de código, shader, recurso, build ou teste alterado; não foi executado make, binário, GPU, benchmark ou teste). Verifica que o motor não tem caminho de residência nem page-out em disco: as octrees do mundo vivem em RAM em LocalScene/Layer/World sob treeMutex exclusivo; OctreeFile e LocalScene serializam apenas árvores completas ou pacotes de cena completos em save explícito; OctreeFile escreve uma árvore completa inline (cabeçalho OctreeSerialized de 32 B por layout, contagem size_t de nós, registos de nó compactados de 96 B) e o ramo dormente de side-file constrói nomes de ficheiro decimais em float e registos gzip sem cabeçalho/versão/identidade/checksum; os helpers nativos gzip são whole-buffer, seriais, com buffers de 1 KiB e sem limite; SDFCMP01 v2 é um formato nativo imutável versionado separado embutido nos pacotes de cena V7; MemoryRegionResidency/Tarefa 27 protege dados autoritativos do mundo mas não os pode paginar; o Allocator de slabs da octree nunca devolve RAM de nós individuais e o acoplamento ponteiro-índice impede movimentos ingénuos de slabs; ChunkManager/ChunkState são contabilidade de reconstrução de malhas GPU; e ThreadPool é ilimitado e não cancelável. Propõe um subsistema CPU sem Vulkan ChunkResidencyManager/ChunkPager mais ChunkStore e ChunkCodec detido pelo mundo/cena local: ficheiros de bloco duráveis independentes versionados com manifesto e sem nomes de ponteiro/índice de allocator/float; pools limitados de workers save/load paralelos com snapshots imutáveis num instante, filas de descritores leves e back-pressure; persistência antes da libertação usando ficheiros temporários únicos, flush, fsync, rename atómico, política de sync de directório, verificações de pin/leitores/trabalho em curso/GPU e destruição adiada com saves falhados a nunca libertar cópias residentes; preservação da representação nativa (nós compactados canónicos com compatibilidade gzip; bytes exactos SDFCMP01 sem wrapper gzip/descodificação/recompressão); recuperação segura de slabs do allocator ou arenas de segmentos estáveis detidas por bloco; compatibilidade legada V1–V9 e SDFCMP01 v1/v2; crash/recuperação, manifestos, checksums e orçamentos faseados de validação. Os itens estão explicitamente etiquetados [S] observações estáticas de código ou [E] aritmética de layout; todas as estruturas e orçamentos propostos são alvos de desenho, não medições.",
+    "tags": [
+      "Residência em Disco",
+      "Octree",
+      "Blocos",
+      "Persistência",
+      "Streaming",
+      "Serialização",
+      "Allocator",
+      "Arquitectura",
+      "Vulkan",
+      "Desenho"
+    ],
+    "pages": 40,
+    "bytes": 525729
   }
 }
