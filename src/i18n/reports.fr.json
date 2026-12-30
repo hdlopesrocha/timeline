@@ -2704,5 +2704,38 @@
     ],
     "pages": 245,
     "bytes": 8533122
+  },
+  "2026-12-30-sdf-compression-universal-sdf-representation-compiler": {
+    "title": "Compilateur universel de représentations SDF : IR multi-familles préservant les contrats, optimisation consciente de la cible, modèle de coût GPU calibré et planificateur à budget d’erreur",
+    "subtitle": "DAG USIR typé, actifs déterministes USIR1/USC1, passes bornées/e-graph, compilation CPU/GLSL/SPIR-V, mesures réelles par timestamps Vulkan, sélection Pareto de représentations et dix expériences contrôlées",
+    "summary": "Rapport autonome de 25 pages du prototype de recherche Prompt 09 (aucun codec de production, shader, format .sdfc ou benchmark à 25 codecs modifié ; le prototype SDF-IR minimal précédent est préservé). Implémente une IR universelle SDF typée avec sémantique explicite exacte/conservatrice/ensemble-zéro seul/approximée/échantillonnée, bornes d’erreur et Lipschitz, précision, LOD et préservation ; familles analytiques/CSG, MESP/GLDCL/structurelles, régions polynomiales, grilles échantillonnées, ondelettes de Walsh, dictionnaire de symboles, tensor-train, RBF, expressions neuronales compilées et hybrides ; sérialisation déterministe USIR1/USC1 avec CRC et cache ; passes bornées de canonicalisation/algèbre/CSE-DCE/factorisation/précision/erreur/e-graph ; évaluateur CPU avec gradients analytiques ; cibles GLSL/SPIR-V et exécuteur Vulkan autonome avec timestamps réels. Les 14 familles valident et compilent en SPIR-V valide avec une différence GPU-CPU max 1,81e-6. Un modèle de coût GPU ridge calibré sur 28 noyaux atteint R2 retenu 0,795 évaluation / 0,954 marche. La planification stricte avec contrat sémantique et budget d’erreur est faisable dans 10/12 exécutions du balayage et 8/8 budgets de bout en bout, sélectionnant des représentations exactes/structurelles pour six formes analytiques et wavelet16/grid12 pour les champs de référence ; topologie exacte aux tests 7/8, IoU moyen d’occupation 0,982, rappel des traits fins 0,982 et IoU des rayons GPU 0,973. Dix expériences contrôlées rapportent honnêtement les résultats négatifs : la précision réduit 47,9 % du payload logique mais ne change pas les temps GPU à SSBO float32 ; le déclassement empirique sur l’architecture répétée fait chuter l’IoU d’occupation de 1,000 à 0,089 ; les modèles statiques ne remplacent pas les mesures ; les bornes d’entraînement peuvent sous-estimer les points retenus. 90 tests dédiés (546 contrôles au total) et 10 figures.",
+    "tags": [
+      "Compression SDF",
+      "Vulkan",
+      "Compilateur",
+      "USIR",
+      "Modèle de coût GPU",
+      "Budget d’erreur",
+      "Planification Pareto",
+      "Multi-représentation",
+      "Recherche"
+    ]
+  },
+  "2026-12-30-sdf-compression-technical-report-universal-compiler": {
+    "title": "Compression de champs de distance signée multi-algorithmes avec niveau de détail accéléré par GPU et comparaison en temps réel",
+    "subtitle": "Article scientifique unifié intégrant le Compilateur universel de représentations SDF, 20 entrées de prototypes de recherche, 25 codecs de production, 50 animations LOD, galerie de 394 images et vérification de 546 contrôles",
+    "summary": "Article scientifique unifié mis à jour de 250 pages intégrant le Prompt 09 Compilateur universel de représentations SDF aux côtés de 25 codecs de production et de 20 entrées de prototypes de recherche (116 figures de prototypes générées, 317 métriques rapportées). Ajoute la section intégrée Prompt 09 : USIR typée avec contrats explicites pour familles analytiques/CSG, structurelles, régions polynomiales, grilles échantillonnées, ondelettes, dictionnaire de symboles, tensor-train, RBF, expressions neuronales compilées et hybrides ; sérialisation/cache déterministe USIR1/USC1 ; passes bornées/e-graph ; compilation CPU/GLSL/SPIR-V avec timestamps Vulkan réels ; modèle de coût calibré sur 28 noyaux (R2 retenu 0,795 évaluation / 0,954 marche) ; planification stricte avec contrat sémantique et budget d’erreur ; et dix expériences contrôlées avec résultats négatifs honnêtes pour le bénéfice GPU de la précision et le déclassement empirique de la topologie. Toutes les 14 familles valident et compilent avec SPIR-V valide, topologie exacte aux tests sur 7/8 objets, IoU moyen d’occupation 0,982 et IoU des rayons GPU 0,973. Actualise le benchmark lapin à 25 codecs, Adaptive Compression 2.0, Préservation certifiée de la géométrie et de la topologie, Intelligence hiérarchique des formes, Intelligence SDF multi-résolution, Évolution structurelle neuronale, 50 boucles MP4 LOD ping-pong Basic/Glass et 394 images de galerie. La vérification couvre désormais 546 contrôles automatisés (245 principaux + 20 XDF + 19 Adaptive 2.0 + 22 certification + 34 structure + 34 multi-résolution + 82 évolution structurelle neuronale + 90 compilateur universel, 0 échec) plus 54 tests du trainer autonome.",
+    "tags": [
+      "Compression SDF",
+      "Vulkan",
+      "Codecs",
+      "Compilateur universel de représentations SDF",
+      "USIR",
+      "Modèle de coût GPU",
+      "Planification à budget d’erreur",
+      "Multi-résolution",
+      "Benchmarks",
+      "Article"
+    ]
   }
 }

@@ -5414,5 +5414,56 @@
       "Benchmarks",
       "Paper"
     ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-universal-sdf-representation-compiler",
+    "project": "SDF Compression",
+    "title": "Universal SDF Representation Compiler: Contract-Preserving Multi-Family IR, Target-Aware Optimization, Calibrated GPU Cost Model and Error-Budget Planner",
+    "subtitle": "Typed USIR DAG, deterministic USIR1/USC1 assets, bounded passes/e-graph, CPU/GLSL/SPIR-V compilation, actual Vulkan timestamp measurements, representation Pareto selection and ten controlled experiments",
+    "summary": "Standalone 25-page Prompt 09 research-prototype report (no production codec, shader, .sdfc format or 25-codec benchmark modified; preceding minimal SDF-IR prototype preserved). Implements a typed Universal SDF Representation IR with explicit exact/conservative/zero-set/approximate/sampled semantics, error and Lipschitz bounds/classes, precision, LOD and preservation metadata; analytical/CSG, MESP/GLDCL/structural, region-polynomial, sampled-grid, Walsh wavelet, symbol-dictionary, tensor-train, RBF, neural-compiled and hybrid families; deterministic CRC-protected USIR1/USC1 serialization and cache; bounded canonicalization/algebraic/CSE-DCE/factoring/precision/error-trim/e-graph passes; CPU analytic-gradient evaluator; GLSL/SPIR-V targets and standalone Vulkan timestamp runner. All 14 families validate and compile to valid SPIR-V with max GPU-CPU difference 1.81e-6. A 28-kernel ridge GPU cost model reaches held-out R2 0.795 evaluation / 0.954 march. Strict semantic-contract error-budget planning is feasible in 10/12 sweep runs and 8/8 end-to-end budgets, selecting exact/structural representations for six analytic shapes and wavelet16/grid12 for reference fields; selected test topology exact 7/8, mean occupancy IoU 0.982, thin recall 0.982 and GPU ray hit IoU 0.973. Ten controlled experiments report negative results honestly: precision reduces logical payload 47.9% but leaves float32 SSBO GPU time unchanged; empirical downgrade on repeated architecture collapses occupancy IoU 1.000 to 0.089; static cost models cannot replace measurements; training bounds can under-bound held-out points. 90 dedicated tests (546 checks total in the current suite) and 10 figures.",
+    "date": "2026-12-30T12:50:00Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 25,
+    "bytes": 1318677,
+    "file": "reports/2026-12-30_sdf_compression_universal_sdf_representation_compiler.pdf",
+    "source": "sdf-compression/docs/report/universal_sdf_representation_compiler.pdf",
+    "tags": [
+      "SDF Compression",
+      "Vulkan",
+      "Compiler",
+      "USIR",
+      "GPU Cost Model",
+      "Error Budget",
+      "Pareto Planning",
+      "Multi-Representation",
+      "Research"
+    ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-technical-report-universal-compiler",
+    "project": "SDF Compression",
+    "title": "Multi-Algorithm Signed Distance Field Compression with GPU-Accelerated Level of Detail and Real-Time Comparison",
+    "subtitle": "Unified scientific paper with integrated Universal SDF Representation Compiler, 20 research-prototype entries, 25 production codecs, 50 LOD animations, 394-image gallery and 546-check verification",
+    "summary": "Updated 250-page unified scientific paper integrating the Prompt 09 Universal SDF Representation Compiler alongside 25 production codecs and 20 research-prototype entries (116 generated prototype figures, 317 reported metrics). Adds the integrated Prompt 09 section: typed contract-bearing USIR across analytical/CSG, structural, region-polynomial, sampled-grid, wavelet, symbol-dictionary, tensor-train, RBF, neural-compiled and hybrid families; deterministic USIR1/USC1 serialization/cache; bounded passes/e-graph; CPU/GLSL/SPIR-V compilation with actual Vulkan timestamps; a 28-kernel calibrated cost model (held-out R2 0.795 eval / 0.954 march); strict semantic-contract error-budget planning; and ten controlled experiments with honest negative results for precision GPU benefit and empirical topology downgrade. All 14 families validate and compile with valid SPIR-V, selected test topology is exact on 7/8 objects, mean occupancy IoU 0.982 and GPU ray hit IoU 0.973. Refreshes the 25-codec rabbit benchmark, Adaptive Compression 2.0, Certified Geometry & Topology Preservation, Hierarchical Shape Intelligence, Multi-Resolution SDF Intelligence, Neural Structural Evolution, 50 Basic/Glass ping-pong LOD MP4 loops and 394 gallery images. Verification now covers 546 automated checks (245 main + 20 XDF + 19 Adaptive 2.0 + 22 certification + 34 structure + 34 multi-resolution + 82 neural structural evolution + 90 universal compiler, 0 failures) plus 54 standalone trainer tests.",
+    "date": "2026-12-30T12:50:01Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 250,
+    "bytes": 8720223,
+    "file": "reports/2026-12-30_sdf_compression_technical_report_universal_compiler.pdf",
+    "source": "sdf-compression/docs/report/technical_report.pdf",
+    "tags": [
+      "SDF Compression",
+      "Vulkan",
+      "Codecs",
+      "Universal SDF Representation Compiler",
+      "USIR",
+      "GPU Cost Model",
+      "Error Budget Planning",
+      "Multi-Resolution",
+      "Benchmarks",
+      "Paper"
+    ]
   }
 ]
