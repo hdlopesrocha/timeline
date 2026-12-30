@@ -3603,5 +3603,61 @@
       "Benchmarks",
       "Implementation"
     ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-technical-report-adaptive2",
+    "project": "SDF Compression",
+    "title": "Multi-Algorithm Signed Distance Field Compression with GPU-Accelerated Level of Detail and Real-Time Comparison",
+    "subtitle": "Unified scientific paper with integrated Adaptive Compression 2.0, 15 prototype entries, 25 production codecs (calibrated multi-objective Adaptive FLDD type 13 v2), 50 LOD animations and 394-image gallery",
+    "summary": "Updated 231-page unified scientific paper integrating Adaptive Compression 2.0 alongside 25 production codecs and 15 research-prototype entries. Adds Vulkan-timestamp GPU calibration (45 rows, 19 kernel families, device/driver metadata, held-out-validated 12-feature non-negative cost model R2=0.9830/MAE=0.0342 ns and portable fallback), 14-field regional features, a bounded diverse 15-plan portfolio, complete 10-objective local/root Pareto records, deterministic bounded-beam global search without locked coarse models, homogeneous 256-word execution pages with hot/cold accounting, shared dictionary pruning/frequency-sorted lookup, LOD-aware cutoff schedules and gradient/blending/topology/quantization safety certificates. On the shared rabbit ablation experiment core shrinks 1239.0 to 596.4 KB (-51.9%), runtime field 1027.9 to 506.8 KB (-50.7%), GPU buffers 1585.5 to 768.1 KB (-51.5%) and finest ray time 102.9 to 80.6 ms (1.28x); the fresh production 25-codec run reaches 596.4 KB core (13.74x vs grid), surface RMS 0.001735, max 0.009043, normal 8.81 deg, 5 LODs, 67.64 ms finest / 45.05 ms auto-LOD / 177.66 ms glass 8+8, 6 dictionary entries (768 B) and 161 homogeneous pages, with certified near/far bounds 0.31388/0.41303 vs empirical 0.00597/0.00598 (conservative refinement target NOT met while measured thresholds SATISFIED). Includes A-G ablations, a 12-strategy search/checkpoint study, raw adaptive2 experiment JSON, refreshed benchmark charts, per-LOD and glass media, and 19 new dedicated checks (284 total C++/GPU checks, 0 failures).",
+    "date": "2026-12-30T04:45:20Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 231,
+    "bytes": 8076315,
+    "file": "reports/2026-12-30_sdf_compression_technical_report_adaptive2.pdf",
+    "source": "sdf-compression/docs/report/technical_report.pdf",
+    "tags": [
+      "SDF Compression",
+      "Vulkan",
+      "Codecs",
+      "Adaptive Compression 2.0",
+      "GPU Calibration",
+      "Multi-Objective Pareto",
+      "Bounded Beam",
+      "FLDD Type 13",
+      "Certified Bounds",
+      "LoD",
+      "Benchmarks",
+      "Paper"
+    ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-adaptive-compression-2",
+    "project": "SDF Compression",
+    "title": "Adaptive Compression 2.0",
+    "subtitle": "Hardware-Calibrated Multi-Objective Regional Representation Optimization · Vulkan Timestamp Calibration, Regional Features, 10-Objective Pareto Frontiers, Bounded Global Beam Search, Execution Grouping, Safety Certificates, Ablations and Search-Strategy Study",
+    "summary": "Standalone 13-page report documenting Adaptive Compression 2.0 (FLDD type 13 v2, legacy v1 compatible): hardware-calibrated GPU cost model from 45 Vulkan timestamp rows over 19 kernel families with device/driver metadata, separate host timing and held-out validation (R2=0.9830, MAE=0.0342 ns/eval) plus portable fallback; 14 measurable regional features; bounded diverse portfolio of 15 plans over 10 codec families (width 12); complete 10-objective local and root Pareto records (34,332 retained on 3,009 rabbit regions); deterministic bounded-beam global optimizer (beam/frontier 16, 83,240 states); shared dictionary pruning/frequency-sorted lookup (6 entries, 768 B); 161 homogeneous 256-word pages with hot/cold accounting; LOD-aware schedule 0/2/3/4/5; gradient/blending/topology/quantization safety bounds (conservative refinement target honestly NOT met, measured thresholds SATISFIED). Reports A-G ablations (596.4 KB core vs 1239.0 KB legacy, 506.8 vs 1027.9 KB runtime field, 80.6 vs 102.9 ms finest ray, 1.28x faster), twelve search strategies with deterministic NSGA-II checkpoint/resume, 19 dedicated tests (284 total), raw JSON and reproducible figures.",
+    "date": "2026-12-30T04:45:40Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 13,
+    "bytes": 432093,
+    "file": "reports/2026-12-30_sdf_compression_adaptive_compression_2.pdf",
+    "source": "sdf-compression/docs/report/adaptive_compression_2.pdf",
+    "tags": [
+      "SDF Compression",
+      "Adaptive Compression 2.0",
+      "Vulkan",
+      "GPU Calibration",
+      "Multi-Objective Optimization",
+      "Pareto Frontiers",
+      "Bounded Beam Search",
+      "Execution Grouping",
+      "Safety Certificates",
+      "Ablations",
+      "Search Strategies",
+      "FLDD Type 13"
+    ]
   }
 ]

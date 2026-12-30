@@ -2466,5 +2466,47 @@
     ],
     "pages": 225,
     "bytes": 7743249
+  },
+  "2026-12-30-sdf-compression-technical-report-adaptive2": {
+    "title": "Compressão de Campos de Distância com Sinal Multi-Algoritmo com Nível de Detalhe Acelerado por GPU e Comparação em Tempo Real",
+    "subtitle": "Artigo científico unificado com Adaptive Compression 2.0 integrado, 15 entradas de protótipos, 25 codecs de produção (Adaptive FLDD tipo 13 v2 multi-objectivo calibrado), 50 animações LOD e galeria de 394 imagens",
+    "summary": "Artigo científico unificado actualizado de 231 páginas integrando Adaptive Compression 2.0 ao lado de 25 codecs de produção e 15 entradas de protótipos de investigação. Adiciona calibração GPU por timestamps Vulkan (45 linhas, 19 famílias de kernels, metadados de dispositivo/driver, modelo de custo não negativo de 12 características validado em hold-out R2=0,9830/MAE=0,0342 ns e fallback portátil), 14 características regionais, portfólio diverso limitado de 15 planos, registos Pareto completos de 10 objectivos locais/raiz, procura global determinística em feixe limitado sem fixar modelos grosseiros, páginas de execução homogéneas de 256 palavras com contabilização quente/fria, poda/ordenação por frequência do dicionário, horários LOD e certificados de segurança de gradiente/blending/topologia/quantização. Na experiência de ablação A-G no rabbit, o núcleo reduz de 1239,0 para 596,4 KB (-51,9%), o campo em runtime de 1027,9 para 506,8 KB (-50,7%), os buffers GPU de 1585,5 para 768,1 KB (-51,5%) e o tempo de raio mais fino de 102,9 para 80,6 ms (1,28x); a nova execução de produção com 25 codecs alcança 596,4 KB de núcleo (13,74x vs grelha), RMS superficial 0,001735, máx 0,009043, normal 8,81°, 5 LODs, 67,64 ms mais fino / 45,05 ms auto-LOD / 177,66 ms vidro 8+8, 6 entradas de dicionário (768 B) e 161 páginas homogéneas, com limites certificados próximos/longos 0,31388/0,41303 vs empíricos 0,00597/0,00598 (objectivo conservador de refinamento NÃO cumprido enquanto os limites medidos estão SATISFEITOS). Inclui ablações A-G, estudo de 12 estratégias de procura/checkpoint, JSON experimental adaptive2 em bruto, gráficos de benchmark, média por LOD e vidro actualizados, e 19 novos testes dedicados (284 testes C++/GPU no total, 0 falhas).",
+    "tags": [
+      "Compressão SDF",
+      "Vulkan",
+      "Codecs",
+      "Adaptive Compression 2.0",
+      "Calibração GPU",
+      "Pareto Multi-Objectivo",
+      "Feixe Limitado",
+      "FLDD Tipo 13",
+      "Limites Certificados",
+      "LoD",
+      "Benchmarks",
+      "Artigo"
+    ],
+    "pages": 231,
+    "bytes": 8076315
+  },
+  "2026-12-30-sdf-compression-adaptive-compression-2": {
+    "title": "Adaptive Compression 2.0",
+    "subtitle": "Optimização Regional Multi-Objectivo Calibrada por Hardware · Calibração por Timestamps Vulkan, Características Regionais, Fronteiras Pareto de 10 Objectivos, Procura Global em Feixe Limitado, Agrupamento de Execução, Certificados de Segurança, Ablações e Estudo de Estratégias de Procura",
+    "summary": "Relatório autónomo de 13 páginas sobre Adaptive Compression 2.0 (FLDD tipo 13 v2, compatível com v1 legado): modelo de custo GPU calibrado com 45 linhas de timestamps Vulkan em 19 famílias de kernels com metadados de dispositivo/driver, tempos de host separados e validação em hold-out (R2=0,9830, MAE=0,0342 ns/avaliação) mais fallback portátil; 14 características regionais mensuráveis; portfólio diverso limitado de 15 planos em 10 famílias de codecs (largura 12); registos Pareto completos de 10 objectivos locais e raiz (34 332 retidos em 3 009 regiões do rabbit); optimizador global determinístico em feixe limitado (feixe/fronteira 16, 83 240 estados); poda de dicionário partilhado e ordenação por frequência (6 entradas, 768 B); 161 páginas homogéneas de 256 palavras com contabilização quente/fria; horário LOD 0/2/3/4/5; limites de segurança de gradiente/blending/topologia/quantização (objectivo conservador honestamente NÃO cumprido, limites medidos SATISFEITOS). Apresenta ablações A-G (596,4 KB de núcleo vs 1239,0 KB legado, 506,8 vs 1027,9 KB em runtime, 80,6 vs 102,9 ms no raio mais fino, 1,28x mais rápido), doze estratégias de procura com checkpoint/resume determinístico NSGA-II, 19 testes dedicados (284 no total), JSON em bruto e figuras reproduzíveis.",
+    "tags": [
+      "Compressão SDF",
+      "Adaptive Compression 2.0",
+      "Vulkan",
+      "Calibração GPU",
+      "Optimização Multi-Objectivo",
+      "Fronteiras Pareto",
+      "Procura em Feixe Limitado",
+      "Agrupamento de Execução",
+      "Certificados de Segurança",
+      "Ablações",
+      "Estratégias de Procura",
+      "FLDD Tipo 13"
+    ],
+    "pages": 13,
+    "bytes": 432093
   }
 }

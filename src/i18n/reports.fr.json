@@ -2466,5 +2466,47 @@
     ],
     "pages": 225,
     "bytes": 7743249
+  },
+  "2026-12-30-sdf-compression-technical-report-adaptive2": {
+    "title": "Compression de champs de distance signée multi-algorithmes avec niveau de détail accéléré par GPU et comparaison en temps réel",
+    "subtitle": "Article scientifique unifié intégrant Adaptive Compression 2.0, 15 entrées de prototypes, 25 codecs de production (Adaptive FLDD type 13 v2 multi-objectif calibré), 50 animations LOD et galerie de 394 images",
+    "summary": "Article scientifique unifié mis à jour de 231 pages intégrant Adaptive Compression 2.0 aux côtés de 25 codecs de production et 15 entrées de prototypes de recherche. Ajoute une calibration GPU par timestamps Vulkan (45 lignes, 19 familles de kernels, métadonnées appareil/pilote, modèle de coût non négatif à 12 caractéristiques validé en validation croisée R2=0,9830/MAE=0,0342 ns et repli portable), 14 caractéristiques régionales, un portefeuille divers limité de 15 plans, des enregistrements Pareto complets à 10 objectifs locaux/racine, une recherche globale déterministe en faisceau borné sans verrouiller les modèles grossiers, des pages d'exécution homogènes de 256 mots avec comptabilité chaud/froid, l'élagage/ordre par fréquence du dictionnaire, des plannings LOD et des certificats de sûreté gradient/blending/topologie/quantification. Sur l'expérience d'ablation A-G sur le lapin, le noyau passe de 1239,0 à 596,4 Ko (-51,9%), le champ runtime de 1027,9 à 506,8 Ko (-50,7%), les tampons GPU de 1585,5 à 768,1 Ko (-51,5%) et le rayon le plus fin de 102,9 à 80,6 ms (1,28x); la nouvelle exécution de production à 25 codecs atteint 596,4 Ko de noyau (13,74x vs grille), RMS de surface 0,001735, max 0,009043, normale 8,81°, 5 LOD, 67,64 ms plus fin / 45,05 ms auto-LOD / 177,66 ms verre 8+8, 6 entrées de dictionnaire (768 o) et 161 pages homogènes, avec bornes certifiées proches/lointaines 0,31388/0,41303 vs empiriques 0,00597/0,00598 (objectif conservateur de raffinement NON atteint tandis que les seuils mesurés sont SATISFAITS). Comprend les ablations A-G, une étude de 12 stratégies/reprise, les JSON expérimentaux adaptive2, les graphiques, médias par LOD et verre actualisés, et 19 nouveaux contrôles dédiés (284 contrôles C++/GPU au total, 0 échec).",
+    "tags": [
+      "Compression SDF",
+      "Vulkan",
+      "Codecs",
+      "Adaptive Compression 2.0",
+      "Calibration GPU",
+      "Pareto multi-objectif",
+      "Faisceau borné",
+      "FLDD Type 13",
+      "Bornes certifiées",
+      "LoD",
+      "Benchmarks",
+      "Article"
+    ],
+    "pages": 231,
+    "bytes": 8076315
+  },
+  "2026-12-30-sdf-compression-adaptive-compression-2": {
+    "title": "Adaptive Compression 2.0",
+    "subtitle": "Optimisation régionale multi-objectif calibrée par le matériel · Calibration par timestamps Vulkan, caractéristiques régionales, frontières Pareto à 10 objectifs, recherche globale en faisceau borné, regroupement d'exécution, certificats de sûreté, ablations et étude des stratégies de recherche",
+    "summary": "Rapport autonome de 13 pages sur Adaptive Compression 2.0 (FLDD type 13 v2, compatible avec v1 hérité) : modèle de coût GPU calibré par 45 lignes de timestamps Vulkan sur 19 familles de kernels avec métadonnées appareil/pilote, temps hôte séparés et validation tenue à l'écart (R2=0,9830, MAE=0,0342 ns/évaluation) plus repli portable ; 14 caractéristiques régionales mesurables ; portefeuille divers borné de 15 plans sur 10 familles de codecs (largeur 12) ; enregistrements Pareto complets à 10 objectifs locaux et racine (34 332 retenus sur 3 009 régions du lapin) ; optimiseur global déterministe en faisceau borné (faisceau/frontière 16, 83 240 états) ; élagage du dictionnaire partagé et ordre par fréquence (6 entrées, 768 o) ; 161 pages homogènes de 256 mots avec comptabilité chaud/froid ; planning LOD 0/2/3/4/5 ; bornes de sûreté gradient/blending/topologie/quantification (objectif conservateur honnêtement NON atteint, seuils mesurés SATISFAITS). Présente les ablations A-G (596,4 Ko de noyau vs 1239,0 Ko hérité, 506,8 vs 1027,9 Ko runtime, 80,6 vs 102,9 ms rayon le plus fin, 1,28x plus rapide), douze stratégies de recherche avec reprise déterministe NSGA-II, 19 contrôles dédiés (284 au total), JSON bruts et figures reproductibles.",
+    "tags": [
+      "Compression SDF",
+      "Adaptive Compression 2.0",
+      "Vulkan",
+      "Calibration GPU",
+      "Optimisation multi-objectif",
+      "Frontières Pareto",
+      "Recherche en faisceau borné",
+      "Regroupement d'exécution",
+      "Certificats de sûreté",
+      "Ablations",
+      "Stratégies de recherche",
+      "FLDD Type 13"
+    ],
+    "pages": 13,
+    "bytes": 432093
   }
 }
