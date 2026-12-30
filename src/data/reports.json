@@ -5465,5 +5465,56 @@
       "Benchmarks",
       "Paper"
     ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-sdf-runtime-scheduler-execution-planner",
+    "project": "SDF Compression",
+    "title": "SDF Runtime Scheduler and Execution Planner: Adaptive Work Decomposition, GPU Work Distribution, Calibrated Cost Models and Frame-Budget Execution",
+    "subtitle": "Controlled 10-scene x 10-strategy benchmark with actual Vulkan timestamp measurements, RADV register statistics, temporal reuse/invalidation, GPU mapping sweeps and held-out budget planning",
+    "summary": "Standalone 21-page Prompt 10 research-prototype report (no production codec, shader, runtime implementation or .sdfc/FLDD compatibility path modified). Audits the existing production runtime (node-parallel LOD select/activate plus per-pixel raymarch with inline secondary queries; separate-protocol rabbit profiles none 5.37 ms, hybrid 15.24 ms, adaptive 81.28 ms, xdf 36.82 ms) and defines mandatory primary visibility/glass transmission versus optional shadows/reflections/detail LOD with dependency-aware priority queues and conservative visibility. Ten deterministic procedural CSG scenes (terrain, vegetation, organic, mechanical, repeated, thin, transparent/reflective, high-detail foreground, large distant, rapid camera) are rendered at 256x192 over stable/static/rapid camera sequences with 14 validated GLSL/SPIR-V compute shaders and a standalone Vulkan runner. On average baseline is 1.9358 ms; hierarchical pruning reaches 0.9362 ms (1.82x geomean, 54.21 dB PSNR, 0.9998 hit IoU); front-to-back 0.998 ms (1.73x); adaptive LOD 0.990 ms (1.73x, 42.11 dB); active compaction 1.136 ms (1.52x); wavefront 1.210 ms (1.40x); persistent queues are slower at 2.904 ms (0.69x); temporal exact-camera reuse gives 0 ms on identical frame 1 and invalidates/retraces on rapid frame 2 (mean 1.187 ms); frame-budget planning reaches 0.8377 ms (2.07x) with lower 36.28 dB quality and 14/20 held-out budgets within 5%, flagging exhaustion and preserving mandatory primary+transmission. Smooth-camera hysteresis suppresses LOD churn; 36 mapping rows compare workgroup sizes 32/64/128 and persistent groups 16/64/256; RADV reports up to 168 VGPRs and zero spills. Cost model held-out R2 0.420 plan / 0.699 pass. All negative results are retained; 78 dedicated tests (624 checks total) and 10 figures.",
+    "date": "2026-12-30T14:05:00Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 21,
+    "bytes": 1138341,
+    "file": "reports/2026-12-30_sdf_compression_sdf_runtime_scheduler_execution_planner.pdf",
+    "source": "sdf-compression/docs/report/sdf_runtime_scheduler_execution_planner.pdf",
+    "tags": [
+      "SDF Compression",
+      "Vulkan",
+      "Runtime Scheduler",
+      "Execution Planner",
+      "Hierarchical Pruning",
+      "Adaptive LOD",
+      "GPU Mapping",
+      "Frame Budget",
+      "Research"
+    ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-technical-report-runtime-scheduler",
+    "project": "SDF Compression",
+    "title": "Multi-Algorithm Signed Distance Field Compression with GPU-Accelerated Level of Detail and Real-Time Comparison",
+    "subtitle": "Unified scientific paper with integrated Prompt 10 SDF Runtime Scheduler and Execution Planner, 21 research-prototype entries, 25 production codecs, 50 LOD animations, 394-image gallery and 624-check verification",
+    "summary": "Updated 256-page unified scientific paper integrating the Prompt 10 SDF Runtime Scheduler and Execution Planner alongside 25 production codecs and 21 research-prototype entries (126 generated prototype figures, 335 reported metrics). Adds the integrated Prompt 10 section: production runtime audit and runtime work/dependency/priority model; ten controlled exact-CSG scenes and ten GPU scheduling strategies with actual Vulkan timestamps and RADV register/spill statistics; conservative hierarchical pruning 1.82x geomean speedup at 54.21 dB, adaptive projected-error LOD and hysteresis, active-ray compaction, persistent/wavefront mappings (honest negative results), exact-state temporal reuse/invalidation, smooth-camera stability, mapping granularity sweeps, adversarial queue-overflow fallbacks, calibrated ridge plan/pass cost models (held-out R2 0.420/0.699), frame-budget planning preserving mandatory primary visibility/transmission with explicit exhaustion/deferral and 14/20 held-out budgets within 5%, and CPU/GPU consistency and production-regression tests. Refreshes Prompt 09 Universal SDF Representation Compiler and all preceding production/prototype content, 50 Basic/Glass ping-pong LOD MP4 loops and 394 gallery images. Verification now covers 624 automated checks (245 main + 20 XDF + 19 Adaptive 2.0 + 22 certification + 34 structure + 34 multi-resolution + 82 neural structural evolution + 90 universal compiler + 78 runtime scheduler, 0 failures) plus 54 standalone trainer tests.",
+    "date": "2026-12-30T14:05:01Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 256,
+    "bytes": 9148731,
+    "file": "reports/2026-12-30_sdf_compression_technical_report_runtime_scheduler.pdf",
+    "source": "sdf-compression/docs/report/technical_report.pdf",
+    "tags": [
+      "SDF Compression",
+      "Vulkan",
+      "Codecs",
+      "SDF Runtime Scheduler",
+      "Execution Planner",
+      "Hierarchical Pruning",
+      "Adaptive LOD",
+      "Frame Budget",
+      "Benchmarks",
+      "Paper"
+    ]
   }
 ]

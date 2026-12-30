@@ -3736,5 +3736,38 @@
       "Benchmarks",
       "Artigo"
     ]
+  },
+  "2026-12-30-sdf-compression-sdf-runtime-scheduler-execution-planner": {
+    "title": "Agendador e Planeador de Execução em Runtime para SDF: Decomposição Adaptativa de Trabalho, Distribuição em GPU, Modelos de Custo Calibrados e Execução com Orçamento de Frame",
+    "subtitle": "Benchmark controlado de 10 cenas × 10 estratégias com medições reais por timestamp Vulkan, estatísticas de registos RADV, reutilização/invalidação temporal, varrimentos de mapeamento GPU e planeamento com orçamento retido",
+    "summary": "Relatório autónomo de 21 páginas do protótipo de investigação Prompt 10 (nenhum codec de produção, shader, implementação runtime ou compatibilidade .sdfc/FLDD alterada). Audita o runtime de produção existente (LOD select/activate paralelo por nó mais raymarch por píxel com consultas secundárias inline; perfis separados do coelho: none 5,37 ms, hybrid 15,24 ms, adaptive 81,28 ms, xdf 36,82 ms) e define visibilidade primária/transmissão em vidro obrigatórias versus sombras/reflexões/detalhe LOD opcionais com filas de prioridade dependentes e visibilidade conservadora. Dez cenas CSG processuais determinísticas (terreno, vegetação, orgânico, mecânico, repetido, fino, transparente/refletor, primeiro plano detalhado, grande distância, câmara rápida) são renderizadas a 256×192 em sequências estável/estática/rápida com 14 shaders GLSL/SPIR-V validados e um executor Vulkan autónomo. Na média a linha de base é 1,9358 ms; a poda hierárquica alcança 0,9362 ms (1,82× geomean, 54,21 dB PSNR, 0,9998 IoU de impactos); front-to-back 0,998 ms (1,73×); LOD adaptativo 0,990 ms (1,73×, 42,11 dB); compactação ativa 1,136 ms (1,52×); wavefront 1,210 ms (1,40×); filas persistentes são mais lentas a 2,904 ms (0,69×); reutilização temporal exacta de câmara dá 0 ms no frame 1 idêntico e invalida/retraça no frame 2 rápido (média 1,187 ms); o planeamento com orçamento de frame alcança 0,8377 ms (2,07×) com qualidade inferior de 36,28 dB e 14/20 orçamentos retidos dentro de 5%, sinalizando esgotamento e preservando primário+transmissão obrigatórios. A histerese em câmara suave suprime mudanças de LOD; 36 linhas de mapeamento comparam tamanhos de workgroup 32/64/128 e grupos persistentes 16/64/256; RADV reporta até 168 VGPRs e zero derrames. Modelo de custo com R2 retido 0,420 plano / 0,699 passe. Todos os resultados negativos são mantidos; 78 testes dedicados (624 verificações totais) e 10 figuras.",
+    "tags": [
+      "Compressão SDF",
+      "Vulkan",
+      "Agendador Runtime",
+      "Planeador de Execução",
+      "Poda Hierárquica",
+      "LOD Adaptativo",
+      "Mapeamento GPU",
+      "Orçamento de Frame",
+      "Investigação"
+    ]
+  },
+  "2026-12-30-sdf-compression-technical-report-runtime-scheduler": {
+    "title": "Compressão de Campos de Distância com Sinal Multi-Algoritmo com Nível de Detalhe Acelerado por GPU e Comparação em Tempo Real",
+    "subtitle": "Artigo científico unificado com Agendador e Planeador de Execução em Runtime para SDF Prompt 10 integrado, 21 entradas de protótipos de investigação, 25 codecs de produção, 50 animações LOD, galeria de 394 imagens e verificação de 624 verificações",
+    "summary": "Artigo científico unificado actualizado de 256 páginas integrando o Agendador e Planeador de Execução em Runtime para SDF Prompt 10 ao lado de 25 codecs de produção e 21 entradas de protótipos de investigação (126 figuras de protótipo geradas, 335 métricas reportadas). Adiciona a secção integrada Prompt 10: auditoria ao runtime de produção e modelo de trabalho/dependências/prioridades; dez cenas CSG exactas controladas e dez estratégias de agendamento GPU com timestamps Vulkan reais e estatísticas de registos/derrames RADV; poda hierárquica conservadora 1,82× geomean a 54,21 dB, LOD adaptativo com erro projectado e histerese, compactação ativa de raios, mapeamentos persistentes/wavefront (resultados negativos honestos), reutilização/invalidação temporal apenas de estado exacto, estabilidade de câmara suave, varrimentos de granularidade de mapeamento, fallbacks adversariais de transbordo de fila, modelos de custo ridge calibrados plano/passe (R2 retido 0,420/0,699), planeamento com orçamento de frame preservando visibilidade primária/transmissão obrigatórias com esgotamento/deferimento explícitos e 14/20 orçamentos retidos dentro de 5%, e testes de consistência CPU/GPU e regressão da produção. Actualiza o Compilador Universal de Representações SDF Prompt 09 e todo o conteúdo anterior de produção/protótipos, 50 ciclos MP4 LOD ping-pong Basic/Glass e 394 imagens de galeria. A verificação cobre agora 624 verificações automatizadas (245 principais + 20 XDF + 19 Adaptive 2.0 + 22 certificação + 34 estrutura + 34 multi-resolução + 82 evolução estrutural neuronal + 90 compilador universal + 78 agendador runtime, 0 falhas) mais 54 testes do treinador autónomo.",
+    "tags": [
+      "Compressão SDF",
+      "Vulkan",
+      "Codecs",
+      "Agendador Runtime SDF",
+      "Planeador de Execução",
+      "Poda Hierárquica",
+      "LOD Adaptativo",
+      "Orçamento de Frame",
+      "Benchmarks",
+      "Artigo"
+    ]
   }
 }
