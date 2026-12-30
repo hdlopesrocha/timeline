@@ -5651,5 +5651,65 @@
       "Benchmarks",
       "Paper"
     ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-universal-geometry-compiler-interoperability",
+    "project": "SDF Compression",
+    "title": "Universal Geometry Compiler and Representation Interoperability: Typed Contracts, Conversion Planning, Multi-Level IR, Hybrid Spatial Composition, Execution Selection, Precision/LOD and Unified GPU Dispatch",
+    "subtitle": "Controlled 14-shape interoperability benchmark combining genuinely different mathematical representation families through typed capability contracts, a 142-edge conversion graph, layered IR/compiler passes, hybrid boundary validation, validation-constrained region Pareto selection, UGC1 serialization and actual unified vs specialized Vulkan execution",
+    "summary": "Standalone 18-page Prompt 13 research-prototype report (no production codec, shader, runtime, .sdfc asset or prior Prompt 09/12 artifact modified). Implements typed capability/contract and explicit result semantics (no silent conflation of exact SDF, implicit zero-set, occupancy, surface parameter and intersection quantities); a 14-family 142-edge conversion graph with metadata and capability-gap planning (2 direct zero-step matches, 2 conversion-required plans, 11/11 analytic-sphere conversions, exact structural conversion field difference 8.3e-9); a five-layer cooperating IR and ten-stage compiler with shared-storage/zero-residual/identity/boundary/error-bound/precision passes (synthetic optimization 2,952 raw bytes, 1 region removed; cross-representation pass 8,666 zlib bytes on 6/14 shapes); hybrid spatial composition with canonical 4-family partition sphere and analytic-volume + Bezier-surface overlay (4/4 and 1/1 boundary links passed, test RMS 0.0028 and 2.2e-17); automatic validation-constrained region selection over 16 candidates/shape with Pareto archives (5/14 test target passes at mean test RMS 0.0294, 25/56 auto boundary links passed, boundary failures reported honestly); calibration-driven execution planner (changed assignment on 3/5 objects, mean 0.736x vs fixed field-march); deterministic versioned UGC1 serialization (25,341 raw / 7,162 zlib-6 bytes on hybrid partition sphere, metadata-only loading 68%, byte-identical repeats, shared payload dedup, unknown optional skipped, unknown mandatory/corrupt CRC/newer major rejected, newer minor accepted with warning); representation-specific LOD ladders and 16-case FP16 precision study (16/16 changed storage, 5/16 validation feasible, mean 173.1 bytes saved); actual Vulkan/SPIR-V unified vs specialized GPU execution (mean 0.7725 ms vs 0.3243 ms, faster on 0/4 vs 4/4, hit-mask IoU 1.0 and CPU sampled-ray agreement); 15 figures, 172 dedicated checks (1,093 total), production inventory unchanged.",
+    "date": "2026-12-30T17:50:00Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 18,
+    "bytes": 963634,
+    "file": "reports/2026-12-30_sdf_compression_universal_geometry_compiler_interoperability.pdf",
+    "source": "sdf-compression/docs/report/universal_geometry_compiler_interoperability.tex",
+    "tags": [
+      "SDF Compression",
+      "Universal Geometry",
+      "Compiler",
+      "Interoperability",
+      "Contracts",
+      "Conversion Graph",
+      "IR",
+      "Hybrid Boundaries",
+      "Pareto",
+      "Serialization",
+      "LOD",
+      "Precision",
+      "Vulkan",
+      "GPU Dispatch",
+      "Benchmarks",
+      "Research"
+    ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-technical-report-universal-geometry-compiler",
+    "project": "SDF Compression",
+    "title": "Multi-Algorithm Signed Distance Field Compression with GPU-Accelerated Level of Detail and Real-Time Comparison",
+    "subtitle": "Unified scientific paper with integrated Prompt 13 Universal Geometry Compiler and Representation Interoperability, 24 research-prototype entries, 25 production codecs, 50 LOD animations, 394-image gallery and 1,093-check verification",
+    "summary": "Updated 271-page unified scientific paper integrating the Prompt 13 Universal Geometry Compiler and Representation Interoperability section alongside 25 production codecs and 24 research-prototype entries (168 generated prototype figures, 381 reported metrics). Adds the integrated Prompt 13 section: typed capability/result contracts across 14 families, 142-edge conversion graph with capability planning, five-layer cooperating IR and ten-stage compiler passes, canonical mixed-family hybrid objects with 4/4 and 1/1 boundary contracts, automatic region selection over 16 candidates/shape with Pareto archives and 25/56 boundary links passed, calibration-driven execution planner, deterministic versioned UGC1 serialization with lazy loading/unknown-feature/corruption handling, representation-specific LOD and 16-case FP16 precision study, and actual Vulkan unified vs specialized GPU dispatch (0.7725 vs 0.3243 ms mean, 0/4 vs 4/4 faster, IoU 1.0). Refreshes all preceding production/prototype content, 50 Basic/Glass ping-pong LOD MP4 loops and 394 gallery images. Verification now covers 1,093 automated checks (245 main + 20 XDF + 19 Adaptive 2.0 + 22 certification + 34 structure + 34 multi-resolution + 82 neural structural evolution + 90 universal compiler + 78 runtime scheduler + 85 autonomous research + 212 universal geometry + 172 universal geometry compiler, 0 failures) plus 54 standalone trainer tests.",
+    "date": "2026-12-30T17:50:01Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 271,
+    "bytes": 9913948,
+    "file": "reports/2026-12-30_sdf_compression_technical_report_universal_geometry_compiler.pdf",
+    "source": "sdf-compression/docs/report/technical_report.pdf",
+    "tags": [
+      "SDF Compression",
+      "Vulkan",
+      "Codecs",
+      "Universal Geometry",
+      "Compiler",
+      "Interoperability",
+      "Contracts",
+      "Conversion Graph",
+      "Hybrid Boundaries",
+      "GPU Dispatch",
+      "Benchmarks",
+      "Paper"
+    ]
   }
 ]
