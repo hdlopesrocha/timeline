@@ -5597,5 +5597,59 @@
       "Proof Report",
       "Audit"
     ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-universal-geometric-representation-discovery",
+    "project": "SDF Compression",
+    "title": "Universal Geometric Representation Discovery: Conversions, Automatic Decomposition, Adaptive Selection, LOD, Compression and Actual Vulkan Execution across Eleven Representation Families",
+    "subtitle": "Controlled 14-shape equivalent-error benchmark comparing the existing USIR SDF baseline against ten alternative mathematical representation families with complete bytes, CPU/GPU costs, conversion audits, LOD, joint compression and honest negative results",
+    "summary": "Standalone 23-page Prompt 12 research-prototype report (no production codec, shader, runtime or .sdfc asset modified; Prompt 11 artifacts preserved). Implements a universal geometric representation framework comparing eleven families under one deterministic 14-shape dataset (hash 8c3ce747e064..., covering organic, mechanical, aircraft, vehicle, architecture, terrain, smooth, sharp, thin, repeated, high-curvature and complex-topology shapes): existing USIR SDF baseline (analytic/CSG, grid, wavelet, region); polynomial, rational and Fourier spectral implicits; compact Wendland C2 RBF; local octree Taylor/Hermite cells; sparse volumetric octrees; parametric Bezier patches; structural CSG programs; hybrid global+local residuals; and validation-constrained adaptive region selection. All families share identical splits, target (surface RMS <= 0.025, max <= 0.09), complete UGR/UGRH+zlib byte accounting, separate zero-set/field/topology/normal/curvature/continuity metrics and capability flags (zero-set implicits distinguished from distance fields; patches/adaptive models surface-only). Results: the USIR SDF baseline is the only family passing target on 14/14 validation and 14/14 test shapes (mean test RMS 0.0106, mean 2,313 complete bytes) and remains on the 7/14 test Pareto front; alternatives win validation-feasible bytes on 11/14 shapes and test RMS on 7/14 shapes. Structural programs are ultra-compact (mean 87 bytes, exact on sphere/torus/disconnected parts) but fail organic/complex detail; Fourier spectral is best non-SDF mean test RMS 0.0164 (10/14 passes); local Hermite reaches 13/14 validation and 11/14 test passes at 6,737 bytes mean; sparse occupancy (25,614 bytes mean, 169 us/pt, 1/14 test pass) and unconstrained Bezier patches (mean seam gap 0.0747, mean seam normal discontinuity 73.7 deg, 5/14 test pass, surface-only) are honest negative results. Includes implicit-mesh round-trip and 28 fitted-model zero-set export conversion audits, automatic normal/position decomposition and adaptive planner ablation (11/14 validation, 7/14 test, boundary RMS 0.0321), representation-specific LOD ladders with measured transitions/topology changes/GPU silhouettes, fp16/int16 quantization (224 variants, 23.7% mean byte reduction, 118/118 validation pass retention), shared degree-3 patch dictionary (38,919 -> 22,728 bytes, 41.6% saving), joint Pareto optimization (2,019 bytes saved vs best FP32 base) and 33 representative actual Vulkan/SPIR-V GPU rows plus composite adaptive-region kernels and RADV VGPR/SGPR stats (max CPU/GPU difference 9.94e-6); patches use ray-triangle intersection, not SDF ray marching. 15 figures, 212 dedicated tests (921 checks total), production inventory unchanged.",
+    "date": "2026-12-30T16:35:00Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 23,
+    "bytes": 1583556,
+    "file": "reports/2026-12-30_sdf_compression_universal_geometric_representation_discovery.pdf",
+    "source": "sdf-compression/docs/report/universal_geometric_representation_discovery.tex",
+    "tags": [
+      "SDF Compression",
+      "Universal Geometry",
+      "Representations",
+      "Conversions",
+      "Adaptive Selection",
+      "LOD",
+      "Compression",
+      "Vulkan",
+      "GPU",
+      "Benchmarks",
+      "Research"
+    ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-technical-report-universal-geometry",
+    "project": "SDF Compression",
+    "title": "Multi-Algorithm Signed Distance Field Compression with GPU-Accelerated Level of Detail and Real-Time Comparison",
+    "subtitle": "Unified scientific paper with integrated Prompt 12 Universal Geometric Representation Discovery, 23 research-prototype entries, 25 production codecs, 50 LOD animations, 394-image gallery and 921-check verification",
+    "summary": "Updated 268-page unified scientific paper integrating the Prompt 12 Universal Geometric Representation Discovery section alongside 25 production codecs and 23 research-prototype entries (153 generated prototype figures, 364 reported metrics). Adds the integrated Prompt 12 section: eleven representation families beyond SDFs (USIR SDF baseline; polynomial/rational/Fourier spectral implicits; compact Wendland RBF; local Hermite; sparse octree; Bezier patches; structural CSG programs; hybrids; adaptive region selection) on a deterministic 14-shape equivalent-error protocol with complete byte accounting, conversion audits, automatic decomposition/adaptive selection, representation-specific LOD topology/silhouette transitions, quantization/shared-dictionary joint compression and actual Vulkan/RADV execution. The SDF baseline passes 14/14 validation and test targets (mean test RMS 0.0106, 2,313 bytes) and stays on the 7/14 test Pareto front, while alternatives win validation-feasible bytes on 11/14 shapes; patch seams, sparse occupancy, structural/organic failure modes and validation-to-test gaps are reported honestly. Refreshes all preceding production/prototype content, 50 Basic/Glass ping-pong LOD MP4 loops and 394 gallery images. Verification now covers 921 automated checks (245 main + 20 XDF + 19 Adaptive 2.0 + 22 certification + 34 structure + 34 multi-resolution + 82 neural structural evolution + 90 universal compiler + 78 runtime scheduler + 85 autonomous research + 212 universal geometry, 0 failures) plus 54 standalone trainer tests.",
+    "date": "2026-12-30T16:35:01Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 268,
+    "bytes": 9719199,
+    "file": "reports/2026-12-30_sdf_compression_technical_report_universal_geometry.pdf",
+    "source": "sdf-compression/docs/report/technical_report.pdf",
+    "tags": [
+      "SDF Compression",
+      "Vulkan",
+      "Codecs",
+      "Universal Geometry",
+      "Representation Families",
+      "Conversions",
+      "Adaptive Selection",
+      "LOD",
+      "GPU Execution",
+      "Benchmarks",
+      "Paper"
+    ]
   }
 ]
