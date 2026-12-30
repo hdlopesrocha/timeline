@@ -5313,5 +5313,31 @@
       "Implementation",
       "Current"
     ]
+  },
+  {
+    "id": "2026-12-30-handbook-human-anatomy-reconstruction",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Technical Handbook",
+    "subtitle": "Definitive illustrated handbook updated with complete human skeletal, dental, cranial/brain and sex-morphology reconstruction and human anatomy integration reconstruction, ADR-63/ADR-64, skeletal profile/dentition/brain and skin/CSG evidence, specifications, tests/benchmarks and regenerated charts",
+    "summary": "Current definitive LaTeX handbook compiled after the complete human skeletal, dental, cranial/brain and sex-morphology reconstruction and the human anatomy integration reconstruction: Chapter 25 adds the human skeletal, dental and cranial anatomy benchmark and refreshed measurements; Chapter 26 adds ADR-63 (centralized male/female/custom SkeletalMorphology/SkeletalProfilePreset presets and warp, 237 stable bone IDs, 26 vertebrae/23 discs, 24 ribs/20 costal cartilages/sternum, dimorphic pelvis, detailed skull/face/hyoid/ossicles/limbs/carpals/tarsals, 32-tooth permanent dentition with enamel/dentin/pulp/cementum/ligament/alveolar layers, 15-primitive brain in the cranial cavity, 21 layers, 8 styles, 41 visualization modes, 128 validation cameras, Studio Skeletal Profile/Dentition & Brain section, 569 skeletal/cranial checks alongside 2,132 anatomy, 1,147 validation and 2,050 character checks) and ADR-64 (unified craniofacial skull shell, gyral/folial brain ribbons with recessed cores, nested dermis shells and resting 230-muscle skin adaptation, skin-skeleton/skin-muscles/muscles-skeleton cutaway modes, 71 validation-clean Maximum frames in 19 groups, preserved 7-cut facial CSG contract and 2,400-primitive/1 MiB budgets); module map, runtime controls, debug catalogue, figure provenance and deterministic charts updated (616 pages).",
+    "date": "2026-12-30T03:10:47Z",
+    "category": "Handbook",
+    "status": "Current",
+    "pages": 616,
+    "bytes": 5772295,
+    "file": "reports/2026-12-30_handbook_human_anatomy_reconstruction.pdf",
+    "source": "logs/handbook/main.pdf",
+    "tags": [
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Human Anatomy",
+      "Skeletal",
+      "Dentition",
+      "Brain",
+      "Skin",
+      "Vulkan",
+      "Current"
+    ]
   }
 ]

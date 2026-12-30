@@ -3630,5 +3630,24 @@
     ],
     "pages": 5,
     "bytes": 224442
+  },
+  "2026-12-30-handbook-human-anatomy-reconstruction": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Manual ilustrado definitivo actualizado com a reconstrução completa do esqueleto, dentição, crânio/cérebro e morfologia sexual humanos e a reconstrução de integração da anatomia humana, ADR-63/ADR-64, perfil esquelético/dentição/cérebro e evidência de pele/CSG, especificações, testes/benchmarks e gráficos regenerados",
+    "summary": "Manual LaTeX definitivo actual compilado após a reconstrução completa do esqueleto, dentição, crânio/cérebro e morfologia sexual humanos e a reconstrução de integração da anatomia humana: o Capítulo 25 acrescenta o benchmark de anatomia esquelética, dentária e craniana humana e medições actualizadas; o Capítulo 26 acrescenta ADR-63 (presets centralizados SkeletalMorphology/SkeletalProfilePreset masculino/feminino/personalizado e warp, 237 identificadores estáveis de ossos, 26 vértebras/23 discos, 24 costelas/20 cartilagens costais/esterno, pélvis dimórfica, crânio/cara/hioide/ossículos/membros/carpianos/tarsianos detalhados, dentição permanente de 32 dentes com camadas de esmalte/dentina/polpa/cimento/ligamento/alvéolo, cérebro de 15 primitivas na cavidade craniana, 21 camadas, 8 estilos, 41 modos de visualização, 128 câmaras de validação, secção Studio Skeletal Profile/Dentition & Brain, 569 verificações esqueléticas/cranianas a par de 2 132 de anatomia, 1 147 de validação e 2 050 de personagem) e ADR-64 (invólucro craniofacial unificado, fitas giro/foliares cerebrais com núcleos recolhidos, invólucros de derme aninhados e adaptação da pele aos 230 músculos em repouso, modos de corte pele-esqueleto/pele-músculos/músculos-esqueleto, 71 fotogramas Maximum validados em 19 grupos, preservação do contrato CSG facial de 7 cortes e dos orçamentos de 2 400 primitivas/1 MiB); mapa de módulos, controlos runtime, catálogo de depuração, proveniência de figuras e gráficos determinísticos actualizados (616 páginas).",
+    "tags": [
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Anatomia Humana",
+      "Esquelético",
+      "Dentição",
+      "Cérebro",
+      "Pele",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 616,
+    "bytes": 5772295
   }
 }
