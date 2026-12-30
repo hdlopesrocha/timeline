@@ -2508,5 +2508,72 @@
     ],
     "pages": 13,
     "bytes": 432093
+  },
+  "2026-12-30-sdf-compression-certified-geometry-topology": {
+    "title": "Préservation certifiée de la géométrie et de la topologie",
+    "subtitle": "Garanties mathématiques, certification adaptative, sûreté de quantification et compression SDF sensible à la topologie · Contrat partagé de certification, bornes par intervalles/Bernstein/Taylor, diagnostics d’homologie persistante 0D, conditions d’isotopie de l’ensemble zéro et validation Vulkan",
+    "summary": "Rapport autonome de 13 pages présentant le sous-système partagé de certification en C++20 (src/compression/Certification.hpp,.cpp) pour les champs de distance signée et son étude reproductible Python/NumPy + Vulkan. Couvre l’arithmétique d’intervalles binary64 avec arrondi extérieur, la conversion/élévation Bernstein tensorielle, les modèles de Taylor rigoureux avec restes d’intervalles et composition par racine carrée, les bornes sensibles à la quantification sur la représentation décodée pour FP32/FP16/INT16/INT8, la classification conservative du signe et le pas sûr, les bornes de gradient de blending et d’interpolation LOD, une condition suffisante explicite d’isotopie de l’ensemble zéro, un enregistrement de certificat compact de 32 octets et des niveaux de statut explicites (non certifié, empirique, erreur/signe/régularité/frontière, topologie conditionnelle, topologie, rejeté). Corrige le rayon de couverture de production des constructeurs recursive et self-optimizing du demi-rayon hérité vers sqrt(3)H/(N-1) (témoin vrai 0,433013 contre 0,216506 hérité) et ajoute des profils de certification, des manifestes latéraux froids, certification-audit/selftest et un comportement fast_empirical par défaut rétrocompatible sans modifier le format .sdfc. La même expérience rapporte 27/28 formes analytiques avec des tuples de Betti exacts à 48^3 (l’échec est la paire délibérée à limite de précision 0,004), 304 cellules locales, des bornes de quantification dominant l’erreur mesurée sur 80/80 cellules par format, un audit de maillage lapin de 69 451 triangles (1 composante, 223 arêtes de frontière, chi=-3, 0 non-manifold/incohérents/dégénérés), six perturbations adverses de caractéristiques détruisant la topologie, un contre-exemple d’interpolation LOD dont les extrémités ont beta=(1,1,0) mais dont le champ à t=0,5 a beta=(2,0,0), une concordance du shader GPU sous 5,47e-7 (FP32) et 5,73e-7 (grille FP16), des ablations contrôlées A-K, six figures et tests/test_certification.py (22 contrôles ; 306 contrôles C++/GPU au total, 0 échec). Distingue explicitement les mathématiques établies, les mesures empiriques et les garanties universelles non résolues.",
+    "tags": [
+      "Compression SDF",
+      "Certification",
+      "Topologie",
+      "Préservation de géométrie",
+      "Arithmétique d’intervalles",
+      "Bernstein",
+      "Modèles de Taylor",
+      "Quantification",
+      "Isotopie",
+      "Homologie persistante",
+      "Validation GPU",
+      "Ablations",
+      "Recherche"
+    ],
+    "pages": 13,
+    "bytes": 243562
+  },
+  "2026-12-30-sdf-compression-technical-report-certified-geometry-topology": {
+    "title": "Compression de champs de distance signée multi-algorithmes avec niveau de détail accéléré par GPU et comparaison en temps réel",
+    "subtitle": "Article scientifique unifié intégrant la Préservation certifiée de la géométrie et de la topologie, 16 entrées de prototypes de recherche, 25 codecs de production, bornes de couverture corrigées pour recursive/self-optimizing, 50 animations LOD et galerie de 394 images",
+    "summary": "Article scientifique unifié mis à jour de 234 pages intégrant la Préservation certifiée de la géométrie et de la topologie aux côtés de 25 codecs de production et de 16 entrées de prototypes de recherche (83 figures de prototypes générées, 251 métriques). Ajoute le sous-système partagé de certification en C++20 (intervalles avec arrondi extérieur, bornes Bernstein/Taylor, bornes de quantification/signe/pas sûr/blending/LOD/isotopie, enregistrements de 32 octets, profils, audit et selftest), corrige le vrai rayon de couverture de recursive/self-optimizing et actualise l’expérience complète du lapin à 25 codecs, les médias par LOD/glass, les 50 boucles MP4 LOD ping-pong Basic/Glass et les 394 images de la galerie après cette correction de production. L’étude Prompt 05 rapporte 28 formes analytiques (27/28 Betti exacts à 48^3 ; seule la paire à limite de précision 0,004 échoue), 304 cellules locales, des bornes de quantification dominant l’erreur mesurée sur 80/80 cellules pour FP32/FP16/INT16/INT8, un audit de maillage du lapin, six cas adverses détruisant la topologie, un contre-exemple LOD beta=(1,1,0)->(2,0,0), des différences maximales GPU-CPU de 5,47e-7 (FP32) et 5,73e-7 (grille FP16), des ablations contrôlées A-K et six figures. Les résultats de production frais incluent Adaptive 2.0 à 596,4 Ko de noyau (13,74x vs grille), 67,57 ms le plus fin / 44,77 ms auto-LOD / 177,74 ms glass 8+8 ; recursive à 3 570,6 Ko de noyau (2,29x) avec bornes conservatives corrigées proche/loin 0,18133/0,19625 ; et self-optimizing à 4 070,8 Ko de noyau avec bornes 0,17744/0,19625. La vérification couvre 306 contrôles C++/GPU (245 principaux + 20 XDF + 19 Adaptive 2.0 + 22 certification, 0 échec) plus 54 contrôles du trainer autonome ; la certification de production par défaut reste fast_empirical pour la compatibilité tandis que les profils stricts rejettent les régions non résolues.",
+    "tags": [
+      "Compression SDF",
+      "Vulkan",
+      "Codecs",
+      "Certification",
+      "Topologie",
+      "Préservation de géométrie",
+      "Arithmétique d’intervalles",
+      "Bernstein",
+      "Quantification",
+      "Adaptive Compression 2.0",
+      "XDF",
+      "LoD",
+      "Benchmarks",
+      "Article"
+    ],
+    "pages": 234,
+    "bytes": 8220590
+  },
+  "2026-12-30-sdf-compression-adaptive-compression-2-certification-update": {
+    "title": "Adaptive Compression 2.0",
+    "subtitle": "Optimisation régionale multi-objectif calibrée par le matériel · Calibration par timestamps Vulkan, caractéristiques régionales, frontières Pareto à 10 objectifs, recherche globale en faisceau borné, regroupement d’exécution, certificats de sûreté, ablations et étude des stratégies de recherche · Édition révisée après correction du rayon de couverture",
+    "summary": "Édition autonome révisée de 13 pages d’Adaptive Compression 2.0 (FLDD type 13 v2, compatible avec v1 hérité) mise à jour après la correction Prompt 05 du vrai rayon de couverture, le benchmark de production frais à 25 codecs et la validation de l’ère de certification. Conserve le modèle de coût GPU calibré par le matériel (45 lignes de timestamps Vulkan, 19 familles de kernels, métadonnées appareil/pilote, temps hôte séparés, validation tenue à l’écart R2=0,9830 / MAE=0,0342 ns/évaluation et repli portable), 14 caractéristiques régionales, portefeuille divers borné de 15 plans sur 10 familles de codecs, enregistrements Pareto complets à 10 objectifs locaux et racine (34 332 retenus sur 3 009 régions du lapin), optimiseur global déterministe en faisceau borné (faisceau/frontière 16, 83 240 états), élagage du dictionnaire partagé et recherche ordonnée (6 entrées, 768 o), 161 pages homogènes de 256 mots, planning LOD 0/2/3/4/5 et bornes de sûreté gradient/blending/topologie/quantification (objectif conservateur honnêtement NON atteint tandis que les seuils mesurés sont SATISFAITS). Présente les ablations A-G (596,4 Ko de noyau vs 1239,0 Ko hérité, 506,8 vs 1027,9 Ko runtime, 80,6 vs 102,9 ms rayon le plus fin, 1,28x plus rapide), douze stratégies de recherche avec reprise déterministe NSGA-II, des mesures de production fraîches (596,4 Ko de noyau, 13,74x vs grille, RMS de surface 0,001735, 67,57 ms le plus fin / 44,77 ms auto-LOD / 177,74 ms glass 8+8, bornes certifiées proche/loin 0,31388/0,41303), JSON bruts et figures reproductibles. La suite enregistre désormais 306 contrôles C++/GPU au total (19 dédiés à Adaptive 2.0, plus 22 de certification Prompt 05), 0 échec.",
+    "tags": [
+      "Compression SDF",
+      "Adaptive Compression 2.0",
+      "Vulkan",
+      "Calibration GPU",
+      "Optimisation multi-objectif",
+      "Frontières Pareto",
+      "Recherche en faisceau borné",
+      "Regroupement d’exécution",
+      "Certificats de sûreté",
+      "Ablations",
+      "Stratégies de recherche",
+      "FLDD Type 13",
+      "Certification"
+    ],
+    "pages": 13,
+    "bytes": 432158
   }
 }
