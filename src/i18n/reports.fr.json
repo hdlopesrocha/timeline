@@ -2380,5 +2380,50 @@
     ],
     "pages": 35,
     "bytes": 422338
+  },
+  "2026-12-30-sdf-compression-technical-report-basis-lab": {
+    "title": "Compression de champs de distance signée multi-algorithmes avec niveau de détail accéléré par GPU et comparaison en temps réel",
+    "subtitle": "Article scientifique unifié intégrant la Frontière des bases mathématiques locales pour SDF et le Laboratoire de benchmark de bases mathématiques BASIS, 24 codecs de production et 14 entrées de prototypes",
+    "summary": "Article scientifique unifié mis à jour de 220 pages intégrant l’étude Frontière des bases mathématiques locales pour SDF (Prompt 01) et le Laboratoire de benchmark de bases mathématiques BASIS (Prompt 02) aux côtés de 24 codecs de production et 14 entrées de prototypes de recherche. Ajoute le benchmark CPU en protocole identique de 10 représentations locales (baselines constante/linéaire/quadratique/quadratique prédite par le parent, Hermite partagé/tricubique, Chebyshev, Legendre, Bernstein, RBF compact de Wendland et tensor-train local) sur 8 géométries, modes de quantification, expériences de résidus hiérarchiques, bornes conservatrices et recommandations classées, avec 10 nouvelles figures ; aucun codec de production, shader, format ou benchmark de 24 codecs n’a été modifié. Conserve les résultats complets des codecs, études neuronales/évolutives, expérience glass, interpolation LoD continue, Photosphere Material Lab et galerie de prototypes.",
+    "tags": [
+      "Compression SDF",
+      "Vulkan",
+      "Codecs",
+      "Prototypes de recherche",
+      "Benchmark de bases mathématiques",
+      "Base locale SDF",
+      "Hermite",
+      "Chebyshev",
+      "Legendre",
+      "RBF",
+      "Bernstein",
+      "Tenseurs de faible rang",
+      "LoD",
+      "Benchmarks",
+      "Article"
+    ],
+    "pages": 220,
+    "bytes": 7562562
+  },
+  "2026-12-30-sdf-compression-mathematical-basis-benchmark": {
+    "title": "Laboratoire de benchmark de bases mathématiques",
+    "subtitle": "Prototypes CPU implémentés, mesures en protocole identique et comparaison classée des représentations locales de SDF · Baselines constante/linéaire/quadratique, Hermite partagé/tricubique, Chebyshev, Legendre, Bernstein, RBF compact de Wendland et tensor-train local",
+    "summary": "Rapport de benchmark de prototype de recherche implémentant et mesurant des représentations locales de SDF véritablement différentes dans tools/report_prototypes/basis/ : baselines constante/linéaire/quadratique et quadratique prédite par le parent existante, Hermite à sommets partagés et tricubique complet, Chebyshev et Legendre de degré total adaptatif, Bernstein produit tensoriel, RBF compact de Wendland et tensor-train local. Utilise 8 géométries (référence trilinéaire 128^3 et RSFC du lapin, plus sphère/boîte/tore/capsule/dalle fine/géométrie déconnectée/forte courbure analytiques exactes), une partition adaptative commune guidée par l’erreur (127 feuilles/145 nœuds), l’entraînement local 5^3 commun, des ensembles de validation déterministes de 4000 points et des grilles d’occupation 24^3, six modes de quantification/stockage avec octets sérialisés réels, export/import déterministe, 15 tests unitaires réussis, 80 vérifications de bornes conservatrices (0 violation), 480 vérifications de bornes de quantification (0 violation), expériences de résidus hiérarchiques et d’activation progressive des coefficients, sous-ensemble exact de triangles du lapin par BVH et 10 figures. Les résultats mesurés classent Hermite tricubique/Bernstein en tête pour la précision, Chebyshev/Legendre comme la famille compacte de haute précision (amélioration de Pareto sur la quadratique) et Chebyshev comme principal candidat d’intégration XDF avec Bernstein pour la certification ; aucun candidat ne domine strictement la quadratique sur tous les axes. Aucun codec, shader, type FLDD, format ou benchmark de production n’a été modifié.",
+    "tags": [
+      "Compression SDF",
+      "Benchmark de bases mathématiques",
+      "Hermite",
+      "Chebyshev",
+      "Legendre",
+      "Bernstein",
+      "RBF de Wendland",
+      "Tensor Train",
+      "Quantification",
+      "Résidu hiérarchique",
+      "Prototype CPU",
+      "Recherche"
+    ],
+    "pages": 17,
+    "bytes": 558059
   }
 }

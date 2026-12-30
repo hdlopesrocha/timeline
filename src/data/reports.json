@@ -3489,5 +3489,64 @@
       "Certification",
       "Research"
     ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-technical-report-basis-lab",
+    "project": "SDF Compression",
+    "title": "Multi-Algorithm Signed Distance Field Compression with GPU-Accelerated Level of Detail and Real-Time Comparison",
+    "subtitle": "Unified scientific paper with integrated Local SDF Mathematical Basis Frontier and BASIS Mathematical Basis Benchmark Laboratory, 24 production codecs and 14 prototype entries",
+    "summary": "Updated 220-page unified scientific paper integrating the Prompt 01 Local SDF Mathematical Basis Frontier research and the Prompt 02 BASIS Mathematical Basis Benchmark Laboratory alongside 24 production codecs and 14 research-prototype entries. Adds the measured identical-protocol CPU benchmark of 10 local representations (constant/linear/quadratic/parent-quadratic baselines, shared/tricubic Hermite, Chebyshev, Legendre, Bernstein, compact Wendland RBF and local tensor-train) across 8 geometries, quantization modes, hierarchical residual experiments, conservative bounds and ranked recommendations, with 10 new figures; no production codec, shader, format or 24-codec benchmark changed. Retains the full codec results, neural/evolutionary studies, glass experiment, continuous LOD interpolation, Photosphere Material Lab and prototype gallery.",
+    "date": "2026-12-30T00:55:00Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 220,
+    "bytes": 7562562,
+    "file": "reports/2026-12-30_sdf_compression_technical_report_basis_lab.pdf",
+    "source": "sdf-compression/docs/report/technical_report.pdf",
+    "tags": [
+      "SDF Compression",
+      "Vulkan",
+      "Codecs",
+      "Research Prototypes",
+      "Mathematical Basis Benchmark",
+      "Local SDF Basis",
+      "Hermite",
+      "Chebyshev",
+      "Legendre",
+      "RBF",
+      "Bernstein",
+      "Low-Rank Tensors",
+      "LoD",
+      "Benchmarks",
+      "Paper"
+    ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-mathematical-basis-benchmark",
+    "project": "SDF Compression",
+    "title": "Mathematical Basis Benchmark Laboratory",
+    "subtitle": "Implemented CPU Prototypes, Identical-Protocol Measurements and Ranked Comparison of Local SDF Representations · Constant/Linear/Quadratic Baselines, Shared/Tricubic Hermite, Chebyshev, Legendre, Bernstein, Compact Wendland RBF and Local Tensor-Train",
+    "summary": "Research prototype benchmark report implementing and measuring genuinely different local SDF representations in tools/report_prototypes/basis/: constant/linear/quadratic and existing parent-predicted quadratic baselines, shared-vertex and full tricubic Hermite, adaptive total-degree Chebyshev and Legendre, tensor-product Bernstein, compact Wendland RBF and local tensor-train. Uses 8 geometries (rabbit 128^3 trilinear reference + RSFC plus sphere/box/torus/capsule/thin slab/disconnected/high-curvature exact analytic SDFs), one shared error-driven partition (127 leaves/145 nodes), common 5^3 local training, deterministic 4000-point held-out sets and 24^3 occupancy grids, six quantization/storage modes with actual serialized bytes, deterministic export/import, 15 passing unit tests, 80 conservative-bound checks (0 violations), 480 quantization-bound checks (0 violations), hierarchical residual and progressive-coefficient experiments, BVH exact-triangle rabbit subset and 10 figures. Measured results rank Hermite tricubic/Bernstein best accuracy, Chebyshev/Legendre best compact high-accuracy family (Pareto improvement over quadratic), Chebyshev as primary next XDF integration candidate with Bernstein for certification; no candidate strictly dominates quadratic on every axis. No production codec, shader, FLDD type, format or production benchmark was changed.",
+    "date": "2026-12-30T00:54:00Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 17,
+    "bytes": 558059,
+    "file": "reports/2026-12-30_sdf_compression_mathematical_basis_benchmark.pdf",
+    "source": "sdf-compression/docs/report/mathematical_basis_benchmark.pdf",
+    "tags": [
+      "SDF Compression",
+      "Mathematical Basis Benchmark",
+      "Hermite",
+      "Chebyshev",
+      "Legendre",
+      "Bernstein",
+      "Wendland RBF",
+      "Tensor Train",
+      "Quantization",
+      "Hierarchical Residual",
+      "CPU Prototype",
+      "Research"
+    ]
   }
 ]
