@@ -28,7 +28,7 @@ handbook edition, magazine and research paper produced across the projects in `~
 | Terrain SDF Learning | 7 | `Desktop/terrain-sdf-learning-reports/*.pdf` (early project editions + complete collection) |
 | PDF Reader | 5 | `readme/docs/*.pdf` |
 | Infinity Edge | 3 | `infinity-edge-web/docs/*.pdf` |
-| SDF Compression | 27 | `sdf-compression/docs/report/technical_report.pdf` (2026-12-22 188 pp edition + 2026-12-27 213 pp update + 2026-12-30 219 pp update + 2026-12-30 220 pp basis-lab update) and 23 individual report PDFs under `sdf-compression/docs/report/` and `sdf-compression/docs/` including the Local SDF Mathematical Basis Frontier and Mathematical Basis Benchmark Laboratory reports |
+| SDF Compression | 29 | `sdf-compression/docs/report/technical_report.pdf` (2026-12-22 188 pp edition + 2026-12-27 213 pp update + 2026-12-30 219 pp update + 2026-12-30 220 pp basis-lab update + XDF GPU runtime update) and 24 individual report PDFs under `sdf-compression/docs/report/` and `sdf-compression/docs/` including the XDF GPU Runtime Revolution, Local SDF Mathematical Basis Frontier and Mathematical Basis Benchmark Laboratory reports |
 | Soccer 3D | 1 | `soccer-3d/specs.fr.pdf` |
 | Web Gource | 1 | `web-gource/docs/webxr_6dof_locomotion.pdf` |
 | Vibe Sessions | 3 | `vibe-sessions/reference/microdose-vr-rendering-report/*.pdf` and `vibe-sessions/editions/01-the-effects-issue/{en,pt}/magazine.pdf` (issue 01 English and European Portuguese editions) |

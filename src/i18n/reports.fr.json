@@ -2425,5 +2425,46 @@
     ],
     "pages": 17,
     "bytes": 558059
+  },
+  "2026-12-30-sdf-compression-xdf-gpu-runtime": {
+    "title": "Révolution du runtime GPU XDF",
+    "subtitle": "Hiérarchie paginée de cellules prédictives sensible à l’exécution, ray marching à gradients analytiques et bornes conservatives certifiées pour champs de distance signée · FLDD type 15 de production, format v1.7 et benchmark lapin à 25 codecs dans le même protocole",
+    "summary": "Rapport d’implémentation et de benchmark du runtime GPU XDF de production pour sdf-compression (évaluateur FLDD type 15, format v1.7) : hiérarchie de résidus quadratiques creux quantifiés prédits par le parent, stockée directement dans une disposition paginée ordonnée par Morton avec pages de 64 cellules, enregistrements fixes de 24 octets, bitsets de présence/rangs de préfixe par niveau, répertoires de pages creux, échelles de quantification partagées par page (8/16/32 bits) et pool compact de coefficients. Documente le constructeur adaptatif, la sérialisation déterministe rétrocompatible et la validation des payloads malformés, le parcours GPU itératif borné avec état, le mélange smoothstep entre frères avec termes de gradient, l’extension locale C1 bornée, les gradients analytiques réutilisés pour les normales, les shaders Vulkan spécialisés chargés paresseusement, l’instrumentation et les pas sûrs certifiés. Sur le lapin : 27 289 cellules (3 411 internes, 23 878 feuilles) dans 1 007 pages, 80 469 coefficients actifs 16 bits, payload FLDD de 848,7 Ko (847,2 Ko cellules chaudes) + 1 918,8 Ko métadonnées OCTREE/BOUNDS froides, cœur de 2 875,1 Ko (2,85× vs grille), 4 LOD, construction 1,392 s, RMS surface 0,001274 / max 0,006283, RMS SDF 0,001161 / max 0,005536, normale 9,58°, écart gradient 0,071, IoU 0,9889, rappel fines 0,987, seuils SATISFAITS, transition SÛRE (0% inversions de signe), bornes certifiées proche/loin 0,010578/0,016105 vs empiriques 0,010392/0,015935 (cible conservative NON atteinte, rapportée honnêtement). Rendu 32,87 ms fin / 22,79 ms auto-LOD / 131,00 ms verre 8+8 avec 6,31 évaluations de champ/pixel, 48,77 visites de nœud/pixel, 6,31 évaluations de gradient analytique/pixel, 4,76 ms chargement/upload et 3,16 Mo buffers GPU. Tests dédiés tests/test_xdf.py (20 vérifications) et intégration dans la suite principale couvrent géométrie/topologie synthétique, invariants de disposition, octets déterministes, payloads malformés, quantification, budgets, sûreté de classification, gradients par différences finies, interpolation LOD, modes debug, rayons secondaires verre et revalidation. Toutes les données, graphiques, rendus, médias LOD/verre, site web, article unifié, timeline/RSS et pages publiées sont synchronisés.",
+    "tags": [
+      "Compression SDF",
+      "XDF",
+      "Runtime GPU Paginé",
+      "FLDD Type 15",
+      "Gradients Analytiques",
+      "Bornes Certifiées",
+      "Vulkan",
+      "Instrumentation Shaders",
+      "LoD",
+      "Benchmarks",
+      "Implémentation"
+    ],
+    "pages": 13,
+    "bytes": 292247
+  },
+  "2026-12-30-sdf-compression-technical-report-xdf-runtime": {
+    "title": "Compression de champs de distance signée multi-algorithmes avec niveau de détail accéléré par GPU et comparaison en temps réel",
+    "subtitle": "Article scientifique unifié intégrant la Révolution du runtime GPU XDF, 25 codecs de production (FLDD type 15 / format v1.7), 14 entrées de prototypes, 50 animations LOD et galerie de 394 images",
+    "summary": "Article scientifique unifié mis à jour de 225 pages intégrant la Révolution du runtime GPU XDF de production aux côtés de 25 codecs de production et 14 entrées de prototypes de recherche. Ajoute la section XDF (cellules quadratiques creuses prédites par le parent, pages Morton, enregistrements fixes de 24 octets, bitsets/rangs de préfixe/répertoires, échelles partagées, pool de coefficients, parcours GPU borné avec état, mélange lisse avec gradient, gradients analytiques pour les normales, bornes conservatives certifiées et pas sûrs) : 27 289 cellules dans 1 007 pages, payload FLDD direct de 848,7 Ko, 4 LOD, RMS surface 0,001274, max 0,006283, normale 9,58°, IoU 0,9889, seuils satisfaits avec transitions sûres, 32,87 ms fin / 22,79 ms auto-LOD / 131,00 ms verre 8+8. Actualise le benchmark lapin à 25 codecs dans le même protocole et tous les graphiques, images par LOD/verre, 50 boucles MP4 ping-pong Basic/Glass d’interpolation LOD, tableaux, site web et décomptes de tests (265 vérifications C++/GPU : 245 principales + 20 XDF dédiées, plus 54 tests du trainer). Conserve les sections antérieures de distillation neuronale, Laboratoire de matériaux, prototypes, recherche sur les bases locales et laboratoire BASIS.",
+    "tags": [
+      "Compression SDF",
+      "Vulkan",
+      "Codecs",
+      "XDF",
+      "Runtime GPU Paginé",
+      "FLDD Type 15",
+      "Gradients Analytiques",
+      "Bornes Certifiées",
+      "Distillation Neuronale",
+      "LoD",
+      "Benchmarks",
+      "Article"
+    ],
+    "pages": 225,
+    "bytes": 7743249
   }
 }

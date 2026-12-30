@@ -2425,5 +2425,46 @@
     ],
     "pages": 17,
     "bytes": 558059
+  },
+  "2026-12-30-sdf-compression-xdf-gpu-runtime": {
+    "title": "Revolução do Runtime GPU XDF",
+    "subtitle": "Hierarquia de Células Preditivas Sensível à Execução Paginada, Ray Marching com Gradientes Analíticos e Limites Conservadores Certificados para Campos de Distância com Sinal · FLDD tipo 15 de produção, formato v1.7 e benchmark do coelho com 25 codecs no mesmo protocolo",
+    "summary": "Relatório de implementação e benchmark do runtime GPU XDF de produção para sdf-compression (avaliador FLDD tipo 15, formato v1.7): hierarquia de resíduos quadráticos esparsos quantizados preditos pelo pai armazenada diretamente num layout paginado ordenado por Morton com páginas de 64 células, registos fixos de 24 bytes, bitsets de presença/prefix ranks por nível, diretórios de páginas esparsos, escalas de quantização partilhadas por página (8/16/32 bits) e pool empacotado de coeficientes. Documenta o construtor adaptativo, serialização determinística retrocompatível e validação de payloads malformados, travessia GPU iterativa com estado limitado, blending smoothstep entre irmãos com termos de gradiente, extensão local C1 limitada, gradientes analíticos reutilizados para normais, shaders Vulkan especializados carregados lazily, instrumentação e passos seguros certificados. No benchmark do coelho: 27 289 células (3 411 internas, 23 878 folhas) em 1 007 páginas, 80 469 coeficientes ativos de 16 bits, payload FLDD de 848,7 KB (847,2 KB células quentes) + 1 918,8 KB metadados OCTREE/BOUNDS frios, núcleo de 2 875,1 KB (2,85× vs grelha), 4 LODs, construção 1,392 s, RMS superfície 0,001274 / máx 0,006283, RMS SDF 0,001161 / máx 0,005536, normal 9,58°, desvio gradiente 0,071, IoU 0,9889, recall finas 0,987, limiares SATISFEITOS, transição SEGURA (0% inversões de sinal), limites certificados perto/longe 0,010578/0,016105 vs empíricos 0,010392/0,015935 (objetivo conservador NÃO cumprido, reportado honestamente). Renderiza 32,87 ms fine / 22,79 ms auto-LOD / 131,00 ms vidro 8+8 com 6,31 avaliações de campo/pixel, 48,77 visitas de nó/pixel, 6,31 avaliações de gradiente analítico/pixel, 4,76 ms carregamento/upload e 3,16 MB buffers GPU. Testes dedicados tests/test_xdf.py (20 verificações) e integração na suite principal cobrem geometria/topologia sintética, invariantes de layout, bytes determinísticos, payloads malformados, quantização, orçamentos, segurança de classificação, gradientes por diferenças finitas, interpolação LOD, modos debug, raios secundários de vidro e revalidação. Todos os dados, gráficos, renders, média LOD/vidro, site web, artigo unificado, timeline/RSS e páginas publicadas estão sincronizados.",
+    "tags": [
+      "Compressão SDF",
+      "XDF",
+      "Runtime GPU Paginado",
+      "FLDD Tipo 15",
+      "Gradientes Analíticos",
+      "Limites Certificados",
+      "Vulkan",
+      "Instrumentação de Shaders",
+      "LoD",
+      "Benchmarks",
+      "Implementação"
+    ],
+    "pages": 13,
+    "bytes": 292247
+  },
+  "2026-12-30-sdf-compression-technical-report-xdf-runtime": {
+    "title": "Compressão de Campos de Distância com Sinal Multi-Algoritmo com Nível de Detalhe Acelerado por GPU e Comparação em Tempo Real",
+    "subtitle": "Artigo científico unificado com a Revolução do Runtime GPU XDF integrada, 25 codecs de produção (FLDD tipo 15 / formato v1.7), 14 entradas de protótipos, 50 animações LOD e galeria de 394 imagens",
+    "summary": "Artigo científico unificado actualizado de 225 páginas integrando a Revolução do Runtime GPU XDF de produção ao lado de 25 codecs de produção e 14 entradas de protótipos de investigação. Adiciona a secção XDF (células quadráticas esparsas preditas pelo pai, páginas Morton, registos fixos de 24 bytes, bitsets/prefix ranks/diretórios, escalas partilhadas, pool de coeficientes, travessia GPU limitada com estado, blending suave com gradiente, gradientes analíticos para normais, limites conservadores certificados e passos seguros): 27 289 células em 1 007 páginas, payload FLDD direto de 848,7 KB, 4 LODs, RMS superfície 0,001274, máx 0,006283, normal 9,58°, IoU 0,9889, limiares satisfeitos com transições seguras, 32,87 ms fine / 22,79 ms auto-LOD / 131,00 ms vidro 8+8. Actualiza o benchmark do coelho com 25 codecs no mesmo protocolo e todos os gráficos, imagens por LOD/vidro, 50 ciclos MP4 ping-pong Basic/Glass de interpolação LOD, tabelas, site web e contagem de testes (265 verificações C++/GPU: 245 principais + 20 XDF dedicados, mais 54 testes do trainer). Mantém as secções anteriores de destilação neural, Laboratório de Materiais, protótipos, investigação de bases locais e laboratório BASIS.",
+    "tags": [
+      "Compressão SDF",
+      "Vulkan",
+      "Codecs",
+      "XDF",
+      "Runtime GPU Paginado",
+      "FLDD Tipo 15",
+      "Gradientes Analíticos",
+      "Limites Certificados",
+      "Destilação Neural",
+      "LoD",
+      "Benchmarks",
+      "Artigo"
+    ],
+    "pages": 225,
+    "bytes": 7743249
   }
 }

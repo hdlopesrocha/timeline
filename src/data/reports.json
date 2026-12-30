@@ -3548,5 +3548,60 @@
       "CPU Prototype",
       "Research"
     ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-technical-report-xdf-runtime",
+    "project": "SDF Compression",
+    "title": "Multi-Algorithm Signed Distance Field Compression with GPU-Accelerated Level of Detail and Real-Time Comparison",
+    "subtitle": "Unified scientific paper with integrated XDF GPU Runtime Revolution, 25 production codecs (FLDD type 15 / format v1.7), 14 prototype entries, 50 LOD animations and 394-image gallery",
+    "summary": "Updated 225-page unified scientific paper integrating the production Prompt 03 XDF GPU Runtime Revolution alongside 25 production codecs and 14 research-prototype entries. Adds the XDF paged execution-aware predictive cell hierarchy section (parent-predicted sparse quadratic residuals, Morton-ordered pages, fixed 24-byte cell records, presence bitsets/prefix ranks/page directories, shared quantization scales, packed coefficient pool, bounded state-carrying traversal, smooth blending with blend-gradient correctness, analytic gradients reused for normals, certified conservative bounds and safe stepping): 27,289 cells in 1,007 pages, 848.7 KB direct FLDD payload, 4 LODs, surface RMS 0.001274, max 0.006283, normal 9.58°, IoU 0.9889, thresholds satisfied with safe transitions, 32.87 ms finest / 22.79 ms auto-LOD / 131.00 ms glass 8+8. Refreshes the same-experiment 25-codec rabbit benchmark and all derived charts, per-LOD/glass images, 50 Basic/Glass continuous LOD ping-pong MP4 loops, 394-image gallery (100 result images + 294 per-LOD variants), tables, web showcase and test counts (265 C++/GPU checks: 245 main + 20 dedicated XDF, plus 54 trainer tests). Retains all prior neural-distillation, Material Lab, prototype, local basis research and BASIS laboratory sections.",
+    "date": "2026-12-30T03:03:05Z",
+    "category": "Research",
+    "status": "Published",
+    "pages": 225,
+    "bytes": 7743249,
+    "file": "reports/2026-12-30_sdf_compression_technical_report_xdf_runtime.pdf",
+    "source": "sdf-compression/docs/report/technical_report.pdf",
+    "tags": [
+      "SDF Compression",
+      "Vulkan",
+      "Codecs",
+      "XDF",
+      "Paged GPU Runtime",
+      "FLDD Type 15",
+      "Analytic Gradients",
+      "Certified Bounds",
+      "Neural Distillation",
+      "LoD",
+      "Benchmarks",
+      "Paper"
+    ]
+  },
+  {
+    "id": "2026-12-30-sdf-compression-xdf-gpu-runtime",
+    "project": "SDF Compression",
+    "title": "XDF GPU Runtime Revolution",
+    "subtitle": "Paged Execution-Aware Predictive Cell Hierarchy, Analytic-Gradient Ray Marching and Certified Conservative Bounds for Signed Distance Fields · Production FLDD evaluator type 15, format v1.7, and same-experiment 25-codec rabbit benchmark",
+    "summary": "Production XDF GPU runtime implementation and benchmark report for sdf-compression (FLDD evaluator type 15, format v1.7): parent-predicted sparse quantized quadratic residual hierarchy stored directly in a Morton-ordered paged layout with 64-cell pages, fixed 24-byte cell records, level presence bitsets/popcount prefix ranks, sparse page directories, page-shared 8/16/32-bit quantization scales and packed coefficient pool. Documents adaptive builder ($5^3$ train/$4^3$ independent validation, greedy sparse masks, subdivision/budget stops, expanded-cell certified trilinear-reference error/Lipschitz bounds, conservative interval classification), deterministic backward-compatible serialization and malformed-payload validation, bounded state-carrying GPU DFS traversal, smoothstep sibling blending with blend-gradient terms and bounded $C^1$ local extension, analytic gradients reused for normals, library/lazy specialized Vulkan shaders, instrumentation and safe certified stepping. On the shared rabbit benchmark: 27,289 cells (3,411 internal, 23,878 leaves) in 1,007 pages, 80,469 active 16-bit coefficients, 848.7 KB FLDD payload (847.2 KB hot cells) + 1,918.8 KB cold OCTREE/BOUNDS metadata, 2,875.1 KB core (2.85x vs grid), 4 LODs, build 1.392 s, surface RMS 0.001274 / max 0.006283, SDF RMS 0.001161 / max 0.005536, normal 9.58°, grad dev 0.071, IoU 0.9889, thin recall 0.987, thresholds SATISFIED, transition SAFE (0% sign flips), certified near/far bounds 0.010578/0.016105 vs empirical 0.010392/0.015935 (conservative target NOT met, reported separately). Renders 32.87 ms finest / 22.79 ms auto-LOD / 131.00 ms glass 8+8 with 6.31 field evals/pixel, 48.77 node visits/pixel, 6.31 analytic-gradient evals/pixel (one traversal per normal), 4.76 ms load/upload and 3.16 MB GPU asset buffers. Dedicated tests/test_xdf.py (20 checks) plus main suite XDF integration checks cover synthetic geometry/topology, layout invariants, deterministic bytes, malformed payloads, quantization, node budgets, classified-leaf safety, finite-difference gradients, LOD interpolation, debug modes, glass secondary rays and re-validation. All data, charts, renders, LOD/glass media, web showcase, unified paper, timeline/RSS and published sites are synchronized.",
+    "date": "2026-12-30T03:03:00Z",
+    "category": "Implementation",
+    "status": "Published",
+    "pages": 13,
+    "bytes": 292247,
+    "file": "reports/2026-12-30_sdf_compression_xdf_gpu_runtime.pdf",
+    "source": "sdf-compression/docs/report/xdf_gpu_runtime.pdf",
+    "tags": [
+      "SDF Compression",
+      "XDF",
+      "Paged GPU Runtime",
+      "FLDD Type 15",
+      "Analytic Gradients",
+      "Certified Bounds",
+      "Vulkan",
+      "Shader Instrumentation",
+      "LoD",
+      "Benchmarks",
+      "Implementation"
+    ]
   }
 ]
