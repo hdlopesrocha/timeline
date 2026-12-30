@@ -2575,5 +2575,55 @@
     ],
     "pages": 13,
     "bytes": 432158
+  },
+  "2026-12-30-sdf-compression-hierarchical-shape-intelligence": {
+    "title": "Intelligence hiérarchique des formes et compression structurelle",
+    "subtitle": "Découverte de structure géométrique réutilisable, grammaires SDF exécutables et résidus adaptatifs · Caractéristiques géométriques, primitives d’orientation arbitraire, découverte de symétrie/répétition, segmentation hiérarchique, synthèse de programmes, dictionnaires composites, recherche guidée par réseau de neurones, hiérarchies de résidus locaux et LOD structurel progressif",
+    "summary": "Rapport autonome de 18 pages du prototype de recherche Prompt 06 (aucun codec de production, shader, format .sdfc ou benchmark à 25 codecs modifié). Audite MESP, GLDCL, SDF-IR, Symbol, Self-Optimizing, Neural-Evolutionary, EHSC, la découverte de primitives/symétrie et la certification Prompt 05, puis implémente une grammaire SDF structurelle typée et bornée avec neuf primitives d’orientation arbitraire, composition CSG/lisse, transformations exactes/conservatives, replis de réflexion/répétition/symétrie, définitions paramétrées et appels, résidus polynomiaux locaux, gradients analytiques, hash-consing/canonicalisation déterministe et sérialisation validée CRC. Ajoute des caractéristiques PCA/normales/courbure, l’ajustement multi-familles de primitives (7/7 familles simples), la découverte de symétrie par plans/axes arbitraires avec Levenberg–Marquardt écrêté et domaines résiduels approximatifs (17/17 contrôles explicites), la répétition/instanciation par composantes connexes (linéaire/circulaire/radiale/grille imbriquée/échelle variable/déformée, 6/6), la segmentation hiérarchique, la recherche évolutionnaire bornée et guidée par MLP hors ligne (21 caractéristiques ; heuristique uniquement, jamais en runtime), l’extraction de dictionnaire composite (programme répété contrôlé 429→359 o, -16,3 %, quantification FP16 1,86e-5 corrigée à 1,37e-5 par un résidu de 94 o), des propositions de primitives guidées par résidu, une hiérarchie de résidus quadratiques octree avec smoothstep C1, un LOD structurel/résiduel avec validation d’interpolation linéaire et un compilateur rapportant folding/CSE/DCE/dérivées/métriques de lowering type 14. Sur le jeu commun de 26 formes analytiques + lapin (splits de test indépendants), M structure+résidu atteint un RMSE de champ médian 0,0131 à 213 o contre résidu seul 0,0309 à 552 o ; sur le lapin M complet atteint 0,0279/653 o alors que les requêtes GPU de production aux mêmes points donnent symbol 0,00131/surface 0,00149 à 650,9 Ko de noyau et neural_evolutionary 0,00220/0,00110 à 483,0 Ko de noyau ; les codecs existants sont rapportés séparément et jamais fusionnés. Comprend 7 figures, JSON brut, 34 tests structurels et des limites honnêtes : Python/NumPy hors ligne, détections/probabilités heuristiques non certifiées, aucun temps GPU de production, LOD structurel profond non monotone et critères d’intégration de production non atteints pour les maillages organiques arbitraires.",
+    "tags": [
+      "Compression SDF",
+      "Compression structurelle",
+      "Intelligence des formes",
+      "Grammaire SDF",
+      "Découverte de primitives",
+      "Symétrie",
+      "Répétition",
+      "Instanciation",
+      "Segmentation",
+      "Synthèse de programmes",
+      "Dictionnaire composite",
+      "Longueur de description minimale",
+      "Guidage neuronal",
+      "Hiérarchie de résidus",
+      "LOD structurel",
+      "Ablations",
+      "Recherche"
+    ],
+    "pages": 18,
+    "bytes": 494169
+  },
+  "2026-12-30-sdf-compression-technical-report-structural-intelligence": {
+    "title": "Compression de champs de distance signée multi-algorithmes avec niveau de détail accéléré par GPU et comparaison en temps réel",
+    "subtitle": "Article scientifique unifié intégrant l’Intelligence hiérarchique des formes et la compression structurelle, 17 entrées de prototypes de recherche, 25 codecs de production, 50 animations LOD, galerie de 394 images et vérification de 340 contrôles",
+    "summary": "Article scientifique unifié mis à jour de 238 pages intégrant l’étude Prompt 06 Intelligence hiérarchique des formes et compression structurelle aux côtés de 25 codecs de production et de 17 entrées de prototypes de recherche (90 figures de prototypes générées, 266 métriques rapportées). Ajoute la grammaire SDF structurelle typée, la découverte de primitives/symétrie/répétition d’orientation arbitraire, la segmentation hiérarchique, la recherche évolutionnaire bornée et guidée par réseau neuronal, le dictionnaire structurel composite, les propositions guidées par résidu, la hiérarchie de résidus locaux, la validation LOD/interpolation structurelle et les ablations F-M, avec le nouveau rapport autonome docs/report/hierarchical_shape_intelligence.pdf. Les résultats mesurés incluent 7/7 familles de primitives simples, 17/17 contrôles de symétrie, 6/6 classes de répétition, dictionnaire composite contrôlé 429→359 o (-16,3 %, correction quantification/résidu 1,86e-5→1,37e-5), médiane structure+résidu 0,0131 RMSE de champ à 213 o contre résidu seul 0,0309 à 552 o sur 27 entrées, et lapin M complet à 0,0279/653 o comparé aux requêtes Vulkan de production aux mêmes points pour analytical/symbol/neural_evolutionary (0,0356 / 0,00131 / 0,00220 RMSE de champ) rapportées séparément. Conserve/actualise le benchmark lapin à 25 codecs dans la même expérience, Adaptive Compression 2.0, Préservation certifiée de la géométrie et de la topologie, Révolution du runtime GPU XDF, Laboratoire de matériaux et Photosphere, Frontière des bases mathématiques SDF locales, 50 boucles MP4 LOD ping-pong Basic/Glass, 394 images de galerie et galerie de prototypes. La vérification couvre désormais 340 contrôles automatisés (245 principaux + 20 XDF + 19 Adaptive 2.0 + 22 certification + 34 structure, 0 échec) plus 54 tests du trainer autonome.",
+    "tags": [
+      "Compression SDF",
+      "Vulkan",
+      "Codecs",
+      "Intelligence hiérarchique des formes",
+      "Compression structurelle",
+      "Grammaire SDF",
+      "Découverte de primitives",
+      "Symétrie",
+      "Répétition",
+      "Dictionnaire composite",
+      "Guidage neuronal",
+      "Hiérarchie de résidus",
+      "LOD",
+      "Benchmarks",
+      "Article"
+    ],
+    "pages": 238,
+    "bytes": 8278908
   }
 }

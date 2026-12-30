@@ -2575,5 +2575,55 @@
     ],
     "pages": 13,
     "bytes": 432158
+  },
+  "2026-12-30-sdf-compression-hierarchical-shape-intelligence": {
+    "title": "Inteligência Hierárquica de Formas e Compressão Estrutural",
+    "subtitle": "Descoberta de Estrutura Geométrica Reutilizável, Gramáticas SDF Executáveis e Resíduos Adaptativos · Características geométricas, primitivas com orientação arbitrária, descoberta de simetria/repetição, segmentação hierárquica, síntese de programas, dicionários compostos, procura guiada por redes neuronais, hierarquias de resíduos locais e LOD estrutural progressivo",
+    "summary": "Relatório autónomo de 18 páginas do protótipo de investigação Prompt 06 (nenhum codec de produção, shader, formato .sdfc ou benchmark de 25 codecs foi alterado). Audita MESP, GLDCL, SDF-IR, Symbol, Self-Optimizing, Neural-Evolutionary, EHSC, descoberta de primitivas/simetria e certificação Prompt 05, e implementa uma gramática SDF estrutural tipada e limitada com nove primitivas de orientação arbitrária, composição CSG/suave, transformações exactas/conservadoras, dobras de reflexão/repetição/simetria, definições com parâmetros e chamadas, resíduos polinomiais locais, gradientes analíticos, hash-consing/canonicalização determinística e serialização validada com CRC. Adiciona características PCA/normais/curvatura, ajuste multi-família de primitivas (7/7 famílias simples), descoberta de simetria por planos/eixos arbitrários com Levenberg–Marquardt recortado e domínios residuais aproximados (17/17 verificações explícitas), repetição/instanciação por componentes ligados (linear/circular/radial/grelha aninhada/escala variável/deformada, 6/6), segmentação hierárquica, procura evolutiva limitada e guiada por MLP offline (21 características; apenas heurística, nunca em runtime), extracção de dicionário composto (programa repetido controlado 429→359 B, -16,3%, quantização FP16 1,86e-5 corrigida para 1,37e-5 com resíduo de 94 B), propostas de primitivas guiadas por resíduo, hierarquia de resíduos quadráticos octree com smoothstep C1, LOD estrutural/residual com validação de interpolação linear e compilador com folding/CSE/DCE/derivadas/métricas de lowering tipo 14. No conjunto comum de 26 formas analíticas + coelho (divisões de teste independentes), M estrutura+resíduo atinge RMSE de campo mediano 0,0131 a 213 B versus resíduo-apenas 0,0309 a 552 B; no coelho M completo atinge 0,0279/653 B enquanto consultas GPU de produção nos mesmos pontos dão symbol 0,00131/superfície 0,00149 a 650,9 KB de núcleo e neural_evolutionary 0,00220/0,00110 a 483,0 KB de núcleo; codecs existentes são reportados separadamente e nunca fundidos. Inclui 7 figuras, JSON em bruto, 34 testes estruturais e limitações honestas: Python/NumPy offline, detecções/probabilidades heurísticas não certificados, sem tempos GPU de produção, LOD estrutural profundo não monótono e critérios de integração de produção não cumpridos para malhas orgânicas arbitrárias.",
+    "tags": [
+      "Compressão SDF",
+      "Compressão Estrutural",
+      "Inteligência de Formas",
+      "Gramática SDF",
+      "Descoberta de Primitivas",
+      "Simetria",
+      "Repetição",
+      "Instanciação",
+      "Segmentação",
+      "Síntese de Programas",
+      "Dicionário Composto",
+      "Comprimento Mínimo de Descrição",
+      "Orientação Neuronal",
+      "Hierarquia de Resíduos",
+      "LOD Estrutural",
+      "Ablações",
+      "Investigação"
+    ],
+    "pages": 18,
+    "bytes": 494169
+  },
+  "2026-12-30-sdf-compression-technical-report-structural-intelligence": {
+    "title": "Compressão de Campos de Distância com Sinal Multi-Algoritmo com Nível de Detalhe Acelerado por GPU e Comparação em Tempo Real",
+    "subtitle": "Artigo científico unificado com Inteligência Hierárquica de Formas e Compressão Estrutural integrada, 17 entradas de protótipos de investigação, 25 codecs de produção, 50 animações LOD, galeria de 394 imagens e verificação de 340 verificações",
+    "summary": "Artigo científico unificado actualizado de 238 páginas integrando o estudo Prompt 06 Inteligência Hierárquica de Formas e Compressão Estrutural ao lado de 25 codecs de produção e 17 entradas de protótipos de investigação (90 figuras de protótipo geradas, 266 métricas reportadas). Adiciona a gramática SDF estrutural tipada, descoberta de primitivas/simetria/repetição de orientação arbitrária, segmentação hierárquica, procura evolutiva limitada e guiada por redes neuronais, dicionário estrutural composto, propostas guiadas por resíduo, hierarquia de resíduos locais, validação de LOD/interpolação estrutural e ablações F-M, com o novo relatório autónomo docs/report/hierarchical_shape_intelligence.pdf. Resultados medidos incluem 7/7 famílias de primitivas simples, 17/17 verificações de simetria, 6/6 classes de repetição, dicionário composto controlado 429→359 B (-16,3%, correcção quantização/resíduo 1,86e-5→1,37e-5), mediana estrutura+resíduo 0,0131 RMSE de campo a 213 B versus resíduo-apenas 0,0309 a 552 B em 27 entradas, e coelho M completo a 0,0279/653 B comparado com consultas Vulkan de produção nos mesmos pontos para analytical/symbol/neural_evolutionary (0,0356 / 0,00131 / 0,00220 RMSE de campo) reportadas separadamente. Mantém/actualiza o benchmark do coelho com 25 codecs no mesmo experimento, Adaptive Compression 2.0, Preservação Certificada de Geometria e Topologia, Revolução do Runtime GPU XDF, Laboratório de Materiais e Fotosphera, Fronteira do Bases Matemáticas SDF Locais, 50 ciclos MP4 LOD ping-pong Basic/Glass, 394 imagens da galeria e galeria de protótipos. A verificação cobre agora 340 verificações automatizadas (245 principais + 20 XDF + 19 Adaptive 2.0 + 22 certificação + 34 estrutura, 0 falhas) mais 54 testes do treinador autónomo.",
+    "tags": [
+      "Compressão SDF",
+      "Vulkan",
+      "Codecs",
+      "Inteligência Hierárquica de Formas",
+      "Compressão Estrutural",
+      "Gramática SDF",
+      "Descoberta de Primitivas",
+      "Simetria",
+      "Repetição",
+      "Dicionário Composto",
+      "Orientação Neuronal",
+      "Hierarquia de Resíduos",
+      "LOD",
+      "Benchmarks",
+      "Artigo"
+    ],
+    "pages": 238,
+    "bytes": 8278908
   }
 }
