@@ -5052,5 +5052,24 @@
     ],
     "pages": 13,
     "bytes": 283781
+  },
+  "2026-12-31-human-skull-anatomical-reconstruction": {
+    "title": "Vulkan Engine – Reconstrução Completa da Geometria Anatómica do Crânio",
+    "subtitle": "Placas calvariais SDF-first, cavidades orbitais/nasais/basicranianas subtrativas, foramen magnum, mandíbula/ATM, CSG Option B 32 cuts, suite de crânio 134 checks e 44 capturas Maximum (Task 02)",
+    "summary": "Relatório de implementação da Task 02: reconstrução completa da geometria anatómica do crânio no sistema Human Character em SDF analítico. Adiciona CharacterCraniofacialGeometry e extrai geometria craniana de CharacterSkeletalGeometry, implementa placas calvariais/suturas coerentes, cavidades orbitais/nasais/basicranianas subtrativas genuínas, abertura piriforme, septo/conchae/cribriforme, maxilares/palato duro, arcos zigomáticos, esfenóide/etmóide/lâminas pterigóides, foramen magnum aberto com côndilos occipitais, mandíbula/rami/côndilos/coronóide/notch/foramina esculpidas e hióide/ossículos auditivos refinados preservando todas as 30 identidades ósseas do crânio. Escolhe Option B controlada de capacidade CSG 8→32 com reporte explícito de truncagem (35 cuts totais, 0 truncated; domínio principal 31/32). Reporta 81→183 primitivas do crânio, 41 CurvedPlate/30 SweptTube, 2.749 palavras de crânio, anatomia completa 5.474 primitivas/113.358 palavras dentro dos budgets 5.500/262.144, paridade CPU/GPU, 8.338 checks/0 falhas entre suite/regressões, 43 pares baseline/final mais 44 capturas Maximum genuínas 1280×720 finais sem erros de validação, desempenho e limitações honestas.",
+    "tags": [
+      "Anatomia Humana",
+      "Reconstrução do Crânio",
+      "Craniofacial",
+      "Cortes CSG",
+      "SDF Analítico",
+      "Foramen Magnum",
+      "Mandíbula",
+      "Vulkan",
+      "Validação Maximum",
+      "Task 02"
+    ],
+    "pages": 14,
+    "bytes": 7117773
   }
 }
