@@ -19,6 +19,7 @@
   --cat-audit: var(--amber);
   --cat-implementation: var(--teal);
   --cat-specification: var(--blue);
+  --cat-architecture: #fb923c;
   --cat-research: #f472b6;
   --cat-magazine: #e879f9;
   --proj-all: var(--accent);
@@ -52,6 +53,7 @@
   --violet: #6d28d9;
   --teal: #0f766e;
   --blue: #1d4ed8;
+  --cat-architecture: #c2410c;
   --cat-research: #be185d;
   --cat-magazine: #a21caf;
   --proj-all: var(--accent);
@@ -447,6 +449,9 @@ a {
 .category-chip.cat-specification {
   --chip-color: var(--cat-specification);
 }
+.category-chip.cat-architecture {
+  --chip-color: var(--cat-architecture);
+}
 .category-chip.cat-handbook {
   --chip-color: var(--cat-handbook);
 }
@@ -724,6 +729,9 @@ a {
 }
 .report-card.cat-specification {
   --card-accent: var(--cat-specification);
+}
+.report-card.cat-architecture {
+  --card-accent: var(--cat-architecture);
 }
 .report-card.cat-research {
   --card-accent: var(--cat-research);

@@ -22,7 +22,7 @@ handbook edition, magazine and research paper produced across the projects in `~
 
 | Project | Reports | Sources |
 | --- | --- | --- |
-| Vulkan Engine | 157 | `vulkan-engine/logs/**`, `vulkan-engine/docs/**`, Animation Studio worktree, `Documents/octree_pt.pdf` |
+| Vulkan Engine | 203 | `vulkan-engine/logs/**`, `vulkan-engine/docs/**`, Animation Studio worktree, `Documents/octree_pt.pdf`, and Dec 30–31 chunk-residency, camera-prioritized Morton/progressive SDF, botanical material integration, human anatomy, stadium material fidelity, revised stadium material reports and handbook editions |
 | Road Copilot | 21 | `road-copilot/docs/*.pdf` |
 | Neural SDF | 14 | `neural-sdf/build/tex/*.pdf`, `neural-sdf/docs/neural_sdf_earth_intelligence_report.pdf` |
 | Terrain SDF Learning | 7 | `Desktop/terrain-sdf-learning-reports/*.pdf` (early project editions + complete collection) |
@@ -34,7 +34,7 @@ handbook edition, magazine and research paper produced across the projects in `~
 | Nostr Pub | 1 | `nostr-pub/docs/testnet-proof/report.md` (live Bitcoin testnet4 marketplace proof PDF archived as `reports/2026-12-30_nostr_pub_bitcoin_testnet_marketplace_proof.pdf`) |
 | Vibe Sessions | 3 | `vibe-sessions/reference/microdose-vr-rendering-report/*.pdf` and `vibe-sessions/editions/01-the-effects-issue/{en,pt}/magazine.pdf` (issue 01 English and European Portuguese editions) |
 
-Categories: `Handbook`, `Audit`, `Implementation`, `Specification`, `Research`, `Magazine`.
+Categories: `Handbook`, `Audit`, `Implementation`, `Specification`, `Architecture`, `Research`, `Magazine`.
 Project and category filters combine with search and ordering; site duplicates
 under `site/public/docs`, `dist`, and `web/public` are not copied twice.
 

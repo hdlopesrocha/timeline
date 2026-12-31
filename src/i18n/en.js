@@ -55,6 +55,7 @@ export default {
     Audit: 'Audit',
     Implementation: 'Implementation',
     Specification: 'Specification',
+    Architecture: 'Architecture',
     Research: 'Research',
     Magazine: 'Magazine'
   },

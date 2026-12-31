@@ -11,7 +11,7 @@ const sortOrder = ref('newest')
 const searchInput = ref(null)
 const theme = ref('dark')
 
-const categoryOrder = ['Handbook', 'Audit', 'Implementation', 'Specification', 'Research', 'Magazine']
+const categoryOrder = ['Handbook', 'Audit', 'Implementation', 'Specification', 'Architecture', 'Research', 'Magazine']
 const feedHref = `${import.meta.env.BASE_URL}feed.xml`
 
 const reports = computed(() => rawReports.map(localizeReport))

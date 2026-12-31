@@ -4075,5 +4075,771 @@
     "title": "Compressão de Campos de Distância com Sinal Multi-Algoritmo com Nível de Detalhe Acelerado por GPU e Comparação em Tempo Real",
     "subtitle": "Artigo científico unificado com benchmark de renderização GPU de custo igualado integrado (rasterização de malha vs execução SDF), 28 entradas de protótipos de investigação, 25 codecs de produção, 50 animações LOD, galeria de 394 imagens e verificação de 1 581 controlos",
     "summary": "Artigo científico unificado actualizado de 284 páginas integrando o benchmark de renderização GPU de custo igualado, 25 codecs de produção e 28 entradas de protótipos de investigação (218 figuras de protótipos geradas, 449 métricas reportadas, 1 581 controlos automatizados). Adiciona o estudo isolado de renderização igualada: rasterizador triangular Vulkan por hardware e ray-marchers SDF computacionais sob sombreamento legado idêntico, cinco câmaras e resoluções 320x240/640x480/1280x720; malha rabbit de 69 674 triângulos 0,0828 ms vs SDF denso 128^3 em buffer FP32 0,6077 ms e SDF em textura F16 por hardware 0,1054 ms a 640x480 (ganho textura-vs-buffer 5,77x, PSNR buffer-vs-textura 55,56 dB, PSNR malha-vs-SDF 34,48 dB, IoU silhueta 0,9982); toro analítico de 1 048 576 triângulos 0,4115 ms vs SDF analítico 0,0756 ms (SDF 5,45x mais rápido), 32 B parâmetros vs 18 892 812 B armazenamento posições+índices, razão 590 400x, PSNR 46,08 dB / IoU 0,9990, cruzamento ~22k/118k/200k triângulos a 320/640/1280 px; estatísticas RADV 32 VGPRs textura / 48 buffer / 24 analítico, zero derrames. Integra a auditoria completa de 25 codecs de produção, 27 protótipos de investigação anteriores, runtime Vulkan, caminhos de memória/upload GPU, validação, LOD, arquitectura de três camadas persistente/execução/visibilidade e tarefas priorizadas. Lacunas explícitas: rasterizador de malha igualado a PBR Material Lab completo, execução sombreada a 640x480 dos grafos evoluídos Prompt 16, conversão codec compacto-para-textura de execução, contadores de desempenho de hardware e validação multi-geometria/movimento. Todos os codecs, shaders, runtime, activos .sdfc e artefactos anteriores de produção permanecem inalterados."
+  },
+  "2026-12-30-disk-backed-chunk-residency-implementation": {
+    "title": "Vulkan Engine — Armazenamento Nativo de Blocos e Pager Paralelo Limitado: Relatório de Implementação das Fases 1–2",
+    "subtitle": "Fases 1–2 · Armazenamento nativo de blocos, codecs, instantâneo desacoplado e pager paralelo limitado apenas em CPU",
+    "summary": "Implementação apenas em CPU das Fases 1–2 da base nativa de residência de blocos de octree em disco: módulos ChunkKey, ChunkStore, codecs nativos, captura de instantâneo desacoplado e pager paralelo limitado sem Vulkan em src/geometry/octree/residency/. Documenta a identidade estável, manifesto e disposição do armazenamento, formato de contentor/checksum, codecs gzip em fluxo, encerramento seguro por revisão do pager e os benchmarks CPU medidos de instantâneo, serialização, compressão, E/S independente e escalamento do pager. Verificado por compilação debug sem avisos, suite CPU de 537 verificações sem falhas e regressões CPU existentes; eviction em produção, GPU e integração no renderizador ficam explicitamente fora do âmbito.",
+    "tags": [
+      "Residência em Disco",
+      "Octree",
+      "Blocos",
+      "Armazenamento de Blocos",
+      "Pager de Blocos",
+      "CPU",
+      "Compressão",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 8,
+    "bytes": 270321
+  },
+  "2026-12-30-botanical-semantic-material-catalog-implementation": {
+    "title": "Catálogo Semântico de Materiais Botânicos e Resolução em CPU: Implementação do Passo 1",
+    "subtitle": "Vocabulário semântico de materiais sem Vulkan, ligações de seis slots e resolvedor CPU determinístico para 30 espécies de árvores",
+    "summary": "Passo 1 da identidade material das árvores botânicas: vocabulário semântico de materiais sem Vulkan com slugs latinos explícitos de espécies e chaves canónicas organ.species para todos os 30 valores TreeSpeciesId, seis slots tipados de ligação por órgão, domínios de índices procedurais e de imagens carregadas separados, predefinições imutáveis de catálogo e resolução CPU determinística sobre os catálogos reais de 113 entradas procedurais e imagens carregadas. Preserva os sete perfis de casca/madeira existentes e todos os recursos de árvores, acrescenta testes de contrato autónomos para chaves canónicas, validação, ligações, decisões de fallback e isolamento de tipos, e não reivindica stamping em runtime, shaders nem GPU.",
+    "tags": [
+      "Motor Botânico",
+      "Árvores",
+      "Materiais",
+      "Catálogo Semântico",
+      "CPU",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 5,
+    "bytes": 339282
+  },
+  "2026-12-30-allocator-slab-reclamation-implementation": {
+    "title": "Vulkan Engine — Recuperação de Slabs Estáveis do Allocator: Relatório de Implementação da Fase 3 Opção A",
+    "subtitle": "Fase 3 Opção A · Recuperação de slabs estáveis apenas em CPU para allocators de octree e pools de payload",
+    "summary": "Implementação da Fase 3 Opção A para recuperação segura de slabs estáveis completamente vazios em Allocator<T>, allocators de nós/filhos da octree e OctreeNodePayloadPool: tabelas de slabs não compactantes, listas livres, posse de objectos/referências, rastreio de depuração, libertação real de memória, contabilização da Tarefa 27 e diagnósticos preservando a semântica de ponteiros/índices e os formatos de serialização. Verificado por compilação debug sem avisos, suite CPU de 3 050 verificações em construções normal e ASan/UBSan, regressões CPU existentes e benchmark CPU reproduzível de contabilização/RSS; eviction em produção, destruição de recursos GPU e integração no renderizador ficam adiadas.",
+    "tags": [
+      "Allocator",
+      "Recuperação de Slabs",
+      "Octree",
+      "Residência de Blocos",
+      "CPU",
+      "ASan",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 8,
+    "bytes": 236394
+  },
+  "2026-12-30-human-cardiopulmonary-system-anatomical-reconstruction": {
+    "title": "Vulkan Engine — Reconstrução Anatómica Completa do Sistema Cardiopulmonar e Principais Vasos Humanos",
+    "subtitle": "Tarefa 14 · 18 novas camadas cardiopulmonares/vasculares, coração de quatro câmaras, pulmões, árvore respiratória e árvores circulatórias em SDF analítico",
+    "summary": "Reconstrução da Tarefa 14 do sistema cardiopulmonar e principais vasos humanos na personagem SDF analítica existente a partir do estado da Tarefa 13. Alarga a máscara de camadas para 64 bits e acrescenta 18 camadas (49 no total) para traqueia/brônquios, bronquíolos, alvéolos, parênquima pulmonar e pleura, miocárdio/endocárdio/epicárdio do coração, pericárdio, válvulas e condução cardíaca, e vasculatura coronária, pulmonar e sistémica, com mapeamento da paleta GPU, catálogo de estruturas/conectividade, mecânica cardíaca e respiratória determinística, modos e controlos de visualização, integração torácica, validação CPU e evidência Vulkan Maximum; os limites anatómicos e sistemas esqueléticos omitidos são documentados com honestidade.",
+    "tags": [
+      "Anatomia Humana",
+      "Sistema Cardiopulmonar",
+      "Sistema Vascular",
+      "Coração",
+      "Pulmões",
+      "SDF",
+      "Vulkan",
+      "Validação",
+      "Actual"
+    ],
+    "pages": 10,
+    "bytes": 5696061
+  },
+  "2026-12-30-botanical-multi-material-tree-stamping-implementation": {
+    "title": "Stamping Multi-Material de Árvores Botânicas: Implementação do Passo 2",
+    "subtitle": "Domínios materiais tipados, seis slots por órgão, brush material determinístico com BVH e stamping semântico em TreeHandler",
+    "summary": "Implementação apenas em CPU do Passo 2 do stamping multi-material de árvores botânicas: migra a resolução de materiais para um domínio discriminado procedural/legado, mapeia exaustivamente os oito valores TreeSegmentKind para seis TreeMaterialSlot, acrescenta um brush material imutável e determinístico com BVH conservador em espaço local, e integra pré-verificação semântica e selecção simples/múltipla no caminho de stamping existente do TreeHandler preservando uma TreeGeometry, um MultiUnionDistanceFunction, uma AABB conservadora e um Octree::apply por instância. Verificado com testes CPU autónomos; não se reivindicam alterações de crescimento, morfologia de espécies, folhagem, shaders, recursos, cena nem renderização GPU.",
+    "tags": [
+      "Motor Botânico",
+      "Árvores",
+      "Materiais",
+      "Multi-Material",
+      "BVH",
+      "Stamping",
+      "CPU",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 5,
+    "bytes": 290782
+  },
+  "2026-12-30-persistence-aware-chunk-residency-implementation": {
+    "title": "Vulkan Engine — Residência de Blocos Consciente da Persistência e Integração na Tarefa 27: Relatório de Implementação da Fase 4",
+    "subtitle": "Fase 4 · Recuperação selectiva de payload, page-out/page-in transaccional, política de pressão e posse LocalScene desactivada por omissão em CPU",
+    "summary": "Fase 4 da residência de blocos consciente da persistência em CPU sobre o armazenamento/pager nativo e a recuperação de slabs estáveis: estado ortogonal de residência/durabilidade por bloco, ciclo de vida e elegibilidade conscientes da persistência, page-out/page-in transaccional com hooks de mutação/revisão e gate de consumidor externo, contabilização de região/scratch/pressão da Tarefa 27, optimização do caminho crítico de recuperação selectiva de payload e posse LocalScene desactivada por omissão. Verificado por compilação sem avisos, suite CPU de 281 verificações em construções normal e ASan/UBSan, regressões existentes e benchmark medido de ciclo de vida/fragmentação/RSS/falhas; o page-out em produção continua recusado com segurança sem fornecedor de gate, e a integração Vulkan/renderizador/ChunkManager da Fase 5 fica explicitamente adiada.",
+    "tags": [
+      "Residência em Disco",
+      "Blocos",
+      "Persistência",
+      "Tarefa 27",
+      "CPU",
+      "ASan",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 9,
+    "bytes": 244742
+  },
+  "2026-12-31-stadium-procedural-materials-reconstruction": {
+    "title": "Vulkan Engine — Reconstrução Completa dos Materiais Procedurais do Estádio de Futebol",
+    "subtitle": "Edição revista com implementação e resultados medidos reais · Tarefa 01 auditoria de aliases partilhados e biblioteca de perfis Proc3 dedicada",
+    "summary": "Edição revista de 4 páginas do relatório de reconstrução dos materiais procedurais do Estádio de Futebol, acrescentando a implementação e os resultados medidos reais à auditoria da Tarefa 01. Documenta o estádio .vkscene orientado por dados com nove programas, geometria de relvado fixa, 6 000 lugares SDF, 6 000 impostores, oito brushes compósitos e hash de colocação, e os defeitos de partilha da linha de base (vidro na base metálica 19, acrílico na base metálica 99, lugares em terracota/cristal 41/16, aliases LED/sinalização na base não emissiva 94, colisões madeira/casca e flores/cristal, ecrãs não emissivos e limite fixo de 112 entradas). Descreve a biblioteca Proc3 de perfis de estádio apenas aditiva implementada após as 113 bases existentes com hooks ópticos, de emissão, desgaste e microgeometria preservando o registo de 288 bytes e a semântica geométrica, mais testes de contrato (1 490 novas verificações, 0 falhas; suites procedurais existentes de 2 534 e 2 056 verificações) e limites de validação Maximum dia/noite.",
+    "tags": [
+      "Estádio de Futebol",
+      "Materiais Procedurais",
+      "Proc3",
+      "Vulkan",
+      "Reconstrução de Materiais",
+      "PBR",
+      "Validação",
+      "Actual"
+    ],
+    "pages": 4,
+    "bytes": 218070
+  },
+  "2026-12-31-football-stadium-material-assignments": {
+    "title": "Auditoria de Atribuição de Materiais do Estádio de Futebol e Reconstrução Procedural de Materiais",
+    "subtitle": "Edição revista com implementação e resultados medidos reais · auditoria estática recursiva de aliases nos nove programas de modelo do estádio",
+    "summary": "Edição revista de 3 páginas da auditoria de atribuição de materiais do Estádio de Futebol, acrescentando a implementação e os resultados medidos reais. A travessia estática recursiva de funções, corpos aninhados, ciclos, condicionais, brushes compósitos e expressões mapeia 129 aliases activos sobre 41 índices base distintos nos nove programas de modelo e registra os conflitos de classe da linha de base: betão/lajetas/interiores/rocha na base 12, aço pintado/escuro/galvanizado na base metálica 19, vidro/acrílico nas bases metálicas/override 19/99, lugares em 41/16/93, LED/lâmpada/sinalização em 94/93 não emissivas, madeira/casca/folhagem/flores, asfalto/calçada/marcações, moldura/rede de baliza e interiores genéricos. Documenta o mapeamento de perfis fisicamente distintos implementado, geometria/contagens de lugares/hash de colocação preservados, a limitação de materiais mistos em brushes compósitos e os resultados de validação.",
+    "tags": [
+      "Estádio de Futebol",
+      "Atribuição de Materiais",
+      "Auditoria",
+      "Proc3",
+      "Vulkan",
+      "Validação",
+      "Actual"
+    ],
+    "pages": 3,
+    "bytes": 211215
+  },
+  "2026-12-31-football-stadium-texture-coordinate-continuity": {
+    "title": "Continuidade de Coordenadas de Textura Procedural e Eliminação de Distorção de Escala do Estádio de Futebol",
+    "subtitle": "Edição revista com implementação e resultados medidos reais · correcções do pipeline de coordenadas, limites dinâmicos da tabela e validação de contrato em CPU",
+    "summary": "Edição revista de 3 páginas do relatório de continuidade de coordenadas de textura procedurais do Estádio de Futebol com implementação e resultados medidos reais. Percorre programa de modelo → ProgramExecutor stamp/repeat → escala UV da octree → tabela de ray-march/anel de impacto → proc3WorldScale → proc3CoordinateTransform → q, e registra as correcções: proc3WorldScale usa agora a média geométrica que preserva a área para escalas UV não uniformes (preservando escalas uniformes e fallback angular legado), os limites fixos 112 na ponte procedural activa são substituídos pelo comprimento dinâmico da tabela de perfis enquanto a guarda Graph de compatibilidade flat permanece <113, e as coordenadas no mundo continuam invariantes à origem do bloco com referenciais locais rígidos e LOD Nyquist qPixel partilhado. Relata 1 490 novas verificações de contrato (0 falhas), suites procedurais preservadas de 2 534/2 056 e resultados de validação de continuidade Maximum.",
+    "tags": [
+      "Estádio de Futebol",
+      "Coordenadas de Textura",
+      "Materiais Procedurais",
+      "LOD",
+      "Proc3",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 3,
+    "bytes": 213503
+  },
+  "2026-12-31-football-stadium-material-visual-refinement": {
+    "title": "Refinamento Fotorrealista dos Materiais Procedurais do Estádio de Futebol",
+    "subtitle": "Edição revista com implementação e resultados medidos reais · reconstrução PBR à escala física de 54 perfis do estádio e encaminhamento de receitas",
+    "summary": "Edição revista de 3 páginas do relatório de refinamento fotorrealista dos materiais procedurais do Estádio de Futebol com implementação e resultados medidos reais. Recapitula os defeitos visuais da linha de base em betão, metais, vidro/acrílico, lugares, vegetação, LED, asfalto/tinta, balizas/redes e interiores, e documenta os refinamentos à escala física implementados: 54 perfis de estádio acrescentados e afinados para resposta PBR em luz linear, encaminhamento alargado de categorias de receita para coating/metal/grass/bark, vidro/acrílico óptico liso não metálico com opacidade/reflexão distintas na tabela de material preservando a configuração do acrílico da cobertura, lugares em polímero moldado com rugosidade controlada e HSV/arco-íris por lugar, perfis separados de folhagem/casca/madeira/solo/rocha/relva, LED/sinalização emissivos com grelha de píxeis e caixa escura, asfalto/calçada/tinta, moldura/rede de baliza e acabamentos interiores dedicados. Inclui testes de componentes, resultados de captura/validação e limitações explícitas do caminho de compatibilidade RADV.",
+    "tags": [
+      "Estádio de Futebol",
+      "Materiais Fotorrealistas",
+      "Materiais Procedurais",
+      "Proc3",
+      "PBR",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 3,
+    "bytes": 210643
+  },
+  "2026-12-31-football-stadium-procedural-weathering": {
+    "title": "Desgaste Procedural e Envelhecimento Ambiental do Estádio de Futebol",
+    "subtitle": "Edição revista com implementação e resultados medidos reais · desgaste Proc3 do estádio consciente da geometria e controlos de cena",
+    "summary": "Edição revista de 3 páginas do relatório de desgaste procedural do Estádio de Futebol com implementação e resultados medidos reais. Audita os papéis de desgaste Proc3 existentes e documenta o hook proc3StadiumApplyWeathering implementado para superfícies classificadas como porosas, metálicas, pintadas, ópticas, polímero, vegetação e tecido: pó/sujidade orientados pela normal e escurecimento em reentrâncias, riscas verticais de chuva e depósitos minerais, escurecimento e brilho por humidade, desbotamento solar por exposição, oxidação metálica e desgaste/tinta lascada, riscos finos e desgaste localizado de uso com predefinições operacionais subtis limitadas. Os controlos são lidos por StadiumWeatherControls de sceneConfiguration.proceduralWeathering opcional e empacotados sem alterar o layout; a avaliação usa campos periódicos determinísticos com desvanecimento Nyquist, mais testes de contrato CPU e validação por capturas Maximum antes/depois em logs/stadium-procedural-weathering/.",
+    "tags": [
+      "Estádio de Futebol",
+      "Desgaste",
+      "Materiais Procedurais",
+      "Proc3",
+      "LOD",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 3,
+    "bytes": 223427
+  },
+  "2026-12-31-football-stadium-microgeometry": {
+    "title": "Microgeometria Procedural e Detalhe de Superfície do Estádio de Futebol",
+    "subtitle": "Edição revista com implementação e resultados medidos reais · micro-altura, rugosidade, AO e albedo limitados em banda específicos por material",
+    "summary": "Edição revista de 3 páginas do relatório de microgeometria procedural do Estádio de Futebol com implementação e resultados medidos reais. Documenta proc3StadiumMicroHeight e os seus campos escalares de micro-altura limitados em banda: poros/agregado/micro-fendas de betão, agregado e grão de reparação de asfalto, metal escovado anisotrópico e riscos esparsos com atenuação em metal pintado e amortecimento em polido/cromado, micro-riscos ópticos, fluxo/riscos de polímero moldado, casca de tinta/gesso, grelha de caixa LED, sulcos de madeira/casca, detalhe de fibra de folhagem/relva/flor, agregado de solo/rocha, trama de tecido, esmalte cerâmico, textura de parede/tecto interior e fibra de rede de baliza. As amplitudes ficam abaixo de 5 cm nos testes e preservam resposta coerente de altura/normal/rugosidade/AO através do desvanecimento Nyquist partilhado procNoiseOctaveBudget sem alterações de geometria ou tesselação; inclui diagnósticos, testes CPU e validação Maximum de perto/à distância.",
+    "tags": [
+      "Estádio de Futebol",
+      "Microgeometria",
+      "Materiais Procedurais",
+      "Proc3",
+      "LOD",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 3,
+    "bytes": 212429
+  },
+  "2026-12-31-football-stadium-realistic-lighting": {
+    "title": "Iluminação Realista e Resposta Material Fisicamente Baseada do Estádio de Futebol",
+    "subtitle": "Edição revista com implementação e resultados medidos reais · holofotes direccionais tipo spotlight, equilíbrio nocturno e resposta PBR",
+    "summary": "Edição revista de 3 páginas do relatório de iluminação e resposta PBR do Estádio de Futebol com implementação e resultados medidos reais. Audita as 36 luzes autoradas e o layout do uniforme, e documenta os metadados direccionais de spotlight implementados (setSpot/clearSpot/isSpot/getSpot/softness com persistência final e leitura JSON em SceneDocumentLight), três bancadas de holofotes branco-quente Field Focus posicionadas nas fixtures reais dos mastros (-110,21,1,92), (110,21,1,92), (0,21,1,-118) com feixes de 72/72/74°, suavidade 0,35, intensidade 2,8 e apenas NW a projectar sombras, além do empacotamento de posição/feixe e factor dia/noite em LightingUpload. Descreve respostas PBR da tabela de material, conservação/energia de reflexão Fresnel, legibilidade nocturna sem compensação global, testes, capturas Maximum dia/sobrecastado/pôr-do-sol/noite e constrangimentos documentados de compatibilidade RADV.",
+    "tags": [
+      "Estádio de Futebol",
+      "Iluminação",
+      "Holofotes",
+      "PBR",
+      "Proc3",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 3,
+    "bytes": 215284
+  },
+  "2026-12-31-football-stadium-advanced-reflections": {
+    "title": "Reflexões Avançadas, Refracção e Superfícies Reflectoras do Estádio de Futebol",
+    "subtitle": "Edição revista com implementação e resultados medidos reais · propriedades ópticas de perfil e reflexões de ambiente Fresnel conscientes da energia",
+    "summary": "Edição revista de 4 páginas do relatório de reflexões/refracção do Estádio de Futebol com implementação e resultados medidos reais. A auditoria confirma que não existe SSR, pipeline ray-query/RT, cubemap em runtime nem refracção geométrica sólida; o sombreamento sólido usa a LUT procedural do céu/atmosfera ao longo da direcção de vista espelhada com Fresnel, filtragem por rugosidade e força de reflexão do material, enquanto a água acrescenta reflexão por ray-march e refracção estilo Snell. Documenta propriedades ópticas/material dedicadas nos slots acrescentados do estádio (opacidade e reflexão controlada de vidro/acrílico, metallic/rugosidade/reflexão de metais, pisos polidos/cromado/inox, reflexão contida em lugares de polímero, zero espelho em betão/asfalto/tinta preservando a semântica do acrílico da cobertura), reflexões de ambiente sólido conscientes de energia/Fresnel em SolidSurface.glsl e RaymarchShadeBody.glsl, fonte de ambiente única preservada, diagnósticos/testes e validação por capturas Maximum dia/noite.",
+    "tags": [
+      "Estádio de Futebol",
+      "Reflexões",
+      "Refracção",
+      "Fresnel",
+      "PBR",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 4,
+    "bytes": 212689
+  },
+  "2026-12-31-renderer-world-chunk-residency-coordination": {
+    "title": "Vulkan Engine — Coordenação de Renderizador, Mundo e Vulkan para Residência de Blocos em Disco: Auditoria de Arquitectura e Especificação de Implementação da Fase 5",
+    "subtitle": "Fase 5 · Auditoria apenas de desenho da quiescência CPU/GPU, invalidação de épocas e publicação assíncrona da tabela de ray-march",
+    "summary": "Auditoria de arquitectura e especificação de implementação apenas de desenho da Fase 5 para coordenar a residência de blocos de octree em disco com o renderizador, o mundo e o runtime Vulkan. Verifica a posse actual em LocalScene/World, construção assíncrona da tabela de ray-march, revisões GPU imutáveis/slots de fotograma, consumidores CPU e SceneServer; analisa contratos de handshake/gate de page-out, tempos de vida e pontos de retirada CPU/GPU, reutilização de ponteiros/índices de allocator/versões de nó, protecção de leitores e rejeição de construções CPU obsoletas; e especifica uma máquina de estados não bloqueante de page-out no gestor, posse do fornecedor de gate em produção, quiescência CPU/GPU, retirada de slots de fotograma, contratos de publicação de page-in, semântica de falha/retry/cancelamento/encerramento, matriz de testes CPU/runtime e um prompt completo de implementação TASK 05B. Não se reivindica código, compilação, GPU nem validação em runtime.",
+    "tags": [
+      "Residência em Disco",
+      "Octree",
+      "Residência de Blocos",
+      "Renderizador",
+      "Vulkan",
+      "Sincronização GPU",
+      "Arquitectura",
+      "Desenho"
+    ],
+    "pages": 31,
+    "bytes": 441333
+  },
+  "2026-12-31-botanical-tree-parameter-dependency-implementation": {
+    "title": "Relatório de Implementação da Dependência entre Geometria e Materiais dos Parâmetros de Árvore",
+    "subtitle": "Tarefa 24 · Ligações semânticas de materiais, hashes separados por domínio de geometria/materiais, caminhos rápidos e classificação de consumidores UI/teste",
+    "summary": "Implementação da Tarefa 24 que acrescenta uma BotanicalMaterialBinding semântica de seis cadeias a tree::TreeParameters, grupos explícitos de comparação geometria/materiais/luz, hashes separados por domínio de configuração de geometria e materiais preservando o hash misto legado de forma compatível em bytes, um predicado de caminho rápido de folhagem apenas material, uma divisão da API de aparência/morfologia da casca, ligações determinísticas de predefinições de espécies, integração no validador, mapeamentos canónicos BotanicalPlantBridge e consumidores UI/TestShape seguros para materiais/luz. Documenta alterações de ficheiros/API, invariantes e cobertura de testes; o âmbito exclui alterações de formato de documento, recursos, stamping florestal alargado, shaders, renderização de folhas, crescimento/morfologia, código da octree e renderização GPU.",
+    "tags": [
+      "Motor Botânico",
+      "Árvores",
+      "Parâmetros de Árvore",
+      "Ligações de Materiais",
+      "Hashing",
+      "UI",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 8,
+    "bytes": 206193
+  },
+  "2026-12-31-human-digestive-system-anatomical-reconstruction": {
+    "title": "Vulkan Engine — Reconstrução Anatómica Completa do Sistema Digestivo Humano",
+    "subtitle": "Tarefa 15 · 13 novas camadas digestivas, 171 estruturas, cavidade oral a órgãos anexos, animação do processo digestivo e evidência Maximum",
+    "summary": "Reconstrução da Tarefa 15 do sistema digestivo humano completo na personagem SDF analítica: alarga a máscara de camadas de 64 bits com 13 camadas (62 no total), acrescenta dez estilos de material (64 no total), 18 modos de visualização (100 no total) e um catálogo digestivo de 171 estruturas que abrange cavidade oral, 32 dentes individualmente identificados, glândulas salivares, faringe/esófago, estômago, intestinos delgado e grosso, fígado/árvore biliar, pâncreas, peritoneu e mesentério com metadados de conectividade parent/inlet/outlet. Acrescenta representação geométrica/SDF, animação do processo digestivo, validação CPU, medições de desempenho e renders Vulkan Maximum, documentando com honestidade limitações anatómicas como a omissão de estruturas renais/esplénicas e esqueléticas.",
+    "tags": [
+      "Anatomia Humana",
+      "Sistema Digestivo",
+      "SDF",
+      "Vulkan",
+      "Anatomia de Personagem",
+      "Validação",
+      "Actual"
+    ],
+    "pages": 8,
+    "bytes": 6287354
+  },
+  "2026-12-31-camera-prioritized-morton-progressive-sdf-rendering-architecture": {
+    "title": "Vulkan Engine — Travessia Morton Priorizada pela Câmara e Renderização SDF Progressiva: Auditoria de Arquitectura e Especificação de Desenho da Fase 6A",
+    "subtitle": "Fase 6A · Auditoria e especificação apenas de desenho para ordenação Morton, prioridade de câmara, filas hierárquicas, refinamento progressivo, orçamentos e streaming GPU",
+    "summary": "Auditoria de arquitectura e especificação apenas de desenho da Fase 6A para travessia Morton priorizada pela câmara e renderização SDF progressiva no renderizador de octree do Vulkan Engine. Audita a representação actual da octree e estado Morton, semântica de LOD, ray-marching, estruturas de dados/upload/sincronização GPU e residência de blocos/pins/épocas da Fase 5B; separa a ordenação espacial Morton da prioridade de processamento; e especifica chaves Morton derivadas, índices de travessia e invariantes, instantâneos de câmara/tuplos/bandas de prioridade, fronteiras hierárquicas lazy de Morton, orçamentos de trabalho por fotograma, refinamento progressivo de representação e transições pai-para-filho, integração de pin/residência de blocos, streaming incremental CPU-para-GPU, semântica de falha, testes e planos de aceitação com etiquetas de evidência verificada/proposta/esperada. Não se reivindica implementação, compilação, GPU nem resultado de runtime.",
+    "tags": [
+      "Morton Priorizado pela Câmara",
+      "SDF Progressivo",
+      "Octree",
+      "Ray Marching",
+      "Residência de Blocos",
+      "Streaming GPU",
+      "Arquitectura",
+      "Desenho"
+    ],
+    "pages": 54,
+    "bytes": 721203
+  },
+  "2026-12-31-renderer-world-chunk-residency-implementation": {
+    "title": "Vulkan Engine — Coordenação de Renderizador, Mundo e Vulkan para Residência de Blocos: Relatório de Implementação da Fase 5, Aceitação CPU e Validação Maximum",
+    "subtitle": "Fase 5 · Gate explícito opt-in renderizador/mundo/Vulkan, invalidação de época, segurança de captura/filas e validação headless Maximum",
+    "summary": "Implementação explícita opt-in da Fase 5 da coordenação renderizador/mundo/Vulkan para residência exacta de blocos em disco: protocolo CPU de gate e máquina de estados assíncrona de page-out, recusas/diagnósticos apenas aditivos, RendererChunkQuiescenceGate de produção, ciclo de vida bind/unbind/pump em MyApp, recusa do SceneServer quando blocos não estão residentes, épocas monotónicas de conteúdo de bloco com rejeição de construções obsoletas e invalidação de caches de ponteiros/consumidores para page-out/page-in seguros. Verificado por compilação debug sem avisos, suites de 345 verificações de residência da Fase 4 e 22 de gate em modo normal/ASan/UBSan mais verificações existentes de allocator (3 050), armazenamento/pager (537), Tarefa 27 (85) e pintura de octree (18), e uma execução de validação Vulkan headless Maximum limpa com cenários de linha de base, paged-out, page-in, cancelamento e recusa; o paginação automática continua desactivada.",
+    "tags": [
+      "Residência em Disco",
+      "Residência de Blocos",
+      "Renderizador",
+      "Vulkan",
+      "Quiescência GPU",
+      "Validação",
+      "Actual"
+    ],
+    "pages": 4,
+    "bytes": 211416
+  },
+  "2026-12-31-handbook-task-a": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Arquitectura, Algoritmos e Decisões · instantâneo da worktree da Tarefa A da Fase 6B de Morton Priorizado pela Câmara (625 pp)",
+    "summary": "Instantâneo intercalar de 625 páginas do manual técnico visual construído na worktree da Tarefa A da Fase 6B durante a implementação de Morton priorizado pela câmara e SDF progressivo. Preserva a estrutura canónica do manual com as actualizações de documentação dessa tarefa como instantâneo datado da worktree; é arquivado ao lado do relatório de implementação da tarefa e não substitui a edição integrada do manual.",
+    "tags": [
+      "Vulkan Engine",
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Instantâneo de Worktree",
+      "Tarefa A",
+      "Instantâneo"
+    ],
+    "pages": 625,
+    "bytes": 5817940
+  },
+  "2026-12-31-camera-prioritized-morton-task-a-implementation": {
+    "title": "Vulkan Engine — Travessia Morton Priorizada pela Câmara e Renderização SDF Progressiva: Relatório de Implementação da Tarefa A da Fase 6B: Travessia e Indexação Morton Estáveis",
+    "subtitle": "Fase 6B Tarefa A · Chaves Morton canónicas, conversão de caminhos de octree, intervalos de prefixo hierárquicos, mapeamento em rede e travessia cíclica",
+    "summary": "Implementação da Tarefa A da Fase 6B de codificação/descodificação Morton canónica (MortonCode) sem Vulkan, conversão de caminhos de octree, operações hierárquicas de prefixo e intervalos pai/filho, mapeamento de rede inteira MortonLattice em espaço mundo, integração ChunkKey/manifesto, tratamento de expansão de raiz e variantes opcionais de travessia cíclica fixa constantes por sessão desactivadas por omissão. Verificado por nova suite CPU de aceitação, execução ASan/UBSan, benchmark, regressões existentes de octree/residência e compilações debug/documentação sem avisos; não se reivindica prioridade de câmara, agendador, refinamento progressivo, paginação, streaming GPU, shader nem integração no renderizador.",
+    "tags": [
+      "Morton Priorizado pela Câmara",
+      "Código Morton",
+      "Octree",
+      "Blocos",
+      "CPU",
+      "Benchmark",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 11,
+    "bytes": 309070
+  },
+  "2026-12-31-botanical-tree-asset-semantic-binding-migration-implementation": {
+    "title": "Relatório de Implementação e Verificação da Migração de Ligações Semânticas de Materiais dos Recursos de Árvores Botânicas",
+    "subtitle": "Tarefa 28 · Migração apenas em CPU de 159 recursos .vktree de produção de v2 com ligações vazias para v3 com ligações materiais autoritativas de seis slots",
+    "summary": "Implementação e verificação da Tarefa 28 da migração explícita apenas em CPU de 159 recursos .vktree de produção comprometidos de v2 com ligações materiais semânticas vazias para v3 com ligações botânicas autoritativas de seis slots. Descreve a CLI/biblioteca TreeAssetBindingMigration, descoberta de catálogo e derivação/cruzar de ligações, validação de metadados, comparação profunda de instantâneos JSON, hashing SHA-256, manifestos determinísticos, cópias de segurança/diários, verificação atómica de apply/reload, rollback e recuperação de execuções interrompidas. Documenta testes de fixture/invariantes sobre 159 recursos, preservação de geometria/esqueleto/raízes/sidecars de folhagem/modelos, permissões, idempotência, rejeição de conflitos, atomicidade de pré-verificação, rollback e recuperação; nenhuma geometria de árvore, gerador ou comportamento do carregador legado é alterado.",
+    "tags": [
+      "Motor Botânico",
+      "Árvores",
+      "Recursos",
+      "Ligações de Materiais",
+      "Migração",
+      "vktree v3",
+      "CPU",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 9,
+    "bytes": 237570
+  },
+  "2026-12-31-human-anatomy-integration-baseline": {
+    "title": "Vulkan Engine — Base de Integração da Anatomia Humana (Tarefas 11–15)",
+    "subtitle": "AIB-01 · Auditoria integrada, inventários estruturados, medição e evidência Maximum para sistemas muscular, conjuntivo, tegumentar, cardiopulmonar e digestivo",
+    "summary": "Auditoria de base de integração AIB-01 aos cinco sistemas de anatomia humana presentes antes da reconstrução esquelética: Tarefa 11 muscular, Tarefa 12 tecido conjuntivo tendões/ligamentos/fáscia, Tarefa 13 pele/gordura subcutânea/integumentar, Tarefa 14 cardiopulmonar/vascular e Tarefa 15 digestivo. Registra proveniência de worktree destacada limpa, inventários estruturados por sistema, partição de primitivas SDF, manifesto de dependências anatómicas entre sistemas, metodologia de captura Maximum e evidência visual, métricas de suites CPU e memória GPU/CPU, estado de aceitação e lacunas conhecidas da base. A auditoria mede e preserva a evidência existente sem modificar qualquer sistema de anatomia, esqueleto, shader, renderizador, residência ou árvores.",
+    "tags": [
+      "Anatomia Humana",
+      "Base de Integração",
+      "AIB-01",
+      "Sistema Muscular",
+      "Tecido Conjuntivo",
+      "Sistema Cardiopulmonar",
+      "Sistema Digestivo",
+      "SDF",
+      "Vulkan",
+      "Base"
+    ],
+    "pages": 18,
+    "bytes": 15815787
+  },
+  "2026-12-31-handbook-task-b": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Arquitectura, Algoritmos e Decisões · instantâneo da worktree da Tarefa B da Fase 6B de Morton Priorizado pela Câmara (627 pp)",
+    "summary": "Instantâneo intercalar de 627 páginas do manual técnico visual construído na worktree da Tarefa B da Fase 6B durante a implementação de Morton priorizado pela câmara e SDF progressivo. Preserva a estrutura canónica do manual com as actualizações de documentação dessa tarefa como instantâneo datado da worktree; é arquivado ao lado do relatório de implementação da tarefa e não substitui a edição integrada do manual.",
+    "tags": [
+      "Vulkan Engine",
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Instantâneo de Worktree",
+      "Tarefa B",
+      "Instantâneo"
+    ],
+    "pages": 627,
+    "bytes": 5824061
+  },
+  "2026-12-31-camera-prioritized-morton-task-b-implementation": {
+    "title": "Vulkan Engine — Travessia Morton Priorizada pela Câmara e Renderização SDF Progressiva: Relatório de Implementação da Tarefa B da Fase 6B: Avaliação de Prioridade de Câmara",
+    "subtitle": "Fase 6B Tarefa B · Validação/quantização de instantâneo de câmara, extracção de frustum, distância AABB, pegada projectada, prontidão e comparador determinístico de prioridade",
+    "summary": "Implementação da Tarefa B da Fase 6B da camada pura de valores de prioridade de câmara em CPU: instantâneo de câmara validado e quantizado, extracção de frustum Vulkan zero-para-um, distância exacta AABB, intervalo completo de profundidade em espaço de câmara, classificação conservadora de frustum, pegada projectada em píxeis e défice de detalhe LOD, valores explícitos de prontidão, bandas de prioridade determinísticas e comparador, e comportamento para entradas inválidas. Verificado por testes CPU de aceitação, benchmark, regressões e compilação debug/documentação sem avisos; não se reivindica filas, agendador, orçamentos, histerese/equidade, GPU, shaders, residência, Fase 5B nem integração em runtime.",
+    "tags": [
+      "Morton Priorizado pela Câmara",
+      "Prioridade de Câmara",
+      "Frustum Culling",
+      "LOD",
+      "CPU",
+      "Benchmark",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 11,
+    "bytes": 307567
+  },
+  "2026-12-31-botanical-tree-semantic-material-runtime-integration-specification": {
+    "title": "Especificação de Arquitectura da Integração em Runtime de Materiais Semânticos de Árvores Botânicas",
+    "subtitle": "Tarefa 29 · Desenho de runtime fundamentado no código para caches geometria/atlas/vista-material, stamping fail-closed e activação de brushes procedurais na thread de render",
+    "summary": "Especificação de arquitectura da Tarefa 29, fundamentada no código, para consumir ligações materiais semânticas botânicas de seis slots na cache de runtime de árvores, construtor de floresta, cena de validação e caminho de activação de brushes procedurais. Audita a prontidão do stamping, omissões de chaves de cache para identidade material, confusão geometria/atlas/material em BiomeTreeModel, ausência de activação explícita de brushes e política fail-closed para 22 espécies com identidades casca/raiz-casca indisponíveis (110 recursos da biblioteca de validação), e recomenda artefactos imutáveis de cache geometria/atlas/vista-material, pré-verificação semântica por unidade, slots indisponíveis fail-closed, compatibilidade legada com ligações vazias e uma etapa explícita de activação ensureBrush afecta à thread de render com protecção de pins/eviction LRU. Apenas desenho: nenhum código de runtime, recurso, teste, shader ou estado GPU foi alterado.",
+    "tags": [
+      "Motor Botânico",
+      "Árvores",
+      "Materiais",
+      "Integração em Runtime",
+      "Cache",
+      "Brushes Procedurais",
+      "Arquitectura",
+      "Desenho"
+    ],
+    "pages": 20,
+    "bytes": 444184
+  },
+  "2026-12-31-handbook-task-c": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Arquitectura, Algoritmos e Decisões · instantâneo da worktree da Tarefa C da Fase 6B de Morton Priorizado pela Câmara (629 pp)",
+    "summary": "Instantâneo intercalar de 629 páginas do manual técnico visual construído na worktree da Tarefa C da Fase 6B durante a implementação de Morton priorizado pela câmara e SDF progressivo. Preserva a estrutura canónica do manual com as actualizações de documentação dessa tarefa como instantâneo datado da worktree; é arquivado ao lado do relatório de implementação da tarefa e não substitui a edição integrada do manual.",
+    "tags": [
+      "Vulkan Engine",
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Instantâneo de Worktree",
+      "Tarefa C",
+      "Instantâneo"
+    ],
+    "pages": 629,
+    "bytes": 5836265
+  },
+  "2026-12-31-camera-prioritized-morton-task-c-implementation": {
+    "title": "Vulkan Engine — Travessia Morton Priorizada pela Câmara e Renderização SDF Progressiva: Relatório de Implementação da Tarefa C da Fase 6B: Filas de Trabalho Hierárquicas e Orçamentos de Fotograma",
+    "subtitle": "Fase 6B Tarefa C · Agendador hierárquico apenas em CPU, filas de prioridade por época, orçamentos de fotograma, equidade, histerese e ciclo de retoma",
+    "summary": "Implementação da Tarefa C da Fase 6B do agendador hierárquico de trabalho apenas em CPU sem Vulkan: identidade e fronteira de trabalho por valor, filas de bandas de prioridade da Tarefa B por época, orçamentos de fotograma determinísticos independentes, acumulação de equidade e quotas de serviço entre bandas, histerese de agendamento limitada, ciclo de retoma/cancelamento/geração e estruturas de dados PIMPL com garantias de determinismo e complexidade. Documenta API pública, testes, regressões, benchmark e compilação debug/documentação sem avisos; não se reivindica refinamento/publicação progressiva da Tarefa D, visibilidade pai-para-filho, alterações GPU/Vulkan/shader/renderizador, threads de trabalho nem activação em runtime.",
+    "tags": [
+      "Morton Priorizado pela Câmara",
+      "Agendador",
+      "Filas de Prioridade",
+      "Orçamentos de Fotograma",
+      "Equidade",
+      "CPU",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 14,
+    "bytes": 393551
+  },
+  "2026-12-31-stadium-material-assignment-correction-audit": {
+    "title": "Correcção de Atribuição e Renderização de Materiais Procedurais do Estádio de Futebol — Auditoria da Fase 1",
+    "subtitle": "Auditoria anterior à implementação · 54 perfis do estádio em slots 113–166, dicionários de aliases, causa raiz da colisão de espaços de nomes e plano de correcção",
+    "summary": "Auditoria da Fase 1 anterior à implementação da correcção de atribuição e renderização de materiais procedurais do Estádio de Futebol. Inspecciona os dicionários de materiais dos nove modelos (129 aliases activos sobre 41 índices base distintos com aliases duplicados e partilha HSV intencional), os 54 perfis de estádio autorados mapeados nos slots 113–166 e todo o caminho de stamping/registo/GPU/material-mix/fallback de shaders; identifica a regressão de relva/materiais partilhados como uma colisão de espaços de nomes materiais do motor entre as bases 113–166 do estádio e os intervalos de terrain-mix, tinta/vídeo/extra, texture-mixer, padrões SDF secundários e Procedural Texture Lab; e propõe a correcção canónica um-para-um slot-de-perfil-para-base com critérios de validação e capturas de aceitação.",
+    "tags": [
+      "Estádio de Futebol",
+      "Atribuição de Materiais",
+      "Correcção de Renderização",
+      "Colisão de Espaços de Nomes",
+      "Proc3",
+      "Vulkan",
+      "Auditoria"
+    ],
+    "pages": 11,
+    "bytes": 235909
+  },
+  "2026-12-31-stadium-material-assignment-correction": {
+    "title": "Correcção de Atribuição e Renderização de Materiais Procedurais do Estádio de Futebol — Relatório de Implementação",
+    "subtitle": "Correcção completa · 54 perfis canónicos do estádio remapeados para bases dedicadas 199–252, alterações CPU/GPU/shader, testes e capturas Maximum",
+    "summary": "Implementação e verificação Maximum da correcção de atribuição e renderização de materiais do Estádio de Futebol. Documenta a causa raiz da colisão de espaços de nomes e mapeia os 54 perfis canónicos do estádio um-para-um dos slots 113–166 para bases dedicadas livres de material/brush 199–252 (profileSlot = 113 + (materialBase - 199)) nos nove modelos, configurações/packer CPU, tabela de materiais da cena, tabela do gerador/mapa de brushes, máscara de relva, validador e shaders; acrescenta duas categorias de receita de estádio, corrige três perfis de metal mal rotulados, adiciona segurança de limites de grafo/fallback e preserva geometria, 6 000 lugares reais + 6 000 impostores, hash de colocação e SPIR-V flat. Relata 2 041 verificações de material do estádio, 99 verificações de integração de cena e 2 534/2 056 verificações procedurais a passar, compilação debug sem avisos e capturas Maximum dia/noite pelo caminho de compatibilidade flat porque a compilação RADV activa falhou; registra honestamente a evidência da falha e a validação live-shading não reivindicada.",
+    "tags": [
+      "Estádio de Futebol",
+      "Atribuição de Materiais",
+      "Correcção de Renderização",
+      "Proc3",
+      "Shader",
+      "Vulkan",
+      "Validação",
+      "Actual"
+    ],
+    "pages": 13,
+    "bytes": 303659
+  },
+  "2026-12-31-live-procedural-shading-radv-crash-audit": {
+    "title": "Isolamento da Falha RADV em Sombreamento Procedural Activo e Validação Multi-Driver — Auditoria da Fase 1",
+    "subtitle": "Auditoria anterior à implementação · reprodução da falha RADV Mesa 25.2.8, ciclo de vida do pipeline, dependências de shaders e plano de diagnóstico",
+    "summary": "Auditoria da Fase 1 anterior à implementação para isolar a falha RADV Mesa 25.2.8 durante a compilação a frio do sombreamento procedural activo do estádio. Registra o ambiente host/driver/Vulkan (AMD Ryzen 9 6900HX, RADV Rembrandt, Mesa 25.2.8, Vulkan 1.4.318, camadas de validação, cache de pipelines de 224 MB), a falha arquivada da sonda anterior (SIGSEGV ao compilar o pipeline activo de sombreamento sólido procedural de 1 854 024 bytes), o contrato de reprodução, o ciclo de vida do pipeline activo, o mapa de dependências e tamanhos dos módulos de shader, pontos de falha candidatos e um plano faseado de diagnóstico/multi-driver/validação.",
+    "tags": [
+      "Estádio de Futebol",
+      "Sombreamento Procedural Activo",
+      "RADV",
+      "Compilação de Shaders",
+      "Isolamento de Falha",
+      "Vulkan",
+      "Auditoria"
+    ],
+    "pages": 7,
+    "bytes": 231674
+  },
+  "2026-12-31-botanical-tree-semantic-material-runtime-integration-implementation": {
+    "title": "Relatório de Implementação da Integração em Runtime de Materiais Semânticos de Árvores Botânicas",
+    "subtitle": "Tarefa 30 · Stamping semântico ponta-a-ponta, caches geometria/atlas/vista-material, florestas fail-closed e activação de brushes na thread de render",
+    "summary": "Implementação da Tarefa 30 do contrato de integração em runtime da Tarefa 29 para ligações materiais semânticas botânicas de seis slots. Transporta TreeDocument v3 ou TreeParameters gerados através de artefactos imutáveis de cache geometria/atlas/vista-material, validação reutilizável TreeMaterialStampPlan, stamping semântico TreeHandler::applyToOctree, brushes de nós da octree e índices de brushes activos da OctreeRaymarchTable, e um ciclo de vida explícito de activação de materiais procedurais afecto à thread de render com posse de pins, política de slots LRU e bloqueio de publicação. Relata seis suites CPU focadas a passar (3 944 verificações de stamp, 50 de cache, 14 de floresta, 44 de cena de validação, 40 de activação e 42 de integração) preservando recursos de produção, formatos, identidade de catálogo, receitas, shaders e hashes legados; validação visual GPU Maximum não é reivindicada.",
+    "tags": [
+      "Motor Botânico",
+      "Árvores",
+      "Materiais",
+      "Integração em Runtime",
+      "Cache",
+      "Brushes Procedurais",
+      "CPU",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 8,
+    "bytes": 333543
+  },
+  "2026-12-31-handbook-task-d": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Arquitectura, Algoritmos e Decisões · instantâneo da worktree da Tarefa D da Fase 6B de Morton Priorizado pela Câmara (630 pp)",
+    "summary": "Instantâneo intercalar de 630 páginas do manual técnico visual construído na worktree da Tarefa D da Fase 6B durante a implementação de Morton priorizado pela câmara e SDF progressivo. Preserva a estrutura canónica do manual com as actualizações de documentação dessa tarefa como instantâneo datado da worktree; é arquivado ao lado do relatório de implementação da tarefa e não substitui a edição integrada do manual.",
+    "tags": [
+      "Vulkan Engine",
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Instantâneo de Worktree",
+      "Tarefa D",
+      "Instantâneo"
+    ],
+    "pages": 630,
+    "bytes": 5841938
+  },
+  "2026-12-31-camera-prioritized-morton-task-d-implementation": {
+    "title": "Vulkan Engine — Travessia Morton Priorizada pela Câmara e Renderização SDF Progressiva: Relatório de Implementação da Tarefa D da Fase 6B: Refinamento LOD Progressivo e Transição de Representação Pai-para-Filho",
+    "subtitle": "Fase 6B Tarefa D · Prontidão, conjuntos/deltas de nós imutáveis, política de fallback, versionamento de conteúdo, captura de octree e ponte para tabela de ray-march apenas em CPU",
+    "summary": "Implementação da Tarefa D da Fase 6B do modelo de representação progressiva apenas em CPU: estados de prontidão, conjunto de nós progressivos e delta imutáveis com validação espacial/filho exacta, política de fallback para o pai, versionamento determinístico de conteúdo, semântica de controlador último-válido, captura da fonte de octree com bloqueio curto, integração no agendador da Tarefa C, ponte determinística para a tabela de ray-march e paridade normalizada, mais testes, regressões, benchmark e compilação debug/documentação sem avisos. Não se reivindica publicação GPU, ciclo de vida de produção renderer/MyApp, publicação de slots de fotograma, paginação automática, threads de trabalho nem activação em runtime.",
+    "tags": [
+      "Morton Priorizado pela Câmara",
+      "LOD Progressivo",
+      "Refinamento",
+      "Octree",
+      "Ray Marching",
+      "CPU",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 11,
+    "bytes": 324742
+  },
+  "2026-12-31-human-digestive-system-anatomical-validation-audit": {
+    "title": "Vulkan Engine — Validação Anatómica, Refinamento e Auditoria de Evidência do Sistema Digestivo Humano (AIB-02)",
+    "subtitle": "AIB-02 · Auditoria ao código e capturas Maximum da Tarefa 15 com sete classes de defeitos corrigidas e 144 novas capturas de validação",
+    "summary": "Auditoria AIB-02 de validação, refinamento e evidência da implementação do sistema digestivo humano da Tarefa 15 no commit de base limpo 54b67ebb. Confirma sete classes de defeitos e aplica correcções estreitas cobertas por testes: região/camada do hiato esofágico diafragmático, inserção do ducto pancreático acessório, encaminhamento do cólon transverso/mesocólon transverso e flexuras hepática e esplénica, filtragem da mucosa digestiva em modos focados em órgãos, escalamento da distensão gástrica e continuidade da cárdia, pontes da raiz mesentérica e mesocólon sigmóide, e cortes de estreitamento esofágico sem atravessar a parede. Acrescenta matrizes de cobertura, validação espacial/topológica, resultados de testes CPU, comparação de desempenho com AIB-01, 36 grupos de captura Maximum / 144 PNGs mais 43 imagens antes, limitações remanescentes e avaliação de prontidão para a reconstrução esquelética.",
+    "tags": [
+      "Anatomia Humana",
+      "Sistema Digestivo",
+      "Validação",
+      "Auditoria",
+      "AIB-02",
+      "SDF",
+      "Vulkan",
+      "Auditado"
+    ],
+    "pages": 21,
+    "bytes": 8199318
+  },
+  "2026-12-31-handbook-task-e": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Arquitectura, Algoritmos e Decisões · instantâneo da worktree da Tarefa E da Fase 6B de Morton Priorizado pela Câmara (632 pp)",
+    "summary": "Instantâneo intercalar de 632 páginas do manual técnico visual construído na worktree da Tarefa E da Fase 6B durante a implementação de Morton priorizado pela câmara e SDF progressivo. Preserva a estrutura canónica do manual com as actualizações de documentação dessa tarefa como instantâneo datado da worktree; é arquivado ao lado do relatório de implementação da tarefa e não substitui a edição integrada do manual.",
+    "tags": [
+      "Vulkan Engine",
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Instantâneo de Worktree",
+      "Tarefa E",
+      "Instantâneo"
+    ],
+    "pages": 632,
+    "bytes": 5850242
+  },
+  "2026-12-31-camera-prioritized-morton-task-e-implementation": {
+    "title": "Vulkan Engine — Travessia Morton Priorizada pela Câmara e Renderização SDF Progressiva: Relatório de Implementação da Tarefa E da Fase 6B: Agendamento Consciente da Residência e Integração de Épocas",
+    "subtitle": "Fase 6B Tarefa E · Ponte coordenadora apenas em CPU entre Tarefas C/D e residência da Fase 5B, identidade de fonte, page-in por procura, guardas de leitor e invalidação",
+    "summary": "Ponte de integração apenas em CPU da Tarefa E da Fase 6B entre o agendador hierárquico da Tarefa C, o controlador progressivo da Tarefa D e a residência de blocos da Fase 5B: ProgressiveSourceIdentity determinística a partir da época de conteúdo/instantâneo de fonte de LocalScene e componentes de bloco ordenados canonicamente, mapeamento residência-para-prontidão, procura de page-in não bloqueante e limitada com coalescência/retry/diagnóstico terminal, captura exacta de fonte com guardas de leitor de curta duração, fila limitada de ouvintes de ciclo de vida com invalidação e recuperação de base fresca, e integração bind/unbind/pump/teardown em LocalScene/MyApp sem comportamento de runtime por omissão. Verificado por suite exclusiva de 184 verificações em construções normal e ASan/UBSan, regressões Tarefas A–D/Fase 4/5B, verificações de sanitizer/compilação e benchmark; não se reivindica upload/publicação GPU nem trabalho das Tarefas F/G.",
+    "tags": [
+      "Morton Priorizado pela Câmara",
+      "Residência",
+      "Agendamento",
+      "Residência de Blocos",
+      "Época",
+      "CPU",
+      "ASan",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 9,
+    "bytes": 332238
+  },
+  "2026-12-31-live-procedural-shading-radv-crash-isolation": {
+    "title": "Isolamento da Falha RADV em Sombreamento Procedural Activo e Validação Multi-Driver — Relatório Final",
+    "subtitle": "Isolamento da causa raiz e correcção do shader compacto do estádio activo · 28 câmaras dia/noite Maximum renderizadas em RADV",
+    "summary": "Relatório final de isolamento e correcção da falha RADV no sombreamento procedural activo do Estádio de Futebol. Isola o SIGSEGV do RADV Mesa 25.2.8 dentro de vkCreateGraphicsPipelines ao módulo SPIR-V completo de sombreamento sólido procedural de 1 854 024 bytes através de um reprodutor Vulkan autónomo mínimo (mesma falha com o layout de pipeline do motor, validado em spirv-val e llvmpipe), e implementa um módulo compacto de estádio activo (1 359 236 bytes) limitado à cena e ao driver, seleccionado apenas para Football Stadium em RADV Mesa 25.2.8. O módulo preserva microgeometria guiada por perfil, desgaste, limites ópticos e emissão LED enquanto elimina caminhos não usados de SDF dinâmico/Surface Effects/Graph; a validação activa dia e noite renderizou todas as 28 câmaras Maximum 1280×720 com registos de validação limpos, suites CPU preservadas e compilação sem avisos, enquanto a compatibilidade flat permanece idêntica em bytes e explícita.",
+    "tags": [
+      "Estádio de Futebol",
+      "Sombreamento Procedural Activo",
+      "RADV",
+      "Compilação de Shaders",
+      "Isolamento de Falha",
+      "Vulkan",
+      "Validação",
+      "Actual"
+    ],
+    "pages": 14,
+    "bytes": 364673
+  },
+  "2026-12-31-human-vertebral-column-anatomical-reconstruction": {
+    "title": "Vulkan Engine — Reconstrução Anatómica Completa da Coluna Vertebral",
+    "subtitle": "Tarefa 05 · C1–cóccix, 23 discos, sacro, ligamentos espinhais, canal/forames, validação SDF e 53 capturas Maximum",
+    "summary": "Reconstrução da Tarefa 05 da coluna vertebral humana completa (atlas C1 até ao cóccix, 23 discos intervertebrais, sacro de cinco segmentos, cóccix, principais ligamentos espinhais e cápsulas facetares, canal vertebral e forames abertos, 12 modos de inspecção vertebral e 21 câmaras de validação) na arquitectura de personagem SDF analítica existente sem malha, Marching Cubes, Surface Nets nem representação QEF. Relata aceitação PASS em cobertura, ligamentos/articulações, canal/forames, SDF conservador finito e paridade palavra CPU/GPU (erro máximo 0 em sondas amostradas), determinismo, runtime/visualização, dez suites CPU, 53 capturas Maximum 1280×720 genuínas em 19 grupos com zero erros de validação, alterações medidas de desempenho/memória incluindo +26,1% palavras empacotadas da coluna, e limitações esqueléticas remanescentes documentadas.",
+    "tags": [
+      "Anatomia Humana",
+      "Coluna Vertebral",
+      "Sistema Esquelético",
+      "SDF",
+      "Vulkan",
+      "Validação",
+      "Actual"
+    ],
+    "pages": 13,
+    "bytes": 10249623
+  },
+  "2026-12-31-handbook-task-f": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Arquitectura, Algoritmos e Decisões · instantâneo da worktree da Tarefa F da Fase 6B de Morton Priorizado pela Câmara (634 pp)",
+    "summary": "Instantâneo intercalar de 634 páginas do manual técnico visual construído na worktree da Tarefa F da Fase 6B durante a implementação de Morton priorizado pela câmara e SDF progressivo. Preserva a estrutura canónica do manual com as actualizações de documentação dessa tarefa como instantâneo datado da worktree; é arquivado ao lado do relatório de implementação da tarefa e não substitui a edição integrada do manual.",
+    "tags": [
+      "Vulkan Engine",
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Instantâneo de Worktree",
+      "Tarefa F",
+      "Instantâneo"
+    ],
+    "pages": 634,
+    "bytes": 5857344
+  },
+  "2026-12-31-camera-prioritized-morton-task-f-implementation": {
+    "title": "Vulkan Engine — Travessia Morton Priorizada pela Câmara e Renderização SDF Progressiva: Relatório de Implementação da Tarefa F da Fase 6B: Streaming Progressivo Incremental CPU-para-GPU",
+    "subtitle": "Fase 6B Tarefa F · Planeador/espelho/coordenador CPU e caminho opt-in de publicação de streaming GPU em OctreeRaymarchRenderer/MyApp",
+    "summary": "Implementação da Tarefa F da Fase 6B do planeamento de streaming/publicação GPU e do caminho de produção opt-in: planeador/espelho/coordenador CPU, metadados de versão/fonte, planeamento de upload com paridade CPU, orçamentos e agendamento de staging, invalidação das Tarefas D/E, sincronização de transições, publicação e retirada de slots de fotograma, e integração OctreeRaymarchRenderer/MyApp sem vkDeviceWaitIdle nem vkQueueWaitIdle no caminho normal de publicação progressiva. Inclui testes CPU, resultados de sanitizer/regressões, interpretação de benchmark e documentação de compilação/validação em runtime; não se reivindica integração de shader/travessia de ray-march da Tarefa G, aceitação da Tarefa H, novo formato Morton/câmara/agendador/armazenamento nem paginação activada por omissão.",
+    "tags": [
+      "Morton Priorizado pela Câmara",
+      "Streaming GPU",
+      "Renderização Progressiva",
+      "Octree",
+      "Ray Marching",
+      "Vulkan",
+      "Actual"
+    ],
+    "pages": 7,
+    "bytes": 267072
+  },
+  "2026-12-31-stadium-live-material-fidelity-audit": {
+    "title": "Validação da Fidelidade de Materiais do Estádio Activo e Correcção da Resposta Óptica — Auditoria da Fase 1",
+    "subtitle": "Auditoria anterior à implementação · Linha de base de materiais do estádio compacto activo, defeitos por material, diagnósticos ópticos/iluminação e plano de correcção",
+    "summary": "Auditoria da Fase 1 anterior à implementação da fidelidade de materiais e resposta óptica do estádio activo no módulo compacto de estádio activo. Documenta a política de selecção do modo activo e hashes de shaders, mapeamento perfil/base do estádio e propriedades de materiais, capturas/manifestos de linha de base controlados e avaliação visual por material em betão, metais, vidro/acrílico, lugares, LEDs, vegetação e interiores. Identifica e classifica defeitos na fonte incluindo o esbranquiçamento nocturno da cobertura acrílica na composição final de holofote directo/opacidade, valores metálicos compactos descartados para zero e aliasing de microdetalhe/desgaste/LED acima de Nyquist pelo procNoiseOctaveBudget partilhado; define o plano de correcção com critérios de aceitação mensuráveis e limitações de evidência aceites.",
+    "tags": [
+      "Estádio de Futebol",
+      "Fidelidade de Materiais",
+      "Sombreamento Procedural Activo",
+      "Resposta Óptica",
+      "RADV",
+      "Vulkan",
+      "Auditoria"
+    ],
+    "pages": 14,
+    "bytes": 257074
+  },
+  "2026-12-31-human-thoracic-cage-anatomical-reconstruction": {
+    "title": "Vulkan Engine — Reconstrução Anatómica Completa da Caixa Torácica",
+    "subtitle": "Tarefa 06 · 24 costelas individuais, 20 cartilagens costais, esterno, articulações, deformação respiratória, paridade SDF e evidência Maximum",
+    "summary": "Reconstrução da Tarefa 06 da caixa torácica humana completa na arquitectura de personagem SDF analítica após a Tarefa 05: 24 costelas individualmente diferenciadas (14 verdadeiras, 6 falsas, 4 flutuantes), 20 cartilagens costais separadas com ligações verdadeiras/falsas, esterno de três regiões com discos de junção e cortes de entalhe, ligamentos costovertebrais/costotransversos/esternal-costais/intercondrais específicos por nível (FasciaCatalogue 292→444), integração com as vértebras torácicas da Tarefa 05 e órgãos existentes, deformação respiratória assinada em movimento de bomba/asa de balde, 12 modos de inspecção e 21 câmaras de validação, SDF conservador finito e paridade palavra CPU/GPU, dez suites CPU e evidência Vulkan Maximum genuína; documenta limitações e a anatomia esquelética remanescente.",
+    "tags": [
+      "Anatomia Humana",
+      "Caixa Torácica",
+      "Costelas",
+      "Esterno",
+      "SDF",
+      "Vulkan",
+      "Validação",
+      "Actual"
+    ],
+    "pages": 11,
+    "bytes": 6311479
+  },
+  "2026-12-31-human-pelvic-girdle-anatomical-reconstruction": {
+    "title": "Vulkan Engine — Reconstrução Anatómica Completa da Cintura Pélvica",
+    "subtitle": "Tarefa 07 · Geometria detalhada de ílio/ísquio/púbis, acetábulo, ligamentos sacroilíacos e púbicos, pavimento pélvico e modos de inspecção pélvica",
+    "summary": "Reconstrução da Tarefa 07 da cintura pélvica humana adulta completa na personagem SDF analítica existente após as Tarefas 05 e 06. Substitui o bloco grosseiro de 29 primitivas da pélvis por geometria detalhada de ílio/ísquio/púbis incluindo bordo/fossa/entalhe acetabular, forame obturado, espinha isquiática, entalhe ciático, linhas pectínea/arqueada e pontos de referência da entrada/saída; acrescenta ligamentos púbicos superior/arqueado e sacroilíacos/sacrotuberoso/sacrospinhoso/iliolombar/inguinal, subdivisões do levantador do ânus e cóccigeo, modos e câmaras de inspecção/corte pélvico, validação SDF/numérica, paridade CPU/GPU, medições de desempenho e evidência visual Maximum. Documenta compatibilidade preservada com sacro/cóccix/fémur, comparações com a linha de base, limitações conhecidas e metadados de commit pendentes.",
+    "tags": [
+      "Anatomia Humana",
+      "Cintura Pélvica",
+      "Sistema Esquelético",
+      "SDF",
+      "Vulkan",
+      "Validação",
+      "Actual"
+    ],
+    "pages": 10,
+    "bytes": 288964
+  },
+  "2026-12-31-handbook": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Arquitectura, Algoritmos e Decisões · edição integrada definitiva de 31 de Dez (637 pp)",
+    "summary": "Manual técnico visual definitivo de 637 páginas do Vulkan Engine, revisto após a integração do Morton priorizado pela câmara/SDF progressivo, residência de blocos em disco da Fase 5, anatomia humana (cardiopulmonar, digestiva, coluna vertebral, caixa torácica, cintura pélvica), fidelidade de materiais do estádio, runtime de materiais semânticos botânicos e outros fluxos actuais. Consolida arquitectura, algoritmos, disposições de dados, controlos de runtime, decisões de engenharia, método de validação e convenções do arquivo de relatórios com capítulos, diagramas e gráficos regenerados; esta é a edição integrada canónica do manual.",
+    "tags": [
+      "Vulkan Engine",
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Actual"
+    ],
+    "pages": 637,
+    "bytes": 5868834
+  },
+  "2026-12-31-stadium-live-material-fidelity-correction": {
+    "title": "Validação da Fidelidade de Materiais do Estádio Activo e Correcção da Resposta Óptica — Relatório de Implementação",
+    "subtitle": "Implementação e evidência activa Maximum dia/noite · Resposta óptica do acrílico, resposta de perfis metálicos e filtragem de detalhe meio-Nyquist",
+    "summary": "Implementação e validação da correcção de fidelidade dos materiais procedurais activos do Estádio de Futebol. Documenta três correcções fundamentadas no código apenas no módulo compacto de estádio activo: resposta óptica da cobertura acrílica (reflectância difusa/opacidade opacas reduzidas preservando tonalidade/detalhe dos painéis e piso Fresnel/reflexão do céu elevado), valores metálicos autorados restaurados nos perfis de metal 119–124/154/156/157, e filtragem rigorosa de detalhe micro/desgaste/LED meio-Nyquist através de um desvanecimento apenas compacto; as fontes procedurais completas e de compatibilidade flat permanecem neutras em bytes. Relata 28 capturas activas dia + 28 noite Maximum 1280×720 com validação limpa, métricas quantitativas por câmara antes/depois (por exemplo, cobertura acrílica nocturna luma média 219,6→200,0 e desvio 5,3→14,6), resultados de regressões CPU e invariantes de arquitectura/materiais preservadas, com limitações e seguimento remanescentes.",
+    "tags": [
+      "Estádio de Futebol",
+      "Fidelidade de Materiais",
+      "Sombreamento Procedural Activo",
+      "Acrílico",
+      "Fresnel",
+      "Filtragem Nyquist",
+      "Vulkan",
+      "Validação",
+      "Actual"
+    ],
+    "pages": 10,
+    "bytes": 247976
   }
 }
