@@ -4841,5 +4841,216 @@
     ],
     "pages": 10,
     "bytes": 247976
+  },
+  "2026-12-31-botanical-forest-madeira-transactional-stamping-implementation": {
+    "title": "Estampagem Transaccional de Unidades de Floresta e Madeira — Relatório de Implementação (Task 32B)",
+    "subtitle": "Rollback OctreeTransaction limitado, paridade exacta de nós/blocos, publicação atómica de assets e validação por injecção de falhas",
+    "summary": "Relatório de implementação da Task 32B: estampagem transaccional de unidades de floresta e Madeira. Adiciona um OctreeTransaction limitado na fronteira de mutação Octree apply/shape/expand que regista apenas nós e blocos pré-existentes efectivamente tocados, acompanha alocações da transacção, adia detaches/eliminações pré-existentes, restaura bounds do root/geração/contabilidade do allocator em rollback e faz commit com um único callback agregado de mutação. Unidades de floresta e Madeira mantêm assets privados e só os publicam atomicamente no commit. Documenta resultados de injecção de falhas e paridade exacta (floresta 30/0, Madeira 36/0), suites de regressão, overhead de seis instâncias (+4,198% mediana), medições de journal/rollback e verificação rigorosa de build.",
+    "tags": [
+      "Botânica",
+      "Transacção Octree",
+      "Rollback",
+      "Floresta",
+      "Madeira",
+      "Determinismo",
+      "Vulkan",
+      "Validação",
+      "Task 32B"
+    ],
+    "pages": 9,
+    "bytes": 268494
+  },
+  "2026-12-31-botanical-foliage-wind-response-override-implementation": {
+    "title": "Semântica Explícita do Override de Wind-Response das Folhagens e Correcção do Valor Zero — Relatório de Implementação (Task 32C)",
+    "subtitle": "Presença de override via std::optional, isolamento de handler obsoleto em material views e fail-safe determinístico para não-finitos",
+    "summary": "Relatório de implementação da Task 32C: semântica explícita do override de wind-response das folhagens. Substitui o sentinela numérico windResponseOverride > 0.0f em FoliageSystem buildTree/buildTemplate/appendTree por semântica de presença std::optional<float>, para que um 0.0f explícito continue a ser override e nunca recaia num parâmetro partilhado de TreeHandler. Centraliza a selecção de valor e o clamp existente [0.1f, 4.0f] num único helper, preserva a fórmula de stiffness, audita todos os call sites de produção e adiciona regressões focadas incluindo o cenário decisivo de material view com handler obsoleto e comportamento fail-safe para não-finitos.",
+    "tags": [
+      "Botânica",
+      "Folhagem",
+      "Wind Response",
+      "Correcção de API",
+      "std::optional",
+      "Vulkan",
+      "Validação",
+      "Task 32C"
+    ],
+    "pages": 6,
+    "bytes": 223871
+  },
+  "2026-12-31-camera-prioritized-morton-task-g-implementation": {
+    "title": "Renderização SDF Progressiva com Morton Priorizado por Câmara: Relatório de Implementação da Task G da Phase 6B",
+    "subtitle": "Validação host-side de tabelas shader progressivas, integração no ray marching, capturas de convergência e timestamps GPU de produção",
+    "summary": "Relatório de implementação da Task G da Phase 6B: integração progressiva GPU no ray marching. Adiciona módulos host de contrato/estado/resultado/validador da tabela shader e valida grafos root/child, ABI, contagens e hashes antes da alocação de buffers GPU; corrige defeitos de produção no short-circuit do update-loop progressivo e na normalização de child mask 255; estende diagnósticos de falha e o driver de validação opt-in. Reporta testes CPU (70 checks normal e ASan/UBSan; runtime TSan indisponível), 16/18 execuções GPU de produção Maximum bem-sucedidas sem erros de validação, hashes de tabela e diffs de píxeis convergentes Test/Volumetric, estágios intermediate/further de Water-environments ainda não convergentes, medições temporais GpuProfiler de produção, regressões e limitações honestas.",
+    "tags": [
+      "Morton",
+      "SDF Progressiva",
+      "Streaming GPU",
+      "Ray Marching",
+      "Validação de Shaders",
+      "Vulkan",
+      "Task G",
+      "Validação Maximum"
+    ],
+    "pages": 10,
+    "bytes": 280581
+  },
+  "2026-12-31-speech-engine-runtime-validation-closure": {
+    "title": "Vulkan Engine — Validação Runtime do Motor de Fala e Fecho das Fases 01-11",
+    "subtitle": "Validação CPU/áudio/runtime, corpus diagnóstico determinístico de 75 WAV, correcção de integridade de cache, stills Maximum e protocolo de escuta humana não executado",
+    "summary": "Relatório consolidado de fecho das fases 01-11 do Motor de Fala processual em tempo real: frontend de fonemas inglês, sintetizador formant, prosódia, coarticulação, fonte glotal, articulação do tracto vocal, identidade de voz, streaming de áudio/ponte miniaudio, refinamento de inteligibilidade, entrega expressiva e integração no estúdio Human Voice/Speech. Reporta 12 runners de fala (1.574 checks) mais nova suite runtime/áudio (60 normal, 48 sem áudio), reprodução/streaming reais em PipeWire/PulseAudio, correcção de defeito de integridade de cache (validação provider/timing-schema/wavHash), corpus determinístico de 75 ficheiros em 13 categorias com integridade e métricas objectivas de sinal, 4 stills Maximum genuínos de um projecto de validação de 48 sequências, tentativa preservada de device-loss RADV não relacionado, estado de build/docs, limitações honestas e protocolo de escuta humana explicitamente não executado.",
+    "tags": [
+      "Motor de Fala",
+      "Síntese Formant",
+      "Prosódia",
+      "Identidade de Voz",
+      "Runtime de Áudio",
+      "Corpus Diagnóstico",
+      "Vulkan",
+      "Validação",
+      "Fecho"
+    ],
+    "pages": 7,
+    "bytes": 239512
+  },
+  "2026-12-31-human-shoulder-girdle-anatomical-reconstruction": {
+    "title": "Vulkan Engine – Reconstrução Anatómica Completa da Cintura Escapular",
+    "subtitle": "Clavículas bilaterais em S, escápulas 3D, acromion/coracoid/glenoid, articulações SC/AC/GH, ligamentos, integração muscular e evidência Maximum",
+    "summary": "Relatório de implementação da Task 04: reconstrução anatómica completa e bilateral da cintura escapular no sistema Human Character em SDF analítico. Adiciona CharacterShoulderGirdleLandmarks, CharacterShoulderGirdleGeometry (86 primitivas do ombro: 24 clavícula, 62 escápula, 14 cortes subtrativos, cartilagem/discos SC/AC/GH), CharacterShoulderInspectionFilter e CharacterShoulderGirdleArticulation/Motion. Documenta clavículas em S, escápulas 3D com borders/spine/fossae, acromion, coracoid curvo, glenoid côncavo com rim/tubercles/cartilagem/labrum, cabeça humeral inalterada alinhada com gap de 3,2 mm, FasciaCatalogue 447→451, attachments musculares refinados em 366 músculos, 20 novos modos, 15 views, 13 suites com 7.855 checks/0 falhas, 38 grupos/84 PNGs Maximum genuínos sem erros de validação, resultados de desempenho/budget (dentro de 5.500 primitivas/4 MiB) e domínios não implementados honestamente declarados.",
+    "tags": [
+      "Anatomia Humana",
+      "Cintura Escapular",
+      "Clavícula",
+      "Escápula",
+      "Glenoid",
+      "SDF Analítico",
+      "Vulkan",
+      "Validação Maximum",
+      "Task 04"
+    ],
+    "pages": 13,
+    "bytes": 13811500
+  },
+  "2026-12-31-botanical-authored-model-set-snapshot-cache-optimization": {
+    "title": "Otimização do Snapshot Cache de Model-Sets Autorados — Relatório de Implementação (Task 32D)",
+    "subtitle": "Snapshot TreeDocumentLibrary imutável, frescura por metadados, refresh single-flight, invalidação explícita e redução de 76,5× no lookup quente",
+    "summary": "Relatório de implementação da Task 32D: otimização do snapshot cache de model-sets autorados. Introduz um snapshot imutável e partilhado de TreeDocumentLibrary autorada com directório canónico, assinatura exacta de metadados sobre ficheiros .vktree e dependências sidecar .vkfoliage, refresh single-flight fora de BiomeTreeCache::mutex_, verificação pós-carregamento da assinatura com retries limitados, publicação atómica, invalidação explícita para escritas in-process e contabilização/reclaim de memória. O mesmo snapshot dirige lookup, view keys e build. Documenta a redução de getOrBuild quente de 92,55 ms para 1,211 ms mediana (1,343 ms p95), medições cold/refresh, suite focada 151/0 mais regressões, verificação rigorosa de build/docs e limitações honestas de metadados/timing.",
+    "tags": [
+      "Botânica",
+      "TreeDocumentLibrary",
+      "Snapshot Cache",
+      "Desempenho",
+      "Frescura",
+      "Single-Flight",
+      "Vulkan",
+      "Task 32D"
+    ],
+    "pages": 8,
+    "bytes": 269578
+  },
+  "2026-12-31-camera-prioritized-morton-task-h-implementation": {
+    "title": "Renderização SDF Progressiva com Morton Priorizado por Câmara: Relatório de Validação Final e Fecho da Task H da Phase 6B",
+    "subtitle": "Convergência exacta de Water-environments, stress de frame-slots/câmara/scene-switch, benchmarks GPU de produção, validação cold-cache e fecho formal da Phase 6B",
+    "summary": "Relatório final de aceitação da Phase 6B (Task H). Adiciona expansão determinística batched da Task D, scripts de validação de stress e tracing opt-in por frame; corrige um VUID real de timestamp query-not-reset causado por configuração preparada obsoleta do SurfaceWaterController em scene switching. Reporta convergência exacta de Water-environments (63.815 nós/2 roots, hash 1439aff2844e2448 idêntico à tabela completa, diff médio 0,0039/0,0203%), stress de frame-slots e câmara sem violações de ciclo de vida, scene switching progressivo/full validation-clean, recuperação de invalidação/fresh-base, auditoria de contratos de residency/fallback, CPU 53/0 normal e ASan/UBSan mais 35/35 injecções de falha, 15 suites de regressão verdes, TSan indisponível, timings GPU de produção (água +2,7% média reportado honestamente), validação cold/warm cache, 84 módulos spirv-val, cross-vendor NÃO DISPONÍVEL (apenas RADV) e a decisão explícita PHASE 6B CLOSED com limitações não-bloqueantes limitadas.",
+    "tags": [
+      "Morton",
+      "SDF Progressiva",
+      "Convergência de Água",
+      "Frame Slots",
+      "Validação de Stress",
+      "Desempenho GPU",
+      "Vulkan",
+      "Fecho Phase 6B",
+      "Task H"
+    ],
+    "pages": 20,
+    "bytes": 337659
+  },
+  "2026-12-31-human-upper-limbs-hands-anatomical-reconstruction": {
+    "title": "Vulkan Engine – Reconstrução Anatómica Completa dos Membros Superiores e Mãos",
+    "subtitle": "Húmeros, rádios, cúbitos, cotovelos, articulações radioulnares bilaterais, todos os carpais/metacarpais/falanges, landmarks, articulação e 101 capturas Maximum",
+    "summary": "Relatório de implementação da Task 08: reconstrução anatómica completa e bilateral dos membros superiores e mãos na arquitectura Human Character em SDF analítico, integrada com a cintura escapular da Task 04. Cobre húmeros diferenciados (preservando a cabeça humeral da Task 04), rádios, cúbitos, articulações do cotovelo e radioulnares, TFCC, oito carpais identificados individualmente, cinco metacarpais e catorze falanges por mão com anatomia específica do polegar e cartilagem articular. Adiciona CharacterUpperLimbLandmarks (330 chaves bilaterais), CharacterUpperLimbArticulation, 282 primitivas dos membros superiores (LOD 268/272/282), catálogo de fascia/ligamentos com 463 entradas, attachments refinados de 366 músculos/150 tendões, 22 modos, 15 views, 14 suites com 8.108 checks/0 falhas, 40 grupos/101 PNGs Maximum genuínos sem erros de validação, resultados de budget/desempenho e funcionalidades não implementadas honestamente declaradas.",
+    "tags": [
+      "Anatomia Humana",
+      "Membros Superiores",
+      "Mãos",
+      "Carpais",
+      "Falanges",
+      "SDF Analítico",
+      "Vulkan",
+      "Validação Maximum",
+      "Task 08"
+    ],
+    "pages": 14,
+    "bytes": 14964498
+  },
+  "2026-12-31-human-skeletal-anatomy-complete-audit": {
+    "title": "Vulkan Engine – Auditoria Completa da Anatomia Esquelética Humana e Plano de Reconstrução",
+    "subtitle": "Auditoria técnica do esqueleto analítico-SDF completo, lacunas de evidência visual, matriz de deficiências e roadmap T1–T10 com dependências",
+    "summary": "Relatório de investigação e especificação (Task 01) que audita todo o sistema esquelético humano analítico-SDF existente em HEAD bc85b9d5: 237 bone IDs, hierarquia esquelética, perfis de morfologia/anatomia, builders geométricos regionais (Tasks 04–08), caminhos SDF/CSG CPU/GPU, 180 modos de visualização, 209 câmaras de validação, testes/relatórios e evidência Maximum genuína. Identifica geometria craniana crítica apenas aditiva e conflito CSG de domínio com 8 cuts, limitações de forma/glenoid escapular, problemas de asas pélvicas/acetábulo, artefactos de costelas/esterno, mãos primitivas e membros inferiores legacy, além de apenas 348 primitivas de headroom de budget. Inclui matriz de qualidade anatómica, inventário de evidência visual existente com paths exactos, procedimento de captura de vistas em falta, licenciamento de referências de domínio público, viabilidade SDF/desempenho e roadmap de reconstrução T1–T10 com dependências.",
+    "tags": [
+      "Anatomia Humana",
+      "Auditoria Esquelética",
+      "Crânio",
+      "CSG",
+      "SDF",
+      "Plano de Reconstrução",
+      "Vulkan",
+      "Task 01"
+    ],
+    "pages": 34,
+    "bytes": 4557750
+  },
+  "2026-12-31-vehicle-lab-runtime-validation-closure": {
+    "title": "Vulkan Engine – Validação Runtime e Fecho do Vehicle Lab (Fases 1–12)",
+    "subtitle": "66 capturas Maximum genuínas, correcções de geometria/interacção/harness, matriz PASS/PARTIAL por fase e caminho de compatibilidade RADV documentado",
+    "summary": "Relatório de validação runtime e fecho do Vehicle Lab Fases 1–12. Documenta correcções concretas (escalonamento axial da largura dos pneus com regeneração de assets .vkvehicle/.vkpart, eixos de rotação de tread/rim-spoke/mechanical, inclinação do tailgate SUV, offsets de knuckles de suspensão/direcção, alinhamento de cabine/portas/janelas, trims/glazing/handles reforçados, pad plaster escuro neutro, respeito por scene brush HSV, starvation do painel do controller, alinhamento de inspection snapshot, reset/creator overlap/union bounds/view framing, UI de pintura, vehicle.scenario headless e tooling de captura). Reporta 1.295/0 checks CPU, build debug/docs limpo, 66 PNGs Maximum genuínos 1280×720 mais 5 capturas de falha baseline preservadas, estado PASS/PARTIAL por fase 1–12 com NOT VERIFIED nenhum, desempenho/inventário de evidência e limitações.",
+    "tags": [
+      "Vehicle Lab",
+      "Validação Runtime",
+      "Capturas Maximum",
+      "Compatibilidade RADV",
+      "Geometria",
+      "Vulkan",
+      "Fecho",
+      "Fases 1–12"
+    ],
+    "pages": 9,
+    "bytes": 366175
+  },
+  "2026-12-31-human-lower-limbs-feet-anatomical-reconstruction": {
+    "title": "Vulkan Engine – Reconstrução Anatómica Completa dos Membros Inferiores e Pés",
+    "subtitle": "Fémures, patellae, tíbias, fíbulas, tarsais, metatarsais, falanges, landmarks, articulação bilaterais e 104 capturas Maximum",
+    "summary": "Relatório de implementação da Task 09: reconstrução anatómica completa e bilateral dos membros inferiores e pés no sistema Human Character em SDF analítico, preservando as relações femoral-head/acetabular da Task 07. Cobre fémures, patellae, tíbias e fíbulas diferenciados com cartilagem do quadril/joelho/tornozelo, meniscos e tecido mole; sete tarsais distintos, cinco metatarsais e catorze falanges por pé (hallux de duas falanges), arcos e articulações do pé; CharacterLowerLimbLandmarks com 860 chaves bilaterais, CharacterLowerLimbArticulation/LowerLimbMotion, FasciaCatalogue 463→491, attachments musculares/tendinosos refinados, 21 modos, 15 views e controlos apenas de captura. Reporta 338 primitivas (LOD 338 em todos os tiers), Lipschitz 0,994489, paridade CPU/GPU 0, 15 suites com 8.377 checks/0 falhas, 43 grupos/104 PNGs Maximum genuínos sem erros de validação, resultados de desempenho/budget e limitações honestas.",
+    "tags": [
+      "Anatomia Humana",
+      "Membros Inferiores",
+      "Pés",
+      "Tarsais",
+      "Patella",
+      "SDF Analítico",
+      "Vulkan",
+      "Validação Maximum",
+      "Task 09"
+    ],
+    "pages": 17,
+    "bytes": 24841575
+  },
+  "2026-12-31-civilization-labs-runtime-validation-closure": {
+    "title": "Vulkan Engine - Validação Runtime e Fecho dos Labs de Civilizações Europeias",
+    "subtitle": "Painéis ImGui interactivos para Arquitectura/Religioso/Jardins/Agricultura, 35 cenários Maximum, investigação do crash RADV e veredictos por cenário",
+    "summary": "Relatório de fecho dos quatro labs procedurais de Civilizações Europeias. Adiciona CivilizationLabController e quatro painéis ImGui (ArchitectureLabWidget, ReligiousLabWidget, GardenLabWidget, AgricultureLabWidget) integrados via convenções existentes Widget/WidgetManager/WindowGuard, entradas de menu MyApp, aliases headless, auto-show, diagnósticos, seeds determinísticos, enquadramento de câmara e substituição de documento ao vivo na mesma tab. Corrige defeitos concretos de validação (metadados impostor em falta, aliasing SDF cell/ground-slab, flushing de diagnósticos, sobreposição de validação leaf-atlas de folhagem) e melhora o harness de captura. Documenta a evidência antiga RC=139 preservada, o caminho de compatibilidade flat RADV actual e tentativa de device-loss, 1.054/0 checks CPU, 35 capturas Maximum genuínas de cenários mais verificação interior e 4/4 verificações live-regeneration, veredictos por cenário (17 PASS, 18 PARTIAL, nenhum NOT VERIFIED), defeitos visuais/limitações remanescentes e readiness.",
+    "tags": [
+      "Civilizações Europeias",
+      "Architecture Lab",
+      "Arquitectura Religiosa",
+      "Jardins",
+      "Agricultura",
+      "ImGui",
+      "Vulkan",
+      "Validação Maximum",
+      "Fecho"
+    ],
+    "pages": 13,
+    "bytes": 283781
   }
 }
