@@ -22,7 +22,7 @@ handbook edition, magazine and research paper produced across the projects in `~
 
 | Project | Reports | Sources |
 | --- | --- | --- |
-| Vulkan Engine | 217 | `vulkan-engine/logs/**`, `vulkan-engine/docs/**`, Animation Studio worktree, `Documents/octree_pt.pdf`, and Dec 30–31 chunk-residency, camera-prioritized Morton/progressive SDF (Tasks A–H), botanical material integration and Tasks 32B–32D, human anatomy audit and reconstructions (skull, shoulder girdle, upper limbs/hands, lower limbs/feet, pelvic girdle, thoracic cage, vertebral column, digestive validation, cardiopulmonary, etc.), speech engine runtime closure, stadium material fidelity, Vehicle Lab closure, European Civilizations labs closure, revised stadium material reports and handbook editions |
+| Vulkan Engine | 218 | `vulkan-engine/logs/**`, `vulkan-engine/docs/**`, Animation Studio worktree, `Documents/octree_pt.pdf`, and Dec 30–31 chunk-residency, camera-prioritized Morton/progressive SDF (Tasks A–H), botanical material integration and Tasks 32B–32D, human anatomy audit, reconstructions and final skeletal integration (skull + deep validation, shoulder girdle, upper limbs/hands, lower limbs/feet, pelvic girdle, thoracic cage, vertebral column, complete skeleton integration, digestive validation, cardiopulmonary, etc.), speech engine runtime closure, stadium material fidelity, Vehicle Lab closure, European Civilizations labs closure, revised stadium material reports and handbook editions |
 | Road Copilot | 21 | `road-copilot/docs/*.pdf` |
 | Neural SDF | 14 | `neural-sdf/build/tex/*.pdf`, `neural-sdf/docs/neural_sdf_earth_intelligence_report.pdf` |
 | Terrain SDF Learning | 7 | `Desktop/terrain-sdf-learning-reports/*.pdf` (early project editions + complete collection) |
