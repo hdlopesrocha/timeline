@@ -5107,5 +5107,22 @@
     ],
     "pages": 9,
     "bytes": 2821063
+  },
+  "2026-12-31-morton-coherent-ray-batching-phase0-architecture-audit": {
+    "title": "Vulkan Engine – Morton-Coherent Ray Batching: Auditoria de Arquitectura Phase 0, Viabilidade CPU e Desenho de Benchmark GPU",
+    "subtitle": "Task M1 PASS WITH LIMITATIONS: auditoria raymarch/node-table/execução, comparação Morton-2D/3D/direcção/tile-local/wavefront, plano honesto de medição GPU e recomendação Option 1 CPU-first",
+    "summary": "Auditoria Phase 0 da Task M1 sobre Morton-coherent ray batching para o raymarcher SDF do Vulkan Engine. Verifica que a identidade Morton canónica é independente e não usada pela live breadth-first node table/traversal shader; raios primários correm como fullscreen fragment work enquanto sombras/água/reflexão/refracção/GI secundários são inline sequenciais, pelo que batching CPU online não se aplica a secundários live sem readback e wavefront scheduling exige uma feedback-queue major. Audita infraestrutura Morton/renderer/profiler, define desenhos de chaves espaciais/direccionais transitórias e arquitecturas A–E, especifica microbenchmark CPU-only reproduzível e metodologia honesta de medição GPU (counters L1/L2/transacções/divergência actualmente indisponíveis; counters node/SDF/timing e custo total de batching obrigatórios), preserva SDF-first/correctness/Vulkan constraints, regista testes CPU read-only (74.112 + 70 + 53 + 197 checks mais benchmark Morton) e conclui PASS WITH LIMITATIONS com recomendação explícita Option 1 CPU-only feasibility prototype first, com Option 2 tile-local GPU apenas se benefício de agrupamento e custo de preparação aceitável forem demonstrados e Option 4 como gate stop/no-go.",
+    "tags": [
+      "Morton",
+      "Ray Batching",
+      "SDF Ray Marching",
+      "Localidade de Cache",
+      "Desenho de Benchmark GPU",
+      "Vulkan",
+      "Auditoria de Arquitectura",
+      "Task M1"
+    ],
+    "pages": 31,
+    "bytes": 432608
   }
 }

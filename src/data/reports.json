@@ -7713,5 +7713,29 @@
       "Maximum Validation",
       "Task 10"
     ]
+  },
+  {
+    "id": "2026-12-31-morton-coherent-ray-batching-phase0-architecture-audit",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine – Morton-Coherent Ray Batching: Phase 0 Architecture Audit, CPU Feasibility and GPU Benchmark Design",
+    "subtitle": "Task M1 PASS WITH LIMITATIONS: raymarch/node-table/execution audit, Morton-2D/3D/direction/tile-local/wavefront comparison, honest GPU measurement plan and Option 1 CPU-first recommendation",
+    "summary": "Task M1 Phase 0 audit of Morton-coherent ray batching for the Vulkan Engine SDF raymarcher. Verifies canonical Morton identity is independent and unused by the live breadth-first node table/shader traversal; primary rays run as fullscreen fragment work while secondary shadow/water/reflection/refraction/GI rays are inline sequential work, so CPU online batching cannot apply to live secondaries without readback and wavefront scheduling requires a major feedback queue. Audits Morton/renderer/profiler infrastructure, defines transient spatial/directional key designs and architectures A–E, specifies a reproducible CPU-only microbenchmark and honest GPU measurement methodology (L1/L2/transaction/divergence counters currently unavailable; node/SDF/timing counters and total batching cost required), preserves SDF-first/correctness/Vulkan constraints, records read-only CPU test results (74,112 + 70 + 53 + 197 checks plus Morton benchmark), and concludes PASS WITH LIMITATIONS with explicit recommendation Option 1 CPU-only feasibility prototype first, with Option 2 tile-local GPU only if grouping benefit and acceptable prep cost are demonstrated and Option 4 as stop/no-go gate.",
+    "date": "2026-12-31T23:53:21Z",
+    "category": "Audit",
+    "status": "Current",
+    "pages": 31,
+    "bytes": 432608,
+    "file": "reports/2026-12-31_morton_coherent_ray_batching_phase0_architecture_audit.pdf",
+    "source": "vulkan-engine/logs/reports/morton-coherent-ray-batching/morton_coherent_ray_batching_phase0_architecture_audit.pdf",
+    "tags": [
+      "Morton",
+      "Ray Batching",
+      "SDF Ray Marching",
+      "Cache Locality",
+      "GPU Benchmark Design",
+      "Vulkan",
+      "Architecture Audit",
+      "Task M1"
+    ]
   }
 ]
