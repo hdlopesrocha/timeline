@@ -5071,5 +5071,23 @@
     ],
     "pages": 14,
     "bytes": 7117773
+  },
+  "2026-12-31-human-skull-anatomical-validation-audit": {
+    "title": "Vulkan Engine – Validação Anatómica Craniana Profunda, Inspecção Visual e Refinamento",
+    "subtitle": "Task 03 PASS: probes regionais/relacionais do crânio, correcções de escala de estatura+facial, matriz de morfologia, suite 1.040 checks, 288 câmaras e 89 capturas Maximum emparelhadas",
+    "summary": "Relatório de validação anatómica craniana profunda e refinamento da Task 03. Audita o crânio SDF analítico da Task 02 região a região, testa 20 relações espaciais numa matriz de 15 perfis de morfologia, verifica CSG 31/32 cuts no domínio principal com cobertura de fronteira/truncagem 32/33, BVH/Lipschitz/normais e paridade CPU/GPU empacotada, e documenta cinco correcções baseadas em evidência (remoção de dupla escala de estatura, escala horizontal facial derivada do frame para crânios largos/estreitos, extensão do maxilar para fechar o pavimento orbital posterior, colocação das placas nasal/palatina em vault alto relativa a landmarks nasais, parsing exacto de chaves de isolamento de ossículos). Adiciona 35 câmaras de validação (253→288), suite 1.040 checks e 9.658 checks/0 falhas totais, medições de desempenho contra a Task 02, 89 capturas Maximum genuínas 1280×720 baseline e 89 finais RADV sem erros de validação, limitações estilizadas/visuais remanescentes e veredicto PASS.",
+    "tags": [
+      "Anatomia Humana",
+      "Validação do Crânio",
+      "Inspecção Visual",
+      "Morfologia",
+      "Cortes CSG",
+      "Paridade CPU/GPU",
+      "Vulkan",
+      "Validação Maximum",
+      "Task 03"
+    ],
+    "pages": 11,
+    "bytes": 6254609
   }
 }
