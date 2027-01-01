@@ -5175,5 +5175,22 @@
     ],
     "pages": 28,
     "bytes": 379320
+  },
+  "2027-01-01-morton-coherent-ray-batching-cpu-refinement": {
+    "title": "Vulkan Engine – Morton-Coherent Ray Batching: Otimização Direcionada do Working-Set CPU da Task M4 e Reavaliação do Gate C",
+    "subtitle": "Benchmark controlado M2/M3/M4, ratio alvo p96 S4 corrigido 5,44→3,94, 62.936 checks, Gate C rigoroso 38/40 linhas: Option 2 continuar refinamento CPU",
+    "summary": "Relatório de otimização direcionada do working-set CPU da Task M4 para Morton-coherent ray batching. Implementa fast path exacto power-of-two frame/center/cell com fallback reference, reduz RayKey 32→16 B sem perdas, remove tempPerm não usado, funde keygen com histograms state/class/root/group e group-count classification, deriva regiões S4 secundárias de prefixos Morton espaciais, otimiza payload gather com IDs compactos 4 B/bounded prefetch/paths 32/64/96 B unrolled dentro da preparação cronometrada, adiciona avaliação suplementar determinística de Radix adaptativo 8/11/16 e diagnósticos não cronometrados. 92 lançamentos controlados pré-registados M2/M3/M4 em CPU 11 pinned (AMD Ryzen 9 6900HX, powersave registado): alvo secondary_coherent payload-96 S4 1M 130,52→52,82→45,68 ms e 4M 546,18→225,46→180,16 ms, ratio alvo 4,18→4,27→3,94 ≤5,0; primary exact-boundary S5-root corrigido 61,63→21,32 ms; melhor 1M total 16,20 ms/non-sort 9,76 ms; máx p96 372,01 B/ray abaixo 512 B/ray, pico HWM 1.500.808 KiB. Reporta 62.936 checks de correcção/0 normal e ASan/UBSan, zero diffs de grouping/order/mapping/result hashes em casos matched, Gate A/B/D PASS, Gate C rigoroso FAIL 38/40 linhas matched M4 (mixed p0 S2 ratio 6,53 com dispersão alta; secondary_coherent p96 S5 prefix3 5,42), limitações honestas de ruído/host/power e recomendação Option 2 continuar refinamento CPU antes de qualquer experiência GPU.",
+    "tags": [
+      "Morton",
+      "Ray Batching",
+      "Protótipo CPU",
+      "Otimização de Working-Set",
+      "Benchmark Controlado",
+      "Gate C",
+      "Vulkan",
+      "Task M4"
+    ],
+    "pages": 28,
+    "bytes": 355834
   }
 }

@@ -7809,5 +7809,29 @@
       "Vulkan",
       "Task M3"
     ]
+  },
+  {
+    "id": "2027-01-01-morton-coherent-ray-batching-cpu-refinement",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine – Morton-Coherent Ray Batching: Task M4 Targeted CPU Working-Set Optimization and Gate C Re-evaluation",
+    "subtitle": "Three-version M2/M3/M4 controlled benchmark, target p96 S4 ratio fixed 5.44→3.94, 62,936 checks, strict Gate C 38/40 rows: Option 2 continue CPU refinement",
+    "summary": "Task M4 targeted CPU working-set optimization report for Morton-coherent ray batching. Implements exact power-of-two frame/center/cell fast path with reference fallback, reduces RayKey 32→16 B losslessly, removes unused tempPerm, fuses keygen with state/class/root/group histogram and group-count classification, derives S4 secondary regions from spatial Morton prefixes, optimizes payload gather with compact 4 B input IDs/bounded prefetch/unrolled 32/64/96 B paths inside timed preparation, adds deterministic adaptive Radix 8/11/16 supplementary evaluation and non-timed diagnostics. 92 preregistered controlled M2/M3/M4 launches on pinned CPU 11 (AMD Ryzen 9 6900HX, powersave recorded): target secondary_coherent payload-96 S4 1M 130.52→52.82→45.68 ms and 4M 546.18→225.46→180.16 ms, target ratio 4.18→4.27→3.94 ≤5.0; primary exact-boundary S5-root fixed 61.63→21.32 ms; best 1M total 16.20 ms/non-sort 9.76 ms; max p96 372.01 B/ray below 512 B/ray, peak HWM 1,500,808 KiB. Reports 62,936 correctness checks/0 normal and ASan/UBSan, zero grouping/order/mapping/result hash diffs across matched cases, Gate A/B/D PASS, strict Gate C FAIL 38/40 matched M4 rows (mixed p0 S2 ratio 6.53 with high dispersion; secondary_coherent p96 S5 prefix3 5.42), honest noise/host/power limitations and Option 2 recommendation to continue CPU refinement before any GPU experiment.",
+    "date": "2027-01-01T03:54:57Z",
+    "category": "Research",
+    "status": "Current",
+    "pages": 28,
+    "bytes": 355834,
+    "file": "reports/2027-01-01_morton_coherent_ray_batching_cpu_refinement.pdf",
+    "source": "vulkan-engine/logs/reports/morton-coherent-ray-batching/morton_coherent_ray_batching_cpu_refinement.pdf",
+    "tags": [
+      "Morton",
+      "Ray Batching",
+      "CPU Prototype",
+      "Working-Set Optimization",
+      "Controlled Benchmark",
+      "Gate C",
+      "Vulkan",
+      "Task M4"
+    ]
   }
 ]
