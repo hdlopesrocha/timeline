@@ -5341,5 +5341,39 @@
     ],
     "pages": 57,
     "bytes": 5569627
+  },
+  "2027-01-01-vehicle-lab-phase13-audit": {
+    "pages": 5,
+    "bytes": 240508,
+    "title": "Vulkan Engine – Auditoria da Fase 13 do Vehicle Lab: Fidelidade Visual Automóvel, Pipeline de Materiais & Creator Paramétrico",
+    "subtitle": "Trace do pipeline material/octree/shader, auditoria showroom/componentes/UI, baseline de desempenho e especificação ordenada 13A–13H",
+    "summary": "Baseline de auditoria e especificação 13A para o upgrade Automotive Visual Fidelity, Material Pipeline & Parametric Creator do Vehicle Lab. Inspecciona o caminho VehicleMaterial/VehicleOctreeStamper/SimpleBrush/octree→material-table→GPU shader, demonstra onde os metadados PBR automóveis paravam antes do shader/output visível, audita vidro opaco, piso/iluminação de estúdio, geometria/detalhe de componentes, colocação de preview, limites do Creator e desempenho (scene load/stamping/frame/UI). Regista capturas Maximum baseline e o contrato de materiais, desenho de clearcoat BRDF/glazing energeticamente consciente, modelo de dependências paramétricas, requisitos de showroom, comportamento UI, caches bounded/LOD adaptativo, testes e critérios de aceitação em docs/specs/vehicle_lab_phase13_automotive_studio.md.",
+    "tags": [
+      "Vehicle Lab",
+      "Fase 13",
+      "Auditoria",
+      "PBR Automóvel",
+      "Clearcoat",
+      "Creator Paramétrico",
+      "Vulkan"
+    ]
+  },
+  "2027-01-01-vehicle-lab-phase13-completion": {
+    "pages": 10,
+    "bytes": 345784,
+    "title": "Vulkan Engine – Vehicle Lab Fase 13 — Fidelidade Visual Automóvel, Pipeline de Materiais & Creator Paramétrico: Relatório de Implementação",
+    "subtitle": "PBR automóvel/clearcoat/vidro transmissivo, estúdio redesenhado, componentes refinados, creator paramétrico real, UI responsiva, caches bounded, 38 capturas Maximum e 1.480 checks",
+    "summary": "Relatório de conclusão da Fase 13 do Vehicle Lab (Automotive Visual Fidelity, Material Pipeline & Parametric Creator). Implementa valores PBR/clearcoat/glazing automóveis empacotados no SSBO Material existente de 320 B para slots automóveis activos com módulo shader compact Vehicle RADV-safe (identidade legacy preservada), remove a pintura hex-armour, adiciona clearcoat/metálico/dieléctrico/borracha/plástico/metal/emissivo e vidro transmissivo com cabine legível; redesenha estúdio/showroom automóvel com piso/paredes/cove neutros, luzes suaves e preview bounds-aware; refina SDF de rodas/pneus/travões/suspensão/direcção/motor/interior/partes; adiciona receitas paramétricas determinísticas com regeneração de geometria dependente, rejeição async stale, undo/redo/reset, save/load versionado e duas configurações na mesma pose; entrega UI responsiva de nove secções a 1280×720 e 960×600; adiciona caches bounded/LOD adaptativo e bypass material-only (p50 92,9% mais rápido, rebuild geométrico 10,7–11,9% abaixo do target 30% documentado). Verificação: 1.480/0 checks CPU, build debug limpo/0 warnings task, shaders compilados com identidades flat/Stadium inalteradas, make docs, 38 PNGs Maximum 1280×720 genuínos + 5 baseline com 0 validation hits, probe live procedural documentado com timeout cold-compile RADV; tabela PASS/PARTIAL/BLOCKED, desempenho/RSS, evidência e limitações.",
+    "tags": [
+      "Vehicle Lab",
+      "Fase 13",
+      "PBR Automóvel",
+      "Clearcoat",
+      "Glazing",
+      "Creator Paramétrico",
+      "Estúdio",
+      "Vulkan",
+      "Conclusão"
+    ]
   }
 }

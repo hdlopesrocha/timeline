@@ -8045,5 +8045,53 @@
       "Vulkan",
       "Stadium-MAT-02"
     ]
+  },
+  {
+    "id": "2027-01-01-vehicle-lab-phase13-audit",
+    "title": "Vulkan Engine – Vehicle Lab Phase 13 Audit: Automotive Visual Fidelity, Material Pipeline & Parametric Creator Baseline",
+    "subtitle": "Material/octree/shader pipeline trace, showroom/component/UI audit, performance baseline and ordered 13A–13H implementation specification",
+    "summary": "Phase 13A audit and specification baseline for the Vehicle Lab Automotive Visual Fidelity, Material Pipeline & Parametric Creator upgrade. Inspects VehicleMaterial/VehicleOctreeStamper/SimpleBrush/octree→material-table→GPU shader path, demonstrates where automotive PBR metadata stopped before shader/visible output, audits opaque glass, studio floor/lighting, component geometry/tile detail, preview placement, Creator limits and performance (scene load/stamping/frame/UI). Records baseline Maximum captures and planned material contract, energy-conscious clearcoat BRDF/glazing design, parametric dependency model, showroom requirements, UI behavior, bounded cache/adaptive-detail strategy, tests and acceptance criteria in docs/specs/vehicle_lab_phase13_automotive_studio.md.",
+    "date": "2027-01-01T18:37:34Z",
+    "pages": 5,
+    "bytes": 240508,
+    "file": "2027-01-01_vehicle_lab_phase13_audit.pdf",
+    "tags": [
+      "Vehicle Lab",
+      "Phase 13",
+      "Audit",
+      "Automotive PBR",
+      "Clearcoat",
+      "Parametric Creator",
+      "Vulkan"
+    ],
+    "project": "Vulkan Engine",
+    "category": "Audit",
+    "status": "Current",
+    "source": "vulkan-engine/logs/vehicle-lab-phase13/report/audit/vehicle_lab_phase13_audit.pdf"
+  },
+  {
+    "id": "2027-01-01-vehicle-lab-phase13-completion",
+    "title": "Vulkan Engine – Vehicle Lab Phase 13 — Automotive Visual Fidelity, Material Pipeline & Parametric Creator Implementation Report",
+    "subtitle": "Automotive PBR/clearcoat/transmissive glass, redesigned studio, refined components, real parametric creator, responsive UI, bounded caches, 38 Maximum captures and 1,480 checks",
+    "summary": "Phase 13 completion report for the Vehicle Lab Automotive Visual Fidelity, Material Pipeline & Parametric Creator workstream. Implements automotive PBR/clearcoat/glazing values packed into the existing 320-byte Material SSBO for active automotive slots with a RADV-safe compact Vehicle shader module (legacy shader identity preserved), removes the hex-armour body paint, adds clearcoat/metallic/dielectric/rubber/plastic/metal/emissive roles and transmissive cabin-readable glazing; redesigns the automotive studio/showroom with neutral floor/walls/cove/soft lights and bounds-aware preview placement; refines SDF wheels/tyres/brakes/suspension/steering/engine/interior/parts; adds deterministic parametric vehicle recipes with dependent geometry regeneration, async stale rejection, undo/redo/reset, versioned save/load and two same-pose configurations; delivers responsive nine-section UI at 1280×720 and 960×600; adds bounded caches/adaptive detail and material-only edit bypass (92.9% faster p50, geometry rebuild 10.7–11.9% below 30% stretch target documented). Verification: 1,480/0 CPU checks, clean debug build/task warnings 0, shaders compiled with unchanged flat/Stadium identities, make docs, 38 genuine Maximum 1280×720 PNGs + 5 baseline captures with 0 validation hits, live procedural probe documented with RADV cold-compile timeout limitation; per-stage PASS/PARTIAL/BLOCKED table, performance/RSS measurements, exact evidence and limitations.",
+    "date": "2027-01-01T20:23:04Z",
+    "pages": 10,
+    "bytes": 345784,
+    "file": "2027-01-01_vehicle_lab_phase13_completion.pdf",
+    "tags": [
+      "Vehicle Lab",
+      "Phase 13",
+      "Automotive PBR",
+      "Clearcoat",
+      "Glazing",
+      "Parametric Creator",
+      "Studio",
+      "Vulkan",
+      "Completion"
+    ],
+    "project": "Vulkan Engine",
+    "category": "Implementation",
+    "status": "Current",
+    "source": "vulkan-engine/logs/vehicle-lab-phase13/report/completion/vehicle_lab_phase13_completion.pdf"
   }
 ]
