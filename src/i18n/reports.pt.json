@@ -5209,5 +5209,22 @@
     ],
     "pages": 35,
     "bytes": 399985
+  },
+  "2027-01-01-clothes-lab-runtime-validation-closure": {
+    "title": "Vulkan Engine – Validação Runtime e Fecho do Clothes Lab (Fases 0–10)",
+    "subtitle": "117 capturas Maximum, vídeos showcase 4s/8s, correcções SDF de fit/cavidades/detalhes e veredictos honestos por fase PASS/PARTIAL/NOT VERIFIED",
+    "summary": "Relatório de validação runtime e fecho do Clothes Lab Fases 0–10. Documenta correcções concretas no pipeline SDF de roupa: cavidades swept-tube de perfil local e cortes CSG finos, avaliação GPU kind-4 subtractive swept-tube em RaymarchDynamicSdf.glsl substituindo o fallback legacy round-cone, envelopes anatómicos de torso/membros, clamping de slim-scales e calibração de clearance de perfil ajustado eliminando body poke-through, pelvis crotch rise, alinhamento shoulder/sleeve, anéis cuff/hem orientados, colocação body-following de chest/pockets e coat/knee/cargo panels, correcções footwear foot-frame/sole/heel/toe-spring/welt/instep com definições de catálogo sincronizadas, deformer pruning/radial clearance/API collision-body opcional, capture script/manifest/env hooks/regressões/catalogue export sync e docs. Reporta CPU Clothes Lab 5.244 checks/0 mais integração humana 3.250/0 e scene documents 436/0, build debug limpo 0 warnings, make docs, 59 cenários Maximum RADV Rembrandt/117 PNGs nativos 1280×720 sem erros de validação, showcases MP4 canónico 4,0 s/120 frames e estendido 8,0 s/240 frames. Veredictos: Fases 0/1/2/4/6/7/9-CPU/10 PASS, Fases 3/8/9-GPU PARTIAL, Fase 5 fabric appearance NOT VERIFIED/indisponível (cores categóricas flat); limitações honestas (deformação rígida/LBS sem cloth simulation, intersecções de layering a curta distância, boots/lapels/buttoned slit estilizados).",
+    "tags": [
+      "Clothes Lab",
+      "SDF de Roupa",
+      "Validação Runtime",
+      "Capturas Maximum",
+      "Showcase",
+      "Vulkan",
+      "Fecho",
+      "Fases 0–10"
+    ],
+    "pages": 11,
+    "bytes": 281347
   }
 }

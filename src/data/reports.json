@@ -7857,5 +7857,29 @@
       "Vulkan",
       "Task M5"
     ]
+  },
+  {
+    "id": "2027-01-01-clothes-lab-runtime-validation-closure",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine – Clothes Lab Runtime Validation and Closure (Phases 0–10)",
+    "subtitle": "117 Maximum captures, 4s/8s showcase videos, SDF fit/cavity/detail fixes and honest phase PASS/PARTIAL/NOT VERIFIED verdicts",
+    "summary": "Runtime validation and closure report for Clothes Lab Phases 0–10. Documents concrete fixes across the SDF garment pipeline: local-profile swept-tube cavities and thin CSG cuts, GPU kind-4 subtractive swept-tube evaluation in RaymarchDynamicSdf.glsl replacing the legacy round-cone fallback, anatomical torso/limb envelopes, slim-scale clamping and fitted-profile clearance calibration eliminating body poke-through, pelvis crotch rise, shoulder/sleeve alignment, oriented cuff/hem rings, body-following chest/pocket and coat/knee/cargo panel placement, footwear foot-frame/sole/heel/toe-spring/welt/instep fixes with synchronized catalogue definitions, deformer pruning/radial clearance/optional collision-body API, capture script/manifest/env hooks/regression tests/catalogue export sync and docs. Reports CPU Clothes Lab 5,244 checks/0 plus human integration 3,250/0 and scene documents 436/0, clean debug build 0 warnings, make docs, 59 Maximum RADV Rembrandt scenarios/117 native 1280×720 PNGs with zero validation errors, canonical 4.0 s/120-frame and extended 8.0 s/240-frame MP4 showcases. Verdicts: Phases 0/1/2/4/6/7/9-CPU/10 PASS, Phases 3/8/9-GPU PARTIAL, Phase 5 fabric appearance NOT VERIFIED/unavailable (flat category colours); honest limitations (rigid/LBS deformation without cloth simulation, close-range layering intersections, stylised boots/lapels/buttoned slit).",
+    "date": "2027-01-01T05:32:00Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 11,
+    "bytes": 281347,
+    "file": "reports/2027-01-01_clothes_lab_runtime_validation_closure.pdf",
+    "source": "vulkan-engine/logs/reports/clothes-lab-validation/clothes_lab_runtime_validation_closure.pdf",
+    "tags": [
+      "Clothes Lab",
+      "Garment SDF",
+      "Runtime Validation",
+      "Maximum Captures",
+      "Showcase",
+      "Vulkan",
+      "Closure",
+      "Phases 0–10"
+    ]
   }
 ]
