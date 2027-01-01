@@ -5291,5 +5291,22 @@
     ],
     "pages": 34,
     "bytes": 421483
+  },
+  "2027-01-01-morton-coherent-ray-batching-gpu-tile-local-prototype": {
+    "title": "Vulkan Engine – Morton-Coherent Ray Batching: Protótipo GPU Limitado Tile-Local Primary-Ordering da Task M7 e Avaliação GPU Honesta",
+    "subtitle": "Caminho primário 16×16 tile-local opt-in, counters de travessia exactos, 0 erros de validação, travessia +43,9%/total +6,2% mais lento: PASS WITH LIMITATIONS, Option B stop/no-go",
+    "summary": "Experiência GPU limitada da Task M7 para Morton-coherent ray batching. Implementa o caminho primário tile-local 16×16 opt-in/default-off menos invasivo (VULKAN_TILE_LOCAL_PRIMARY=1): TileLocalTrace.vert emite um quad screen-aligned de 6 vértices por instância de tile padded em ordem ascendente de transient 2D Morton tile-key sobre um campo fixo 128×128 tiles padded, reutilizando a matemática de travessia flat OctreeRaymarchTrace.frag de produção inalterada, descriptors, outputs hit/depth e passe de shading; casos unsupported/non-flat/virtual/missing-pipeline fazem fallback para fullscreen de produção. Adiciona artefacto de stats trace opt-in e resumo de dispersão bench. Maximum RADV REMBRANDT genuíno 1280×720 cena/câmara Test fixa: 22 app logs rc 0, 0 erros de validação/VUIDs/device loss incluindo par GPU-assisted validation; paridade default-off unset/zero sem linhas opt-in; PNGs capturados baseline vs tile-local mean 0,0005/differing 0,0017% max 345 dentro do noise floor medido; counters de travessia exactamente iguais por frame activo em quatro runs (921.600 raios, 241.097 hits, 1.843.200 root tests, 8.486.352 node visits, 241.199 field evals). Timings GPU: travessia mediana 27,357→39,357 ms (+43,9%, mean-of-medians 27,816→43,434 ms +56,1%); total GPU mediano 207,907→220,880 ms (+6,2% mais lento). Hardware counters L1/L2/memory-transaction/divergence indisponíveis (perf_event_paranoid=4, sem rgp/umr/CAP_PERFMON). Contrato CPU 75/0, regressões 74.112/0 etc. verdes, debug build 0 warnings, spirv-val ok, make docs; relatório 11 pp. Veredicto PASS WITH LIMITATIONS; recomendação Option B stop/no-go — correcção/paridade/validação passam mas nenhum benefício GPU observado e tile-local regrediu; sem adopção em produção; protótipo mantido default off.",
+    "tags": [
+      "Morton",
+      "Ray Batching",
+      "Protótipo GPU",
+      "Tile-Local Ordering",
+      "Vulkan",
+      "Validação Maximum",
+      "Stop/No-Go",
+      "Task M7"
+    ],
+    "pages": 11,
+    "bytes": 296852
   }
 }

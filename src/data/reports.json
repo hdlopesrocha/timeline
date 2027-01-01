@@ -7974,5 +7974,29 @@
       "Vulkan",
       "Task M6"
     ]
+  },
+  {
+    "id": "2027-01-01-morton-coherent-ray-batching-gpu-tile-local-prototype",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine – Morton-Coherent Ray Batching: Task M7 Bounded GPU Tile-Local Primary-Ordering Prototype and Honest GPU Evaluation",
+    "subtitle": "Opt-in 16×16 tile-local primary path, exact traversal counters, 0 validation errors, +43.9% traversal/+6.2% total GPU slower: PASS WITH LIMITATIONS, Option B stop/no-go",
+    "summary": "Task M7 bounded GPU experiment for Morton-coherent ray batching. Implements the least-invasive opt-in/default-off 16×16 tile-local primary path (VULKAN_TILE_LOCAL_PRIMARY=1): TileLocalTrace.vert emits one screen-aligned 6-vertex quad per padded tile instance in ascending transient 2D Morton tile-key order over a fixed 128×128 padded tile field, reusing unchanged production flat OctreeRaymarchTrace.frag traversal math, descriptors, hit/depth outputs and shading pass; unsupported/non-flat/virtual/missing-pipeline cases fall back to production fullscreen. Adds opt-in stats trace artifact and bench dispersion summary. Genuine RADV REMBRANDT Maximum 1280×720 fixed Test scene/camera: 22 app logs rc 0, 0 validation errors/VUIDs/device loss including GPU-assisted validation pair; default-off unset/zero parity/no opt-in lines; captured PNG baseline vs tile-local mean 0.0005/differing 0.0017% max 345 within measured noise floor; traversal counters exactly equal per active frame across four runs (921600 rays, 241097 hits, 1843200 root tests, 8486352 node visits, 241199 field evals). GPU timings: traversal median 27.357→39.357 ms (+43.9%, mean-of-medians 27.816→43.434 ms +56.1%); total GPU median 207.907→220.880 ms (+6.2% slower). Hardware L1/L2/memory-transaction/divergence counters unavailable (perf_event_paranoid=4, no rgp/umr/CAP_PERFMON). CPU contract 75/0, regressions 74,112/0 etc. green, debug build 0 warnings, spirv-val ok, make docs; 11-page report. Verdict PASS WITH LIMITATIONS; recommendation Option B stop/no-go — correctness/parity/validation pass but no GPU benefit observed and tile-local regressed; no production adoption; prototype kept default off.",
+    "date": "2027-01-01T14:36:34Z",
+    "category": "Research",
+    "status": "Current",
+    "pages": 11,
+    "bytes": 296852,
+    "file": "reports/2027-01-01_morton_coherent_ray_batching_gpu_tile_local_prototype.pdf",
+    "source": "vulkan-engine/logs/reports/morton-coherent-ray-batching/morton_coherent_ray_batching_gpu_tile_local_prototype.pdf",
+    "tags": [
+      "Morton",
+      "Ray Batching",
+      "GPU Prototype",
+      "Tile-Local Ordering",
+      "Vulkan",
+      "Maximum Validation",
+      "Stop/No-Go",
+      "Task M7"
+    ]
   }
 ]
