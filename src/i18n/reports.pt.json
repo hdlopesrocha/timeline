@@ -5158,5 +5158,22 @@
     ],
     "pages": 15,
     "bytes": 369850
+  },
+  "2027-01-01-morton-coherent-ray-batching-cpu-optimization": {
+    "title": "Vulkan Engine – Morton-Coherent Ray Batching: Otimização do Protótipo CPU da Task M3, Benchmarking Controlado e Reavaliação do Gate C",
+    "subtitle": "Comparação controlada M2/M3, speedup mediano de preparação 2,25×, preservação exacta de grouping, 62.295 checks e falha rigorosa do Gate C numa linha: Option 2 continuar refinamento CPU",
+    "summary": "Relatório de otimização do protótipo CPU e reavaliação controlada do Gate C da Task M3 para Morton-coherent ray batching. Documenta reprodução do baseline M2 no mesmo host sob metodologia pré-registada pinned-CPU interleaved (56 lançamentos), profiling de bottlenecks e otimizações concretas (transformações de frame pré-computadas guardadas/bit-spread exacto/packing de chave composta/buckets direccionais fast; histogramas single-pass/remap adaptativo; radix compacto SortRecord 16-byte com skip de passes e scratch reutilizável; sorting local estável limitado a grupos; compactação sequencial e gather de payload estacionário especializado por stride). Reporta 2,25× speedup mediano M3 de preparação total em 100 casos matched non-S0 (range 0,94–4,62×; representativo mixed S2 188,7→55,2 ms a 1M e 678,7→227,0 ms a 4M), métricas de grouping/hashes de ordem/mapeamento/resultado idênticos em todos os 118 casos matched, 62.295 checks de correcção/0 normal e ASan/UBSan, memória máx 388,01 B/ray abaixo de 512 B/ray, Gate A/B/D PASS, Gate C rigoroso FAIL numa linha matched (5,44>5,0 secondary_coherent payload-96 S4), limitações honestas de host/governor/counters e recomendação Option 2 continuar refinamento CPU (otimizar keygen/classificação/payload gather em working-set grande e fast path S5 exact-boundary).",
+    "tags": [
+      "Morton",
+      "Ray Batching",
+      "Protótipo CPU",
+      "Otimização",
+      "Benchmark Controlado",
+      "Gate C",
+      "Vulkan",
+      "Task M3"
+    ],
+    "pages": 28,
+    "bytes": 379320
   }
 }

@@ -7785,5 +7785,29 @@
       "Vulkan",
       "Tasks 27–29"
     ]
+  },
+  {
+    "id": "2027-01-01-morton-coherent-ray-batching-cpu-optimization",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine – Morton-Coherent Ray Batching: Task M3 CPU Prototype Optimization, Controlled Benchmarking and Gate C Re-evaluation",
+    "subtitle": "Controlled M2/M3 comparison, 2.25× median preparation speedup, exact grouping preservation, 62,295 checks and strict Gate C one-row failure: Option 2 continue CPU refinement",
+    "summary": "Task M3 CPU prototype optimization and controlled Gate C re-evaluation report for Morton-coherent ray batching. Documents M2 baseline reproduction on the same host under preregistered pinned-CPU interleaved methodology (56 launches), profiling bottlenecks and concrete optimizations (guarded precomputed frame transforms/exact bit-spread/composite-key packing/fast direction buckets; single-pass histograms/adaptive bucket remap; compact 16-byte SortRecord radix with pass skipping and reusable scratch; bounded group-local stable sorting; sequential compaction and stride-specialized stationary payload gather). Reports 2.25× median M3 total-preparation speedup across 100 matched non-S0 cases (range 0.94–4.62×; representative mixed S2 188.7→55.2 ms at 1M and 678.7→227.0 ms at 4M), identical grouping metrics/order/mapping/result hashes in all 118 matched cases, 62,295 correctness checks/0 normal and ASan/UBSan, max 388.01 B/ray memory below 512 B/ray, Gate A/B/D PASS, strict Gate C FAIL on one matched row (5.44>5.0 secondary_coherent payload-96 S4), honest host/governor/counter limitations and Option 2 recommendation to continue CPU refinement (optimize large-working-set keygen/classification/payload gather and exact-boundary S5 fast path).",
+    "date": "2027-01-01T02:09:45Z",
+    "category": "Research",
+    "status": "Current",
+    "pages": 28,
+    "bytes": 379320,
+    "file": "reports/2027-01-01_morton_coherent_ray_batching_cpu_optimization.pdf",
+    "source": "vulkan-engine/logs/reports/morton-coherent-ray-batching/morton_coherent_ray_batching_cpu_optimization.pdf",
+    "tags": [
+      "Morton",
+      "Ray Batching",
+      "CPU Prototype",
+      "Optimization",
+      "Controlled Benchmark",
+      "Gate C",
+      "Vulkan",
+      "Task M3"
+    ]
   }
 ]
