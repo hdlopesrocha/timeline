@@ -7833,5 +7833,29 @@
       "Vulkan",
       "Task M4"
     ]
+  },
+  {
+    "id": "2027-01-01-morton-coherent-ray-batching-cpu-gate-c-refinement",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine – Morton-Coherent Ray Batching: Task M5 CPU Keygen/Classification Refinement and Strict Gate C Closure Re-evaluation",
+    "subtitle": "132 controlled M2/M3/M4/M5 launches, fixed fused-keygen/dispersion rows, 67,512 checks and two host-flagged Gate C rows: Option 2 continue CPU refinement",
+    "summary": "Task M5 CPU keygen/classification refinement and strict Gate C closure re-evaluation for Morton-coherent ray batching. Adds direct semantic key fields alongside the lossless 16 B RayKey, auto fused-vs-separate classification policy (separate for global non-bucket paths, fused direct-field for bucket/group paths), S5 dense root-space geometry precomputation outside timed prep, deterministic adaptive radix recalibrated to select 11-bit on representative 50-bit keys, and a reinforced preregistered dispersion/host-noise rule with stddev/min-max and SMT-sibling checks. Reports 132 technically valid controlled M2/M3/M4/M5 launches on verified SMT pair CPU 15/14 (0 exclusions): fixed M4 failure rows mixed p0 S2 (4.73→3.67), secondary p96 S5 prefix3 (3.99→3.88), maintained M3 target p96 S4 tile-local (4.02, 348.66 B/ray); best 1M total 15.35 ms/non-sort 9.53 ms; all 4M ≤448.67 ms. Reports 67,512 correctness checks/0 normal and ASan/UBSan, canonical Morton 74,112/0, zero grouping/order/mapping/result hash diffs, Gate A/B/D PASS, strict Gate C FAIL 38/40 with two high-dispersion/host-flagged p96 rows (mixed S4 6.08, multi-root S5 prefix3 5.79), high host noise (18 dispersion-flagged cases, max loadavg 7.66, sibling busy up to 64%), honest limitations and Option 2 recommendation to optimize payload-96 reconstruction/keygen traffic and repeat on a quieter isolated host.",
+    "date": "2027-01-01T05:25:38Z",
+    "category": "Research",
+    "status": "Current",
+    "pages": 35,
+    "bytes": 399985,
+    "file": "reports/2027-01-01_morton_coherent_ray_batching_cpu_gate_c_refinement.pdf",
+    "source": "vulkan-engine/logs/reports/morton-coherent-ray-batching/morton_coherent_ray_batching_cpu_gate_c_refinement.pdf",
+    "tags": [
+      "Morton",
+      "Ray Batching",
+      "CPU Prototype",
+      "Gate C",
+      "Measurement Robustness",
+      "Controlled Benchmark",
+      "Vulkan",
+      "Task M5"
+    ]
   }
 ]

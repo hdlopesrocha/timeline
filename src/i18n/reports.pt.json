@@ -5192,5 +5192,22 @@
     ],
     "pages": 28,
     "bytes": 355834
+  },
+  "2027-01-01-morton-coherent-ray-batching-cpu-gate-c-refinement": {
+    "title": "Vulkan Engine – Morton-Coherent Ray Batching: Refinamento CPU Keygen/Classification da Task M5 e Reavaliação de Fecho do Gate C Estrito",
+    "subtitle": "132 lançamentos controlados M2/M3/M4/M5, linhas fused-keygen/dispersão corrigidas, 67.512 checks e duas linhas Gate C host-flagged: Option 2 continuar refinamento CPU",
+    "summary": "Refinamento CPU keygen/classification e reavaliação de fecho do Gate C estrito da Task M5 para Morton-coherent ray batching. Adiciona campos semânticos directos da chave ao lado do RayKey lossless 16 B, política automática fused-vs-separate classification (separate para global non-bucket paths, fused direct-field para bucket/group), pré-computação da geometria root-space S5 dense fora do prep cronometrado, radix adaptativo determinístico recalibrado para seleccionar 11-bit em chaves representativas 50-bit, e regra pré-registada reforçada de dispersão/ruído de host com stddev/min-max e verificações SMT sibling. Reporta 132 lançamentos controlados M2/M3/M4/M5 tecnicamente válidos em par SMT verificado CPU 15/14 (0 exclusões): linhas de falha M4 corrigidas mixed p0 S2 (4,73→3,67), secondary p96 S5 prefix3 (3,99→3,88), mantido alvo M3 p96 S4 tile-local (4,02, 348,66 B/ray); melhor 1M total 15,35 ms/non-sort 9,53 ms; todos 4M ≤448,67 ms. Reporta 67.512 checks de correcção/0 normal e ASan/UBSan, Morton canónico 74.112/0, zero diffs de grouping/order/mapping/result hashes, Gate A/B/D PASS, Gate C estrito FAIL 38/40 com duas linhas p96 host-flagged/alta dispersão (mixed S4 6,08, multi-root S5 prefix3 5,79), ruído alto de host (18 casos dispersion-flagged, loadavg máx 7,66, sibling busy até 64%), limitações honestas e recomendação Option 2 otimizar tráfego payload-96 reconstruction/keygen e repetir num host mais isolado.",
+    "tags": [
+      "Morton",
+      "Ray Batching",
+      "Protótipo CPU",
+      "Gate C",
+      "Robustez de Medição",
+      "Benchmark Controlado",
+      "Vulkan",
+      "Task M5"
+    ],
+    "pages": 35,
+    "bytes": 399985
   }
 }
