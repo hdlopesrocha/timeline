@@ -5226,5 +5226,22 @@
     ],
     "pages": 11,
     "bytes": 281347
+  },
+  "2027-01-01-morton-coherent-ray-batching-cpu-payload-gather-refinement": {
+    "title": "Vulkan Engine – Morton-Coherent Ray Batching: Refinamento de Tráfego P96 Gather/Keygen da Task M6 e Reavaliação Gate C em Host Calmo",
+    "subtitle": "174 lançamentos controlados em par SMT calmo, Gate C estrito PASS 40/40 linhas ≤5,0, 69.944 checks e Option 1 experiência GPU tile-local limitada",
+    "summary": "Refinamento de tráfego CPU payload-96 gather/keygen e reavaliação Gate C em host calmo da Task M6 para Morton-coherent ray batching. Substitui loops explícitos de palavras 8-byte por cópias memcpy vectorizadas inline de tamanho fixo, mantém prefetch limitado ajustado distância 8 para linhas de payload e compact input-ID, adiciona tier exact-division guard para chaves espaciais non-PO2/boundary/out-of-frame com fallback reference, reverifica fused-vs-separate classification e radix adaptativo determinístico 11-bit em host calmo. Matriz controlada pré-registada de 174 lançamentos M2–M6 em par SMT qualificado calmo CPU 14/15 (0,33%/0,67% busy amostrado, loadavg ~1,3) com regras estritas de dispersão/host: 40/40 linhas matched M6 ≤5,0 (máx 4,24, mediana 4,07), mixed p96 S4_mixed 4M 297,40→226,45 ms (keygen 124,1→90,9, reconstruct 116,4→79,0; ratio 4,15), multi-root p96 S5 prefix3 4M 201,30→158,89 ms (keygen 86,6→69,2, reconstruct 102,7→77,3; ratio 4,11), alvo fixo p96 S4 42,20→167,59 ms ratio 3,97/348,66 B/ray; melhor 1M total 14,28 ms/non-sort 8,89 ms; todos 4M ≤322,76 ms. Reporta 69.944 checks/0 normal e ASan/UBSan, Morton canónico 74.112/0, zero diffs de grouping/order/mapping/result hashes, zero dispersion/host flags, máx 372,01 B/ray e HWM 1.500.936 KiB, 8M skipped. Gates A/B/C/D PASS; veredicto PASS; recomendação Option 1 protótipo GPU tile-local primary-ordering limitado com contadores GPU reais e orçamento fixo pequeno de cena/câmara/frame contra baselines CPU-only; sem global GPU sort/wavefront e sem claim de performance GPU a partir de CPU.",
+    "tags": [
+      "Morton",
+      "Ray Batching",
+      "Protótipo CPU",
+      "Payload Gather",
+      "Gate C",
+      "Host Calmo",
+      "Vulkan",
+      "Task M6"
+    ],
+    "pages": 34,
+    "bytes": 421483
   }
 }

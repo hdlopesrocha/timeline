@@ -7881,5 +7881,29 @@
       "Closure",
       "Phases 0–10"
     ]
+  },
+  {
+    "id": "2027-01-01-morton-coherent-ray-batching-cpu-payload-gather-refinement",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine – Morton-Coherent Ray Batching: Task M6 Payload-96 Gather/Keygen Traffic Refinement and Quiet-Host Gate C Re-evaluation",
+    "subtitle": "174 controlled launches on quiet SMT pair, strict Gate C PASS 40/40 rows ≤5.0, 69,944 checks and Option 1 bounded GPU tile-local experiment",
+    "summary": "Task M6 CPU payload-96 gather/keygen traffic refinement and quiet-host Gate C re-evaluation for Morton-coherent ray batching. Replaces explicit 8-byte word loops with fixed-size inlined vectorized memcpy copies, keeps tuned bounded prefetch distance 8 for payload and compact input-ID lines, adds exact-division guard tier for non-PO2/boundary/out-of-frame spatial keys with reference fallback, reverifies fused-vs-separate classification and deterministic adaptive radix 11-bit on quiet host. Preregistered 174-launch M2–M6 controlled matrix on quiet-qualified SMT pair CPU 14/15 (0.33%/0.67% sampled busy, loadavg ~1.3) with strict dispersion/host rules: 40/40 matched M6 rows ≤5.0 (max 4.24, median 4.07), mixed p96 S4_mixed 4M 297.40→226.45 ms (keygen 124.1→90.9, reconstruct 116.4→79.0; ratio 4.15), multi-root p96 S5 prefix3 4M 201.30→158.89 ms (keygen 86.6→69.2, reconstruct 102.7→77.3; ratio 4.11), fixed p96 S4 target 42.20→167.59 ms ratio 3.97/348.66 B/ray; best 1M total 14.28 ms/non-sort 8.89 ms; all 4M ≤322.76 ms. Reports 69,944 checks/0 normal and ASan/UBSan, canonical Morton 74,112/0, zero grouping/order/mapping/result hash diffs, zero dispersion/host flags, max 372.01 B/ray and HWM 1,500,936 KiB, 8M skipped. Gates A/B/C/D PASS; verdict PASS; recommendation Option 1 narrowly scoped bounded GPU tile-local primary-ordering prototype with real GPU counters and fixed small scene/camera/frame budget against CPU-only ordering baselines; no global GPU sort/wavefront and no GPU performance claim from CPU evidence.",
+    "date": "2027-01-01T07:15:09Z",
+    "category": "Research",
+    "status": "Current",
+    "pages": 34,
+    "bytes": 421483,
+    "file": "reports/2027-01-01_morton_coherent_ray_batching_cpu_payload_gather_refinement.pdf",
+    "source": "vulkan-engine/logs/reports/morton-coherent-ray-batching/morton_coherent_ray_batching_cpu_payload_gather_refinement.pdf",
+    "tags": [
+      "Morton",
+      "Ray Batching",
+      "CPU Prototype",
+      "Payload Gather",
+      "Gate C",
+      "Quiet Host",
+      "Vulkan",
+      "Task M6"
+    ]
   }
 ]
