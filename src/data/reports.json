@@ -7998,5 +7998,28 @@
       "Stop/No-Go",
       "Task M7"
     ]
+  },
+  {
+    "id": "2027-01-01-vehicle-lab-runtime-validation-closure-illustrated",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine – Vehicle Lab Runtime Validation and Closure (Phases 1–12) — Illustrated Edition",
+    "subtitle": "Embedded Maximum 1280×720 gallery: exterior, wheels/brakes, inspection, engine bay, interior, creator and live UI panels",
+    "summary": "Illustrated edition of the Vehicle Lab runtime validation and closure report. Adds three labelled derived navigation plates (27 thumbnails) plus 10 full-resolution individual genuine Maximum 1280×720 RADV Rembrandt captures embedded directly in the PDF: studio authored car, front three-quarter, brake/caliper close-up, engine-bay inspection, interior dashboard, custom creator vehicle, live ImGui overview and vehicle library. Preserves the original closure analysis: 66 final PNGs + 5 baseline failure PNGs under logs/vehicle-lab-validation/captures, 1,295/0 CPU contract, clean debug build, phases 1–6/8/10/12 PASS and 7/9/11 PARTIAL, documented flat-compatible Maximum rendering path, corrections and limitations.",
+    "date": "2027-01-01T16:00:34Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 11,
+    "bytes": 10448957,
+    "file": "reports/2027-01-01_vehicle_lab_runtime_validation_closure_illustrated.pdf",
+    "source": "vulkan-engine/logs/reports/vehicle-lab-validation/vehicle_lab_runtime_validation_closure.pdf",
+    "tags": [
+      "Vehicle Lab",
+      "Runtime Validation",
+      "Maximum Captures",
+      "Vulkan",
+      "Illustrated Edition",
+      "Closure",
+      "Phases 1–12"
+    ]
   }
 ]

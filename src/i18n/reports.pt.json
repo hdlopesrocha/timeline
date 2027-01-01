@@ -5308,5 +5308,21 @@
     ],
     "pages": 11,
     "bytes": 296852
+  },
+  "2027-01-01-vehicle-lab-runtime-validation-closure-illustrated": {
+    "title": "Vulkan Engine – Validação Runtime e Fecho do Vehicle Lab (Fases 1–12) — Edição Ilustrada",
+    "subtitle": "Galeria Maximum 1280×720 embebida: exterior, rodas/travões, inspecção, compartimento do motor, interior, creator e painéis UI ao vivo",
+    "summary": "Edição ilustrada do relatório de validação runtime e fecho do Vehicle Lab. Adiciona três placas de navegação derivadas rotuladas (27 miniaturas) mais 10 capturas individuais genuínas Maximum 1280×720 RADV Rembrandt embebidas directamente no PDF: carro studio authored, front three-quarter, close-up travão/caliper, inspecção engine-bay, interior dashboard, veículo custom creator, overview e vehicle library ImGui ao vivo. Preserva a análise de fecho original: 66 PNGs finais + 5 PNGs de falha baseline em logs/vehicle-lab-validation/captures, contrato CPU 1.295/0, build debug limpo, fases 1–6/8/10/12 PASS e 7/9/11 PARTIAL, caminho Maximum flat-compatible documentado, correcções e limitações.",
+    "tags": [
+      "Vehicle Lab",
+      "Validação Runtime",
+      "Capturas Maximum",
+      "Vulkan",
+      "Edição Ilustrada",
+      "Fecho",
+      "Fases 1–12"
+    ],
+    "pages": 11,
+    "bytes": 10448957
   }
 }
