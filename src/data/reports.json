@@ -8021,5 +8021,29 @@
       "Closure",
       "Phases 1–12"
     ]
+  },
+  {
+    "id": "2027-01-01-football-stadium-architectural-material-fidelity-audit",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine – Football Stadium Architectural Material Fidelity Audit and Root-Cause Diagnosis (Stadium-MAT-02 + Pitch Grass Addendum)",
+    "subtitle": "9 models/129 aliases/41 bases/54 profiles, 40 confirmed defects, live Maximum day/night evidence and 10 cm grass-grid root cause: audit-only",
+    "summary": "Audit-only STADIUM-MAT-02 football stadium architectural material fidelity and root-cause report with natural pitch grass addendum. Inspected nine stadium model programs, 129 material aliases, 41 active material bases and 54 stadium profiles plus material table/packed GPU records/generated 41-layer cache/compact live-stadium shader path/composite brushes/pitch grass SDF pipeline. Fresh genuine Maximum RADV Rembrandt live-procedural captures (28 day + 28 night fixed cameras plus extra live day/night views and debug images; compact-stadium shader compilation/adoption/selection logged with fallback_flat=false and validation-clean logs; no flat frame presented as live). Confirms 40 defects (4 Critical, 24 High, 10 Medium, 2 Low) plus 5 hypotheses. Primary architectural root causes: literal upper facade ring assigned to metal base 207 Stadium_Metal_Galvanised (metallic 0.86) over ~5,000 m²; non-energy-conserving specularStrength=0.50 with roughness only changing exponent so matte concrete/plaster/asphalt paints gloss/whiten; over-bright linear albedo/ACES/night clipping (54–83% interior pixels ≥200, night bathroom 85%); repeated 2D triplanar chevron/lozenge/leopard-spot cache patterns; missing painted concrete/render/coatings/ceramic wall+floor finishes/ceilings; post-lighting HSV colour; composite-brush coupling of roof braces/advertising/scoreboard/floodlight materials; cache layer saturation. Grass section \"Natural Football Pitch Grass — Distribution, Morphology and Anti-Pattern Analysis\": roots occupy central 60.2% of each 0.10 m cell (39.8% zero-root corridors forming 10 cm grid), uniform 48 roots/cell R2 constellation, 1 m² FFT 10 cycles/m peaks 40–80× neighbours, 10 cm autocorrelation maxima; thick round-cone spikes/shared up vector/LOD removal axis-aligned hash blocks/5.25 m parity stripes/sub-pixel aliasing/pitch lighting ambient mismatch; recommends STADIUM-GRASS-01 full-cell blue-noise placement, thin varied blades, analytic graze-safe slab/marked base + filtered coverage-preserving far LOD and matched lighting; audit-only no production changes.",
+    "date": "2027-01-01T19:05:21Z",
+    "category": "Audit",
+    "status": "Current",
+    "pages": 57,
+    "bytes": 5569627,
+    "file": "reports/2027-01-01_football_stadium_architectural_material_fidelity_audit.pdf",
+    "source": "vulkan-engine/logs/reports/stadium-material-fidelity-audit/football_stadium_architectural_material_fidelity_audit.pdf",
+    "tags": [
+      "Football Stadium",
+      "Material Fidelity",
+      "Architectural Materials",
+      "Pitch Grass",
+      "Root-Cause Audit",
+      "Live Procedural Shading",
+      "Vulkan",
+      "Stadium-MAT-02"
+    ]
   }
 ]

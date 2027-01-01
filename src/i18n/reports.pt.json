@@ -5324,5 +5324,22 @@
     ],
     "pages": 11,
     "bytes": 10448957
+  },
+  "2027-01-01-football-stadium-architectural-material-fidelity-audit": {
+    "title": "Vulkan Engine – Auditoria de Fidelidade de Materiais Arquitectónicos do Estádio de Futebol e Diagnóstico de Causa Raiz (Stadium-MAT-02 + Addendum Relvado)",
+    "subtitle": "9 modelos/129 aliases/41 bases/54 perfis, 40 defeitos confirmados, evidência Maximum dia/noite live e causa raiz da grelha de relva 10 cm: audit-only",
+    "summary": "Relatório audit-only STADIUM-MAT-02 de fidelidade de materiais arquitectónicos e causa raiz do Estádio de Futebol com addendum do relvado natural. Inspeccionou nove programas de modelo, 129 aliases de material, 41 bases activas e 54 perfis do estádio mais material table/registos GPU/empacotamento/cache gerada de 41 camadas/caminho shader compact live-stadium/composite brushes/pipeline SDF da relva. Capturas Maximum RADV Rembrandt live-procedural genuínas (28 dia + 28 noite câmaras fixas mais vistas/extra debug dia/noite; compilação/ado­pção/selecção compact-stadium registada com fallback_flat=false e logs validation-clean; nenhum frame flat apresentado como live). Confirma 40 defeitos (4 Critical, 24 High, 10 Medium, 2 Low) mais 5 hipóteses. Causas raiz arquitectónicas: anel superior da fachada atribuído literalmente a metal base 207 Stadium_Metal_Galvanised (metallic 0,86) em ~5.000 m²; specularStrength=0,50 não energeticamente conservador com roughness apenas a alterar expoente, fazendo concreto/reboco/asfalto/pintura brilhar/branquear; albedo linear sobre-brilhante/clipping ACES/noite (54–83% píxeis interiores ≥200, WC noite 85%); padrões repetidos 2D triplanar chevron/lozenge/leopard-spot; falta de concreto pintado/render/revestimentos/cerâmica paredes+pavimentos/tetos; HSV pós-iluminação; acoplamento composite-brush de apoios cobertura/publicidade/placares/floodlight; saturação de camadas de cache. Secção relva \"Natural Football Pitch Grass — Distribution, Morphology and Anti-Pattern Analysis\": raízes ocupam apenas 60,2% central de cada célula 0,10 m (39,8% corredores zero-raiz formando grelha 10 cm), constelação R2 uniforme 48 raízes/célula, FFT 1 m² picos 10 cycles/m 40–80× vizinhos, máximos autocorrelação 10 cm; spikes cone arredondados espessos/up vector partilhado/LOD removendo blades axis-aligned hash blocks/5.25 m parity stripes/aliasing sub-pixel/iluminação do relvado desalinhada; recomenda STADIUM-GRASS-01 colocação blue-noise full-cell, blades finas variadas, slab analítico graze-safe/marcado + far LOD filtrado coverage-preserving e iluminação matched; audit-only sem alterações de produção.",
+    "tags": [
+      "Estádio de Futebol",
+      "Fidelidade de Materiais",
+      "Materiais Arquitectónicos",
+      "Relva do Relvado",
+      "Auditoria Causa Raiz",
+      "Sombreamento Procedural Activo",
+      "Vulkan",
+      "Stadium-MAT-02"
+    ],
+    "pages": 57,
+    "bytes": 5569627
   }
 }
