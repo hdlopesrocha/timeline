@@ -5141,5 +5141,22 @@
     ],
     "pages": 20,
     "bytes": 351050
+  },
+  "2027-01-01-memory-geology-runtime-validation-closure": {
+    "title": "Vulkan Engine – Validação Runtime e Fecho de Gestão de Memória e Geologia Deep-Time (Tasks 27–29)",
+    "subtitle": "Budgets de memória limitados, degradação limpa sob restrição, capturas Maximum de geologia/timeline, validação GPU-assisted e matriz de fecho",
+    "summary": "Relatório consolidado de validação runtime e fecho das Tasks legacy 27–29: gestão hierárquica segura de memória/controlo de budgets do octree, estrutura geológica/evolução deep-time e timeline/história geológica determinística. Reporta 4.869 checks CPU explícitos/0 falhas incluindo nova regressão de cleanup, stress limitado em budgets seguros 64/128/192 MiB (RSS pico 13,9/20,4/24,4 MiB; alocação contabilizada dentro dos budgets; poupanças dedup 31,5–101,8 MB), e capturas Maximum genuínas RADV REMBRANDT (11 registos/21 PNGs mais 2 PNGs GPU-assisted) com zero erros de validação/VUIDs/device loss. Documenta correcções reais: MemoryBudgetController app-wide ligado via MyApp/recursos Vulkan/World/LocalScene octrees/GlobalTrees/BiomeTreeCache/máquina geológica/chunk residency, Stats diagnósticos de memória/linhas pool octree, 28 scripts de geologia sem GeologicalRockType.cpp, Task 29 diagnósticos/debug channels/overlay/harness de captura, e crash de cleanup sob budget restrito (deleteHandler/reportDeletedSubtree antes de slab recycling + regressão 2 checks). Cobre veredictos PASS/PARTIAL/NOT VERIFIED por task/cenário (saturação 32 GB intencionalmente NOT VERIFIED por segurança, substituída por stress limitado), desempenho, limitações e paths de evidência.",
+    "tags": [
+      "Gestão de Memória",
+      "Budgets Octree",
+      "Geologia Deep-Time",
+      "Timeline Geológica",
+      "Validação Runtime",
+      "Validação GPU-Assisted",
+      "Vulkan",
+      "Tasks 27–29"
+    ],
+    "pages": 15,
+    "bytes": 369850
   }
 }

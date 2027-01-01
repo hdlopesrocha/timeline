@@ -7761,5 +7761,29 @@
       "Vulkan",
       "Task M2"
     ]
+  },
+  {
+    "id": "2027-01-01-memory-geology-runtime-validation-closure",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine – Memory Management and Geological Deep-Time Runtime Validation and Closure (Tasks 27–29)",
+    "subtitle": "Bounded memory budgets, constrained clean degradation, geological/time-machine Maximum captures, GPU-assisted validation and closure matrix",
+    "summary": "Consolidated runtime validation and closure report for legacy Tasks 27–29: safe hierarchical memory management/octree budget control, geological structure/deep-time evolution and deterministic geological timeline/history. Reports 4,869 explicit CPU checks/0 failures including new cleanup regression, bounded stress at 64/128/192 MiB safe budgets (peak RSS 13.9/20.4/24.4 MiB; accounted allocation within budgets; dedup savings 31.5–101.8 MB), and genuine Maximum RADV REMBRANDT captures (11 records/21 PNGs plus 2 GPU-assisted PNGs) with zero validation errors/VUIDs/device loss. Documents real fixes: wired app-wide MemoryBudgetController through MyApp/Vulkan resources/World/LocalScene octrees/GlobalTrees/BiomeTreeCache/geological machine/chunk residency, Stats memory diagnostics/octree pool rows, 28 geology scripts missing GeologicalRockType.cpp, Task 29 diagnostics/debug channels/overlay/capture harness, and constrained-budget cleanup crash (deleteHandler/reportDeletedSubtree before slab recycling + 2-check regression). Covers per-task/per-scenario PASS/PARTIAL/NOT VERIFIED verdicts (32 GB saturation intentionally NOT VERIFIED due safety, replaced by bounded stress), performance, limitations and evidence paths.",
+    "date": "2027-01-01T01:29:27Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 15,
+    "bytes": 369850,
+    "file": "reports/2027-01-01_memory_geology_runtime_validation_closure.pdf",
+    "source": "vulkan-engine/logs/reports/memory-geology-validation/memory_geology_runtime_validation_closure.pdf",
+    "tags": [
+      "Memory Management",
+      "Octree Budgets",
+      "Geological Deep-Time",
+      "Geological Timeline",
+      "Runtime Validation",
+      "GPU-Assisted Validation",
+      "Vulkan",
+      "Tasks 27–29"
+    ]
   }
 ]
