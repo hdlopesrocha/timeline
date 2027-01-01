@@ -7737,5 +7737,29 @@
       "Architecture Audit",
       "Task M1"
     ]
+  },
+  {
+    "id": "2027-01-01-morton-coherent-ray-batching-cpu-feasibility",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine – Morton-Coherent Ray Batching: Task M2 CPU-Only Feasibility Prototype and Gate Assessment",
+    "subtitle": "8,673 correctness checks, 420-case matrix, grouping proxies, CPU prep scaling and Gates A–E: PASS WITH LIMITATIONS, Option 2 refine CPU prototype",
+    "summary": "Task M2 CPU-only feasibility prototype for Morton-coherent ray batching: transient BatchRay descriptor with opaque payload preservation, strategies S0 original through S1 Morton-2D pixel, S2 Morton-3D origin (8/10/12-bit), S3 origin+direction octahedral buckets, S4 tile-local/region groups, S5 root/common-prefix grouping; comparison/stable/LSD radix sorting, bucket classification, compaction and exact ID/payload reconstruction; deterministic primary/secondary/mixed/multi-root datasets and 64K–4M sweeps (8M safely skipped over budget). Reports 8,673 correctness checks/0 normal and ASan/UBSan, 420-case full matrix, Gate A correctness PASS, Gate B grouping signal PASS (90.32% primary-coherent and 82.63% secondary-coherent page-switch proxy reduction; 99.48% secondary-divergent origin-step reduction), Gate C preparation overhead FAIL (pre-registered 4M/1M scaling ratio 10.98 > 5.0; host-load-sensitive supplementary ratios 2.1–4.7), Gate D memory PASS (228.44 B/ray max), honest CPU-only limitations and Option 2 recommendation to refine the CPU prototype before any GPU experiment.",
+    "date": "2027-01-01T00:56:48Z",
+    "category": "Research",
+    "status": "Current",
+    "pages": 20,
+    "bytes": 351050,
+    "file": "reports/2027-01-01_morton_coherent_ray_batching_cpu_feasibility.pdf",
+    "source": "vulkan-engine/logs/reports/morton-coherent-ray-batching/morton_coherent_ray_batching_cpu_feasibility.pdf",
+    "tags": [
+      "Morton",
+      "Ray Batching",
+      "CPU Prototype",
+      "Feasibility",
+      "Benchmark",
+      "Cache Locality",
+      "Vulkan",
+      "Task M2"
+    ]
   }
 ]

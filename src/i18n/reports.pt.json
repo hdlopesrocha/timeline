@@ -5124,5 +5124,22 @@
     ],
     "pages": 31,
     "bytes": 432608
+  },
+  "2027-01-01-morton-coherent-ray-batching-cpu-feasibility": {
+    "title": "Vulkan Engine – Morton-Coherent Ray Batching: Protótipo CPU-Only de Viabilidade da Task M2 e Avaliação dos Gates",
+    "subtitle": "8.673 checks de correcção, matriz de 420 casos, proxies de agrupamento, scaling de preparação CPU e Gates A–E: PASS WITH LIMITATIONS, Option 2 refinar protótipo CPU",
+    "summary": "Protótipo CPU-only de viabilidade da Task M2 para Morton-coherent ray batching: descritor transitório BatchRay com preservação de payload opaco, estratégias S0 original até S1 Morton-2D pixel, S2 Morton-3D origin (8/10/12-bit), S3 origin+direction buckets octaédricos, S4 grupos tile-local/região, S5 root/common-prefix grouping; sorting comparison/stable/LSD radix, classificação bucket, compactação e reconstrução exacta de ID/payload; datasets determinísticos primários/secundários/mistos/multi-root e sweeps 64K–4M (8M saltado com segurança acima do budget). Reporta 8.673 checks de correcção/0 normal e ASan/UBSan, matriz completa de 420 casos, Gate A correcção PASS, Gate B sinal de agrupamento PASS (redução proxy page-switch 90,32% primário coerente e 82,63% secundário coerente; 99,48% redução origin-step secundário divergente), Gate C overhead de preparação FAIL (ratio pré-registado 4M/1M 10,98 > 5,0; ratios suplementares 2,1–4,7 sensíveis à carga do host), Gate D memória PASS (228,44 B/ray máx), limitações honestas CPU-only e recomendação Option 2 refinar o protótipo CPU antes de qualquer experiência GPU.",
+    "tags": [
+      "Morton",
+      "Ray Batching",
+      "Protótipo CPU",
+      "Viabilidade",
+      "Benchmark",
+      "Localidade de Cache",
+      "Vulkan",
+      "Task M2"
+    ],
+    "pages": 20,
+    "bytes": 351050
   }
 }
