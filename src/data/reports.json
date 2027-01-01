@@ -7369,6 +7369,30 @@
     ]
   },
   {
+    "id": "2026-12-31-human-pelvic-girdle-anatomical-reconstruction-revised",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Complete Anatomical Pelvic Girdle Reconstruction",
+    "subtitle": "Task 07 · Revised final 12-page edition with iliac-wing fan refinement, 99-primitive pelvic geometry, 51 Maximum captures and visual plates",
+    "summary": "Revised 12-page Task 07 reconstruction report for the complete adult human pelvic girdle in the analytical-SDF Human Character system, updated after the initial reconstruction (cc010e12) and the final iliac-wing orientation/landmark refinement (514846cc). Emits 99 pelvic bone/cartilage primitives (98 hip-bone plus the Pelvis symphysis anchor) built from reusable landmarks: curved flared iliac wings as three variable-width SweptTube fan panels per side with continuous crests and spine capsules; ischium body, tuberosity, spine and ramus; pubis body, symphyseal cartilage, superior/inferior rami and pectineal/crest ridges; concave lateral-opening acetabular cups with rim and open inferior notch centred on the unchanged femoral head; genuine open obturator foramina and greater/lesser sciatic notches; bilateral SIJ cartilage discs, pubic symphysis fibrocartilage disc and 447-entry FasciaCatalogue (17 validated primary pelvic ligament entries); 366-muscle catalogue with four new bilateral pelvic-floor muscles in a PelvicFloor compartment; measurable inlet/outlet planes and male/female/custom morphology profiles; 15 pelvic inspection modes (138 total) with isolation and sagittal cutaway; and 12 passing suites with 7,608 checks/0 failures. Adds Maximum-quality visual evidence (51 genuine 1280×720 screenshots across 25 groups with zero validation errors and labelled composite plates), performance/memory analysis and explicit PARTIAL/NOT IMPLEMENTED limitations for volumetric levator/sphincter detail, visceral pelvic organs and proximal-femur redesign.",
+    "date": "2026-12-31T09:55:43Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 12,
+    "bytes": 7551434,
+    "file": "reports/2026-12-31_human_pelvic_girdle_anatomical_reconstruction_revised.pdf",
+    "source": "vulkan-engine/logs/reports/human-pelvic-girdle/human_pelvic_girdle_anatomical_reconstruction.pdf",
+    "tags": [
+      "Human Anatomy",
+      "Pelvic Girdle",
+      "Skeletal System",
+      "SDF",
+      "Vulkan",
+      "Validation",
+      "Maximum Plates",
+      "Current"
+    ]
+  },
+  {
     "id": "2026-12-31-botanical-foliage-wind-response-override-implementation",
     "project": "Vulkan Engine",
     "title": "Explicit Foliage Wind-Response Override Semantics and Zero-Value Correction — Implementation Report (Task 32C)",
@@ -7390,6 +7414,29 @@
       "Vulkan",
       "Validation",
       "Task 32C"
+    ]
+  },
+  {
+    "id": "2026-12-31-handbook-task-g",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Technical Handbook",
+    "subtitle": "Architecture, Algorithms and Decisions · Camera-Prioritized Morton Phase 6B Task G worktree snapshot (637 pp)",
+    "summary": "Interim 637-page illustrated technical handbook built in the Phase 6B Task G worktree during camera-prioritized Morton and progressive SDF implementation. Preserves the canonical handbook structure with that task's documentation updates as a dated worktree snapshot; it is archived alongside the task implementation report and does not replace the integrated handbook edition.",
+    "date": "2026-12-31T10:32:14Z",
+    "category": "Handbook",
+    "status": "Snapshot",
+    "pages": 637,
+    "bytes": 5867600,
+    "file": "reports/2026-12-31_handbook_task_g_worktree.pdf",
+    "source": "vulkan-engine/logs/camera-prioritized-morton/task-g/handbook-main.pdf",
+    "tags": [
+      "Vulkan Engine",
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Worktree Snapshot",
+      "Task G",
+      "Snapshot"
     ]
   },
   {
@@ -7880,6 +7927,28 @@
       "Vulkan",
       "Closure",
       "Phases 0–10"
+    ]
+  },
+  {
+    "id": "2027-01-01-handbook",
+    "project": "Vulkan Engine",
+    "title": "Vulkan Engine — Technical Handbook",
+    "subtitle": "Architecture, Algorithms and Decisions · 1 Jan 2027 definitive integrated edition (650 pp)",
+    "summary": "Definitive 650-page illustrated technical handbook for the Vulkan Engine, updated after Phase 6B Task H final validation and closure, the revised pelvic girdle reconstruction with Maximum visual evidence, Clothes Lab runtime closure, human anatomy upgrades and other current workstreams. Adds the Phase 6B Task H acceptance/closure section (deterministic batched parent-child expansion, full-table water convergence, stress and cold/warm shader/sanitizer regressions), refreshed anatomy and validation sections and regenerated charts while consolidating architecture, algorithms, data layouts, runtime controls, design decisions, validation methodology and archived-report conventions; this is the canonical integrated handbook edition.",
+    "date": "2027-01-01T05:32:17Z",
+    "category": "Handbook",
+    "status": "Current",
+    "pages": 650,
+    "bytes": 5908870,
+    "file": "reports/2027-01-01_handbook.pdf",
+    "source": "vulkan-engine/logs/handbook/main.pdf",
+    "tags": [
+      "Vulkan Engine",
+      "Handbook",
+      "Architecture",
+      "Algorithms",
+      "Phase 6B",
+      "Current"
     ]
   },
   {

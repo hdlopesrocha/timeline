@@ -4860,6 +4860,23 @@
     "pages": 9,
     "bytes": 268494
   },
+  "2026-12-31-human-pelvic-girdle-anatomical-reconstruction-revised": {
+    "title": "Vulkan Engine — Reconstrução Anatómica Completa da Cintura Pélvica",
+    "subtitle": "Tarefa 07 · Edição final revista de 12 páginas com refinamento do leque da asa ilíaca, 99 primitivas pélvicas, 51 capturas Maximum e pranchas visuais",
+    "summary": "Relatório revisto de 12 páginas da reconstrução da Tarefa 07 da cintura pélvica humana adulta completa no sistema Human Character SDF analítico, actualizado após a reconstrução inicial (cc010e12) e o refinamento final da orientação/landmarks da asa ilíaca (514846cc). Emite 99 primitivas pélvicas de osso/cartilagem (98 do osso da anca mais a âncora da sínfise Pelvis) construídas a partir de landmarks reutilizáveis: asas ilíacas curvas e flared em leque de três painéis SweptTube de largura variável por lado com cristas contínuas e cápsulas de espinha; corpo, tuberosidade, espinha e ramo do ísquio; corpo, cartilagem simpática, ramos superior/inferior e cristas pectínea/crista do púbis; cúpulas acetabulares côncavas de abertura lateral com bordo e entalhe inferior aberto centradas na cabeça femoral inalterada; forames obturados e entalhes ciáticos maior/menor genuinamente abertos; discos de cartilagem SIJ bilaterais, disco fibrocartilagíneo da sínfise púbica e FasciaCatalogue com 447 entradas (17 entradas ligamentares pélvicas primárias validadas); catálogo de 366 músculos com quatro novos músculos bilaterais do pavimento pélvico no compartimento PelvicFloor; planos de entrada/saída mensuráveis e perfis de morfologia masculino/feminino/personalizado; 15 modos de inspecção pélvica (138 totais) com isolamento e corte sagital; e 12 suites aprovadas com 7.608 checks/0 falhas. Acrescenta evidência visual Maximum (51 capturas genuínas 1280×720 em 25 grupos sem erros de validação e pranchas compostas rotuladas), análise de desempenho/memória e limitações explícitas PARTIAL/NOT IMPLEMENTED para detalhe volumétrico do levantador/esfíncter, órgãos pélvicos viscerais e redesenho do fémur proximal.",
+    "tags": [
+      "Anatomia Humana",
+      "Cintura Pélvica",
+      "Sistema Esquelético",
+      "SDF",
+      "Vulkan",
+      "Validação",
+      "Pranchas Maximum",
+      "Actual"
+    ],
+    "pages": 12,
+    "bytes": 7551434
+  },
   "2026-12-31-botanical-foliage-wind-response-override-implementation": {
     "title": "Semântica Explícita do Override de Wind-Response das Folhagens e Correcção do Valor Zero — Relatório de Implementação (Task 32C)",
     "subtitle": "Presença de override via std::optional, isolamento de handler obsoleto em material views e fail-safe determinístico para não-finitos",
@@ -4876,6 +4893,22 @@
     ],
     "pages": 6,
     "bytes": 223871
+  },
+  "2026-12-31-handbook-task-g": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Arquitectura, Algoritmos e Decisões · instantâneo da worktree da Tarefa G da Fase 6B de Morton Priorizado pela Câmara (637 pp)",
+    "summary": "Instantâneo intercalar de 637 páginas do manual técnico visual construído na worktree da Tarefa G da Fase 6B durante a implementação de Morton priorizado pela câmara e SDF progressivo. Preserva a estrutura canónica do manual com as actualizações de documentação dessa tarefa como instantâneo datado da worktree; é arquivado ao lado do relatório de implementação da tarefa e não substitui a edição integrada do manual.",
+    "tags": [
+      "Vulkan Engine",
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Instantâneo de Worktree",
+      "Tarefa G",
+      "Instantâneo"
+    ],
+    "pages": 637,
+    "bytes": 5867600
   },
   "2026-12-31-camera-prioritized-morton-task-g-implementation": {
     "title": "Renderização SDF Progressiva com Morton Priorizado por Câmara: Relatório de Implementação da Task G da Phase 6B",
@@ -5226,6 +5259,21 @@
     ],
     "pages": 11,
     "bytes": 281347
+  },
+  "2027-01-01-handbook": {
+    "title": "Vulkan Engine — Manual Técnico",
+    "subtitle": "Arquitectura, Algoritmos e Decisões · edição integrada definitiva de 1 de Jan de 2027 (650 pp)",
+    "summary": "Manual técnico visual definitivo de 650 páginas do Vulkan Engine, actualizado após a validação final e fecho da Fase 6B Task H, a reconstrução revista da cintura pélvica com evidência visual Maximum, o fecho runtime do Clothes Lab, as actualizações de anatomia humana e outros fluxos actuais. Acrescenta a secção de aceitação/fecho da Fase 6B Task H (expansão determinística em lote pai-filho, convergência total de água, stress e regressões de shaders a frio/quente e sanitizers), secções de anatomia e validação actualizadas e gráficos regenerados, consolidando arquitectura, algoritmos, disposições de dados, controlos de runtime, decisões de engenharia, método de validação e convenções do arquivo de relatórios; esta é a edição integrada canónica do manual.",
+    "tags": [
+      "Vulkan Engine",
+      "Manual",
+      "Arquitectura",
+      "Algoritmos",
+      "Fase 6B",
+      "Actual"
+    ],
+    "pages": 650,
+    "bytes": 5908870
   },
   "2027-01-01-morton-coherent-ray-batching-cpu-payload-gather-refinement": {
     "title": "Vulkan Engine – Morton-Coherent Ray Batching: Refinamento de Tráfego P96 Gather/Keygen da Task M6 e Reavaliação Gate C em Host Calmo",
