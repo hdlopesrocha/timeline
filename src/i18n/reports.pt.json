@@ -5424,5 +5424,20 @@
     ],
     "pages": 9,
     "bytes": 320933
+  },
+  "2027-01-02-human-anatomy-persistence-migration": {
+    "title": "Fundação de Persistência e Migração da Anatomia do Personagem (Anatomia Humana Tarefa 02)",
+    "subtitle": "Versionamento explícito de esquema 1/ausente→2, serialização de regiões de pele 36×16 por identificador estável, JSON canónico e transição de hash de conteúdo versionado, compatibilidade com consumidores/caches",
+    "summary": "Implementação Tarefa 02 da fundação de persistência/migração da anatomia do personagem. Adiciona CharacterAnatomySchema versão actual 2 com versões suportadas 1/ausente até 2, migração JSON pura determinística e idempotente separada de sanitize/validate, migração do array posicional skin.regions do esquema 1 para objecto indexado por characterRegionId() estável (36 regiões, 16 modificadores, defaults em falta, ids desconhecidos ignorados, entradas malformadas ignoradas sem corromper outras), leitura legada posicional preservada e escrita canónica, rejeição explícita de arrays posicionais/versões futuras/inválidas no esquema 2 sem mutar o alvo, JSON canónico determinístico com ordem de campos explícita e regiões lexicográficas e normalização de zero negativo, contentHash FNV-1a versionado e separado por domínio sobre JSON canónico do esquema 2 com transição documentada de hashes legados (não preservados), compatibilidade CharacterDefinition/cenas/cache geométrica/sidecar GPU com ordem de CharacterRegion e layout do sidecar inalterados. Verificação: nova suite de persistência 458 checks/0 (incluindo semântica de human-character.vkscene), human_anatomy 3 165/0, validation 2 427/0, human_character 2 050/0, integumentary 33/0, scene documents 436/0; make -j8 debug exit 0 com link bin/app e zero warnings da tarefa; make docs handbook construído; relatório 6 páginas com figuras/tabelas e limitações explícitas.",
+    "tags": [
+      "Anatomia Humana",
+      "Persistência",
+      "Migração de Esquema",
+      "Serialização Canónica",
+      "Vulkan",
+      "Tarefa 02"
+    ],
+    "pages": 6,
+    "bytes": 224945
   }
 }

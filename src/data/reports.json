@@ -8163,5 +8163,27 @@
       "Vulkan",
       "TASK 01"
     ]
+  },
+  {
+    "id": "2027-01-02-human-anatomy-persistence-migration",
+    "project": "Vulkan Engine",
+    "title": "Character Anatomy Persistence and Migration Foundation (Human Anatomy Task 02)",
+    "subtitle": "Explicit schema versioning 1/absent→2, identifier-keyed 36×16 skin-region serialization, canonical JSON and versioned content hash transition, consumer/cache compatibility",
+    "summary": "Task 02 implementation of the character anatomy persistence/migration foundation. Adds CharacterAnatomySchema current version 2 with supported versions 1/absent through 2, deterministic idempotent pure JSON migration separate from sanitize/validate, schema-1 positional skin.regions array migrated to stable characterRegionId()-keyed object (all 36 regions, 16 modifiers, missing defaults, unknown ids ignored, malformed entries skipped without corrupting others), legacy positional reading preserved and canonical writer, explicit schema 2 rejection of positional arrays/future/invalid versions without mutating target, canonical deterministic JSON with explicit field order and lexicographic region ordering plus negative-zero normalization, versioned domain-separated FNV-1a contentHash over canonical schema-2 JSON with documented legacy hash transition (legacy hashes not preserved), CharacterDefinition/scene/geometry-cache/GPU-sidecar compatibility with unchanged CharacterRegion ordering and sidecar layout. Verification: new persistence suite 458 checks/0 (incl. human-character.vkscene authored semantics), human_anatomy 3,165/0, validation 2,427/0, human_character 2,050/0, integumentary 33/0, scene documents 436/0; make -j8 debug exit 0 linking bin/app with zero task warnings; make docs handbook built; report 6 pages with figures/tables and explicit limitations.",
+    "date": "2027-01-02T01:23:11Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 6,
+    "bytes": 224945,
+    "file": "reports/2027-01-02_human_anatomy_persistence_migration.pdf",
+    "source": "vulkan-engine/logs/reports/human-anatomy-persistence/human_anatomy_persistence_migration.pdf",
+    "tags": [
+      "Human Anatomy",
+      "Persistence",
+      "Schema Migration",
+      "Canonical Serialization",
+      "Vulkan",
+      "Task 02"
+    ]
   }
 ]
