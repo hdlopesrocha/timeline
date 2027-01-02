@@ -5514,5 +5514,20 @@
     ],
     "pages": 14,
     "bytes": 24058519
+  },
+  "2027-01-02-wildlife-anatomy-biomechanics-task03-species-anatomy": {
+    "title": "Anatomia e Biomecânica da Vida Selvagem Tarefa 03 — Schema Anatómico por Espécie e Builders SDF Analíticos Reutilizáveis",
+    "subtitle": "Schema anatómico data-driven das 13 espécies, builders reutilizáveis cápsula/elipsoide, validação LOD/cache/AABB, capturas Maximum congeladas 34 vistas + 52 suplementares",
+    "summary": "Tarefa 03 substitui o plano corporal genérico Wildlife por uma camada de construção anatómica específica por espécie. Adiciona schema anatómico normalizado de capacidade fixa em src/world/wildlife/anatomy/ cobrindo body plan, cabeça/focinho/bico tipado/mandíbula/olhos/orelhas/antenas/presas ancoradas na mandíbula/hastes ramificadas/chifres, pares de membros semânticos explícitos e pés (pata/casco/garras/palmado/talão), asas emplumadas dobradas/estendidas, caudas (lóbulos/ponteira/leque de penas), espinhos dorsais limitados, insectos de três regiões listrados; sanitize, contentHash explícito, catálogo explícito das 13 espécies, resolver de flags/override e fallback genérico sanitizado; layout/persistência do perfil inalterados. Adiciona builder CPU reutilizável WildlifeAnatomyBuilder em src/render/passes/wildlife/anatomy/ (partes elipsoides, cadeias afiladas, pares espelhados, focinhos/bicos/mandíbulas, hastes/chifres, membros/pés, pares de asas, caudas, espinhos, corpos de insectos) emitindo apenas registos de paleta DynamicSdfBodyGpu cápsula/elipsoide de 192 bytes inalterados com ordem/seeds determinísticos, AABBs conservadores apertados, piso 1e-4m, salto de input malformado, sem switch por espécie; renderer resolve anatomia, override opcional, estende poseSignature com contentHash da anatomia + todos os inputs. Todas as 13 espécies explícitas e verificadas visualmente: hastes ramificadas (veado 4 pontas vs corço 2), javali barril/focinho cunha/disco nasal/presas na mandíbula/cascos robustos/cauda tufada, lebre orelhas longas/coxas traseiras potentes/pés traseiros grandes, lobo vs raposa proporções distintas/focinho pontiagudo/orelhas/caudas felpudas + ponta branca da raposa, faisão/pato/gavião bicos afilados/achatados/em gancho/pés garras/palmados/talões/asas emplumadas/caudas em camadas ou leque, ouriço 52/20/6 espinhos dorsais limitados sem cobrir olhos/focinho/pés, lagarto tronco alongado/membros esquadriados com garras/cauda 6 nós, rã sem cauda/corpo compacto/olhos dorsais/membros traseiros potentes dobrados/pés traseiros palmados, abelha 3 tagmas/listras amarelo-preto/olhos compostos/2 antenas de 2 segmentos/6 pernas/4 asas membranosas (2 pares). Verificação: nova suite wildlife_anatomy 67/0, wildlife ecosystem 239/0, insect 126/0, scenes 436/0, human character 2 050/0, human anatomy 3 165/0, persistence 482/0, clothes 358/0; build 0 warnings task-source; shaders 87/87 spirv-val clean; docs construídos; câmaras congeladas Task01 15 runs/34 views + suplementares separadas 13 runs/52 views genuínas Maximum 1280x720 com 0 erros validação/VUID/device-lost, SHA-256 verificado, evidência Task01/02 intacta. Orçamentos: near/mid/far 28-91/22-48/9-18 por animal; overview 13 espécies 749/483/196 corpos = 143 808 B near (36,57% do teto inalterado 384 KiB); pior caso 91 primitivas near (ouriço) -> 22 animais no teto; schema estático 38 584 B; overview fresh 85,86 us vs cached 14,55 us/frame; builder por espécie 2,57-30,11 us. Relatório 18pp com assets commitados. Limites: SDF analítico cápsula/elipsoide estilizado, sem animação esquelética/IK/músculo/crescimento/microtextura/novas espécies; ids custom fallback genérico; overrides em memória não persistidos; vistas congeladas pequenas para abelha/rã/lagarto exigem vistas suplementares.",
+    "tags": [
+      "Vida Selvagem",
+      "Schema Anatómico",
+      "Builders SDF Analíticos",
+      "Biomecânica",
+      "Vulkan",
+      "Tarefa 03"
+    ],
+    "pages": 18,
+    "bytes": 13196596
   }
 }

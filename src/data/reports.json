@@ -8295,5 +8295,27 @@
       "Vulkan",
       "Task 02"
     ]
+  },
+  {
+    "id": "2027-01-02-wildlife-anatomy-biomechanics-task03-species-anatomy",
+    "project": "Vulkan Engine",
+    "title": "Wildlife Anatomy & Biomechanics Task 03 — Species-Specific Anatomy Schema and Reusable Analytic SDF Builders",
+    "subtitle": "Data-driven 13-species anatomy schema, reusable capsule/ellipsoid builders, LOD/cache/AABB validation, frozen 34-view + 52 supplementary Maximum captures",
+    "summary": "Task 03 replaces the generic Wildlife body plan with a species-specific anatomical construction layer. Adds fixed-capacity normalized anatomy schema in src/world/wildlife/anatomy/ covering body plan, head/muzzle/typed beak/jaw/eyes/ears/antennae/jaw-anchored tusks/branching antlers/horns, explicit semantic limb pairs and feet (paw/hoof/clawed/webbed/talon), folded/extended feathered wings, tails (bushy lobes/tip/feather fan), bounded dorsal spines, three-region striped insects; sanitize, explicit-field contentHash, explicit 13-species catalogue, profile flag/override resolver and sanitized generic fallback; profile layout/persistence unchanged. Adds reusable CPU WildlifeAnatomyBuilder in src/render/passes/wildlife/anatomy/ (ellipsoid parts, tapered chains, mirrored pairs, muzzles/beaks/jaws, antlers/horns, limbs/feet, wing pairs, tails, spines, insect bodies) emitting only unchanged 192-byte DynamicSdfBodyGpu capsule/ellipsoid palette records with deterministic order/seeds, tight conservative AABBs, 1e-4m floor, malformed-input skipping, no species switch; renderer resolves anatomy, optional override, extends poseSignature with anatomy contentHash + all inputs. All 13 species explicit and visually verified: branched antlers (red 4 tines vs roe 2), boar barrel/wedge snout/nose disc/jaw tusks/stout hooves/tuft tail, hare long ears/powerful hind thighs/enlarged hind feet, wolf vs fox distinct proportions/pointed muzzle/ears/bushy tails + fox white tip, pheasant/mallard/hawk tapered/flat/hooked beaks/clawed/webbed/talon feet/feathered wings/layered or fanned tails, hedgehog 52/20/6 bounded dorsal quills clipped clear of eyes/snout/feet, lizard elongated trunk/splayed clawed limbs/6-node tail, frog tailless compact/dorsal eyes/powerful folded hind limbs/webbed rear feet, bumblebee 3 tagmata/yellow-black stripes/compound eyes/2 two-segment antennae/6 legs/4 membrane wings (2 pairs). Verification: new wildlife_anatomy suite 67/0, wildlife ecosystem 239/0, insect 126/0, scenes 436/0, human character 2050/0, human anatomy 3165/0, persistence 482/0, clothes 358/0; build 0 task-source warnings; shaders 87/87 spirv-val clean; docs built; frozen Task01 cameras 15 runs/34 views + separate supplementary 13 runs/52 views all genuine Maximum 1280x720 with 0 validation errors/VUID/device-lost, SHA-256 verified, Task01/02 evidence untouched. Budgets: near/mid/far 28-91/22-48/9-18 per animal; 13-species overview 749/483/196 bodies = 143,808 B near (36.57% of unchanged 384 KiB cap); worst-case 91 near primitives (hedgehog) -> 22 animals in cap; static schema 38,584 B; overview fresh 85.86 us vs cached 14.55 us/frame; per-species builder 2.57-30.11 us. Report 18pp with committed assets. Limits: stylized analytic capsule/ellipsoid SDF, no skeletal animation/IK/muscle/growth/microtexture/new species; custom ids generic fallback; in-memory overrides not persisted; frozen frames tiny for bee/frog/lizard so supplementary close views needed.",
+    "date": "2027-01-02T08:12:08Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 18,
+    "bytes": 13196596,
+    "file": "reports/2027-01-02_wildlife_anatomy_biomechanics_task03_species_anatomy.pdf",
+    "source": "vulkan-engine/logs/reports/wildlife-anatomy-biomechanics-task03/wildlife_anatomy_biomechanics_task03_species_anatomy.pdf",
+    "tags": [
+      "Wildlife",
+      "Anatomy Schema",
+      "Analytic SDF Builders",
+      "Biomechanics",
+      "Vulkan",
+      "Task 03"
+    ]
   }
 ]
