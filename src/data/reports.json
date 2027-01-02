@@ -8317,5 +8317,27 @@
       "Vulkan",
       "Task 03"
     ]
+  },
+  {
+    "id": "2027-01-02-earth-global-planetary-representation-implementation",
+    "project": "Vulkan Engine",
+    "title": "Persistent Global Earth Representation and Camera-Driven Terrain Refinement (Moon-to-Earth Task 03)",
+    "subtitle": "Persistent Earth body, always-available global sphere renderer with zero terrain chunks, deterministic procedural spherical SDF, camera/trajectory-driven four-tier octree refinement, curved ocean and reused chunk residency/paging",
+    "summary": "TASK 03 implementation of persistent global Earth representation and camera-driven terrain refinement. Adds EarthPlanetaryBody (stable earth identity, 6371 km radius, base orientation+spin rotation, double astronomical/geodetic transforms/worldId), always-available Level A EarthGlobalRepresentation + compact deterministic 512x256 RGBA32F global map (2,097,152 B GPU; zero terrain chunks) with EarthGlobeRenderer/EarthGlobe.frag complete sphere, curved sea-level ocean, map-gradient land normals, 11 material classes and ocean scatter/specular; deterministic procedural 1-Lipschitz EarthTerrainSdf radial graph (L=1.263, sampled max ratio 0.797; fictional continents/islands, shelves/ocean floors, plains/plateaus/valleys/ridged mountains/polar ice/rivers/lakes/coastlines/11 classes; explicitly not measured geography); EarthTerrainOctree reusing existing Octree/OctreeNode zero-chunk sentinel root and EarthTerrainRegionSdf/Octree::apply; EarthRefinementPlanner order CurrentVicinity→PredictedTrajectory→VisibleRegion→SeamNeighborhood at Global/Regional/Local/Maximum tiers; ancestor sanitization/leaf brushes/material palette continuity/global land suppression inside refined spheres/ocean curved global; camera precision fixes (direct view basis, trace rays from view-projection rotation rows/scales, sky basis) and primary trace ceiling 16,384 steps; EarthChunkResidency reusing ChunkResidencyManager/ChunkPager/ChunkStore/OCTREE_GZIP layer earth-surface with Task01 predictive trajectory registration and memory budgets; optional EarthBodyReference in .vkanim (geometry keys rejected, deterministic direct seek=playback); earth-global.vkscene/EarthGlobalScene with VULKAN_EARTH_VIEW space|globe|regional|local|surface|ocean|coast and capture script. Verification: new earth_global suite 174/0 including mandatory complete-Earth-with-zero-detailed-chunks PASS (chunks=0, surfaceNodes=0, octreeNodes=1); regressions animation studio CPU/project 476+command 367+weather 15+offline 173+overlay 67+clock 31, lunar octree 142, planetary navigation 32,827, scene documents 436; build 0 warnings; shaders glslc+spirv-val clean; docs built; five Maximum 1280x720 validation-clean captures space/regional/local/surface/ocean with 0 validation errors/VUID/device-lost. Measurements: global map ~105ms, elevation eval ~0.76us/full sample ~5.1us; root init ~0.08ms; regional ~12ms/1153 nodes; local ~322ms/18105 nodes; max ~94ms/19217 nodes; reserved 2,176-2,304 KiB; residency save 134ms/page-out 47ms/page-in 30ms ~498KB; GPU debug space 4.06ms/1 node/0 chunks, regional 354.4ms/1113 nodes/187 chunks, local 238.2ms/2345 nodes/457 chunks, surface 1592.2ms/38345 nodes/5122 chunks, ocean 86.1ms/2169 nodes/362 chunks. Honest limits: procedural fictional geography not measured Earth; sphere-clipped local patches produce circular map→local boundaries and coarse facets with some thin seams at 32m close-ups; local shading reuses existing terrain textures and shading pass still reconstructs ray via invViewProjection (primary trace/sky fixed; hitPos-camera follow-up); ocean curved global sea level only; no atmosphere/entry/weather/complete cinematic/botanical destination. Report 8pp + measurements JSON.",
+    "date": "2027-01-02T09:56:42Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 8,
+    "bytes": 304218,
+    "file": "reports/2027-01-02_earth_global_planetary_representation_implementation.pdf",
+    "source": "vulkan-engine/logs/reports/earth-global-planetary-representation/earth_global_planetary_representation_implementation.pdf",
+    "tags": [
+      "Earth",
+      "Planetary Representation",
+      "Procedural Terrain",
+      "Octree Refinement",
+      "Vulkan",
+      "TASK 03"
+    ]
   }
 ]

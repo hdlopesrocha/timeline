@@ -5529,5 +5529,20 @@
     ],
     "pages": 18,
     "bytes": 13196596
+  },
+  "2027-01-02-earth-global-planetary-representation-implementation": {
+    "title": "Representação Global Persistente da Terra e Refinamento de Terreno Guiado pela Câmara (Lua-para-Terra Tarefa 03)",
+    "subtitle": "Corpo Terra persistente, renderer de esfera global sempre disponível com zero chunks de terreno, SDF esférico procedural determinístico, refinamento octree em 4 níveis guiado por câmara/trajectória, oceano curvo e residência/paginação reutilizada",
+    "summary": "Implementação TASK 03 da representação global persistente da Terra e refinamento de terreno guiado pela câmara. Adiciona EarthPlanetaryBody (identidade earth estável, raio 6371 km, orientação base+rotação spin, transformações duplas astronómicas/geodésicas/worldId), Level A EarthGlobalRepresentation sempre disponível + mapa global RGBA32F 512x256 determinístico compacto (2 097 152 B GPU; zero chunks de terreno) com EarthGlobeRenderer/EarthGlobe.frag esfera completa, oceano curvo ao nível do mar, normais de terra por gradiente do mapa, 11 classes de material e scatter/specular oceânico; EarthTerrainSdf procedural 1-Lipschitz determinístico (L=1.263, ratio máximo amostrado 0.797; continentes/ilhas fictícios, plataformas/fundos oceânicos, planícies/planaltos/valeiros/montanhas em crista/gelo polar/rios/lagos/costas/11 classes; explicitamente não geografia medida); EarthTerrainOctree reutilizando Octree/OctreeNode existente com raiz sentinela zero-chunk e EarthTerrainRegionSdf/Octree::apply; EarthRefinementPlanner ordem CurrentVicinity→PredictedTrajectory→VisibleRegion→SeamNeighborhood nos níveis Global/Regional/Local/Maximum; sanitização de ancestrais/brushes de folhas/paleta de materiais/continuidade/supressão de terra global dentro de esferas refinadas/oceano global curvo; correcções de precisão de câmara (base de view directa, raios de trace de linhas/escalas da view-projection, base sky) e limite de trace primário 16 384 passos; EarthChunkResidency reutilizando ChunkResidencyManager/ChunkPager/ChunkStore/OCTREE_GZIP layer earth-surface com registo de trajectória preditiva Task01 e orçamentos de memória; EarthBodyReference opcional em .vkanim (chaves de geometria rejeitadas, direct seek=playback determinístico); earth-global.vkscene/EarthGlobalScene com VULKAN_EARTH_VIEW space|globe|regional|local|surface|ocean|coast e script de captura. Verificação: nova suite earth_global 174/0 incluindo teste obrigatório Terra completa com zero chunks detalhados PASS (chunks=0, surfaceNodes=0, octreeNodes=1); regressões animation studio CPU/project 476+command 367+weather 15+offline 173+overlay 67+clock 31, lunar octree 142, planetary navigation 32 827, scene documents 436; build 0 warnings; shaders glslc+spirv-val clean; docs construídos; cinco capturas Maximum 1280x720 validation-clean space/regional/local/surface/ocean com 0 erros validação/VUID/device-lost. Medições: mapa global ~105ms, eval elevação ~0,76us/amostra completa ~5,1us; root init ~0,08ms; regional ~12ms/1153 nós; local ~322ms/18105 nós; max ~94ms/19217 nós; reservado 2 176-2 304 KiB; residência save 134ms/page-out 47ms/page-in 30ms ~498KB; GPU debug space 4,06ms/1 nó/0 chunks, regional 354,4ms/1113 nós/187 chunks, local 238,2ms/2345 nós/457 chunks, surface 1592,2ms/38345 nós/5122 chunks, ocean 86,1ms/2169 nós/362 chunks. Limitações honestas: geografia procedural fictícia não medida; patches locais cortados em esfera produzem fronteiras circulares mapa→local e facetas grossas com algumas costuras finas em close-ups 32m; shading local reutiliza texturas de terreno existentes e passe de shading ainda reconstrói raio via invViewProjection (trace primário/sky corrigidos; hitPos-camera follow-up); oceano apenas nível do mar global curvo; sem atmosfera/entrada/weather/cinematic completa/destino botânico. Relatório 8pp + JSON medições.",
+    "tags": [
+      "Terra",
+      "Representação Planetária",
+      "Terreno Procedural",
+      "Refinamento Octree",
+      "Vulkan",
+      "TAREFA 03"
+    ],
+    "pages": 8,
+    "bytes": 304218
   }
 }
