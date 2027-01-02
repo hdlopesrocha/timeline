@@ -8229,5 +8229,27 @@
       "Vulkan",
       "TASK 02"
     ]
+  },
+  {
+    "id": "2027-01-02-vehicle-lab-phase14-automotive-body-design-reconstruction",
+    "project": "Vulkan Engine",
+    "title": "Vehicle Lab Phase 14 — Complete Automotive Body Design Reconstruction",
+    "subtitle": "Continuous profile-driven analytic SDF automotive bodies with seven category architectures, Creator v2 parameters, Maximum captures and before/after evidence",
+    "summary": "Phase 14 replaces the box/tub Vehicle Lab body generator with a single analytic signed-distance body per category constructed from PCHIP longitudinal design profiles (upper contour, shoulder/belt line, lower contour, plan half-width, top-width ratio, crown), superelliptic upper/lower cross-sections, wheel-arch flares/fender crests/haunches, curved front/rear fascia with circular edge rounding, integrated wheel-arch cutters, hollow cabin/cargo cavity and pickup bed cavity; glazing/paint/lamps/grille/trim/panels/bed liner are analytic surface regions, all SDF-only through existing octree/raymarch path. Seven categories and 11 built-ins: hatchback, executive sedan, sports coupe, station wagon, SUV, pickup, supercar. Creator v2 adds bodyCategory, hoodLength, cabinPosition, roofCurvature, frontSlope, rearSlope, fenderShape, rearBodyArchitecture with v1 legacy decode, per-category clamps/validation and invalid-combination rejection. Verification: Vehicle Lab CPU suite 7,636 checks/0 on shared master; standalone full stamp ok=1 components=302; build 0 compiler warnings; shaders/spirv-val pass; docs 660 pages; 41 genuine Maximum after PNGs + 5 Phase 13 before PNGs inspected; 0 validation errors/VUIDs/device-lost. Performance: initial sedan 8,915 ms/302 components/157,257 nodes; seven categories 11,513-16,276 ms; Creator rebuilds 11,200-12,322 ms; seven-car lineup 2,112 components/995,833 raymarch nodes/155,264 ms/63 of 256 materials; paint edit p50 698.6 ms vs 932.0; bench RSS 777.5->891.7 MB vs 692.5->805.1 baseline. Honest limitations: glazing may appear transparent/speckled in Exterior-only view, minor dark fragments under tyres/rockers, simplified primitive lamps/grille/interior, captures use documented Maximum RADV flat-procedural compatibility path because live procedural compilation blocked on RADV Mesa 25.2.8.",
+    "date": "2027-01-02T04:08:25Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 14,
+    "bytes": 4811525,
+    "file": "reports/2027-01-02_vehicle_lab_phase14_automotive_body_design_reconstruction.pdf",
+    "source": "vulkan-engine/logs/reports/vehicle-lab-phase14/vehicle_lab_phase14_automotive_body_design_reconstruction.pdf",
+    "tags": [
+      "Vehicle Lab",
+      "Automotive Design",
+      "SDF Body",
+      "Procedural Generation",
+      "Vulkan",
+      "Phase 14"
+    ]
   }
 ]

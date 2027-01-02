@@ -5469,5 +5469,20 @@
     ],
     "pages": 7,
     "bytes": 290100
+  },
+  "2027-01-02-vehicle-lab-phase14-automotive-body-design-reconstruction": {
+    "title": "Vehicle Lab Fase 14 — Reconstrução Completa do Design Automóvel",
+    "subtitle": "Corpos automóveis SDF analíticos contínuos guiados por perfis com sete arquitecturas de categoria, parâmetros Creator v2, capturas Maximum e evidência antes/depois",
+    "summary": "Fase 14 substitui o gerador de carroçarias caixa/tub do Vehicle Lab por um único corpo analítico SDF por categoria construído a partir de perfis longitudinais PCHIP (contorno superior, linha de ombro/cintura, contorno inferior, meia-largura em planta, razão largura superior, coroa), secções superelípticas superior/inferior, flares de passas de roda/cristas de guarda-lamas/haunches, fascia frontal/traseira curva com arredondamento circular, cortadores integrados de passas de roda, cavidade oca de cabina/carga e cavidade de pickup; vidros/pintura/faróis/grelha/guarnições/painéis/forro da caixa são regiões analíticas da superfície, tudo SDF-only pelo caminho existente octree/raymarch. Sete categorias e 11 built-ins: hatchback, executive sedan, sports coupe, station wagon, SUV, pickup, supercar. Creator v2 adiciona bodyCategory, hoodLength, cabinPosition, roofCurvature, frontSlope, rearSlope, fenderShape, rearBodyArchitecture com decode legado v1, clamps/validação por categoria e rejeição de combinações inválidas. Verificação: Vehicle Lab CPU suite 7 636 checks/0 no master partilhado; stamp completo standalone ok=1 components=302; build 0 warnings; shaders/spirv-val OK; docs 660 páginas; 41 PNGs Maximum after genuínos + 5 PNGs before da Fase 13 inspeccionados; 0 erros validação/VUID/device-lost. Desempenho: sedan inicial 8 915 ms/302 componentes/157 257 nós; sete categorias 11 513-16 276 ms; rebuilds Creator 11 200-12 322 ms; lineup de sete carros 2 112 componentes/995 833 nós raymarch/155 264 ms/63 de 256 materiais; paint edit p50 698,6 ms vs 932,0; RSS bench 777,5->891,7 MB vs 692,5->805,1 base. Limitações honestas: vidros podem parecer transparentes/salgados em vista Exterior-only, pequenos fragmentos escuros sob pneus/rockers, faróis/grelha/interior primitivos simplificados, capturas usam caminho compatível Maximum RADV flat-procedural documentado porque compilação procedural live está bloqueada em RADV Mesa 25.2.8.",
+    "tags": [
+      "Vehicle Lab",
+      "Design Automóvel",
+      "Corpo SDF",
+      "Geração Procedural",
+      "Vulkan",
+      "Fase 14"
+    ],
+    "pages": 14,
+    "bytes": 4811525
   }
 }
