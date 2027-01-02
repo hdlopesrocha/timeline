@@ -5375,5 +5375,22 @@
       "Vulkan",
       "Conclusão"
     ]
+  },
+  "2027-01-02-moon-distance-representation-architecture-audit": {
+    "title": "Arquitectura de Representação da Lua por Distância: Auditoria Comparativa e Especificação de Implementação Óptima",
+    "subtitle": "SkyRenderer tier distante, skip LayerImpostor, globo analítico Moon-local fallback próximo e dependência em falta de surface-pages lunares persistentes: roadmap 5 fases",
+    "summary": "Especificação arquitectónica audit-only para renderizar a Lua persistente em distâncias astronómicas, intermédias e próximo da superfície. Inspecciona MoonRuntime/MoonSettings/SkyRenderer/CelestialSphere/MoonAtmosphere shaders/texturas lunares, LayerImpostor/Atlas/Instance/SdfModelImpostor/utilizadores TreeImpostor e infraestrutura world/octree/chunk-residency/coordenadas planetárias. Recomenda manter o disco lunar analítico SkyRenderer existente em distâncias astronómicas (estendido com orientação Moon-fixed persistente e include partilhado de aparência lunar); saltar explicitamente LayerImpostor intermédio porque o atlas 12×4 world-up/ground tree yaw-pitch, albedo/normal/AO baked lit, hard cull 20 km, colocação float32 world e destruição por scene/tab são errados para uma Lua em rotação/fase iluminada e custam ~19 MiB CPU + ~19 MiB GPU por atlas; usar globo analítico depth-writing Moon-local seguindo MatrixSphereRenderer como fallback near-tier com mapas/aparência partilhados, refinado por dependência separada actualmente em falta de surface-pages SDF/octree lunares persistentes Moon-local (nunca octree terrestre). Define identidade persistente one-body/estado double-precision/ownership de superfície, modelo distinto orbital/câmara/superfície/angular/projected/SSE, precisão body-local/camera-relative, histerese/SSE transitions/sem double exposure, fase/terminador/earthshine/Moonlight/atmosfera partilhados, análise memória/desempenho, matriz validação e roadmap 5 fases com requisitos Animation Lab 30 FPS lunar-surface→space→Earth-descent→flower; documenta achados de código (clamp angular radius 0.1 rad, fase derivada do Sol da cena, settings per-scene, sem lunar runtime/spherical terrain) e limitações. Sem implementação ou alterações de produção.",
+    "tags": [
+      "Lua",
+      "Renderização Celestial",
+      "SkyRenderer",
+      "LayerImpostor",
+      "Auditoria de Arquitectura",
+      "Precisão de Coordenadas",
+      "Vulkan",
+      "Animation Lab"
+    ],
+    "pages": 29,
+    "bytes": 414782
   }
 }

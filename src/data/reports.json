@@ -8093,5 +8093,29 @@
     "category": "Implementation",
     "status": "Current",
     "source": "vulkan-engine/logs/vehicle-lab-phase13/report/completion/vehicle_lab_phase13_completion.pdf"
+  },
+  {
+    "id": "2027-01-02-moon-distance-representation-architecture-audit",
+    "project": "Vulkan Engine",
+    "title": "Moon Distance Representation Architecture: Comparative Audit and Optimal Implementation Specification",
+    "subtitle": "SkyRenderer far tier, skip LayerImpostor, Moon-local analytic globe near fallback and missing persistent lunar surface-page dependency: 5-phase roadmap",
+    "summary": "Audit-only architecture specification for rendering the persistent Moon across astronomical, intermediate and near-surface distances. Inspects actual MoonRuntime/MoonSettings/SkyRenderer/CelestialSphere/MoonAtmosphere shaders/lunar textures, LayerImpostor/Atlas/Instance/SdfModelImpostor/TreeImpostor users and world/octree/chunk-residency/planetary coordinate infrastructure. Recommends keeping the existing SkyRenderer analytic lunar disc at astronomical distances (extended with persistent Moon-fixed orientation and shared lunar appearance include); explicitly skipping LayerImpostor at intermediate distances because its world-up/ground tree yaw-pitch 12×4 atlas, baked lit albedo/normal/AO, 20 km hard cull, float32 world placement and scene-owned tab-switch destruction are wrong for a rotating phase-lit Moon and cost ~19 MiB CPU + ~19 MiB GPU per atlas; using a Moon-local depth-writing analytic globe following MatrixSphereRenderer as the near-tier fallback with shared maps/appearance, refined by a separate currently missing persistent Moon-local SDF/octree surface-page dependency (never Earth octree). Defines persistent one-body identity/double-precision state/surface ownership, distinct orbital/camera/surface/angular/projected/SSE distance model, body-local/camera-relative precision, hysteresis/SSE transition/no double exposure, shared dynamic phase/terminator/earthshine/Moonlight/atmosphere, memory/performance analysis, validation matrix and five-phase roadmap with Animation Lab 30 FPS lunar-surface→space→Earth-descent→flower requirements; documents source findings (sky angular-radius clamp 0.1 rad, scene-Sun-derived phase, per-scene settings, no lunar runtime or spherical terrain) and limitations. No implementation or production changes.",
+    "date": "2027-01-02T00:17:50Z",
+    "category": "Architecture",
+    "status": "Current",
+    "pages": 29,
+    "bytes": 414782,
+    "file": "reports/2027-01-02_moon_distance_representation_architecture_audit.pdf",
+    "source": "vulkan-engine/logs/reports/moon-distance-representation-audit/moon_distance_representation_architecture_audit.pdf",
+    "tags": [
+      "Moon",
+      "Celestial Rendering",
+      "SkyRenderer",
+      "LayerImpostor",
+      "Architecture Audit",
+      "Coordinate Precision",
+      "Vulkan",
+      "Animation Lab"
+    ]
   }
 ]
