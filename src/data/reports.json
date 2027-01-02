@@ -8361,5 +8361,28 @@
       "Vulkan",
       "Task 04"
     ]
+  },
+  {
+    "id": "2027-01-02-human-dermatological-pigmentation-model",
+    "project": "Vulkan Engine",
+    "title": "Advanced Dermatological Pigmentation and Skin Colour Model (Human Anatomy Task 04)",
+    "subtitle": "Five-chromophore linear-light optical skin model, regional 36-region modifiers, legacy melanin compatibility, GPU sidecar v3 (286 words/4,576 B), schema 4 migrations, Studio controls and Maximum visual evidence",
+    "summary": "Task 04 upgrades the procedural human skin material from single scalar melanin + three-stop RGB palette to parameter-driven linear-light optical pigmentation. Adds SkinPigmentation owned by SkinParameters with controls for eumelanin, pheomelanin, oxygenated/deoxygenated haemoglobin and carotenoids plus derived undertone classification; documented published extinction-shape provenance and a five-band (450/500/550/600/650 nm) reduced-basis Kubelka-Munk-style optical reflectance converted through CIE 1931/D65 to linear sRGB matching CPU SkinOpticalModel and GLSL rmCharSkinOpticalColor; 36 anatomical regions preserve 16 legacy modifiers and append 5 chromophore modifiers; smooth palm/sole and facial vascular masks, freckles as local eumelanin load, no universal blush constant; legacy scalar melanin path pinned for migrated schema 1-3 profiles with explicit opt-in conversion/no drift/no overwrite. Schema 4 persistence adds missing/1->2->3->4, 2->3->4, 3->4 migrations, canonical JSON/content hash v4, future-version rejection and pinned default hash. GPU sidecar v3 is 286 vec4 words / 4,576 B preserving legacy 212-word prefix/nail-frame offset 152 with global pigmentation header at words 212-213 and 36x2 regional chromophore words at 214..285; 192-byte DynamicSdfBodyGpu unchanged; legacy v1/v2 prefix decoding preserved and frozen compact water path compatibility retained (Task 02 wildlife palette marker preserved). Human Character Studio Skin Editor gets pigmentation controls, derived appearance readout, sidecar-only commitSkinMaterialEdit() updates without geometry rebuilds and inspection modes 8-11 (skin-eumelanin, skin-pheomelanin, skin-blood, skin-carotenoid; 205 total modes). Shared RaymarchDynamicShade.glsl updated for five-band optical colour, v3 decode, masks, legacy/model branches, branchless diagnostic dispatch and optimizer pipeline scripts/optimize_shade_spirv.sh. Verification: new pigmentation suite 91/0, human anatomy 3,173/0, validation 2,427/0, persistence 486/0, population variation 261/0, integumentary 33/0, human character 2,050/0, scene documents 436/0; make -j8 debug zero warnings, spirv-val clean rebuilt octree shade modules, shader optimizer/static gate all pass (flat 1,316,604 B, procedural 1,524,940 B, fresh hashes match); docs built; Maximum-mode visual evidence 49 PNGs across 11 groups (sweep matrix, default/mixed/legacy, 3 Task 03 generated individuals, diagnostic modes) with 0 validation errors/VUIDs, contact sheets + inspection stats under logs/human-dermatological-pigmentation/visual/. Shader performance 3 alternating baseline/v3 runs same 1280x720 Maximum close-up scene: median gpu 7432.99->7460.35 ms (+0.37%), gpu_median 8903.85->8914.28 ms (+0.12%), shade_solid 1546.94->1549.55 ms (+0.17%), within host noise; no speedup claimed. Report 10pp with scientific references, equations, sidecar layout, schema migration, Studio/visual/parity/perf evidence. Honest limitation: unmodified RADV Mesa 25.2.8 expanded solid-shading module still triggers cold-compile 32-bit monotonic_buffer_resource overflow in ACO; documented local non-repository LD_PRELOAD allocator guard used once to warm caches; final SPIR-V portable and spirv-val clean.",
+    "date": "2027-01-02T11:33:35Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 10,
+    "bytes": 349896,
+    "file": "reports/2027-01-02_human_dermatological_pigmentation_model.pdf",
+    "source": "vulkan-engine/logs/reports/human-dermatological-pigmentation/human_dermatological_pigmentation_model.pdf",
+    "tags": [
+      "Human Anatomy",
+      "Dermatology",
+      "Skin Pigmentation",
+      "Chromophores",
+      "GPU Sidecar v3",
+      "Vulkan",
+      "Task 04"
+    ]
   }
 ]

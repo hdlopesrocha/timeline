@@ -5559,5 +5559,21 @@
     ],
     "pages": 14,
     "bytes": 2624927
+  },
+  "2027-01-02-human-dermatological-pigmentation-model": {
+    "title": "Modelo Avançado de Pigmentação Dermatológica e Cor da Pele (Anatomia Humana Tarefa 04)",
+    "subtitle": "Modelo óptico linear-light de cinco cromóforos, modificadores regionais 36 regiões, compatibilidade melanina legada, GPU sidecar v3 (286 palavras/4 576 B), migrações schema 4, controlos Studio e evidência Maximum",
+    "summary": "Tarefa 04 actualiza o material de pele humano procedural de um único melanin escalar + paleta RGB de três paragens para pigmentação óptica paramétrica linear-light. Adiciona SkinPigmentation detido por SkinParameters com controlos eumelanina, feomelanina, hemoglobina oxigenada/desoxigenada e carotenóides + classificação derivada de undertone; proveniência publicada de formas de extinção e resposta óptica reduzida de cinco bandas (450/500/550/600/650 nm) estilo Kubelka-Munk convertida por CIE 1931/D65 para sRGB linear correspondendo a SkinOpticalModel CPU e GLSL rmCharSkinOpticalColor; 36 regiões anatómicas preservam 16 modificadores legados e acrescentam 5 modificadores cromóforos; máscaras suaves palma/planta e vasculares faciais, freckles como carga local de eumelanina, sem constante universal de blush; caminho melanina legado fixado para perfis schema 1-3 migrados com conversão opt-in explícita/sem drift/sem overwrite. Persistência schema 4 adiciona migrações missing/1->2->3->4, 2->3->4, 3->4, JSON canónico/content hash v4, rejeição futura e hash default fixado. GPU sidecar v3 tem 286 palavras vec4 / 4 576 B preservando prefixo legado de 212 palavras/offset nail-frame 152 com header global de pigmentação nas palavras 212-213 e 36x2 palavras cromóforas regionais em 214..285; DynamicSdfBodyGpu 192 bytes inalterado; decodificação prefixo legado v1/v2 preservada e compatibilidade do caminho compacto de água mantido (marcador paleta wildlife Tarefa 02 preservado). Human Character Studio Skin Editor obtém controlos de pigmentação, leitura de aparência derivada, actualizações sidecar-only commitSkinMaterialEdit() sem rebuild geométrico e modos de inspecção 8-11 (skin-eumelanin, skin-pheomelanin, skin-blood, skin-carotenoid; 205 modos totais). RaymarchDynamicShade.glsl partilhado actualizado com cor óptica cinco bandas, decode v3, máscaras, ramos legado/modelo, dispatch branchless de diagnóstico e pipeline optimizador scripts/optimize_shade_spirv.sh. Verificação: nova suite pigmentação 91/0, human anatomy 3 173/0, validation 2 427/0, persistence 486/0, population variation 261/0, integumentary 33/0, human character 2 050/0, scene documents 436/0; make -j8 debug zero warnings, spirv-val clean módulos shade octree reconstruídos, shader optimizer/static gate tudo passa (flat 1 316 604 B, procedural 1 524 940 B, hashes fresh match); docs construídos; evidência visual Maximum 49 PNGs em 11 grupos (matriz sweep, default/mixed/legacy, 3 indivíduos gerados Task03, modos diagnóstico) com 0 erros validação/VUIDs, contact sheets + inspection stats em logs/human-dermatological-pigmentation/visual/. Performance shader 3 runs alternados baseline/v3 mesma cena close-up 1280x720 Maximum: gpu mediano 7432,99->7460,35 ms (+0,37%), gpu_median 8903,85->8914,28 ms (+0,12%), shade_solid 1546,94->1549,55 ms (+0,17%), dentro do ruído do host; sem speedup reivindicado. Relatório 10pp com referências científicas, equações, layout sidecar, migração schema, Studio/visual/parity/perf. Limitação honesta: em RADV Mesa 25.2.8 não modificado o módulo solid-shading expandido ainda desencadeia overflow cold-compile 32-bit monotonic_buffer_resource em ACO; documentado guard local LD_PRELOAD não-repositório usado uma vez para aquecer caches; SPIR-V final portável e spirv-val clean.",
+    "tags": [
+      "Anatomia Humana",
+      "Dermatologia",
+      "Pigmentação da Pele",
+      "Cromóforos",
+      "GPU Sidecar v3",
+      "Vulkan",
+      "Tarefa 04"
+    ],
+    "pages": 10,
+    "bytes": 349896
   }
 }
