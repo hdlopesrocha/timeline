@@ -8141,5 +8141,27 @@
       "Vulkan",
       "STADIUM-MAT-03"
     ]
+  },
+  {
+    "id": "2027-01-02-moon-to-earth-coordinate-navigation-task01",
+    "project": "Vulkan Engine",
+    "title": "Multi-Scale Planetary Coordinate Frames and Camera Navigation — Moon-to-Earth Task 01",
+    "subtitle": "Seven reference frames, double-precision rigid transforms, spherical geodetic/tangent math, Earth/Moon body state, MoonRuntime orbital twin, local-origin float rebasing and deterministic .vkanim camera trajectory",
+    "summary": "TASK 01 implementation of the multi-scale planetary coordinate/navigation foundation for the Moon-to-Earth journey. Adds tier-0 core/planetary (PlanetaryBodyId, PlanetaryReferenceFrame, PlanetaryRigidTransform, PlanetaryGeodeticCoordinate, PlanetaryTangentAnchor, CelestialBodyState, PlanetaryFrameSystem, PlanetaryRenderOrigin), world/planetary MoonToEarthJourney six-stage validation fixture, BotanicalPlanetaryCoordinate shared geodetic delegation, MoonRuntime double orbital twin, and deterministic double/quaternion planetary camera trajectory stored in .vkanim (PlanetaryTrajectoryKey, PlanetaryCameraTrajectory, PlanetaryCameraPose, AnimationSequence/AnimationProject integration with optional versioned field). Verification: dedicated planetary suite 32,827 checks/0 including measured local-origin rebase max float error 3.89e-06 m, zero heap allocations on hot path, trajectory/transform microseconds and 6001 journey frames; animation studio CPU 1,018/0, botanical planetary 36/0, scene lights 426/0, animation graph editor 549+13/0, brush showcase 101/0, Madeira cinematic 124/0, stadium human walk 91/0, clothes lab 88/0, human character 2,050/0; build 0 warnings, handbook built. Honest limits: no planetary renderer/Earth or lunar surface yet, static configured bodies, no cinematic UI/export yet, no GPU/Maximum capture claimed.",
+    "date": "2027-01-02T01:18:30Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 9,
+    "bytes": 320933,
+    "file": "reports/2027-01-02_moon_to_earth_coordinate_navigation_task01.pdf",
+    "source": "vulkan-engine/logs/reports/moon-to-earth-coordinate-navigation/moon_to_earth_coordinate_navigation_task01.pdf",
+    "tags": [
+      "Moon-to-Earth",
+      "Planetary Coordinates",
+      "Reference Frames",
+      "Camera Trajectory",
+      "Vulkan",
+      "TASK 01"
+    ]
   }
 ]

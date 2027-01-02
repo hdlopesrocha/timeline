@@ -5409,5 +5409,20 @@
     ],
     "pages": 18,
     "bytes": 3408574
+  },
+  "2027-01-02-moon-to-earth-coordinate-navigation-task01": {
+    "title": "Frames de Coordenadas Planetárias Multi-Escala e Navegação de Câmara — Lua-para-Terra Tarefa 01",
+    "subtitle": "Sete frames de referência, transformações rígidas em dupla precisão, matemática geodésica/tangente esférica, estado Terra/Lua, gémeo orbital MoonRuntime, rebasing de origem local e trajectória de câmara .vkanim determinística",
+    "summary": "Implementação TASK 01 da fundação multi-escala de coordenadas/navegação planetária para a viagem Lua-para-Terra. Adiciona core/planetary tier-0 (PlanetaryBodyId, PlanetaryReferenceFrame, PlanetaryRigidTransform, PlanetaryGeodeticCoordinate, PlanetaryTangentAnchor, CelestialBodyState, PlanetaryFrameSystem, PlanetaryRenderOrigin), fixture de validação em seis etapas MoonToEarthJourney em world/planetary, delegação geodésica partilhada em BotanicalPlanetaryCoordinate, gémeo orbital em dupla precisão no MoonRuntime e trajectória de câmara planetária determinística em dupla precisão/quaternions armazenada em .vkanim (PlanetaryTrajectoryKey, PlanetaryCameraTrajectory, PlanetaryCameraPose, integração AnimationSequence/AnimationProject com campo opcional versionado). Verificação: suite planetária dedicada 32 827 checks/0 incluindo erro máximo medido de rebase float 3,89e-06 m, zero alocações heap no hot path, microssegundos por avaliação e 6001 frames de viagem; animation studio CPU 1 018/0, botanical planetary 36/0, scene lights 426/0, animation graph editor 549+13/0, brush showcase 101/0, Madeira cinematic 124/0, stadium human walk 91/0, clothes lab 88/0, human character 2 050/0; build 0 warnings, handbook construído. Limitações honestas: ainda sem renderer planetário/superfície lunar ou terrestre, corpos estáticos configurados, sem UI/export cinematográfico completo, sem GPU/captura Maximum reivindicada.",
+    "tags": [
+      "Lua-para-Terra",
+      "Coordenadas Planetárias",
+      "Frames de Referência",
+      "Trajectória de Câmara",
+      "Vulkan",
+      "TASK 01"
+    ],
+    "pages": 9,
+    "bytes": 320933
   }
 }
