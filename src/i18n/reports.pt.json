@@ -5439,5 +5439,20 @@
     ],
     "pages": 6,
     "bytes": 224945
+  },
+  "2027-01-02-wildlife-anatomy-biomechanics-baseline-audit": {
+    "title": "Auditoria de Base de Anatomia e Biomecânica da Vida Selvagem (Tarefa 01)",
+    "subtitle": "Capturas reais em qualidade Maximum das 13 espécies do catálogo Wildlife com auditoria anatómica, renderer, animação e LOD por espécie, protocolo BEFORE/AFTER reprodutível e roadmap por fases",
+    "summary": "Tarefa 01 de auditoria estrita e base visual para o programa Wildlife Anatomy & Biomechanics. Captura as 13 espécies do catálogo (red_deer, roe_deer, wild_boar, european_hare, gray_wolf, red_fox, pheasant, mallard_duck, common_hawk, hedgehog, common_lizard, common_frog, bumblebee) através do WildlifeRenderer inalterado usando harness de diagnóstico e cena neutra: 15/15 execuções, 34/34 vistas (30 vistas isoladas + 4 overviews true-scale/normalized), Maximum genuíno 1280x720, 0 erros/avisos/VUID/device-lost, configuração de câmara congelada e metadados SHA-256. Auditoria traça todas as espécies a um único construtor genérico elipsoide/cápsula: sem body builders específicos, sem geometria facial/bico/focinho/olhos/presas/cascos/garras/espinhos/penas, sem esqueleto articulado/IK ou animação de conteúdo; documenta WILD-01..WILD-13 incluindo estilos RGB/blue-shirt ignorados, atalho biped/quadruped por categoria (abelha só 2 pernas), bug de escala <20 g, distorção de mínimos em espécies pequenas (cabeça da rã engolida, orbe azul da abelha), anatomia definidora em falta (espinhos do ouriço, orelhas/pernas traseiras da lebre, focinho/presas do javali, hastes ramificadas, bicos/asas), limites LOD/cull, omissão de assinatura de cache, falta de visuais idade/sexo/condição e limitação de isolamento em produção. Define protocolo BEFORE/AFTER congelado e roadmap por fases. Testes: wildlife ecosystem 197/0, insect ecology 126/0, scene documents 436/0, benchmark RSS 30 948 KiB; build 0 warnings da tarefa; docs construídos; relatório 22 páginas com 34 figuras e metadados/assets commitados.",
+    "tags": [
+      "Vida Selvagem",
+      "Anatomia",
+      "Biomecânica",
+      "Auditoria de Base",
+      "Vulkan",
+      "Tarefa 01"
+    ],
+    "pages": 22,
+    "bytes": 12286812
   }
 }

@@ -8185,5 +8185,27 @@
       "Vulkan",
       "Task 02"
     ]
+  },
+  {
+    "id": "2027-01-02-wildlife-anatomy-biomechanics-baseline-audit",
+    "project": "Vulkan Engine",
+    "title": "Wildlife Anatomy and Biomechanics Baseline Audit (Task 01)",
+    "subtitle": "Genuine Maximum-quality baseline captures of all 13 Wildlife catalogue species with per-species anatomical, renderer, animation and LOD audit, reproducible BEFORE/AFTER protocol and phased roadmap",
+    "summary": "TASK 01 strict audit and visual baseline for the Wildlife Anatomy & Biomechanics programme. Captures all 13 catalogue species (red_deer, roe_deer, wild_boar, european_hare, gray_wolf, red_fox, pheasant, mallard_duck, common_hawk, hedgehog, common_lizard, common_frog, bumblebee) through the unmodified WildlifeRenderer using a diagnostic-only snapshot/runtime harness and neutral scene: 15/15 runs, 34/34 views captured (30 isolated specimen views + 4 true-scale/normalized overview views), genuine Maximum 1280x720, 0 validation errors/warnings/VUID/device-lost, frozen camera config and SHA-256 metadata. Audit traces all species to one shared generic ellipsoid/capsule constructor: no species-specific body builders, facial/beak/snout/eye/tusk/hoof/talon/spine/feather geometry, articulated skeleton/IK, or content animation; documents WILD-01..WILD-13 including ignored profile RGB/blue-shirt styles, category biped/quadruped shortcut (bee only 2 legs), <20 g growth-scale floor bug, small-species minimum clamp distortion (frog head swallowed, bee blue orb), missing defining anatomy (hedgehog spines, hare ears/hind legs, boar snout/tusks, antlers/branches, owl/duck/hawk bills/wings), LOD/cull limits, marker cache omission, no age/sex/condition visuals and production isolation limitation. Defines frozen reproducible BEFORE/AFTER protocol for all 13 species and phased roadmap. Tests: wildlife ecosystem 197/0, insect ecology 126/0, scene documents 436/0, benchmark RSS 30,948 KiB; build 0 task warnings; docs built; report 22 pages with 34 capture figures and committed metadata/assets.",
+    "date": "2027-01-02T01:54:48Z",
+    "category": "Audit",
+    "status": "Current",
+    "pages": 22,
+    "bytes": 12286812,
+    "file": "reports/2027-01-02_wildlife_anatomy_biomechanics_baseline_audit.pdf",
+    "source": "vulkan-engine/logs/reports/wildlife-anatomy-biomechanics-baseline/wildlife_anatomy_biomechanics_baseline_audit.pdf",
+    "tags": [
+      "Wildlife",
+      "Anatomy",
+      "Biomechanics",
+      "Baseline Audit",
+      "Vulkan",
+      "Task 01"
+    ]
   }
 ]
