@@ -8384,5 +8384,27 @@
       "Vulkan",
       "Task 04"
     ]
+  },
+  {
+    "id": "2027-01-02-wildlife-anatomy-biomechanics-task05-terrain-contact",
+    "project": "Vulkan Engine",
+    "title": "Wildlife Anatomy & Biomechanics Task 05 — Terrain-Conforming Locomotion and Full Limb-Chain Contact",
+    "subtitle": "Read-only ground-provider boundary, per-foot real terrain sampling, bounded FABRIK multi-segment limbs, support adaptation, LOD/cache/threading and 171-image Maximum terrain/sequence evidence",
+    "summary": "Task 05 adds terrain-conforming foot placement and full multi-segment limb articulation for all 13 wildlife species. Adds Vulkan-free ground boundary src/world/wildlife/ground/ (WildlifeGroundProvider/Sample/Status/Kind; WildlifeHeightFunctionGroundProvider over authoritative Open World final terrain surface via SceneContentBuilder::terrainHeightSurface(), WildlifeColumnGridGroundProvider, WildlifeSdfOctreeGroundProvider root-bounded downward air→solid scan under one shared treeMutex + bounded bisection/gradient normal/ceiling-underside rejection/explicit invalid-out-of-bounds-no-surface; diagnostic analytic patch provider) returning world surface pos/normalized normal/explicit status/revision/surface identity never fabricating valid zeros; no scene/terrain/octree/sim mutation/octree copy/unrelated layer scans. Per-foot Near terrain placement: gait target→world root→ground query with shared duplicate-query cache→local IK; stance world-contact planting/swing non-contact with valid landing confirmation/foot orientation local normal+species rest yaw/explicit invalid-steep-unreachable-partial/small reach saturation bounded without stretching. Full bounded multi-segment solver: analytic 2-bone 3-node vertebrate chains; bounded FABRIK + hip/knee clamp + rest-bend-plane reflection for 4/5-node and insect chains on terrain and planar fallback; exact segment lengths/fixed max iterations/deterministic convergence exit/no per-limb heap; separate insect path not mammalian knee model. Support adaptation bounded species-restrained torso pitch/roll/elevation+head stabilisation; partial support stable/zero contacts disables adaptation/hop-flight uses gait state. LOD/cache: Near per-foot queries ≤2 blended solves×limbs; Mid one shared real tangent query per solve; Far/flight/culled/aggregate zero queries; provider kind/identity/revision in raw/effective cache signatures; unchanged reuse byte-identical/revision or surface change invalidates; 192B record/2048/8192 caps unchanged; provider-free Task04 planar fallback and idle/rest byte hashes preserved. Verification: new terrain contact suite 82/0, articulation 83/0, anatomy 67/0, wildlife 239/0, insect 126/0, scenes 436/0; clean build 0 task-source warnings; 88 SPIR-V modules spirv-val clean; docs built; 26 Maximum sessions 0 validation errors/warnings/VUID/device-lost/fatal. Evidence committed docs/reports/wildlife_anatomy_biomechanics_task05_assets/: 171 q92 JPEGs (13 species × 6 terrains=78; 10 temporal sequences × 8=80; 13 true-scale Task04 before/after flat=13), 42 contact sheets, manifests, SHA-256 verification 342/342, logs/measurements. CPU measurements host-dependent: query ~113 ns, per-species terrain/planar walk pose 7.7-29.4 us, 13-species walk fresh/cached 387/28 us, 22 hedgehogs 2002/2048 bodies 97.75%, 23rd cap-skipped. Report 10pp with limitations. Limits: snapshot lacks prior-foot/transition history so stateless bounded adaptation (no hidden smoothing); Open World height provider doesn't reflect runtime octree brush edits (SDF adapter generic documented scan/resolution/search limits); traversability capped upward ground ~56.6°, no cliffs/walls/ceilings/climbing/swimming; Mid one shared tangent plane; procedural capsule SDF not skeletal skinning/physics.",
+    "date": "2027-01-02T12:09:19Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 10,
+    "bytes": 1432082,
+    "file": "reports/2027-01-02_wildlife_anatomy_biomechanics_task05_terrain_contact.pdf",
+    "source": "vulkan-engine/logs/reports/wildlife-anatomy-biomechanics-task05/wildlife_anatomy_biomechanics_task05_terrain_contact.pdf",
+    "tags": [
+      "Wildlife",
+      "Terrain Contact",
+      "Limb Chains",
+      "FABRIK",
+      "Vulkan",
+      "Task 05"
+    ]
   }
 ]

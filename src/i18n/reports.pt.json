@@ -5575,5 +5575,20 @@
     ],
     "pages": 10,
     "bytes": 349896
+  },
+  "2027-01-02-wildlife-anatomy-biomechanics-task05-terrain-contact": {
+    "title": "Anatomia e Biomecânica da Vida Selvagem Tarefa 05 — Locomoção Conforme ao Terreno e Contacto de Cadeias Completas",
+    "subtitle": "Fronteira read-only de amostragem de solo, amostragem real por pé, membros multi-segmento FABRIK limitado, adaptação de suporte, LOD/cache/threading e evidência Maximum de 171 imagens terreno/sequências",
+    "summary": "Tarefa 05 adiciona colocação de pés conforme ao terreno e articulação completa multi-segmento para as 13 espécies. Adiciona fronteira Vulkan-free src/world/wildlife/ground/ (WildlifeGroundProvider/Sample/Status/Kind; WildlifeHeightFunctionGroundProvider sobre superfície final autoritativa Open World via SceneContentBuilder::terrainHeightSurface(), WildlifeColumnGridGroundProvider, WildlifeSdfOctreeGroundProvider scan descendente ar→sólido limitado ao root sob um treeMutex partilhado + bissecção limitada/normal gradiente/rejeição tecto-fundo/explicit invalid-out-of-bounds-no-surface; provider analítico de diagnóstico) devolvendo posição/normal normalizada/status explícito/revisão/identidade de superfície sem fabricar zeros válidos; sem mutação de cena/terreno/octree/sim/ cópia de octree/scan de layers não relacionados. Colocação Near por pé: alvo marcha→root mundo→query solo com cache partilhado de queries duplicadas→IK local; stance planting mundo/swing não-contacto com confirmação de aterragem válida/orientação local normal+rest yaw/explícitos inválido-íngreme-inalcançável-parcial/saturação de alcance limitada sem esticar. Solver multi-segmento limitado: 2-bone analítico para cadeias 3-nós; FABRIK limitado + clamp hip/knee + reflexão rest-bend-plane para 4/5-nós e insectos em terreno e fallback planar; comprimentos exactos/iterações fixas/saída convergência determinística/sem heap por membro; caminho insecto separado. Adaptação de suporte limitada por espécie pitch/roll/elevação torso+estabilização cabeça; suporte parcial estável/zero contactos desliga adaptação/hop-flight usa estado de marcha. LOD/cache: Near queries por pé ≤2 solves×membros; Mid uma query tangente partilhada por solve; Far/voo/culled/agregado zero queries; provider kind/identity/revision nas assinaturas raw/effective; reuso byte-idêntico/revisão ou superfície muda invalida; 192B/2048/8192 inalterados; fallback planar Task04 sem provider e hashes idle/rest preservados. Verificação: nova suite terreno 82/0, articulação 83/0, anatomia 67/0, wildlife 239/0, insectos 126/0, scenes 436/0; build limpo 0 warnings task-source; 88 módulos SPIR-V spirv-val clean; docs construídos; 26 sessões Maximum 0 erros validação/VUID/device-lost/fatal. Evidência commitada docs/reports/wildlife_anatomy_biomechanics_task05_assets/: 171 JPEGs q92 (13 espécies × 6 terrenos=78; 10 sequências temporais × 8=80; 13 comparações before/after flat true-scale Task04=13), 42 contact sheets, manifestos, SHA-256 342/342, logs/medições. CPU host-dependente: query ~113 ns, pose walk terreno/planar 7,7-29,4 us, 13 espécies walk fresh/cached 387/28 us, 22 ouriços 2002/2048 corpos 97,75%, 23º cap-skipped. Relatório 10pp com limitações. Limites: snapshot sem histórico pé/transição→adaptação limitada sem estado (sem smoothing escondido); provider altura Open World não reflecte edições brush octree runtime (adaptador SDF genérico com limites documentados scan/resolução/pesquisa); travessia limitada a solo ascendente ~56,6°, sem falésias/paredes/tectos/escalada/natação; Mid um plano tangente partilhado; SDF cápsula procedural não skeletal skinning/física.",
+    "tags": [
+      "Vida Selvagem",
+      "Contacto Terreno",
+      "Cadeias Membros",
+      "FABRIK",
+      "Vulkan",
+      "Tarefa 05"
+    ],
+    "pages": 10,
+    "bytes": 1432082
   }
 }
