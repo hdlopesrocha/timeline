@@ -8406,5 +8406,27 @@
       "Vulkan",
       "Task 05"
     ]
+  },
+  {
+    "id": "2027-01-02-earth-atmosphere-volumetric-clouds-implementation",
+    "project": "Vulkan Engine",
+    "title": "Earth Spherical Atmosphere, Volumetric Clouds and Continuous Atmospheric Entry (Moon-to-Earth Task 04)",
+    "subtitle": "Analytic spherical Rayleigh/Mie/ozone atmosphere, three planet-fixed procedural cloud shells, deterministic weather/lighting, double-single camera-relative precision, continuous entry transitions and Animation Lab tracks",
+    "summary": "TASK 04 Earth atmosphere, volumetric clouds and continuous entry. Adds EarthAtmosphereModel (CPU double) + shaders/includes/weather/EarthAtmosphere.glsl analytic spherical shell (6371 km, exponential Rayleigh/Mie, Gaussian ozone absorption, visibility haze, wavelength-dependent extinction, curved-shell view/sun optical depth/transmittance, Rayleigh+HG Mie phase, single scattering + bounded multiple-scattering lift, solid-planet night blocking, sunrise reddening; exterior orbital/limb/upper-atmosphere/interior views with zero terrain chunk dependency). Adds EarthCloudModel + EarthClouds.glsl three planet-fixed spherical shells (low/mid/high from CloudSettings), seamless 3D noise, layer profiles, camera-closeness/grazing LOD, deterministic wind/time advection/Earth rotation, CloudDynamicsSettings front/storm modulation, bounded fixed-step ray marching/early termination/deterministic pixel jitter/layer self-shadow+absorption/atmospheric sun transmittance/multiple scattering+ambient/surface cloud shadows/front haze; no cloud volume/cache/texture. Deterministic 8-state EarthWeatherState/Profile (clear/thin/dense/storm/rain-bearing/haze/sunrise-sunset/night) layered over live WeatherSystem/.vkweather; coherent sun direction/intensity across surface/atmosphere/clouds/Moon; sparse stars+sun-lit Moon background; existing octree shadows reused, no cascaded shadow maps. Double-single planet-fixed camera-relative geometry, double CPU model, adaptive closest-approach sampling, grazing terrain fallback, continuous altitude transitions no switches/fades/teleports, far depth sentinel preserving local octree terrain and avoiding legacy post double-fog. Animation Lab earth.atmosphere.*/earth.clouds.*/earth.weather.state/earth.camera.altitudeMeters properties, optional non-default EarthBodyReference.atmosphere block, legacy/default byte compatibility, forbidden cloud-volume/cache keys rejected, direct seek=playback. EarthGlobeRenderer/Uniform extended 432->960B prefix-compatible; MyApp frame build from live settings+overrides; views orbit|space|limb|upper|entry|clouds|descent|surface + VULKAN_EARTH_ALTITUDE_M, headless overrides, VULKAN_EARTH_ZERO_TERRAIN=1 isolation. Verification: new earth_atmosphere_clouds suite 180/0; glslc Vulkan1.3 + spirv-val pass; CPU perf scatter 2.5us/call cloud density 0.1us/sample; regressions earth_global 174/0 (zero-chunk complete Earth PASS), planetary atmosphere 87, cloud lighting 8093, cloud morphology 4470, cloud weather evolution 71, scenes 436, weather docs 907; build 0 new task warnings; docs built; 17 Maximum 1280x720 captures 0 validation errors/VUID/device-lost, all Earth body/capture scenes chunks=0 terrainInitialized=0 (+surface_local comparison). Performance 4-frame steady atmosphere/cloud stages 9.7-39.2ms GPU total (orbit 9.7, space 19.8, limb 18.2, upper 28.2, entry 36.5, clouds 39.2, descent 36.3, surface 36.9; surface_local with Task03 terrain 1628.6ms excluded); GPU global map 2,097,152B + 3x960B UBO = 2,880B, 0B cloud textures/volumes/caches, map pixels 2MiB RAM, frame POD <4KiB, no per-frame heap cache. Report 8pp with committed journey/weather figures and 17 Maximum PNGs/logs under logs/earth-atmosphere-volumetric-clouds/. Limits: procedural geography from Task03; local octree terrain doesn't receive spherical atmosphere fog; bounded procedural cloud lighting/shape; atmosphere-only surface captures use coarse Level-A map (surface_local shows terrain); no temporal reprojection/reduced-res cloud target (fixed-step cost bounded, seek determinism); Task05/final botanical destination not started.",
+    "date": "2027-01-02T13:13:50Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 8,
+    "bytes": 2742014,
+    "file": "reports/2027-01-02_earth_atmosphere_volumetric_clouds_implementation.pdf",
+    "source": "vulkan-engine/logs/reports/earth-atmosphere-volumetric-clouds/earth_atmosphere_volumetric_clouds_implementation.pdf",
+    "tags": [
+      "Earth",
+      "Atmosphere",
+      "Volumetric Clouds",
+      "Atmospheric Entry",
+      "Vulkan",
+      "TASK 04"
+    ]
   }
 ]
