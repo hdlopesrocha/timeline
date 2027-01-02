@@ -8207,5 +8207,27 @@
       "Vulkan",
       "Task 01"
     ]
+  },
+  {
+    "id": "2027-01-02-moon-persistent-octree-implementation",
+    "project": "Vulkan Engine",
+    "title": "Persistent Lunar Octree and Navigable Moon Surface (Moon-to-Earth Task 02)",
+    "subtitle": "Moon-local persistent SDF octree, deterministic crater/terrain field, four-tier LOD, reused chunk residency/paging, existing octree renderer scene and Animation Lab lunar body reference",
+    "summary": "TASK 02 implementation of the persistent lunar octree and navigable Moon surface. Adds MoonTerrainOctree with one persistent Moon-local root cube (4,194,304 m edge, 262,144 m chunk lattice) built on existing OctreeNode payload and separate double astronomical transforms, deterministic 1-Lipschitz MoonTerrainSdf (maria, highlands, ridged mountains, roughness/fine displacement, 102 non-overlapping craters with rims; 0.39 us/query, sampled L=1.2245/max slope 0.8168), four-tier MoonLodPolicy with bounded regional refinement using Octree::apply plus clipped-shape INFINITY-centre fix, MoonChunkResidency reusing ChunkResidencyManager/ChunkPager/ChunkStore/OCTREE_GZIP with dyadic keys/coalescing/quiescence gate/64 MiB budget test (~6.1x compression; 929-node chunk 14,584 B vs 89,232 B raw), moon-terrain.vkscene/MoonTerrainScene rendering through existing octree raymarcher/shadows/lighting, and no-geometry LunarBodyReference in .vkanim. Critical orbital invariance verified across 12 MoonRuntime/MoonToEarthJourney positions/orientations: unchanged root pointer, structureGeneration, node content hash, SDF values, memory and worldIdHash with Moon-local/astronomical round-trip <=1e-6 m. Verification: new lunar_octree suite 142/0, scene documents 436/0, disk chunk residency 537/0, octree paint 18/0, animation project 397/0, scene lights regression; build 0 task warnings; docs built; four genuine Maximum-quality captures far/regional/local/surface validation-clean (35,465 to 53,641 nodes; debug GPU mean 431.7 to 1,916.6 ms) under logs/moon-persistent-octree/. Honest limits: one Moon-local root rather than cube-sphere page forest, Moon-local float live scene rendering not full double multi-body Earth/Moon render graph, CPU residency/gate tested but GPU page-out gate not wired, far camera framing limitation, no Earth terrain/atmosphere yet.",
+    "date": "2027-01-02T02:57:25Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 7,
+    "bytes": 290100,
+    "file": "reports/2027-01-02_moon_persistent_octree_implementation.pdf",
+    "source": "vulkan-engine/logs/reports/moon-persistent-octree/moon_persistent_octree_implementation.pdf",
+    "tags": [
+      "Moon",
+      "Lunar Octree",
+      "Persistent Terrain",
+      "Chunk Residency",
+      "Vulkan",
+      "TASK 02"
+    ]
   }
 ]

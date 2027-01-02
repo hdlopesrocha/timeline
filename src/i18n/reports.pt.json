@@ -5454,5 +5454,20 @@
     ],
     "pages": 22,
     "bytes": 12286812
+  },
+  "2027-01-02-moon-persistent-octree-implementation": {
+    "title": "Octree Lunar Persistente e Superfície da Lua Navegável (Lua-para-Terra Tarefa 02)",
+    "subtitle": "Octree SDF persistente Moon-local, campo de terreno/crateras determinístico, LOD em quatro níveis, residência/paginação de chunks reutilizada, cena no renderer de octree existente e referência Animation Lab do corpo lunar",
+    "summary": "Implementação TASK 02 do octree lunar persistente e superfície da Lua navegável. Adiciona MoonTerrainOctree com um cubo raiz persistente Moon-local (aresta 4 194 304 m, lattice de chunks 262 144 m) sobre payload OctreeNode existente e transformações astronómicas duplas separadas, MoonTerrainSdf 1-Lipschitz determinístico (maria, terras altas, montanhas em crista, rugosidade/deslocamento fino, 102 crateras não sobrepostas com bordos; 0,39 us/query, L amostrado 1,2245/declive máximo 0,8168), MoonLodPolicy em quatro níveis com refinamento regional limitado via Octree::apply e correcção de descida INFINITY-centre, MoonChunkResidency reutilizando ChunkResidencyManager/ChunkPager/ChunkStore/OCTREE_GZIP com chaves diádicas/coalescência/portão de quiescência/teste de orçamento 64 MiB (~6,1x compressão; chunk 929 nós 14 584 B vs 89 232 B raw), moon-terrain.vkscene/MoonTerrainScene renderizada pelo raymarcher de octree/sombras/luz existente e LunarBodyReference sem geometria em .vkanim. Invariância orbital crítica verificada em 12 posições/orientações MoonRuntime/MoonToEarthJourney: root pointer, structureGeneration, hash de conteúdo dos nós, valores SDF, memória e worldIdHash inalterados com round-trip Moon-local/astronómico <=1e-6 m. Verificação: nova suite lunar_octree 142/0, scene documents 436/0, disk chunk residency 537/0, octree paint 18/0, animation project 397/0, regressão scene lights; build 0 warnings da tarefa; docs construídos; quatro capturas Maximum genuínas far/regional/local/surface validation-clean (35 465 a 53 641 nós; GPU debug média 431,7 a 1 916,6 ms) em logs/moon-persistent-octree/. Limitações honestas: uma raiz Moon-local em vez de floresta de páginas cube-sphere, renderer live em float Moon-local sem grafo multi-corpo Terra/Lua em dupla precisão, residência/portão CPU testados mas portão GPU não ligado, limitação de enquadramento far, sem terreno/atmosfera da Terra ainda.",
+    "tags": [
+      "Lua",
+      "Octree Lunar",
+      "Terreno Persistente",
+      "Residência de Chunks",
+      "Vulkan",
+      "TAREFA 02"
+    ],
+    "pages": 7,
+    "bytes": 290100
   }
 }
