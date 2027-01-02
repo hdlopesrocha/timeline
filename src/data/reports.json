@@ -8117,5 +8117,29 @@
       "Vulkan",
       "Animation Lab"
     ]
+  },
+  {
+    "id": "2027-01-02-football-stadium-architectural-material-fidelity-implementation",
+    "project": "Vulkan Engine",
+    "title": "Football Stadium Architectural Material Fidelity Implementation (STADIUM-MAT-03)",
+    "subtitle": "Semantic facade fix, energy-conserving dielectric/metal specular, concrete/plaster/coatings, interior finishes, composite splits, pre-light HSV, cache guard and live Maximum day/night validation",
+    "summary": "STADIUM-MAT-03 implementation of the architectural material fidelity corrections identified by the Stadium-MAT-02 audit. Fixes the upper exterior facade ring from galvanised metal base 207 (metallic 0.86) to non-metallic precast concrete base 200/profile 114 and verifies wall/column/roof aliases, splitting roof-support into concrete + steel. Adds energy-conserving normalized dielectric/metal specular EnergySpecular.glsl, refined concrete/plaster/paint/coatings with physical feature scale and dust/rust colour integrity, pre-light albedo HSV (neutral/river sentinels preserved), wet-room ceramic/non-slip tiles, terrazzo/linoleum/stone floors, acoustic ceiling panels, painted dry walls, VIP wood feature wall and 2 cm thin liners where needed. Splits scoreboard/advertising/floodlight/bench composites preserving transforms/bounds/instances; recalibrates glass/acrylic/LED/polymer seats; cache reserve 8→10 with 43 active bases fitting in 158 layers and stadium bases protected from LRU eviction. Evidence-backed scene light-energy calibration (Field Focus 2.8→0.55, interior points −25%) reduced clipping pixels ≥200 e.g. access hall 74.3→41.3% day/72.2→31.0% night, concourse 71.5→36.4%/82.6→39.4%, cafeteria 57.8→20.3%/61.0→18.4%, VIP 66.8→41.0%/69.9→35.1%. Verification: new architectural-fidelity suite 304/0, procedural materials 2106/0, stadium SDF 241/0, pitch 126/0, scene 99/0, architecture 512/0, human walk 91/0, pipeline 135 checks; build 0 warnings/docs; spirv-val all modules; fresh Maximum live day/night 28-camera sets with live_shading=true/fallback_flat=false and validation-clean logs; 18-page report with figures and evidence, remaining limitations documented (RADV full module avoidance, shading-only relief, analytic glass/acrylic, physical-period patterns, HSV convention, residual highlights, 2 cm liners, grass task out of scope).",
+    "date": "2027-01-02T00:31:35Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 18,
+    "bytes": 3408574,
+    "file": "reports/2027-01-02_football_stadium_architectural_material_fidelity_implementation.pdf",
+    "source": "vulkan-engine/logs/reports/stadium-material-fidelity-implementation/football_stadium_architectural_material_fidelity_implementation.pdf",
+    "tags": [
+      "Football Stadium",
+      "Material Fidelity",
+      "Architectural Materials",
+      "Energy-Conserving Specular",
+      "Pre-light HSV",
+      "Live Validation",
+      "Vulkan",
+      "STADIUM-MAT-03"
+    ]
   }
 ]

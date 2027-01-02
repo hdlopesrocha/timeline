@@ -5392,5 +5392,22 @@
     ],
     "pages": 29,
     "bytes": 414782
+  },
+  "2027-01-02-football-stadium-architectural-material-fidelity-implementation": {
+    "title": "Implementação de Fidelidade de Materiais Arquitectónicos do Estádio de Futebol (STADIUM-MAT-03)",
+    "subtitle": "Correcção semântica da fachada, specular dieléctrico/metal energeticamente conservador, concreto/reboco/coatings, acabamentos interiores, splits de compostos, HSV pré-luz, cache guard e validação live Maximum dia/noite",
+    "summary": "Implementação STADIUM-MAT-03 das correcções de fidelidade de materiais arquitectónicos identificadas na auditoria Stadium-MAT-02. Corrige o anel superior da fachada de metal galvanizado base 207 (metallic 0,86) para concreto pré-fabricado não metálico base 200/profile 114 e verifica aliases de paredes/colunas/cobertura, separando roof-support em concreto + aço. Adiciona EnergySpecular.glsl dieléctrico/metal normalizado energeticamente conservador, receitas refinadas de concreto/reboco/pintura/coatings com escala física e integridade de cores dust/rust, HSV em albedo pré-iluminação (sentinelas neutral/river preservados), cerâmica/non-slip em WC, pavimentos terrazzo/linóleo/pedra, tetos acústicos, paredes pintadas secas, feature wall de madeira VIP e liners finos 2 cm onde necessário. Separa compostos scoreboard/advertising/floodlight/bench preservando transforms/bounds/instâncias; recalibra vidro/acrílico/LED/bancos polímero; cache reserve 8→10 com 43 bases activas em 158 camadas e bases do estádio protegidas de eviction LRU. Calibração de energia luminosa baseada em evidência (Field Focus 2,8→0,55, pontos interiores −25%) reduziu clipping píxeis ≥200 ex. access hall 74,3→41,3% dia/72,2→31,0% noite, concourse 71,5→36,4%/82,6→39,4%, cafeteria 57,8→20,3%/61,0→18,4%, VIP 66,8→41,0%/69,9→35,1%. Verificação: nova suite arquitectónica 304/0, materiais 2106/0, SDF 241/0, pitch 126/0, scene 99/0, architecture 512/0, human walk 91/0, pipeline 135 checks; build 0 warnings/docs; spirv-val todos os módulos; fresh Maximum live dia/noite 28 câmaras com live_shading=true/fallback_flat=false e logs validation-clean; relatório 18 pp. com figuras/evidência e limitações documentadas (RADV evita módulo completo, relief shading-only, vidro/acrílico analítico, padrões de período físico, convenção HSV, highlights residuais, liners 2 cm, grass task fora do âmbito).",
+    "tags": [
+      "Estádio de Futebol",
+      "Fidelidade de Materiais",
+      "Materiais Arquitectónicos",
+      "Specular Energeticamente Conservador",
+      "HSV Pré-luz",
+      "Validação Live",
+      "Vulkan",
+      "STADIUM-MAT-03"
+    ],
+    "pages": 18,
+    "bytes": 3408574
   }
 }
