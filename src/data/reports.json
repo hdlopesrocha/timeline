@@ -8273,5 +8273,27 @@
       "Vulkan",
       "Task 03"
     ]
+  },
+  {
+    "id": "2027-01-02-wildlife-anatomy-biomechanics-task02-material-correctness",
+    "project": "Vulkan Engine",
+    "title": "Wildlife Anatomy & Biomechanics Task 02 — Material and Numerical Correctness Foundation",
+    "subtitle": "WILD-02 palette RGB in unchanged 192B dynamic body record, WILD-05 adult-reference growth scaling, WILD-07 scale-relative small-species geometry, WILD-09 aggregate/material pose-cache signature and WILD-10 flag consistency",
+    "summary": "Task 02 Phase 1 correction foundation for Wildlife Anatomy & Biomechanics. WILD-02 adds WildlifePaletteSlot and profile RGB body/secondary/accent resolution through the unchanged 192-byte DynamicSdfBodyGpu (home.xyz RGB, home.w=1, meta.y slot, meta.z=63 neutral wildlife style; branchless mix with style albedo; human/insect/brick/character-field paths preserved; no new allocation/pass/pipeline/binding). WILD-05 replaces 0.02 kg floor with WildlifeWorld::renderScaleForMass = clamp(cbrt(mass/adultRef),1e-3,16) in double; bumblebee 0.0002 kg adult maps to 1.0, juveniles 0.4642/0.7937. WILD-07 removes absolute geometry minimums for body/leg/wing/neck/tail/foot/aggregate, uses body-scale-relative dimensions + one shader-matched 1e-4 m SDF epsilon, conservative AABBs, bumblebee/frog/lizard proportions corrected, large species retained. WILD-09 includes aggregate identity/state/count and all profile geometry/material inputs in poseSignature with monotonic aggregate sizing and verified cache rebuild/reuse. WILD-10 defines hasWings anatomy vs canFly flight capability, tail/ears, mutually exclusive antlers/horns, explicit 13-species flags/sanitize repairs. Verification: wildlife ecosystem 239/0 (197+42), insect 126/0, scenes 436/0, human character 2,050/0, human anatomy 3,165/0, anatomy persistence 458/0, clothes dynamic-SDF 358/0; build 0 Task02 warnings; 87 shaders compiled with SPIR-V deltas solid +20B full/flat, water +180B, trace 0B; 15/15 Maximum runs 34/34 views with exact Task 01 frozen cameras, 0 validation errors/VUID/device-lost; primitive budgets unchanged (120 near overview bodies 23,040 B; fixed 2048 cap 393,216 B); CPU fresh 8.47 us vs cached 1.064 us/frame; docs built; report 14pp with committed AFTER assets/SHA-256/metadata. Honest limits: generic body plan remains (bee still 2 legs, lizard/frog generic stance, no beaks/claws/hooves/spines/feathers/six-leg rigs, flat palette colours), species-specific anatomy belongs Task 03.",
+    "date": "2027-01-02T05:18:16Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 14,
+    "bytes": 24058519,
+    "file": "reports/2027-01-02_wildlife_anatomy_biomechanics_task02_material_correctness.pdf",
+    "source": "vulkan-engine/logs/reports/wildlife-anatomy-biomechanics-task02/wildlife_anatomy_biomechanics_task02_material_correctness.pdf",
+    "tags": [
+      "Wildlife",
+      "Anatomy",
+      "Biomechanics",
+      "Material Correctness",
+      "Vulkan",
+      "Task 02"
+    ]
   }
 ]

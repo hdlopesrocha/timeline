@@ -5499,5 +5499,20 @@
     ],
     "pages": 12,
     "bytes": 387618
+  },
+  "2027-01-02-wildlife-anatomy-biomechanics-task02-material-correctness": {
+    "title": "Anatomia e Biomecânica da Vida Selvagem Tarefa 02 — Fundação de Correção Material e Numérica",
+    "subtitle": "WILD-02 paleta RGB no registo dinâmico inalterado de 192B, WILD-05 escala de crescimento por massa adulta, WILD-07 geometria relativa à escala para espécies pequenas, WILD-09 assinatura de cache agregado/material e WILD-10 consistência de flags",
+    "summary": "Tarefa 02 Fase 1 de correção estrutural para Wildlife Anatomy & Biomechanics. WILD-02 adiciona WildlifePaletteSlot e resolução RGB body/secondary/accent do perfil através do inalterado registo DynamicSdfBodyGpu de 192 bytes (home.xyz RGB, home.w=1, meta.y slot, meta.z=63 estilo wildlife neutro; mix branchless com albedo do estilo; caminhos human/insect/brick/character-field preservados; sem novas alocações/pass/pipeline/binding). WILD-05 substitui o piso de 0,02 kg por WildlifeWorld::renderScaleForMass = clamp(cbrt(mass/adultRef),1e-3,16) em double; abelha 0,0002 kg adulto → 1,0, juvenis 0,4642/0,7937. WILD-07 remove mínimos absolutos de corpo/perna/asa/pescoço/cauda/pé/agregado, usa dimensões relativas à escala do corpo + um epsilon SDF numérico 1e-4 m igual ao shader, AABBs conservadores, proporções de abelha/rã/lagarto corrigidas, espécies grandes mantidas. WILD-09 inclui identidade/estado/contagem do agregado e todos os inputs de geometria/material do perfil em poseSignature com dimensionamento monotónico do agregado e rebuild/reuso de cache verificados. WILD-10 define hasWings anatomia vs canFly capacidade de voo, cauda/orelhas, hastes/chifres mutuamente exclusivos, flags explícitas das 13 espécies/sanitize repara conflitos. Verificação: wildlife ecosystem 239/0 (197+42), insect 126/0, scenes 436/0, human character 2 050/0, human anatomy 3 165/0, anatomy persistence 458/0, clothes dynamic-SDF 358/0; build 0 warnings tarefa; 87 shaders compilados com deltas SPIR-V solid +20B full/flat, water +180B, trace 0B; 15/15 execuções Maximum 34/34 vistas com câmaras congeladas Task01 exactas, 0 erros validação/VUID/device-lost; orçamentos de primitivas inalterados (120 corpos near overview 23 040 B; teto fixo 2048 393 216 B); CPU fresh 8,47 us vs cached 1,064 us/frame; docs construídos; relatório 14pp com assets AFTER/SHA-256/metadados commitados. Limitações honestas: plano corporal genérico permanece (abelha ainda 2 pernas, lagarto/rã postura genérica, sem bicos/garras/cascos/espinhos/penas/rigs de seis pernas, cores planas de paleta), anatomia específica pertence à Tarefa 03.",
+    "tags": [
+      "Vida Selvagem",
+      "Anatomia",
+      "Biomecânica",
+      "Correção Material",
+      "Vulkan",
+      "Tarefa 02"
+    ],
+    "pages": 14,
+    "bytes": 24058519
   }
 }
