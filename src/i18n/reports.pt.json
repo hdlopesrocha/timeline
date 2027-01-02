@@ -5544,5 +5544,20 @@
     ],
     "pages": 8,
     "bytes": 304218
+  },
+  "2027-01-02-wildlife-anatomy-biomechanics-task04-articulation-gaits": {
+    "title": "Anatomia e Biomecânica da Vida Selvagem Tarefa 04 — Articulação Procedural Hierárquica, Marchas por Espécie e Contacto com o Solo",
+    "subtitle": "Hierarquia de pose limitada de 80 juntas Vulkan-free, perfis de marcha explícitos das 13 espécies, contacto stance/swing no plano de apoio, articulação secundária, transições/LOD/cache determinísticos e capturas Maximum congeladas+temporais",
+    "summary": "Tarefa 04 adiciona articulação procedural hierárquica e locomoção específica por espécie para as 13 espécies Wildlife. Adiciona camada de pose Vulkan-free src/world/wildlife/pose/ (WildlifePoseInput→WildlifeGaitController→WildlifePoseSolver→WildlifeArticulatedPose) com hierarquia semântica limitada de 80 juntas (torso/pescoço/cabeça/face/cadeias de membros/pés/cauda/asas/penas/espinhos/tagmas de insecto/appendices), WildlifeGaitProfile explícito por espécie embebido na anatomia (quadrúpede walk/trot/gallop diferenças veado/corço/javali/lobo/raposa, bound da lebre, hop da rã, caminhar de aves faisão/pato/gavião, waddle do pato, raptor walk, ondulação esquadriada do lagarto + cauda atrasada amortecida, ouriço contido, tripé 3+3 de insecto, voo de quatro asas da abelha), solver stance/swing com contacto no plano de apoio a partir de ground normal/elevation do snapshot (sem queries de terreno por pé, suporte planar documentado), passada clampada por alcance, solve analítico de 2 ossos com limites e cadeia distal rígida documentada para >2 segmentos, movimento secundário controlado de torso/pescoço/cabeça/cauda/orelhas/asas/antenas, transições determinísticas suaves, simplificação LOD (far salta contacto), hash explícito de pose efectiva em cache + fast path de inputs raw. Poses idle/resting/sleeping a velocidade zero permanecem inactivas preservando a saída exacta do builder legado Task03; registos raw Task03 idle/rest 192B 78/78 byte-idênticos entre espécies/LOD; grazing/alert postura articulada documentada. Sem skeletal/triangle mesh/skinning/músculo/física/novo pass/pipeline/buffer/descriptor/alocação GPU/crescimento de registo/shader/sim/ecologia/nova espécie; DynamicSdfBodyGpu 192B/2048 corpos/8192 planos inalterados; caminhos human/insect/brick/water/clothes intactos. Verificação: nova suite articulação 83/0, 9 suites CPU regressão/teste passam (wildlife anatomy/ecosystem, insect, scenes, human character/anatomy/persistence, clothes dynamic-SDF, animation); build 0 warnings task-source; 87 shaders compilados + spirv-val 87/87; docs construídos. Evidência: câmaras congeladas Task01 15 runs/34 vistas; 13 sessões animação/86 stills/13 sequências temporais/104 frames temporais; 39 folhas de contacto incluindo zoom temporal; SHA 224/224 imagens commitadas correspondem; evidência Task01/02/03 intacta; 28 runs 0 erros validação/VUID/device-lost/fatal. Orçamentos partilhados preservados; pior ouriço 2002/2048 com 23º cap-skipped; medições em metadata/measurements.json. Relatório 14pp com assets commitados. Limites: articulação procedural hierárquica apenas não skeletal skinning/física; suporte planar não queries de terreno por pé; aproximação de cadeia distal rígida >2 segmentos; passada clampada por alcance; shaping determinístico de fase em vez de dinâmica secundária simulada.",
+    "tags": [
+      "Vida Selvagem",
+      "Articulação",
+      "Marchas",
+      "Contacto com o Solo",
+      "Vulkan",
+      "Tarefa 04"
+    ],
+    "pages": 14,
+    "bytes": 2624927
   }
 }

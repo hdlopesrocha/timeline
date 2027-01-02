@@ -8339,5 +8339,27 @@
       "Vulkan",
       "TASK 03"
     ]
+  },
+  {
+    "id": "2027-01-02-wildlife-anatomy-biomechanics-task04-articulation-gaits",
+    "project": "Vulkan Engine",
+    "title": "Wildlife Anatomy & Biomechanics Task 04 — Hierarchical Procedural Articulation, Species-Specific Gaits and Ground Contact",
+    "subtitle": "Vulkan-free bounded 80-joint pose hierarchy, explicit 13-species gait profiles, stance/swing support-plane contact, secondary articulation, deterministic transitions/LOD/cache and frozen+temporal Maximum captures",
+    "summary": "Task 04 adds hierarchical procedural articulation and species-specific locomotion for all 13 wildlife species. Adds Vulkan-free pose layer src/world/wildlife/pose/ (WildlifePoseInput→WildlifeGaitController→WildlifePoseSolver→WildlifeArticulatedPose) with bounded 80-joint semantic hierarchy (torso/neck/head/facial features/limb chains/feet/tail/wings/feathers/spines/insect tagmata/appendages), explicit WildlifeGaitProfile per species embedded in anatomy (quadruped walk/trot/gallop deer/roe/boar/wolf/fox differences, hare bound, frog hop, pheasant/mallard/hawk bird walk/duck waddle/raptor walk, lizard splayed undulation + delayed damped tail, hedgehog restrained, 3+3 insect tripod, four-wing bee flight), stance/swing foot-cycle solver with support-plane contact from snapshot ground normal/elevation (no per-foot terrain queries, plane-based documented), reach-clamped stride, analytic 2-bone limb solve with limits and documented rigid distal chain for >2 segments, controlled torso/neck/head/tail/ear/wing/antenna secondary motion, smooth deterministic transitions, LOD simplification (far skips contact), explicit effective pose cache hash + raw-input fast path. Idle/resting/sleeping zero-speed poses remain inactive preserving exact Task03 legacy builder output; Task03 idle/rest raw 192B records 78/78 byte-identical across species/LOD; grazing/alert documented articulated posture. No skeletal/triangle mesh/skinning/muscle/physics/new pass/pipeline/buffer/descriptor/GPU allocation/record growth/shader/sim/ecology/new species; DynamicSdfBodyGpu 192B/2048 body/8192 planes unchanged; human/insect/brick/water/clothes paths intact. Verification: new articulation suite 83/0, 9 CPU regression/test suites pass (wildlife anatomy/ecosystem, insect, scenes, human character/anatomy/persistence, clothes dynamic-SDF, animation); build 0 task-source warnings; 87 shaders compiled + spirv-val 87/87; docs built. Evidence: frozen Task01 cameras 15 runs/34 views; 13 animation sessions/86 stills/13 temporal sequences/104 temporal frames; 39 contact sheets including zoomed temporal inspection; SHA verification 224/224 committed images match; Task01/02/03 evidence untouched; 28 runs 0 validation errors/VUID/device-lost/fatal. Shared budgets preserved; worst hedgehog occupancy 2002/2048 with 23rd cap-skipped; measurements under metadata/measurements.json. Report 14pp with committed assets. Limits: procedural hierarchical articulation only not skeletal skinning/physics; plane-based support not per-foot terrain queries; rigid distal-chain approximation >2 segments; reach-clamped stride; deterministic phase shaping rather than simulated secondary dynamics.",
+    "date": "2027-01-02T10:18:01Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 14,
+    "bytes": 2624927,
+    "file": "reports/2027-01-02_wildlife_anatomy_biomechanics_task04_articulation_gaits.pdf",
+    "source": "vulkan-engine/logs/reports/wildlife-anatomy-biomechanics-task04/wildlife_anatomy_biomechanics_task04_articulation_gaits.pdf",
+    "tags": [
+      "Wildlife",
+      "Articulation",
+      "Gaits",
+      "Ground Contact",
+      "Vulkan",
+      "Task 04"
+    ]
   }
 ]
