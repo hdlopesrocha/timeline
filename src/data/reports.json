@@ -8251,5 +8251,27 @@
       "Vulkan",
       "Phase 14"
     ]
+  },
+  {
+    "id": "2027-01-02-human-population-reference-and-variation",
+    "project": "Vulkan Engine",
+    "title": "Population Reference Profiles and Deterministic Individual Variation (Human Anatomy Task 03)",
+    "subtitle": "ANSUR II reference datasets, bounded/empirical distributions, validated correlation matrices, deterministic correlated sampling, anatomical profile generation and schema-3 generation metadata",
+    "summary": "Task 03 statistical foundation of the Human Biological Diversity System. Adds Vulkan-free statistical core in src/core/character: ReferenceDistributionType, ReferenceTraitDistribution (normal/bounded/empirical-quantile), ReferenceCorrelationMatrix (dimension/symmetry/finite/PSD validation), ReferenceDatasetMetadata/ReferenceDataset/ReferenceDatasetLibrary, DeterministicPrng (SplitMix64-seeded xoshiro256**, algorithm v1), CorrelatedReferenceSampler (Gaussian copula with cached immutable Cholesky factor and deterministic eigen fallback for semidefinite matrices; cached conditional factors for fixed stature/BMI; variation intensity 0-2), ReferenceCoverageStatus/ReferenceParameterCoverage (Measured/Derived/Fallback/Unsupported), CharacterVariationMetadata, IndividualVariationRequest/IndividualVariationGenerator (generate/regenerate/parameterCoverage). Includes compact documented ANSUR II 2012 U.S. Army male (n=4082) and female (n=1986) working-database datasets (20 SI traits each: 9 normal, 6 bounded, 5 empirical-quantile, 20x20 Pearson correlation matrix used as Gaussian-copula latent correlation; source CSVs public URLs/SHA-256, public domain NATICK/TR-15/007; no race/ethnicity columns, cohorts separate; derived ribcage length/thigh-link/BMI; no raw CSVs). Maps to existing SkeletalMorphology/CharacterMorphologyProfile/BodyProportions/FatDistribution with single-source limb scaling (no double limb scale), BMI fat proxy, explicit defaults/overrides for unsupported traits (no fabricated skin chromophores/undertones, no skin shader/GPU sidecar change); hard anatomical constraints and deterministic resampling/rejection. Schema 3 with explicit 1->2->3/2->3/missing migrations, future rejection, failed migration unchanged target, persistent generation metadata in canonical JSON/domain-separated content hash and deterministic regeneration. Verification: new population variation suite 261 checks/0 (incl 20,000-sample male mean/SD/quantile/correlation tolerances, female 5,000, 20,000 draws 29.29 ms, 64 profiles 20.14 ms), persistence 482/0, validation 2,427/0, human anatomy 3,165/0, character 2,050/0, integumentary 33/0, scene documents 436/0, cranial skeleton 729/0; build/docs PASS 0 task warnings; CPU-only no GPU claim. Honest limits: ANSUR II is U.S. military sample not civilian/global; no dermatological/craniofacial soft-tissue/angles/brain/lean-mass/fat-depot data (defaults/unsupported); surface measures as bone proxies; BMI proxy not clinical body fat; bounded mapping compresses variability; conditioning only stature/BMI; schema hashes not bit-preserved across transitions; libm inverse-normal last-bit cross-platform differences not controlled beyond IEEE-754.",
+    "date": "2027-01-02T04:14:32Z",
+    "category": "Implementation",
+    "status": "Current",
+    "pages": 12,
+    "bytes": 387618,
+    "file": "reports/2027-01-02_human_population_reference_and_variation.pdf",
+    "source": "vulkan-engine/logs/reports/human-population-variation/human_population_reference_and_variation.pdf",
+    "tags": [
+      "Human Anatomy",
+      "Population Variation",
+      "ANSUR II",
+      "Deterministic Sampling",
+      "Vulkan",
+      "Task 03"
+    ]
   }
 ]

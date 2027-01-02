@@ -5484,5 +5484,20 @@
     ],
     "pages": 14,
     "bytes": 4811525
+  },
+  "2027-01-02-human-population-reference-and-variation": {
+    "title": "Perfis de Referência Populacional e Variação Individual Determinística (Anatomia Humana Tarefa 03)",
+    "subtitle": "Datasets de referência ANSUR II, distribuições limitadas/empíricas, matrizes de correlação validadas, amostragem correlacionada determinística, geração de perfis anatómicos e metadados de geração schema 3",
+    "summary": "Tarefa 03 da fundação estatística do Human Biological Diversity System. Adiciona núcleo estatístico Vulkan-free em src/core/character: ReferenceDistributionType, ReferenceTraitDistribution (normal/limitada/quantis empíricos), ReferenceCorrelationMatrix (validação dimensão/simetria/finitude/PSD), ReferenceDatasetMetadata/ReferenceDataset/ReferenceDatasetLibrary, DeterministicPrng (xoshiro256** com seed SplitMix64, algoritmo v1), CorrelatedReferenceSampler (copula gaussiana com factor Cholesky imutável em cache e fallback eigen determinístico para matrizes semidefinidas; factores condicionais em cache para estatura/IMC fixos; intensidade de variação 0-2), ReferenceCoverageStatus/ReferenceParameterCoverage (Measured/Derived/Fallback/Unsupported), CharacterVariationMetadata, IndividualVariationRequest/IndividualVariationGenerator (generate/regenerate/parameterCoverage). Inclui datasets ANSUR II 2012 U.S. Army masculino (n=4082) e feminino (n=1986) compactos e documentados (20 traços SI cada: 9 normais, 6 limitados, 5 quantis empíricos, matriz Pearson 20x20 usada como correlação latente da copula; URLs públicas/SHA-256, domínio público NATICK/TR-15/007; sem colunas raça/etnia, coortes separadas; comprimento de caixa torácica/perna/BMI derivados; sem CSVs raw). Mapeia para SkeletalMorphology/CharacterMorphologyProfile/BodyProportions/FatDistribution existentes com escala única de membros (sem dupla escala), proxy de gordura por IMC, defaults/overrides explícitos para traços não suportados (sem cromóforos/undertones inventados, sem alterações shader/GPU sidecar); restrições anatómicas duras e rejeição/resampling determinístico. Schema 3 com migrações explícitas 1->2->3/2->3/ausente, rejeição futura, migração falhada sem alterar destino, metadados de geração persistentes em JSON canónico/hash separado por domínio e regeneração determinística. Verificação: nova suite 261 checks/0 (incluindo 20 000 amostras masculinas com tolerâncias de média/desvio/quantis/correlação, 5 000 femininas, 20 000 draws 29,29 ms, 64 perfis 20,14 ms), persistência 482/0, validação 2 427/0, anatomia 3 165/0, character 2 050/0, integumentary 33/0, scene documents 436/0, cranianas 729/0; build/docs PASS 0 warnings da tarefa; apenas CPU sem reivindicação GPU. Limitações honestas: ANSUR II é amostra militar dos EUA não civil/global; sem dados dermatológicos/craniofaciais de tecidos moles/ângulos/cérebro/massa magra/depósitos de gordura (defaults/unsupported); medidas superficiais como proxies ósseos; proxy IMC não é gordura clínica; mapeamento limitado comprime variabilidade; condicionamento só estatura/IMC; hashes de schema não preservados bit a bit entre transições; diferenças de último bit de normal inversa libm entre plataformas não controladas além de IEEE-754.",
+    "tags": [
+      "Anatomia Humana",
+      "Variação Populacional",
+      "ANSUR II",
+      "Amostragem Determinística",
+      "Vulkan",
+      "Tarefa 03"
+    ],
+    "pages": 12,
+    "bytes": 387618
   }
 }
